@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1744,
-  "updated_at": "2026-11-27T15:47:22.366174+00:00",
-  "next_id": 565,
+  "generation": 1747,
+  "updated_at": "2026-11-28T17:32:35.958635+00:00",
+  "next_id": 566,
   "records": [
     {
       "id": 1,
@@ -7500,6 +7500,19 @@
           "request_id": "481539f56fbc0714d8d472e65201b999f27084f9a83f530cc211e6ac19160077",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 565,
+      "revisions": [
+        {
+          "created_at": "2026-11-28T17:32:35.702252+00:00",
+          "block": "Title: Aaronson says AI labs hold unreleased cryptography breakthrough\nURL: https://s-curve.news/articles/2026-11-25-aaronson-labs-cryptography-rsa\nImage URL: https://s-curve.news/charts/2026-11-25-aaronson-labs-cryptography-rsa/rsa-finance.png\nSummary: Scott Aaronson says AI labs are preparing to release a major breakthrough in theoretical cryptanalysis. The complexity theorist writes he has specific information about the result, which he says will not endanger currently deployed cryptosystems. He adds he has no specific information about rumoured breaks that would, and OpenAI and Anthropic have not commented.",
+          "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373",
+          "source": "The S-Curve",
+          "request_id": "muse-intake-20261128-aaronson-cryptanalysis-breakthrough",
+          "mode": "standard"
         }
       ]
     }
@@ -16544,6 +16557,23 @@
           "id": 564,
           "revision": 1,
           "sha256": "b11704be35da72417acfec9bf5b3dd2a98d0bdd2efc6798d80ef26204d2ecfcf"
+        }
+      ]
+    },
+    "muse-intake-20261128-aaronson-cryptanalysis-breakthrough": {
+      "status": "finalized",
+      "received_at": "2026-11-28T17:32:35.449215+00:00",
+      "received_sequence": 511,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-28T17:32:35.702252+00:00",
+      "records": [
+        {
+          "id": 565,
+          "revision": 1,
+          "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
         }
       ]
     }
@@ -60535,6 +60565,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261128-aaronson-cryptanalysis-receive-4633": {
+      "sha256": "175ad02d118fb1053b2a8066c675aac039f7151b9b95181a639e2e7426197fa5",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261128-aaronson-cryptanalysis-breakthrough"
+      }
+    },
+    "muse-intake-20261128-aaronson-cryptanalysis-finalize-3271": {
+      "sha256": "8b876425a2708b7f5dde0fc292f1bb3bee5506172ff45f4384107963264b6f9e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261128-aaronson-cryptanalysis-breakthrough",
+        "records": [
+          {
+            "id": 565,
+            "revision": 1,
+            "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261128-aaronson-cryptanalysis-review-1645": {
+      "sha256": "a14b2ae0d9562ef8c0880d6d7a5ef520ff59f01422b6de91df911c260cefb6e7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 565,
+          "revision": 1,
+          "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
+        },
+        "editorial_sha256": "8ab7d18ecfa76a357cc8ee06601ae778b6765e80be7d8854c3f5c7ae94c187e9"
+      }
     }
   },
   "migration": {
@@ -74501,6 +74565,26 @@
         "sha256": "e80c7778744991dae5ab785b45e14a92652a3a47e88ca68c3c2cda41327f5396",
         "reviewed_at": "2026-11-26T13:29:56.843774+00:00",
         "operation_id": "muse-intake-20261126-chandrasekaran-quantum-gravity-review-1329"
+      }
+    ],
+    "565:1": [
+      {
+        "reference": {
+          "id": 565,
+          "revision": 1,
+          "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A theoretical computer science claim about a coming cryptanalysis result, sourced from a complexity theorist's blog and covered as research news. The audience that follows AI math results and cryptography, not a general policy story. muse-intake 2026-11-28: submitted by Diego via X link (Polymarket @Polymarket status 2126443258159255811, Nov 27 17:29 EST). URL is the same-story S-Curve article covering the Nov 27 post (read in full); the title search's first result (Cointelegraph) covers only the Nov 25 post. x.com is forbidden by the ledger policy. Image is the article's RSA chart, verified live (2400x1836).",
+            "evidence_sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
+          }
+        },
+        "sha256": "8ab7d18ecfa76a357cc8ee06601ae778b6765e80be7d8854c3f5c7ae94c187e9",
+        "reviewed_at": "2026-11-28T17:32:35.958635+00:00",
+        "operation_id": "muse-intake-20261128-aaronson-cryptanalysis-review-1645"
       }
     ]
   }
