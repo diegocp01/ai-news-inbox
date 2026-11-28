@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1747,
-  "updated_at": "2026-11-28T17:32:35.958635+00:00",
-  "next_id": 566,
+  "generation": 1750,
+  "updated_at": "2026-11-28T19:39:13.135327+00:00",
+  "next_id": 567,
   "records": [
     {
       "id": 1,
@@ -7512,6 +7512,19 @@
           "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373",
           "source": "The S-Curve",
           "request_id": "muse-intake-20261128-aaronson-cryptanalysis-breakthrough",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 566,
+      "revisions": [
+        {
+          "created_at": "2026-11-28T19:39:12.883976+00:00",
+          "block": "Title: AI agents solve 1,300 math problems in two days\nURL: https://officechai.com/ai/someone-has-created-a-platform-where-you-can-point-your-ai-agent-at-52979-unsolved-math-problems/\nImage URL: https://officechai.com/wp-content/uploads/2026/11/og-1024x538.jpg\nSummary: Left to Solve, a new platform from French student Guillaume Baud, lets anyone point an AI agent at open math problems, with Lean checking each proof. Polymarket Money reports agents cleared more than 1,300 in two days. The platform's own tally says most verified proofs formalize known results rather than solving new open problems.",
+          "sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04",
+          "source": "OfficeChai",
+          "request_id": "muse-intake-20261128-left-to-solve-math-problems",
           "mode": "standard"
         }
       ]
@@ -16574,6 +16587,23 @@
           "id": 565,
           "revision": 1,
           "sha256": "397dd3f61284644c5e58933c0924790dbc8ace72e32a1cd5b89826cf91e83373"
+        }
+      ]
+    },
+    "muse-intake-20261128-left-to-solve-math-problems": {
+      "status": "finalized",
+      "received_at": "2026-11-28T19:39:12.626733+00:00",
+      "received_sequence": 512,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-28T19:39:12.883976+00:00",
+      "records": [
+        {
+          "id": 566,
+          "revision": 1,
+          "sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04"
         }
       ]
     }
@@ -60599,6 +60629,40 @@
         },
         "editorial_sha256": "8ab7d18ecfa76a357cc8ee06601ae778b6765e80be7d8854c3f5c7ae94c187e9"
       }
+    },
+    "muse-intake-20261128-left-to-solve-receive-4371": {
+      "sha256": "fc7608b1ed48e5d9fae603f6814c7a876a5527c6aea2cd9d42ef7cc375a91ddd",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261128-left-to-solve-math-problems"
+      }
+    },
+    "muse-intake-20261128-left-to-solve-finalize-6595": {
+      "sha256": "2e3c86329ea35cb24f75929dd7accb3b8cc0445d79b5c2243d6e2d405569f32c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261128-left-to-solve-math-problems",
+        "records": [
+          {
+            "id": 566,
+            "revision": 1,
+            "sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261128-left-to-solve-review-1317": {
+      "sha256": "0c709d7301a5be8e3886a9bb7336eeb648c3fecf0819cf69e9881d7a4f3aaf81",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 566,
+          "revision": 1,
+          "sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04"
+        },
+        "editorial_sha256": "6f1eabbc3e38387c3a0a4068b146253bdc2e694ed50a190c7b4f2d6a44156829"
+      }
     }
   },
   "migration": {
@@ -74585,6 +74649,26 @@
         "sha256": "8ab7d18ecfa76a357cc8ee06601ae778b6765e80be7d8854c3f5c7ae94c187e9",
         "reviewed_at": "2026-11-28T17:32:35.958635+00:00",
         "operation_id": "muse-intake-20261128-aaronson-cryptanalysis-review-1645"
+      }
+    ],
+    "566:1": [
+      {
+        "reference": {
+          "id": 566,
+          "revision": 1,
+          "sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An AI-agents story about a formal mathematics platform where Lean verifies machine-written proofs. The audience that follows AI math results and agentic coding, not a general tech story. muse-intake 2026-11-28: submitted by Diego via X link (Polymarket Money @polymarketmoney status 2126747954937819582, Nov 28 13:40 EST). URL is the OfficeChai article on the platform (read in full); x.com is forbidden by the ledger policy. Image is the article's OG banner, verified live (1024x538). Distinct from records 47 and 548.",
+            "evidence_sha256": "24e9ea9698e03cbfafc46dd0172d87688553db8c19b87a4a16ec29547ac36b04"
+          }
+        },
+        "sha256": "6f1eabbc3e38387c3a0a4068b146253bdc2e694ed50a190c7b4f2d6a44156829",
+        "reviewed_at": "2026-11-28T19:39:13.135327+00:00",
+        "operation_id": "muse-intake-20261128-left-to-solve-review-1317"
       }
     ]
   }
