@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1753,
-  "updated_at": "2026-11-29T20:35:54.551641+00:00",
-  "next_id": 568,
+  "generation": 1756,
+  "updated_at": "2026-11-29T20:49:22.203845+00:00",
+  "next_id": 569,
   "records": [
     {
       "id": 1,
@@ -7538,6 +7538,19 @@
           "sha256": "7283376a0ac3dd6322e53b7ed6f66c0ed91fec141a489d4b35c30744f0ec072f",
           "source": "The Neural Feed",
           "request_id": "muse-intake-20261129-axiom-extended-riemann",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 568,
+      "revisions": [
+        {
+          "created_at": "2026-11-29T20:49:21.950078+00:00",
+          "block": "Title: DeepMind credits self-improving AI for faster Gemini releases\nURL: https://news.bpdata.com/article/google-turns-to-self-improving-systems-to-advance-gemini-6d8de92f\nImage URL: https://media.bpdata.eszterbial.com/news/6d8de92fb6d8351e6875ac1c8ec47f1b151e963ae83f0ab8235484f449219b60.jpg\nSummary: DeepMind chief Koray Kavukcuoglu credits recursive self-improvement for Google's recent Gemini gains and faster releases, telling the Financial Times that AI systems now help upgrade themselves. Four new versions, Argon, Carbon, Hydrogen and Neon, shipped in recent months. He says Google will never fully remove human oversight of the process.",
+          "sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596",
+          "source": "BPDATA",
+          "request_id": "muse-intake-20261129-deepmind-self-improving-gemini",
           "mode": "standard"
         }
       ]
@@ -16634,6 +16647,23 @@
           "id": 567,
           "revision": 1,
           "sha256": "7283376a0ac3dd6322e53b7ed6f66c0ed91fec141a489d4b35c30744f0ec072f"
+        }
+      ]
+    },
+    "muse-intake-20261129-deepmind-self-improving-gemini": {
+      "status": "finalized",
+      "received_at": "2026-11-29T20:49:21.678395+00:00",
+      "received_sequence": 514,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-29T20:49:21.950078+00:00",
+      "records": [
+        {
+          "id": 568,
+          "revision": 1,
+          "sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596"
         }
       ]
     }
@@ -60727,6 +60757,40 @@
         },
         "editorial_sha256": "4480f5dfda83d6d7b123118628f13cc5536956664e1e48372bd436096ee1ee7f"
       }
+    },
+    "muse-intake-20261129-deepmind-rsi-receive-0702": {
+      "sha256": "3b5cf98b3c94fd1c0f1fa03c688bb8dfa010fc2a31161497a8fcef8d0e6d8ee7",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261129-deepmind-self-improving-gemini"
+      }
+    },
+    "muse-intake-20261129-deepmind-rsi-finalize-7145": {
+      "sha256": "438996ac5b9443b3b48444d54e5b326fdcaa31d7efd28063ad4309b1ae51f34f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261129-deepmind-self-improving-gemini",
+        "records": [
+          {
+            "id": 568,
+            "revision": 1,
+            "sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261129-deepmind-rsi-review-6680": {
+      "sha256": "4738b68c74154ec05b343ed3ec46e9ddc33b54b1ffbe6e9cdbc9082c4a9cd95d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 568,
+          "revision": 1,
+          "sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596"
+        },
+        "editorial_sha256": "5664d42fd1e137263f76490abee494c4c75c811acb89453b7b66d072d4899334"
+      }
     }
   },
   "migration": {
@@ -74753,6 +74817,26 @@
         "sha256": "4480f5dfda83d6d7b123118628f13cc5536956664e1e48372bd436096ee1ee7f",
         "reviewed_at": "2026-11-29T20:35:54.551641+00:00",
         "operation_id": "muse-intake-20261129-axiom-erh-review-2891"
+      }
+    ],
+    "568:1": [
+      {
+        "reference": {
+          "id": 568,
+          "revision": 1,
+          "sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A frontier-lab AI research story: DeepMind's chief attributes Gemini's gains to recursive self-improvement. The audience that follows AI development methods and lab strategy, not a general tech story. muse-intake 2026-11-29: submitted by Diego via X link (Polymarket @polymarket status 2127052806402314539, Nov 29 09:51 EST). URL is the BPDATA article on the FT interview (read in full); the first-choice MLQ.ai article was rejected by the engine because mlq.ai is a .ai domain, forbidden by the ledger policy. x.com is forbidden by the ledger policy. Image is the article's OG image, verified live (1280x720). Distinct from records 143 (Brin successors remark), 468 (self-improvement memory proposal), 491 (GUARD) and the Nov 25 podcast disclosure.",
+            "evidence_sha256": "106f4b36ae29639129e1644d7233ace9402525eeac0f14eec0bbddf80db01596"
+          }
+        },
+        "sha256": "5664d42fd1e137263f76490abee494c4c75c811acb89453b7b66d072d4899334",
+        "reviewed_at": "2026-11-29T20:49:22.203845+00:00",
+        "operation_id": "muse-intake-20261129-deepmind-rsi-review-6680"
       }
     ]
   }
