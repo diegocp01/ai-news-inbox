@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1796,
-  "updated_at": "2026-11-30T20:39:32.211981+00:00",
-  "next_id": 581,
+  "generation": 1799,
+  "updated_at": "2026-11-30T21:13:40.479927+00:00",
+  "next_id": 582,
   "records": [
     {
       "id": 1,
@@ -7709,6 +7709,19 @@
           "sha256": "34224d58b9325888222a865e7a820386aa787f4072e1429880c3be172c0f6114",
           "source": "capcutapp",
           "request_id": "muse-intake-20261130-capcut-plugin-chatgpt-launch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 581,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T21:13:40.214551+00:00",
+          "block": "Title: Anthropic retires Claude Dispatch starting December 7\nURL: \nImage URL: https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop\nSummary: Anthropic is retiring Claude Dispatch, the feature that let users message Claude from their phone to work on their desktop computer, with the shutdown starting in stages on December 7. Users can copy their Dispatch memory and chats into a private project or download them as a zip before scheduled tasks on their computer stop.",
+          "sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c",
+          "source": "anthropic",
+          "request_id": "muse-intake-20261130-claude-dispatch-retirement",
           "mode": "standard"
         }
       ]
@@ -17015,6 +17028,23 @@
           "id": 580,
           "revision": 1,
           "sha256": "34224d58b9325888222a865e7a820386aa787f4072e1429880c3be172c0f6114"
+        }
+      ]
+    },
+    "muse-intake-20261130-claude-dispatch-retirement": {
+      "status": "finalized",
+      "received_at": "2026-11-30T21:13:39.923144+00:00",
+      "received_sequence": 526,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T21:13:40.214551+00:00",
+      "records": [
+        {
+          "id": 581,
+          "revision": 1,
+          "sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c"
         }
       ]
     }
@@ -61903,6 +61933,40 @@
         },
         "editorial_sha256": "15012e2f1fff44b9b572f64108398269ac825943fdf214a1434668d82ea93547"
       }
+    },
+    "muse-intake-20261130-dispatch-receive-3386": {
+      "sha256": "f99a24627de590d1453a17ee5ae8b57af62625bba8b335724a1d4093466952b5",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-claude-dispatch-retirement"
+      }
+    },
+    "muse-intake-20261130-dispatch-finalize-4357": {
+      "sha256": "0c743e742fe47ab862dc90e1ff650e9b95b429591d1d391ff147b2b539738aac",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-claude-dispatch-retirement",
+        "records": [
+          {
+            "id": 581,
+            "revision": 1,
+            "sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-dispatch-review-4633": {
+      "sha256": "7f3f82c77e1fd5ca93a8ec4061e6442798073770e48181a1f38861445946c2ea",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 581,
+          "revision": 1,
+          "sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c"
+        },
+        "editorial_sha256": "2ad5c2efdb6f4f4700915f395ef1dbc12b902f861c1c2d5a7f3ff9a8d66ee574"
+      }
     }
   },
   "migration": {
@@ -76229,6 +76293,26 @@
         "sha256": "15012e2f1fff44b9b572f64108398269ac825943fdf214a1434668d82ea93547",
         "reviewed_at": "2026-11-30T20:39:32.211981+00:00",
         "operation_id": "muse-intake-20261130-capcut-review-2101"
+      }
+    ],
+    "581:1": [
+      {
+        "reference": {
+          "id": 581,
+          "revision": 1,
+          "sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A product shutdown with a concrete date and a migration path, directly relevant to Claude users. The audience that follows AI tools. muse-intake 2026-11-30: submitted by Diego as a pasted Anthropic email (Dispatch retirement notice, Nov 30). URL left empty: no same-story news article exists; the Nov 4-5 coverage is about the ThisBash security flaw and Anthropic's Oct 13 end-of-October retirement plan, not today's shutdown notice, so per the Nov 25 rule no related article was substituted. Image URL is claude.com's OG logo card, verified live (2400x1260 JPEG); the email carries no image and the Threads carousel screenshot is on an expiring CDN. Ledger pre-check clean: no record contains 'dispatch' (580 records, checkpoint 570, next_id 581). The Oct 13 plan is background: Anthropic told the flaw researchers Dispatch would retire by end of October, but the date passed with Dispatch still live, so today's Dec 7 staged shutdown is the new development.",
+            "evidence_sha256": "ccb0cb38e62493ebd5572a72e1a9684a5e2efdecaa9c56cdfcb15b72d11e659c"
+          }
+        },
+        "sha256": "2ad5c2efdb6f4f4700915f395ef1dbc12b902f861c1c2d5a7f3ff9a8d66ee574",
+        "reviewed_at": "2026-11-30T21:13:40.479927+00:00",
+        "operation_id": "muse-intake-20261130-dispatch-review-4633"
       }
     ]
   }
