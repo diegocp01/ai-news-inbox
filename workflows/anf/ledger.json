@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1766,
-  "updated_at": "2026-11-30T13:19:13.152800+00:00",
-  "next_id": 571,
+  "generation": 1769,
+  "updated_at": "2026-11-30T14:32:30.621991+00:00",
+  "next_id": 572,
   "records": [
     {
       "id": 1,
@@ -7580,6 +7580,19 @@
           "request_id": "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 571,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T14:32:30.359419+00:00",
+          "block": "Title: Amodei proposes AI legislation with RSI speed limit\nURL: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\nImage URL: https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab\nSummary: Anthropic CEO Dario Amodei proposes five principles for frontier AI legislation, including a 60-to-90-day waiting period before a new model can improve its successors. Anthropic will trial a 14-day version itself. The company also delayed pretraining of its next model by at least six weeks to improve security and alignment.",
+          "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a",
+          "source": "Dario Amodei",
+          "request_id": "muse-intake-20261130-amodei-pace-frontier-part-2",
+          "mode": "standard"
         }
       ]
     }
@@ -16715,6 +16728,23 @@
           "id": 570,
           "revision": 1,
           "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+        }
+      ]
+    },
+    "muse-intake-20261130-amodei-pace-frontier-part-2": {
+      "status": "finalized",
+      "received_at": "2026-11-30T14:32:30.063115+00:00",
+      "received_sequence": 516,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T14:32:30.359419+00:00",
+      "records": [
+        {
+          "id": 571,
+          "revision": 1,
+          "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
         }
       ]
     }
@@ -61263,6 +61293,40 @@
           "planned_from_head": "8504705b9818db5642cc59e6f853b7c86ceb7768"
         }
       }
+    },
+    "muse-intake-20261130-amodei-pace-receive-7105": {
+      "sha256": "3a1229aed361b12481d60be210e3a62d8a4bc3811efd2d9ee85df799c190ed3d",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-amodei-pace-frontier-part-2"
+      }
+    },
+    "muse-intake-20261130-amodei-pace-finalize-5671": {
+      "sha256": "287a4b41aedbd4a4d6b2572df9650363edcfdb2ca73bb552f960fd251560d4a9",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-amodei-pace-frontier-part-2",
+        "records": [
+          {
+            "id": 571,
+            "revision": 1,
+            "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-amodei-pace-review-6134": {
+      "sha256": "22b2b5576df6621d9e4342ebed5e9ff1f695fb04770e198e245c8d51a33ee607",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 571,
+          "revision": 1,
+          "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
+        },
+        "editorial_sha256": "c86fbb02e3976a92db59aa772b8e3d97dd927053485cc4dc8e4256fc9c9f36a5"
+      }
     }
   },
   "migration": {
@@ -75389,6 +75453,26 @@
         "sha256": "f6990216a2957136cce2eae9c29c74f5d830bb39e2e64a3d36e4eb1fb4cb543a",
         "reviewed_at": "2026-11-30T13:04:51.769235+00:00",
         "operation_id": "muse-backfill-20261130-570-3950"
+      }
+    ],
+    "571:1": [
+      {
+        "reference": {
+          "id": 571,
+          "revision": 1,
+          "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A frontier-AI policy story: the Anthropic CEO's legislative framework for recursive self-improvement and model pacing, plus the company's own pretraining delay. The audience that follows lab strategy, RSI and AI safety policy, not a general tech story. muse-intake 2026-11-30: submitted by Diego via X link (Dario Amodei @darioamodei status 2127395811915145423, Nov 30 08:34 EST). URL is the essay itself on darioamodei.com (read in full, 254 lines); it is the primary source. Image is the essay's OG title card, verified live (2000x1000). Distinct from record 194 (Amodei defends safety record) and record 568 (DeepMind RSI disclosure).",
+            "evidence_sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
+          }
+        },
+        "sha256": "c86fbb02e3976a92db59aa772b8e3d97dd927053485cc4dc8e4256fc9c9f36a5",
+        "reviewed_at": "2026-11-30T14:32:30.621991+00:00",
+        "operation_id": "muse-intake-20261130-amodei-pace-review-6134"
       }
     ]
   }
