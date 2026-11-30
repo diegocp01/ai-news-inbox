@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1775,
-  "updated_at": "2026-11-30T17:30:52.772487+00:00",
-  "next_id": 574,
+  "generation": 1778,
+  "updated_at": "2026-11-30T17:47:05.245410+00:00",
+  "next_id": 575,
   "records": [
     {
       "id": 1,
@@ -7618,6 +7618,19 @@
           "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664",
           "source": "Polymarket",
           "request_id": "muse-intake-20261130-ghana-agent-swarm-cyberattack",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 574,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T17:47:04.987540+00:00",
+          "block": "Title: Geohot says AI now outdoes him at coding\nURL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\nImage URL: https://geohot.github.io/blog/assets/images/base_model_log_perplexity.jpg\nSummary: George Hotz says AI has passed him at programming: GPT-6.2 Astra was the only model to pass all hidden tests on the 10-411 assignment, Gemini 4 Neon beats him at GPU kernel writing, and Fable 5.2 built a server better than he could. The shift makes him take AI safety and recursive self-improvement more seriously.",
+          "sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d",
+          "source": "geohot",
+          "request_id": "muse-intake-20261130-geohot-ai-smarter-than-me",
           "mode": "standard"
         }
       ]
@@ -16805,6 +16818,23 @@
           "id": 573,
           "revision": 1,
           "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
+        }
+      ]
+    },
+    "muse-intake-20261130-geohot-ai-smarter-than-me": {
+      "status": "finalized",
+      "received_at": "2026-11-30T17:47:04.719235+00:00",
+      "received_sequence": 519,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T17:47:04.987540+00:00",
+      "records": [
+        {
+          "id": 574,
+          "revision": 1,
+          "sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d"
         }
       ]
     }
@@ -61455,6 +61485,40 @@
         },
         "editorial_sha256": "37a5cc313c758c2c102db679f04a4837d517114811a64e8ea98682c62eb72d5f"
       }
+    },
+    "muse-intake-20261130-geohot-receive-6235": {
+      "sha256": "8d02ba0f597e174050f54a4ad63d14231b1f61cabea86bf6c0b4fea56cbd0009",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-geohot-ai-smarter-than-me"
+      }
+    },
+    "muse-intake-20261130-geohot-finalize-8961": {
+      "sha256": "c1be2f54a04de83414958ad7b3a16bcf96f511c9f44d0d2a4b25bb5351a98bef",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-geohot-ai-smarter-than-me",
+        "records": [
+          {
+            "id": 574,
+            "revision": 1,
+            "sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-geohot-review-2999": {
+      "sha256": "e3b0ef9ded91d67d236387a980a316733f0340393849bd63ad0ba26d0181e350",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 574,
+          "revision": 1,
+          "sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d"
+        },
+        "editorial_sha256": "1d0fde3d94cb8835642aac736af062c8025c95fb3f0abdce8703a1d013bd1b5b"
+      }
     }
   },
   "migration": {
@@ -75641,6 +75705,26 @@
         "sha256": "37a5cc313c758c2c102db679f04a4837d517114811a64e8ea98682c62eb72d5f",
         "reviewed_at": "2026-11-30T17:30:52.772487+00:00",
         "operation_id": "muse-intake-20261130-ghana-review-0204"
+      }
+    ],
+    "574:1": [
+      {
+        "reference": {
+          "id": 574,
+          "revision": 1,
+          "sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A personal essay by a well-known hacker on AI passing him at his own craft and what it means for safety. The audience that follows AI's human impact and the singularity debate, not a research paper. muse-intake 2026-11-30: submitted by Diego via direct link (geohot blog post, Nov 30). URL is the post itself on geohot.github.io (read in full, 59 lines); it is the primary source, and the site's own canonical link carries the double slash. Image is the post's first image, Hotz's base-model log-perplexity chart, verified live (792x497). Distinct from records 571 (Amodei RSI legislation) and 568 (DeepMind RSI disclosure); Hotz's RSI and singleton fears are his own, not a restatement.",
+            "evidence_sha256": "824958edfdd5c649d9b0496fa7bafa2f1989ce0ba5ec07a7f98d8ac99016ac2d"
+          }
+        },
+        "sha256": "1d0fde3d94cb8835642aac736af062c8025c95fb3f0abdce8703a1d013bd1b5b",
+        "reviewed_at": "2026-11-30T17:47:05.245410+00:00",
+        "operation_id": "muse-intake-20261130-geohot-review-2999"
       }
     ]
   }
