@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1781,
-  "updated_at": "2026-11-30T17:52:48.801540+00:00",
-  "next_id": 576,
+  "generation": 1784,
+  "updated_at": "2026-11-30T18:30:35.689627+00:00",
+  "next_id": 577,
   "records": [
     {
       "id": 1,
@@ -7644,6 +7644,19 @@
           "sha256": "e96e7fc59c31a5baaf439e39cae3c72b05e40a109666d2fe326fac83300f1ab5",
           "source": "Unusual Whales",
           "request_id": "muse-intake-20261130-aws-quick-docs-sheets-slides",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 576,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T18:30:35.429886+00:00",
+          "block": "Title: College Board confirms AI cyberattack exposed student accounts\nURL: https://www.krvs.org/npr-news/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts\nImage URL: https://npr.brightspotcdn.com/dims4/default/1f3998c/2147483647/strip/true/crop/4667x2450+0+87/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4667x2625%200%20204%2Fresize%2F4667x2625%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2Fb7%2F5f03292a47d6a55a21f0d68e176c%2Fgettyimages-2304715858.jpg\nSummary: The College Board confirmed a breach of the systems students use to create accounts and file CSS Profile financial aid applications, saying AI tools appeared to play a role. Attackers accessed names and email addresses and reset some passwords. No evidence test scores or content were accessed, and it has notified the FBI.",
+          "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351",
+          "source": "Polymarket",
+          "request_id": "muse-intake-20261130-college-board-ai-cyberattack",
           "mode": "standard"
         }
       ]
@@ -16865,6 +16878,23 @@
           "id": 575,
           "revision": 1,
           "sha256": "e96e7fc59c31a5baaf439e39cae3c72b05e40a109666d2fe326fac83300f1ab5"
+        }
+      ]
+    },
+    "muse-intake-20261130-college-board-ai-cyberattack": {
+      "status": "finalized",
+      "received_at": "2026-11-30T18:30:35.152735+00:00",
+      "received_sequence": 521,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T18:30:35.429886+00:00",
+      "records": [
+        {
+          "id": 576,
+          "revision": 1,
+          "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
         }
       ]
     }
@@ -61583,6 +61613,40 @@
         },
         "editorial_sha256": "9f6275f07266374a0b7743a73f695efe95972d08c73406ab26b72162a7726c6e"
       }
+    },
+    "muse-intake-20261130-collegeboard-receive-0790": {
+      "sha256": "62b5999cbd0f2e782ed24a2d7460c95e081cef6e852662c8e5c8fe040a87fb48",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-college-board-ai-cyberattack"
+      }
+    },
+    "muse-intake-20261130-collegeboard-finalize-9094": {
+      "sha256": "1cd2876fbac8fcd9ff9b3daea8efa69dcba9660037deb9ef2c9f91988c60e0db",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-college-board-ai-cyberattack",
+        "records": [
+          {
+            "id": 576,
+            "revision": 1,
+            "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-collegeboard-review-2208": {
+      "sha256": "b76de5de868fefc2e88a4916238ed48f48541a72100830855e077ad59621a540",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 576,
+          "revision": 1,
+          "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
+        },
+        "editorial_sha256": "b1baef49edcaef542a6aaf3804cdbf1dd736cf3fa794e44458a629085bdeda7d"
+      }
     }
   },
   "migration": {
@@ -75809,6 +75873,26 @@
         "sha256": "9f6275f07266374a0b7743a73f695efe95972d08c73406ab26b72162a7726c6e",
         "reviewed_at": "2026-11-30T17:52:48.801540+00:00",
         "operation_id": "muse-intake-20261130-awsquick-review-4690"
+      }
+    ],
+    "576:1": [
+      {
+        "reference": {
+          "id": 576,
+          "revision": 1,
+          "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer-facing cyberattack story: the SAT administrator breached during college application season. The audience that follows AI-powered attacks and their real-world impact, not a research paper. muse-intake 2026-11-30: submitted by Diego via X link (Polymarket @Polymarket status 2127464789710409767, Nov 30 13:08 EST). URL is the first article for the same story (KRVS/NPR, Nov 29, read in full); the tweet itself is on x.com (forbidden). Image is the article's own OG photo, verified live (1200x630). Distinct from records 460 (FBI ARTEX warning) and 207 (Microsoft China-linked AI-agent attacks); the College Board breach is a new incident that cites the ARTEX warning. The board's statement was Friday Nov 27; the CSS Profile was still disabled as of Sunday morning.",
+            "evidence_sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
+          }
+        },
+        "sha256": "b1baef49edcaef542a6aaf3804cdbf1dd736cf3fa794e44458a629085bdeda7d",
+        "reviewed_at": "2026-11-30T18:30:35.689627+00:00",
+        "operation_id": "muse-intake-20261130-collegeboard-review-2208"
       }
     ]
   }
