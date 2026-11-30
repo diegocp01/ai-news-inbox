@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1757,
-  "updated_at": "2026-11-30T12:33:25.084207+00:00",
-  "next_id": 569,
+  "generation": 1758,
+  "updated_at": "2026-11-30T12:40:16.336027+00:00",
+  "next_id": 571,
   "records": [
     {
       "id": 1,
@@ -7552,6 +7552,34 @@
           "source": "BPDATA",
           "request_id": "muse-intake-20261129-deepmind-self-improving-gemini",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 569,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T12:40:16.336027+00:00",
+          "block": "Title: Cryptographers Establish Group to Review Encryption Advances\nURL: https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/\nImage URL: https://the-decoder.com/wp-content/uploads/2026/11/Cryptography-Incident-Review-Group.png\nSummary: The Cryptography Incident Review Group lists 21 members and says it will help assess advances in breaking encryption, advise on disclosure and communicate with affected users. Its first statement remains unpublished. Anthropic engineer Steve Weis, who shared the group’s website, clarified that it is independent of Anthropic and that his post was not an announcement.",
+          "sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12",
+          "source": "the-decoder.com",
+          "request_id": "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 570,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T12:40:16.336027+00:00",
+          "block": "Title: Aschenbrenner Maintains AI Forecast After Fund Reports Quarterly Loss\nURL: https://www.calcalistech.com/ctechnews/article/zcym6qyg7\nImage URL: https://pic1.calcalist.co.il/picserver3/crop_images/2026/04/16/SJvaT7C2Zl/SJvaT7C2Zl_0_0_768_512_0_x-large.jpg\nSummary: Former OpenAI researcher Leopold Aschenbrenner told investors that Situational Awareness lost 65% after fees in the third quarter but remained up 88.5% for 2026 through September. His letter says the fund stopped borrowing and suspended short-selling. He still predicts roughly three years of AI progress in 2027 as AI systems increasingly help develop their successors.",
+          "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b",
+          "source": "calcalistech.com",
+          "request_id": "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -16668,14 +16696,27 @@
       ]
     },
     "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-11-30T12:33:25.084207+00:00",
       "received_sequence": 515,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-11-30T12:40:16.336027+00:00",
+      "records": [
+        {
+          "id": 569,
+          "revision": 1,
+          "sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12"
+        },
+        {
+          "id": 570,
+          "revision": 1,
+          "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+        }
+      ]
     }
   },
   "batches": {
@@ -60807,6 +60848,26 @@
       "result": {
         "status": "received",
         "request_id": "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a"
+      }
+    },
+    "6753c1f550c03c87e7863e01ce2a41a09a853020b13dcad47bdc9d9a0f6522b1": {
+      "sha256": "7325736d38217e0dc46bb455b78fa0009e0b83efda36288f7bb2cc9a44f2a743",
+      "result": {
+        "status": "finalized",
+        "request_id": "335db3b4146bcff5914c4166f4cc2434a020bcb2f6ed0009cdbab6543154477a",
+        "records": [
+          {
+            "id": 569,
+            "revision": 1,
+            "sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12"
+          },
+          {
+            "id": 570,
+            "revision": 1,
+            "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
