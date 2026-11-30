@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1784,
-  "updated_at": "2026-11-30T18:30:35.689627+00:00",
-  "next_id": 577,
+  "generation": 1787,
+  "updated_at": "2026-11-30T19:10:10.920355+00:00",
+  "next_id": 578,
   "records": [
     {
       "id": 1,
@@ -7657,6 +7657,19 @@
           "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351",
           "source": "Polymarket",
           "request_id": "muse-intake-20261130-college-board-ai-cyberattack",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 577,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T19:10:10.660673+00:00",
+          "block": "Title: Cursor becomes Grok Build with rebuilt faster app\nURL: https://grok.com/news/cursor-is-now-grok-build\nImage URL: https://sinch.com/wp-content/uploads/2026/12/SI-Integration-Grok.png\nSummary: Cursor officially became Grok Build, unifying SpaceXSI's and Cursor's coding products under one name after SpaceX's August acquisition. The desktop app was rewritten from scratch: its Agents Window is 3x more responsive and uses less memory. The new Agents Window is in open beta today, and users switch from @Cursor to @Build on December 7.",
+          "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630",
+          "source": "build",
+          "request_id": "muse-intake-20261130-cursor-grok-build-official",
           "mode": "standard"
         }
       ]
@@ -16895,6 +16908,23 @@
           "id": 576,
           "revision": 1,
           "sha256": "d2672231a101887d7223b3d8fe91e5a84126830303b9d22d8d11fa0d89e8c351"
+        }
+      ]
+    },
+    "muse-intake-20261130-cursor-grok-build-official": {
+      "status": "finalized",
+      "received_at": "2026-11-30T19:10:10.372608+00:00",
+      "received_sequence": 522,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T19:10:10.660673+00:00",
+      "records": [
+        {
+          "id": 577,
+          "revision": 1,
+          "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
         }
       ]
     }
@@ -61647,6 +61677,40 @@
         },
         "editorial_sha256": "b1baef49edcaef542a6aaf3804cdbf1dd736cf3fa794e44458a629085bdeda7d"
       }
+    },
+    "muse-intake-20261130-grokbuild-receive-6094": {
+      "sha256": "1f2e906513d954d639ac57a68196f277ba65ca45a87a790bd92c48ac537d4387",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-cursor-grok-build-official"
+      }
+    },
+    "muse-intake-20261130-grokbuild-finalize-2748": {
+      "sha256": "16d2c93ce1cf45e143b9bd23d72b5df6c0f67e79be22fc8426c568799ce84581",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-cursor-grok-build-official",
+        "records": [
+          {
+            "id": 577,
+            "revision": 1,
+            "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-grokbuild-review-1874": {
+      "sha256": "844d653926b5fef7b02dcbd5f2ec1362ba8f0db19ada25865cd54a2089404f95",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 577,
+          "revision": 1,
+          "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
+        },
+        "editorial_sha256": "6d98f356fdba24151cedee8cd4556de9902ab588e43385df8faf17e45173eeb2"
+      }
     }
   },
   "migration": {
@@ -75893,6 +75957,26 @@
         "sha256": "b1baef49edcaef542a6aaf3804cdbf1dd736cf3fa794e44458a629085bdeda7d",
         "reviewed_at": "2026-11-30T18:30:35.689627+00:00",
         "operation_id": "muse-intake-20261130-collegeboard-review-2208"
+      }
+    ],
+    "577:1": [
+      {
+        "reference": {
+          "id": 577,
+          "revision": 1,
+          "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A developer-tools launch: the Cursor rebrand confirmed, with a rewritten agent interface and terminal product. The audience that follows AI coding tools and agent harnesses. muse-intake 2026-11-30: submitted by Diego via X link (@build status 2127470300136964424, Nov 30 13:30 EST). URL is the official announcement (grok.com, Nov 30, read in full); the tweet itself is on x.com (forbidden). Image is the Sinch Grok Build integration page's OG logo card, verified live (800x496); the announcement's own images sit on media.x.ai (.ai, forbidden) and the tweet thumbnail is pbs.twimg.com (forbidden). Distinct from record 509 (Nov 20 GrokInsider leak, which noted no official announcement had confirmed the rename); this is the official Nov 30 confirmation with the rewrite, open beta and Dec 7 tag switch.",
+            "evidence_sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
+          }
+        },
+        "sha256": "6d98f356fdba24151cedee8cd4556de9902ab588e43385df8faf17e45173eeb2",
+        "reviewed_at": "2026-11-30T19:10:10.920355+00:00",
+        "operation_id": "muse-intake-20261130-grokbuild-review-1874"
       }
     ]
   }
