@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1790,
-  "updated_at": "2026-11-30T19:15:05.479866+00:00",
-  "next_id": 579,
+  "generation": 1793,
+  "updated_at": "2026-11-30T19:30:13.604372+00:00",
+  "next_id": 580,
   "records": [
     {
       "id": 1,
@@ -7683,6 +7683,19 @@
           "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492",
           "source": "openai",
           "request_id": "muse-intake-20261130-openai-people-control-future",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 579,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T19:30:13.311468+00:00",
+          "block": "Title: Burnham says AI enabled attack on UK pensions systems\nURL: https://www.lse.co.uk/news/update-cyber-attack-on-dwp-was-ai-enabled-uk-pm-andy-burnham-qylfox0czhd44cz.html\nImage URL: https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762\nSummary: Prime Minister Andy Burnham confirmed the cyberattack on the UK's Department for Work and Pensions was AI-enabled, citing the speed and nature of the activity. Services were taken offline as a precaution, with no evidence personal data was taken and payments continuing. The DWP drafted 600 staff for helplines and will run an expert-led review.",
+          "sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186",
+          "source": "unusual_whales",
+          "request_id": "muse-intake-20261130-dwp-ai-enabled-cyberattack",
           "mode": "standard"
         }
       ]
@@ -16955,6 +16968,23 @@
           "id": 578,
           "revision": 1,
           "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
+        }
+      ]
+    },
+    "muse-intake-20261130-dwp-ai-enabled-cyberattack": {
+      "status": "finalized",
+      "received_at": "2026-11-30T19:30:13.023036+00:00",
+      "received_sequence": 524,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T19:30:13.311468+00:00",
+      "records": [
+        {
+          "id": 579,
+          "revision": 1,
+          "sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186"
         }
       ]
     }
@@ -61775,6 +61805,40 @@
         },
         "editorial_sha256": "19d6f99dbcaffc4d18d64affba6e298232a34492409d7622c639a20489c85b7a"
       }
+    },
+    "muse-intake-20261130-dwp-receive-0376": {
+      "sha256": "38337964d98b5e30b4925e09b4239df2134e113c700b5cc1b0c3d9ee554449ca",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-dwp-ai-enabled-cyberattack"
+      }
+    },
+    "muse-intake-20261130-dwp-finalize-7677": {
+      "sha256": "09957c6127e9dfd404088fccca908f773f4ef97ccb320d8380dba53df1fb92c8",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-dwp-ai-enabled-cyberattack",
+        "records": [
+          {
+            "id": 579,
+            "revision": 1,
+            "sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-dwp-review-7202": {
+      "sha256": "99812288cb09e83163cd660947b1c42c5f0a851699cbbcf67ac33401e46c52c3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 579,
+          "revision": 1,
+          "sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186"
+        },
+        "editorial_sha256": "fee45046401a059af0edf369671cfa6c5c46be84ef0f79fd539013d8562c32d2"
+      }
     }
   },
   "migration": {
@@ -76061,6 +76125,26 @@
         "sha256": "19d6f99dbcaffc4d18d64affba6e298232a34492409d7622c639a20489c85b7a",
         "reviewed_at": "2026-11-30T19:15:05.479866+00:00",
         "operation_id": "muse-intake-20261130-openaicontrol-review-1538"
+      }
+    ],
+    "579:1": [
+      {
+        "reference": {
+          "id": 579,
+          "revision": 1,
+          "sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A government cyberattack story: an AI-enabled attack took a UK pensions and benefits department's services offline. The audience that follows AI-enabled cyberattacks and public services. muse-intake 2026-11-30: submitted by Diego via X link (@unusual_whales status 2127422745558516068, Nov 30 10:21 EST). URL is the first article for the same story (LSE/Alliance News, Nov 30, read in full); the tweet itself is on x.com (forbidden). Image is the TechCrunch article's OG photo of Burnham at the committee, verified live (1200x762). No matching record in the ledger (probes: department for work and pensions, dwp cyber, andy burnham, burnham dwp). Distinct from records 573 (Ghana agent swarm) and 576 (College Board): a different incident, a UK government department.",
+            "evidence_sha256": "21dbaf4323f3328c0e30e0482be6b7d1bcce150d8efa9574b5b7a6f8be213186"
+          }
+        },
+        "sha256": "fee45046401a059af0edf369671cfa6c5c46be84ef0f79fd539013d8562c32d2",
+        "reviewed_at": "2026-11-30T19:30:13.604372+00:00",
+        "operation_id": "muse-intake-20261130-dwp-review-7202"
       }
     ]
   }
