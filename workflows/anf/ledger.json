@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1787,
-  "updated_at": "2026-11-30T19:10:10.920355+00:00",
-  "next_id": 578,
+  "generation": 1790,
+  "updated_at": "2026-11-30T19:15:05.479866+00:00",
+  "next_id": 579,
   "records": [
     {
       "id": 1,
@@ -7670,6 +7670,19 @@
           "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630",
           "source": "build",
           "request_id": "muse-intake-20261130-cursor-grok-build-official",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 578,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T19:15:05.214187+00:00",
+          "block": "Title: OpenAI proposes limits keeping people in control of superintelligence\nURL: \nImage URL: https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill\nSummary: OpenAI proposed two principles for shaping superintelligence: evolving limits on how smart it becomes relative to people, and safeguards demonstrated before crossing capability thresholds. It says perplexity is the most promising basis for those thresholds and that it paused training in September for safety work. It would rather never build superintelligence than surrender human control.",
+          "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492",
+          "source": "openai",
+          "request_id": "muse-intake-20261130-openai-people-control-future",
           "mode": "standard"
         }
       ]
@@ -16925,6 +16938,23 @@
           "id": 577,
           "revision": 1,
           "sha256": "a14c9ac24ffe102d1a603e2cbc9d01be995a53646ff04dcb3f979c911edbe630"
+        }
+      ]
+    },
+    "muse-intake-20261130-openai-people-control-future": {
+      "status": "finalized",
+      "received_at": "2026-11-30T19:15:04.941995+00:00",
+      "received_sequence": 523,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T19:15:05.214187+00:00",
+      "records": [
+        {
+          "id": 578,
+          "revision": 1,
+          "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
         }
       ]
     }
@@ -61711,6 +61741,40 @@
         },
         "editorial_sha256": "6d98f356fdba24151cedee8cd4556de9902ab588e43385df8faf17e45173eeb2"
       }
+    },
+    "muse-intake-20261130-openaicontrol-receive-9309": {
+      "sha256": "4d13401c67f203e11aba689fecfa45957967522556e1819c5dc03462ffa1bbbd",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-openai-people-control-future"
+      }
+    },
+    "muse-intake-20261130-openaicontrol-finalize-3487": {
+      "sha256": "d76c669ab287fe2c9ab3bb380c256e7e664cf3c4fa9c96a9101b470da5cce7d1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-openai-people-control-future",
+        "records": [
+          {
+            "id": 578,
+            "revision": 1,
+            "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-openaicontrol-review-1538": {
+      "sha256": "5d06ed7a312d096a5879b604dd819548745fe72296ae02c70c3479d87031686f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 578,
+          "revision": 1,
+          "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
+        },
+        "editorial_sha256": "19d6f99dbcaffc4d18d64affba6e298232a34492409d7622c639a20489c85b7a"
+      }
     }
   },
   "migration": {
@@ -75977,6 +76041,26 @@
         "sha256": "6d98f356fdba24151cedee8cd4556de9902ab588e43385df8faf17e45173eeb2",
         "reviewed_at": "2026-11-30T19:10:10.920355+00:00",
         "operation_id": "muse-intake-20261130-grokbuild-review-1874"
+      }
+    ],
+    "578:1": [
+      {
+        "reference": {
+          "id": 578,
+          "revision": 1,
+          "sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A frontier-lab governance essay: shared safety standards, capability thresholds measured by perplexity, and the September training pause. The audience that follows AI safety and frontier-model policy. muse-intake 2026-11-30: submitted by Diego as a direct openai.com link. The essay itself is on openai.com (forbidden as a learn-more URL), and no same-story news article exists, so the URL is left empty per the Nov 25 rule; do not substitute the Pachocki coverage, which is about a different essay. Image is the essay's own OG title card on images.ctfassets.net, verified live (1600x900). Distinct from records 512 and 518, which cover Pachocki's Nov 22 'Perplexity and Intelligence' essay; this is OpenAI's separate institutional essay with two principles for superintelligence standards.",
+            "evidence_sha256": "1bd09c1c20832f8815b1828214f61e2a31b3663957f1256db6cb2d96e20d2492"
+          }
+        },
+        "sha256": "19d6f99dbcaffc4d18d64affba6e298232a34492409d7622c639a20489c85b7a",
+        "reviewed_at": "2026-11-30T19:15:05.479866+00:00",
+        "operation_id": "muse-intake-20261130-openaicontrol-review-1538"
       }
     ]
   }
