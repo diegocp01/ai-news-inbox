@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1769,
-  "updated_at": "2026-11-30T14:32:30.621991+00:00",
-  "next_id": 572,
+  "generation": 1772,
+  "updated_at": "2026-11-30T17:19:19.723731+00:00",
+  "next_id": 573,
   "records": [
     {
       "id": 1,
@@ -7592,6 +7592,19 @@
           "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a",
           "source": "Dario Amodei",
           "request_id": "muse-intake-20261130-amodei-pace-frontier-part-2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 572,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T17:19:19.473301+00:00",
+          "block": "Title: Google passes Anthropic in OpenRouter spending first time\nURL: https://huggingnews.com/ai/google-tops-openrouter-spend-as-gemini-4-neon-jumps-124percent-to-910b-d-b5d37141\nImage URL: https://huggingnews.com/og/google-tops-openrouter-spend-as-gemini-4-neon-jumps-124percent-to-910b-d-b5d37141.png?v=1nc2ldl\nSummary: OpenRouter says users spent more on Google models than on Anthropic models yesterday, the first time in 2026, making Google the platform's top model maker by spend. Gemini 4 Neon drove the shift, its daily token volume jumping 124 percent on Saturday to 910 billion, ahead of Claude Opus 5.5 and GPT-6.2 Sol.",
+          "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04",
+          "source": "OpenRouter",
+          "request_id": "muse-intake-20261130-openrouter-google-tops-spend",
           "mode": "standard"
         }
       ]
@@ -16745,6 +16758,23 @@
           "id": 571,
           "revision": 1,
           "sha256": "0ee2135064018c3ff3d00617e03d765ad99a1cb35c258cf4eac3510984c7af4a"
+        }
+      ]
+    },
+    "muse-intake-20261130-openrouter-google-tops-spend": {
+      "status": "finalized",
+      "received_at": "2026-11-30T17:19:19.192357+00:00",
+      "received_sequence": 517,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T17:19:19.473301+00:00",
+      "records": [
+        {
+          "id": 572,
+          "revision": 1,
+          "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
         }
       ]
     }
@@ -61327,6 +61357,40 @@
         },
         "editorial_sha256": "c86fbb02e3976a92db59aa772b8e3d97dd927053485cc4dc8e4256fc9c9f36a5"
       }
+    },
+    "muse-intake-20261130-openrouter-receive-5455": {
+      "sha256": "48e75ddc59c86398e2c2ba9762aaf10a03d6b7e40e13fcece4894dacde53ee80",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-openrouter-google-tops-spend"
+      }
+    },
+    "muse-intake-20261130-openrouter-finalize-8338": {
+      "sha256": "acaebf4a65ffcd66f2192f982b9453c60581b1ab2dd45d5d8f4d15b646ee3ee6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-openrouter-google-tops-spend",
+        "records": [
+          {
+            "id": 572,
+            "revision": 1,
+            "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-openrouter-review-7577": {
+      "sha256": "5bd890fdb5508add7eb691ec680ccb240f1061bdcd8fe3cb7ef4d7c136e93939",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 572,
+          "revision": 1,
+          "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
+        },
+        "editorial_sha256": "aef17e5f34fd498176336db91ad953497d7b780e107f6ecdb88e515e6ccb5773"
+      }
     }
   },
   "migration": {
@@ -75473,6 +75537,26 @@
         "sha256": "c86fbb02e3976a92db59aa772b8e3d97dd927053485cc4dc8e4256fc9c9f36a5",
         "reviewed_at": "2026-11-30T14:32:30.621991+00:00",
         "operation_id": "muse-intake-20261130-amodei-pace-review-6134"
+      }
+    ],
+    "572:1": [
+      {
+        "reference": {
+          "id": 572,
+          "revision": 1,
+          "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A frontier-lab competition story told through developer spend data on the largest model router: Google overtaking Anthropic, driven by Gemini 4 Neon token volume. The audience that follows model usage, routing platforms and lab standings. muse-intake 2026-11-30: submitted by Diego via X link (OpenRouter @OpenRouter status 2127441848339988867, Nov 30 11:37 EST). URL is the first article for the same story (HuggingNews, published Nov 30 04:07 UTC, read in full); the tweet itself is on x.com (forbidden) and its image on pbs.twimg.com (forbidden). Image is the article's OG title card, verified live (1200x630). Distinct from records 164/279/286 (mention OpenRouter only in passing), 483 (Neon launch) and 568 (DeepMind RSI disclosure); distinct from the Nov 23 Google-over-OpenAI milestone (never filed).",
+            "evidence_sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
+          }
+        },
+        "sha256": "aef17e5f34fd498176336db91ad953497d7b780e107f6ecdb88e515e6ccb5773",
+        "reviewed_at": "2026-11-30T17:19:19.723731+00:00",
+        "operation_id": "muse-intake-20261130-openrouter-review-7577"
       }
     ]
   }
