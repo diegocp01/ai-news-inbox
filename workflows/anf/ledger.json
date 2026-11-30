@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1772,
-  "updated_at": "2026-11-30T17:19:19.723731+00:00",
-  "next_id": 573,
+  "generation": 1775,
+  "updated_at": "2026-11-30T17:30:52.772487+00:00",
+  "next_id": 574,
   "records": [
     {
       "id": 1,
@@ -7605,6 +7605,19 @@
           "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04",
           "source": "OpenRouter",
           "request_id": "muse-intake-20261130-openrouter-google-tops-spend",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 573,
+      "revisions": [
+        {
+          "created_at": "2026-11-30T17:30:52.491744+00:00",
+          "block": "Title: Ghana caps withdrawals after suspected AI agent swarm attack\nURL: https://lawhauz.com/ghana-limits-bank-withdrawals-over-cyber-attack-targeting-financial-system/\nImage URL: https://lawhauz.com/byLawhauz/wp-content/uploads/2026/11/Ghana-note-1.jpg\nSummary: Ghana's central bank has temporarily capped withdrawals from banks and mobile money wallets after weekend cyberattacks disrupted digital payments. Authorities believe the attacks were an 'agent swarm' using multiple AI agents. The bank says no customer money was tampered with and has ordered fraud-monitoring tools and a 24-hour cyber emergency team.",
+          "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664",
+          "source": "Polymarket",
+          "request_id": "muse-intake-20261130-ghana-agent-swarm-cyberattack",
           "mode": "standard"
         }
       ]
@@ -16775,6 +16788,23 @@
           "id": 572,
           "revision": 1,
           "sha256": "ec41a1cf71cc586192cbd7a30c13b76fb0e580b4e97b519ca3a1ff87f8b21a04"
+        }
+      ]
+    },
+    "muse-intake-20261130-ghana-agent-swarm-cyberattack": {
+      "status": "finalized",
+      "received_at": "2026-11-30T17:30:52.129417+00:00",
+      "received_sequence": 518,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-11-30T17:30:52.491744+00:00",
+      "records": [
+        {
+          "id": 573,
+          "revision": 1,
+          "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
         }
       ]
     }
@@ -61391,6 +61421,40 @@
         },
         "editorial_sha256": "aef17e5f34fd498176336db91ad953497d7b780e107f6ecdb88e515e6ccb5773"
       }
+    },
+    "muse-intake-20261130-ghana-receive-5579": {
+      "sha256": "c0fb4fa5eb2bcf3b3172ea9c8e8ec48ff5be204afbd937dc6936d02c1a695f55",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-ghana-agent-swarm-cyberattack"
+      }
+    },
+    "muse-intake-20261130-ghana-finalize-9201": {
+      "sha256": "3dde0bacac1e0c9d2c9b79ea7eee47c8cda0b35640037db06120842494a4afb4",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-ghana-agent-swarm-cyberattack",
+        "records": [
+          {
+            "id": 573,
+            "revision": 1,
+            "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-ghana-review-0204": {
+      "sha256": "35879d1af09bcbd4c603b5efa20ff582d713163644aabcb73c354722488752e3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 573,
+          "revision": 1,
+          "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
+        },
+        "editorial_sha256": "37a5cc313c758c2c102db679f04a4837d517114811a64e8ea98682c62eb72d5f"
+      }
     }
   },
   "migration": {
@@ -75557,6 +75621,26 @@
         "sha256": "aef17e5f34fd498176336db91ad953497d7b780e107f6ecdb88e515e6ccb5773",
         "reviewed_at": "2026-11-30T17:19:19.723731+00:00",
         "operation_id": "muse-intake-20261130-openrouter-review-7577"
+      }
+    ],
+    "573:1": [
+      {
+        "reference": {
+          "id": 573,
+          "revision": 1,
+          "sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A national financial-system cyberattack story: Ghana's central bank capping withdrawals after suspected AI-agent attacks. The audience that follows AI's real-world impact on institutions and daily life, not a research or model story. muse-intake 2026-11-30: submitted by Diego via X link (Polymarket @Polymarket status 2127439268079620194, Nov 30 11:27 EST). URL is the first article for the same story (LawHauz, published Nov 30 14:28 UTC, read in full); the tweet itself is on x.com (forbidden). Image is the article's OG photo (Bank of Ghana cedi notes), verified live (650x350). The 'agent swarm' attribution is the authorities' belief, not a confirmed finding; the central bank has not named a suspect or tied every outage to the attacks. Distinct from record 510 (John Suh agent-platform essay; 'agent swarm' there means a million-agent software swarm).",
+            "evidence_sha256": "e49e2064cae6f4d7fd930313509e8060be6781a62b3b781137048f7637286664"
+          }
+        },
+        "sha256": "37a5cc313c758c2c102db679f04a4837d517114811a64e8ea98682c62eb72d5f",
+        "reviewed_at": "2026-11-30T17:30:52.772487+00:00",
+        "operation_id": "muse-intake-20261130-ghana-review-0204"
       }
     ]
   }
