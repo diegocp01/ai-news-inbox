@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1758,
-  "updated_at": "2026-11-30T12:40:16.336027+00:00",
+  "generation": 1762,
+  "updated_at": "2026-11-30T13:04:51.769235+00:00",
   "next_id": 571,
   "records": [
     {
@@ -60869,6 +60869,54 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261130-563-1787": {
+      "sha256": "e5cf3a850205cb43d24d5d3d20ace361c94dfdc271040bae0b3575095702f0cf",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 563,
+          "revision": 1,
+          "sha256": "652f38a75dfada2132db53b4c78bd9954c58eee6898c6f6bd8e70504b0c46e9c"
+        },
+        "editorial_sha256": "60b8b8e3adbb5e2da2fe0cd670a9ff1b4326112adcf01a298a3eb58bbebe9fb2"
+      }
+    },
+    "muse-backfill-20261130-564-1262": {
+      "sha256": "42b853a0581bcb05c04b0259e0bb09262e5267c9dbce9667c54d24ce5d430d4c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 564,
+          "revision": 1,
+          "sha256": "b11704be35da72417acfec9bf5b3dd2a98d0bdd2efc6798d80ef26204d2ecfcf"
+        },
+        "editorial_sha256": "91eefa7a07bdeee5710b96fd214f93535687152f458e09772f8b751707e61e1a"
+      }
+    },
+    "muse-backfill-20261130-569-0256": {
+      "sha256": "514baa70f4cc560cb5b837d55acab6127fbac84d144c3bf24a33a8d750c893c8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 569,
+          "revision": 1,
+          "sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12"
+        },
+        "editorial_sha256": "1cb99728906c06b17d81fbdee7b4e45bab8b8ea3577e55fd2f97e7fc37309f82"
+      }
+    },
+    "muse-backfill-20261130-570-3950": {
+      "sha256": "561947ee05e7f0c16f268807c6554e194cd0a9d844f651d23de9de1afb8bf3be",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 570,
+          "revision": 1,
+          "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+        },
+        "editorial_sha256": "f6990216a2957136cce2eae9c29c74f5d830bb39e2e64a3d36e4eb1fb4cb543a"
+      }
     }
   },
   "migration": {
@@ -74915,6 +74963,86 @@
         "sha256": "5664d42fd1e137263f76490abee494c4c75c811acb89453b7b66d072d4899334",
         "reviewed_at": "2026-11-29T20:49:22.203845+00:00",
         "operation_id": "muse-intake-20261129-deepmind-rsi-review-6680"
+      }
+    ],
+    "563:1": [
+      {
+        "reference": {
+          "id": 563,
+          "revision": 1,
+          "sha256": "652f38a75dfada2132db53b4c78bd9954c58eee6898c6f6bd8e70504b0c46e9c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Physicist Venkatesa Chandrasekaran has posted an arXiv preprint proposing a quantum description of gravity using intersecting light cones, covering gravity without matter, and credits OpenAI's GPT-6 Astra with helping develop several calculations and proofs. The paper has not been peer reviewed, so its claimed results should be treated as provisional. This is a technical research preprint, for research audiences. muse-compile-backfill 2026-11-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "652f38a75dfada2132db53b4c78bd9954c58eee6898c6f6bd8e70504b0c46e9c"
+          }
+        },
+        "sha256": "60b8b8e3adbb5e2da2fe0cd670a9ff1b4326112adcf01a298a3eb58bbebe9fb2",
+        "reviewed_at": "2026-11-30T13:04:50.991361+00:00",
+        "operation_id": "muse-backfill-20261130-563-1787"
+      }
+    ],
+    "564:1": [
+      {
+        "reference": {
+          "id": 564,
+          "revision": 1,
+          "sha256": "b11704be35da72417acfec9bf5b3dd2a98d0bdd2efc6798d80ef26204d2ecfcf"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Reuters reports, citing unnamed sources, that U.S. chip restrictions could delay Chinese AI releases; one source estimated Moonshot AI's Kimi K4 could slip to mid-2027 if the company loses all overseas computing access, while Moonshot is seeking computing power in Europe and plans to approach Chinese chipmakers. Moonshot did not immediately comment. This is AI industry and policy news about chip export controls, for a general audience. muse-compile-backfill 2026-11-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "b11704be35da72417acfec9bf5b3dd2a98d0bdd2efc6798d80ef26204d2ecfcf"
+          }
+        },
+        "sha256": "91eefa7a07bdeee5710b96fd214f93535687152f458e09772f8b751707e61e1a",
+        "reviewed_at": "2026-11-30T13:04:51.262880+00:00",
+        "operation_id": "muse-backfill-20261130-564-1262"
+      }
+    ],
+    "569:1": [
+      {
+        "reference": {
+          "id": 569,
+          "revision": 1,
+          "sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The Cryptography Incident Review Group lists 21 members and says it will help assess advances in breaking encryption, advise on disclosure and communicate with affected users. Its first statement remains unpublished. Anthropic engineer Steve Weis, who shared the group's website, clarified that it is independent of Anthropic and that his post was not an announcement. This is news about the formation of a cryptography review panel, for a general audience. muse-compile-backfill 2026-11-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "e3893577602bd51b8a3170a367b05d81ceeee518f5f02013a109e261510dbb12"
+          }
+        },
+        "sha256": "1cb99728906c06b17d81fbdee7b4e45bab8b8ea3577e55fd2f97e7fc37309f82",
+        "reviewed_at": "2026-11-30T13:04:51.518356+00:00",
+        "operation_id": "muse-backfill-20261130-569-0256"
+      }
+    ],
+    "570:1": [
+      {
+        "reference": {
+          "id": 570,
+          "revision": 1,
+          "sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Former OpenAI researcher Leopold Aschenbrenner told investors that his Situational Awareness fund lost 65 percent after fees in the third quarter but remained up 88.5 percent for 2026 through September. His letter says the fund stopped borrowing and suspended short-selling. He still predicts roughly three years of AI progress in 2027 as AI systems increasingly help develop their successors. This is AI industry and finance news, for a general audience. muse-compile-backfill 2026-11-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "1d54d43e411a449405c8f463269846cc1d11f6005023725021ff8798a388388b"
+          }
+        },
+        "sha256": "f6990216a2957136cce2eae9c29c74f5d830bb39e2e64a3d36e4eb1fb4cb543a",
+        "reviewed_at": "2026-11-30T13:04:51.769235+00:00",
+        "operation_id": "muse-backfill-20261130-570-3950"
       }
     ]
   }
