@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1832,
-  "updated_at": "2026-12-01T18:05:33.536320+00:00",
-  "next_id": 593,
+  "generation": 1835,
+  "updated_at": "2026-12-01T18:17:03.469032+00:00",
+  "next_id": 594,
   "records": [
     {
       "id": 1,
@@ -7868,6 +7868,19 @@
           "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912",
           "source": "jdlichtman",
           "request_id": "muse-intake-20261201-openai-tensor-geometry",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 593,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T18:17:03.037931+00:00",
+          "block": "Title: Gurman reviews Meta's $299 Muse Charm as phone rival\nURL: https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone\nImage URL: https://static.cryptobriefing.com/wp-content/uploads/2026/12/01123740/library-meta-launches-299-muse-charm-gadget-to-take-on-the-smart-800x450.jpg\nSummary: Mark Gurman reviewed Meta's Muse Charm, a $299 AI device with a screen and its own 5G link. It lets users talk to Muse by voice, without unlocking a phone. Gurman says it shows dedicated AI devices could take over much of what phones do. On sale today through the Muse app.",
+          "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36",
+          "source": "markgurman",
+          "request_id": "muse-intake-20261201-meta-muse-charm-gurman-review",
           "mode": "standard"
         }
       ]
@@ -17355,6 +17368,23 @@
           "id": 592,
           "revision": 1,
           "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
+        }
+      ]
+    },
+    "muse-intake-20261201-meta-muse-charm-gurman-review": {
+      "status": "finalized",
+      "received_at": "2026-12-01T18:17:02.615834+00:00",
+      "received_sequence": 536,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T18:17:03.037931+00:00",
+      "records": [
+        {
+          "id": 593,
+          "revision": 1,
+          "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
         }
       ]
     }
@@ -63249,6 +63279,40 @@
         },
         "editorial_sha256": "3ebb57a609588131a4297706f6a605286e6c90eb9e61ac2fdb13f68c919a1dce"
       }
+    },
+    "muse-intake-20261201-musecharm-receive-4374": {
+      "sha256": "1c04c76ec091e857b79189be7293ec045cc360b73eb088d70faf9b93ce3056da",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-meta-muse-charm-gurman-review"
+      }
+    },
+    "muse-intake-20261201-musecharm-finalize-3121": {
+      "sha256": "8ad4c3029f0d1daf5a5fbbb54f59a7e0fabbd4f346a71fcab9bf0d9c212fc1f0",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-meta-muse-charm-gurman-review",
+        "records": [
+          {
+            "id": 593,
+            "revision": 1,
+            "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-musecharm-review-6011": {
+      "sha256": "34e0fedafeb698cfa8eb6123b7598450f7d4e0f8ba09a762a85edeb4de35dfe9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 593,
+          "revision": 1,
+          "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
+        },
+        "editorial_sha256": "f73c2d80527f1b862a9b0b37f982a17a262085082ca20ced5ed92ffe296783ea"
+      }
     }
   },
   "migration": {
@@ -77815,6 +77879,26 @@
         "sha256": "3ebb57a609588131a4297706f6a605286e6c90eb9e61ac2fdb13f68c919a1dce",
         "reviewed_at": "2026-12-01T18:05:33.536320+00:00",
         "operation_id": "muse-intake-20261201-tensorgeo-review-6478"
+      }
+    ],
+    "593:1": [
+      {
+        "reference": {
+          "id": 593,
+          "revision": 1,
+          "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer hardware review of Meta's dedicated AI device, aimed at the general audience that follows consumer technology and AI gadgets. muse-intake 2026-12-01: submitted by Diego via X link (@markgurman status 2127817958038949948, Dec 1 12:31 EST). URL is the Bloomberg review itself (primary source; the page blocks automated reads, facts corroborated by the tweet, CryptoBriefing's same-day coverage, and Meta's own product page). Image URL is CryptoBriefing's OG Meta logo card for its same-story article, verified live (800x450 JPEG). Ledger pre-check clean: no record reports the Muse Charm device, its $299 price, or its on-sale review (592 records, checkpoint 589, next_id 593). Probe matches 329/370 are Gurman Apple stories and 345 is the November Muse voice/avatars rollout; none covers the Charm.",
+            "evidence_sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
+          }
+        },
+        "sha256": "f73c2d80527f1b862a9b0b37f982a17a262085082ca20ced5ed92ffe296783ea",
+        "reviewed_at": "2026-12-01T18:17:03.469032+00:00",
+        "operation_id": "muse-intake-20261201-musecharm-review-6011"
       }
     ]
   }
