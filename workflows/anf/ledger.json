@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1859,
-  "updated_at": "2026-12-01T21:44:30.521895+00:00",
-  "next_id": 602,
+  "generation": 1862,
+  "updated_at": "2026-12-01T21:50:51.083251+00:00",
+  "next_id": 603,
   "records": [
     {
       "id": 1,
@@ -7985,6 +7985,19 @@
           "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163",
           "source": "trymirai",
           "request_id": "muse-intake-20261201-mirai-mac-assistant",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 602,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T21:50:50.777467+00:00",
+          "block": "Title: Tacit AI turns silent speech into text with headphones\nURL: https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html\nImage URL: https://cdn.prod.website-files.com/6afb7a73815c08f4296e4ac4/6b0e87395b27374d26251198_view-front-1080.webp\nSummary: Tacit AI unveiled headphones that turn silent speech into text, AI prompts or voice. Radio sensors read the lips, tongue and jaw as the wearer lip-syncs, with no sound needed. The startup raised $93.5 million from Khosla, General Catalyst, Greylock and others; US pairs are open for reservation with a $99 deposit, shipping fall 2027.",
+          "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6",
+          "source": "prnewswire",
+          "request_id": "muse-intake-20261201-tacit-silent-speech",
           "mode": "standard"
         }
       ]
@@ -17625,6 +17638,23 @@
           "id": 601,
           "revision": 1,
           "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
+        }
+      ]
+    },
+    "muse-intake-20261201-tacit-silent-speech": {
+      "status": "finalized",
+      "received_at": "2026-12-01T21:50:50.475568+00:00",
+      "received_sequence": 545,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T21:50:50.777467+00:00",
+      "records": [
+        {
+          "id": 602,
+          "revision": 1,
+          "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
         }
       ]
     }
@@ -63825,6 +63855,40 @@
         },
         "editorial_sha256": "0060f4e67e177517561e813a63323a2bd4ce8ad29d267f0df1373068c43a1328"
       }
+    },
+    "muse-intake-20261201-tacit-receive-1895": {
+      "sha256": "011027eb09cc2c7de8aa85dc70b1bf4de00be48f8349ce7d93b3e66a670f11da",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-tacit-silent-speech"
+      }
+    },
+    "muse-intake-20261201-tacit-finalize-9710": {
+      "sha256": "1be76786a16b638f63c138e1113d12e0be9de2f33e0b99d3b6d2abdd174c4b9f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-tacit-silent-speech",
+        "records": [
+          {
+            "id": 602,
+            "revision": 1,
+            "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-tacit-review-7155": {
+      "sha256": "727921a4b0cf62c8df97f30a8e4df1c9735a5491085e593c0d4598cf19bfbe97",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 602,
+          "revision": 1,
+          "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
+        },
+        "editorial_sha256": "4931e91488cc90c0329482f1e753be9bd8bf2bbdda0a3d4c121efadb09ac00f7"
+      }
     }
   },
   "migration": {
@@ -78571,6 +78635,26 @@
         "sha256": "0060f4e67e177517561e813a63323a2bd4ce8ad29d267f0df1373068c43a1328",
         "reviewed_at": "2026-12-01T21:44:30.521895+00:00",
         "operation_id": "muse-intake-20261201-mirai-review-1716"
+      }
+    ],
+    "602:1": [
+      {
+        "reference": {
+          "id": 602,
+          "revision": 1,
+          "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer hardware launch with a funding announcement, for the general audience that follows AI devices. muse-intake 2026-12-01: submitted by Diego via X link (@tbenst status 2127779433050501417, Dec 1 09:58 EST). URL is the PR Newswire release (read in full, published 2026-12-01T10:00:00Z). Image is the Tacit site's front product shot, verified live (1080x1306); the release's own photo is 388x500, below the 600-wide minimum. Ledger pre-check clean: no record contains 'tacit' or 'silent speech' (601 records, checkpoint 589, next_id 602).",
+            "evidence_sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
+          }
+        },
+        "sha256": "4931e91488cc90c0329482f1e753be9bd8bf2bbdda0a3d4c121efadb09ac00f7",
+        "reviewed_at": "2026-12-01T21:50:51.083251+00:00",
+        "operation_id": "muse-intake-20261201-tacit-review-7155"
       }
     ]
   }
