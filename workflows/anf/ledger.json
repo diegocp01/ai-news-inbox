@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1829,
-  "updated_at": "2026-12-01T17:23:08.321513+00:00",
-  "next_id": 592,
+  "generation": 1832,
+  "updated_at": "2026-12-01T18:05:33.536320+00:00",
+  "next_id": 593,
   "records": [
     {
       "id": 1,
@@ -7855,6 +7855,19 @@
           "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1",
           "source": "sundarpichai",
           "request_id": "muse-intake-20261201-google-deepmind-cellgemma",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 592,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T18:05:33.149043+00:00",
+          "block": "Title: OpenAI tensor paper develops framework for latent geometric structure\nURL: https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf\nImage URL: https://opengraph.githubassets.com/40e7312b781195edad60d2ef2600bac618cd079a4264ff5c06a402fb5155784a/openai/math\nSummary: OpenAI's tensor paper builds a framework for how tensors give rise to latent geometric structure, in 80-plus pages. Lichtman writes a consensus is emerging it may be the first AI theory-building outside math's convex hull. Later papers apply it to matrix multiplication, integer multiplication, and finite Fourier transforms. The unverified preprint is public on GitHub.",
+          "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912",
+          "source": "jdlichtman",
+          "request_id": "muse-intake-20261201-openai-tensor-geometry",
           "mode": "standard"
         }
       ]
@@ -17325,6 +17338,23 @@
           "id": 591,
           "revision": 1,
           "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
+        }
+      ]
+    },
+    "muse-intake-20261201-openai-tensor-geometry": {
+      "status": "finalized",
+      "received_at": "2026-12-01T18:05:32.690574+00:00",
+      "received_sequence": 535,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T18:05:33.149043+00:00",
+      "records": [
+        {
+          "id": 592,
+          "revision": 1,
+          "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
         }
       ]
     }
@@ -63185,6 +63215,40 @@
         },
         "editorial_sha256": "27822fd7fcd5c62c10015294284be10f76ba18b8abed0de298661d2cfaa7743d"
       }
+    },
+    "muse-intake-20261201-tensorgeo-receive-6900": {
+      "sha256": "fa8f0404c5d61f1c14bbd023f2fb6bd761ed7991e500dd7b917dc50b6f248196",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-openai-tensor-geometry"
+      }
+    },
+    "muse-intake-20261201-tensorgeo-finalize-3987": {
+      "sha256": "719bda7d4f65fa96addd8ac4d9ac92b5bc87471085422e87c63e2a7b99403b7a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-openai-tensor-geometry",
+        "records": [
+          {
+            "id": 592,
+            "revision": 1,
+            "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-tensorgeo-review-6478": {
+      "sha256": "6e8cf91c51da978e789b9bcf61937118cb3890078536f06693350e28a338d6f2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 592,
+          "revision": 1,
+          "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
+        },
+        "editorial_sha256": "3ebb57a609588131a4297706f6a605286e6c90eb9e61ac2fdb13f68c919a1dce"
+      }
     }
   },
   "migration": {
@@ -77731,6 +77795,26 @@
         "sha256": "27822fd7fcd5c62c10015294284be10f76ba18b8abed0de298661d2cfaa7743d",
         "reviewed_at": "2026-12-01T17:23:08.321513+00:00",
         "operation_id": "muse-intake-20261201-cellgemma-review-3626"
+      }
+    ],
+    "592:1": [
+      {
+        "reference": {
+          "id": 592,
+          "revision": 1,
+          "sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An AI-generated mathematics preprint on tensor geometry and complexity theory, aimed at the technical audience that follows AI research and formal mathematics. muse-intake 2026-12-01: submitted by Diego via X link (@jdlichtman status 2127576567090188736, Nov 30 20:32 EST). URL is the paper itself on GitHub (primary source, page verified, 842 KB PDF). Image URL is the openai/math repo social card, verified live (1200x600 PNG). Ledger pre-check clean: no record contains 'asymptotic spectrum', 'euclidean geometry in the asymptotic', 'convex hull' or 'tensor framework' (591 records, checkpoint 589, next_id 592). Distinct from record 547 (the matrix multiplication exponent 9/4 paper, a different manuscript in the same Nov 24 family 379 drop); this record covers the framework paper itself.",
+            "evidence_sha256": "55c3622d2ed2832bc61c1a9188f0a1eb5aae38bb44519ab13bffcc14e7659912"
+          }
+        },
+        "sha256": "3ebb57a609588131a4297706f6a605286e6c90eb9e61ac2fdb13f68c919a1dce",
+        "reviewed_at": "2026-12-01T18:05:33.536320+00:00",
+        "operation_id": "muse-intake-20261201-tensorgeo-review-6478"
       }
     ]
   }
