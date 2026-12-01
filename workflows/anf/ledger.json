@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1838,
-  "updated_at": "2026-12-01T20:09:26.057429+00:00",
-  "next_id": 595,
+  "generation": 1841,
+  "updated_at": "2026-12-01T20:19:38.133313+00:00",
+  "next_id": 596,
   "records": [
     {
       "id": 1,
@@ -7894,6 +7894,19 @@
           "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6",
           "source": "jeffbezos",
           "request_id": "muse-intake-20261201-amazon-ergo",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 595,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T20:19:37.840663+00:00",
+          "block": "Title: AWS brings Claude into customers' own data centers\nURL: https://cryptobriefing.com/aws-anthropic-claude-on-premises/\nImage URL: https://static.cryptobriefing.com/wp-content/uploads/2026/12/01091028/library-aws-brings-anthropic-s-claude-on-premises-for-the-first--800x450.jpg\nSummary: AWS and Anthropic said at re:Invent that Claude can now run inside customers' own data centers for the first time. AI Factories installs managed infrastructure on site, Trainium or Nvidia GPUs, while customers supply space and power. Nitro v7 isolates workloads so neither firm can see prompts, outputs or files. Managed Agents for Bedrock also launched.",
+          "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb",
+          "source": "wallstengine",
+          "request_id": "muse-intake-20261201-aws-claude-onprem",
           "mode": "standard"
         }
       ]
@@ -17415,6 +17428,23 @@
           "id": 594,
           "revision": 1,
           "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
+        }
+      ]
+    },
+    "muse-intake-20261201-aws-claude-onprem": {
+      "status": "finalized",
+      "received_at": "2026-12-01T20:19:37.509222+00:00",
+      "received_sequence": 538,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T20:19:37.840663+00:00",
+      "records": [
+        {
+          "id": 595,
+          "revision": 1,
+          "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
         }
       ]
     }
@@ -63377,6 +63407,40 @@
         },
         "editorial_sha256": "b5c6caf645a07315e519c93c4eabe45b63ab44608e74538e67d115ff4929a9e9"
       }
+    },
+    "muse-intake-20261201-onprem-receive-8785": {
+      "sha256": "5286bfa009b2dfdf2bb8861a04026775f96446dc4effb0630bd2eca5c9344332",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-aws-claude-onprem"
+      }
+    },
+    "muse-intake-20261201-onprem-finalize-6936": {
+      "sha256": "5b11dc38915ec048e2b1676800ca1cb7f769631463723ec69b398e5831a2a01b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-aws-claude-onprem",
+        "records": [
+          {
+            "id": 595,
+            "revision": 1,
+            "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-onprem-review-5375": {
+      "sha256": "f31cbbe9fa6ba9e79a3ea95add395c339895129aeb59fedcda59d595cd616db8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 595,
+          "revision": 1,
+          "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
+        },
+        "editorial_sha256": "a552d8421b62c711e81eca77288fe9844871a5b6bc7f6ad1191c646999588521"
+      }
     }
   },
   "migration": {
@@ -77983,6 +78047,26 @@
         "sha256": "b5c6caf645a07315e519c93c4eabe45b63ab44608e74538e67d115ff4929a9e9",
         "reviewed_at": "2026-12-01T20:09:26.057429+00:00",
         "operation_id": "muse-intake-20261201-ergo-review-3890"
+      }
+    ],
+    "595:1": [
+      {
+        "reference": {
+          "id": 595,
+          "revision": 1,
+          "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An enterprise AI infrastructure launch aimed at regulated industries, for the technical audience that follows AI deployment and cloud platforms. muse-intake 2026-12-01: submitted by Diego via X link (@wallstengine status 2127773256380039445, Dec 1 09:34 EST). URL is the Crypto Briefing article (first article for the same story, read in full, published 2026-12-01T14:10:34Z). Image URL is the article's OG Amazon logo card, verified live (800x450). Ledger pre-check clean: no record contains 'claude on-premises', 'ai factories', 'claude managed agents' or 'nitro v7' (594 records, checkpoint 589, next_id 595). The tweet's photos are pbs.twimg.com and forbidden.",
+            "evidence_sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
+          }
+        },
+        "sha256": "a552d8421b62c711e81eca77288fe9844871a5b6bc7f6ad1191c646999588521",
+        "reviewed_at": "2026-12-01T20:19:38.133313+00:00",
+        "operation_id": "muse-intake-20261201-onprem-review-5375"
       }
     ]
   }
