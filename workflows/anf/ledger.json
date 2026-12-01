@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1805,
-  "updated_at": "2026-12-01T00:12:44.396168+00:00",
-  "next_id": 584,
+  "generation": 1808,
+  "updated_at": "2026-12-01T00:18:02.047844+00:00",
+  "next_id": 585,
   "records": [
     {
       "id": 1,
@@ -7748,6 +7748,19 @@
           "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93",
           "source": "kalshi",
           "request_id": "muse-intake-20261130-nvidia-fleet-intelligence",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 584,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T00:18:01.763204+00:00",
+          "block": "Title: Anthropic finds quantum attack on lattice encryption, no practical threat\nURL: https://officechai.com/ai/anthropic-discovers-quantum-algorithm-against-ml-kem-and-ml-dsa-lattice-cryptography-but-post-quantum-encryption-remains-safe/\nImage URL: https://officechai.com/wp-content/uploads/2026/08/Claude_3-7_illustration-1024x683.webp\nSummary: Anthropic says four new papers from its researchers found a quantum algorithm that in theory attacks the lattice cryptography behind the post-quantum standards ML-KEM and ML-DSA, but only at key sizes far larger than used in practice. At real-world sizes it is dramatically slower than existing methods, so deployed encryption remains safe.",
+          "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c",
+          "source": "anthropicai",
+          "request_id": "muse-intake-20261130-anthropic-lattice-papers",
           "mode": "standard"
         }
       ]
@@ -17105,6 +17118,23 @@
           "id": 583,
           "revision": 1,
           "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
+        }
+      ]
+    },
+    "muse-intake-20261130-anthropic-lattice-papers": {
+      "status": "finalized",
+      "received_at": "2026-12-01T00:18:01.466266+00:00",
+      "received_sequence": 529,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T00:18:01.763204+00:00",
+      "records": [
+        {
+          "id": 584,
+          "revision": 1,
+          "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
         }
       ]
     }
@@ -62095,6 +62125,40 @@
         },
         "editorial_sha256": "b285e61acfa01670533d1c938316a5794566738b404787bc827e16ea0223eb45"
       }
+    },
+    "muse-intake-20261130-anthropic-receive-1510": {
+      "sha256": "08b2f46570a25d393f46d0bc5f5efda06244accd7f14e9441b719cb3d95784d3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-anthropic-lattice-papers"
+      }
+    },
+    "muse-intake-20261130-anthropic-finalize-1123": {
+      "sha256": "768d040ca3f17107683177a68ea5a97a0ba4527f122f7efd35c8084e4e742acf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-anthropic-lattice-papers",
+        "records": [
+          {
+            "id": 584,
+            "revision": 1,
+            "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-anthropic-review-1041": {
+      "sha256": "4f48c7bf235a2049086db9be4f9b355d0786331c24981c10eeca473ef7f5cfd3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 584,
+          "revision": 1,
+          "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
+        },
+        "editorial_sha256": "2c8a6cc7c90f31fac7ab506cafbaa12cf11d3f18b0ecb7f33a0b98555f8f08ab"
+      }
     }
   },
   "migration": {
@@ -76481,6 +76545,26 @@
         "sha256": "b285e61acfa01670533d1c938316a5794566738b404787bc827e16ea0223eb45",
         "reviewed_at": "2026-12-01T00:12:44.396168+00:00",
         "operation_id": "muse-intake-20261130-kalshi-review-7109"
+      }
+    ],
+    "584:1": [
+      {
+        "reference": {
+          "id": 584,
+          "revision": 1,
+          "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A cryptography research release with a quantum algorithm at its center, aimed at the technical audience that follows post-quantum encryption. muse-intake 2026-11-30: submitted by Diego via X link (@anthropicai status 2127538548119339339, Nov 30 18:01 EST). URL is the OfficeChai article (first same-story article, read in full; also the source for record 566). The tweet is on x.com (forbidden); the papers are at github.com/anthropics/formal-math/tree/main/lattices, the CIRG statement at cirg.org/statements/1/. Image URL is OfficeChai's OG Claude illustration, verified live (1024x683 WebP). Ledger pre-check clean: no record contains 'ml-kem', 'ml-dsa', 'galactic' or 'module-lwe' (583 records, checkpoint 570, next_id 584); the one 'lattice' match, record 442, is a physics story about a spacetime lattice. This reveals the record-565 Aaronson rumours; CIRG (record 569) got the results Nov 16.",
+            "evidence_sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
+          }
+        },
+        "sha256": "2c8a6cc7c90f31fac7ab506cafbaa12cf11d3f18b0ecb7f33a0b98555f8f08ab",
+        "reviewed_at": "2026-12-01T00:18:02.047844+00:00",
+        "operation_id": "muse-intake-20261130-anthropic-review-1041"
       }
     ]
   }
