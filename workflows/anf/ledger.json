@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1823,
-  "updated_at": "2026-12-01T13:17:59.647100+00:00",
-  "next_id": 590,
+  "generation": 1826,
+  "updated_at": "2026-12-01T13:46:55.175612+00:00",
+  "next_id": 591,
   "records": [
     {
       "id": 1,
@@ -7830,6 +7830,19 @@
           "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 590,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T13:46:54.903776+00:00",
+          "block": "Title: Nvidia launches Vera Rubin space computing with SpaceX\nURL: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\nImage URL: https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_f38c28f4-b922-4adf-b4e0-832b17c2ffcf-prv.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf\nSummary: Nvidia announced a space computing platform built on its Vera Rubin NVL72 system, codesigned with SpaceX as Kyber Galaxy for orbital data centers. The space-qualified system packs 72 Rubin GPUs and 36 Vera CPUs into one-third the size of its terrestrial counterpart, runs on solar power, with the first launch planned for 2027.",
+          "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267",
+          "source": "nvidianewsroom",
+          "request_id": "muse-intake-20261201-nvidia-space-computing-kyber-galaxy",
+          "mode": "standard"
         }
       ]
     }
@@ -17265,6 +17278,23 @@
           "id": 589,
           "revision": 1,
           "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+        }
+      ]
+    },
+    "muse-intake-20261201-nvidia-space-computing-kyber-galaxy": {
+      "status": "finalized",
+      "received_at": "2026-12-01T13:46:54.625034+00:00",
+      "received_sequence": 533,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T13:46:54.903776+00:00",
+      "records": [
+        {
+          "id": 590,
+          "revision": 1,
+          "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
         }
       ]
     }
@@ -63057,6 +63087,40 @@
           "planned_from_head": "62c1002fc3d9ab398a26cf590ef266d8aeb49765"
         }
       }
+    },
+    "muse-intake-20261201-nvspace-receive-5075": {
+      "sha256": "293485569c91197a01ee1bd52a6f2bf44bdcd46199d309836e8f49ad50a4fa94",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-nvidia-space-computing-kyber-galaxy"
+      }
+    },
+    "muse-intake-20261201-nvspace-finalize-4897": {
+      "sha256": "31ac436d64bd2bd9557442e09a0882b13412912c7faa54f7db18eda7e2db1959",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-nvidia-space-computing-kyber-galaxy",
+        "records": [
+          {
+            "id": 590,
+            "revision": 1,
+            "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-nvspace-review-7789": {
+      "sha256": "418593d7568f9cc329110fa89b693400fb0e4763fddd7d3661dc31ec2ba6300f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 590,
+          "revision": 1,
+          "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
+        },
+        "editorial_sha256": "95208b21e276b4e42078d0b2aafbcb34eb2908d8a1df1e24ec1a29496ac30838"
+      }
     }
   },
   "migration": {
@@ -77563,6 +77627,26 @@
         "sha256": "4135defcb0a9726e99bd8e290a2ecc0566cbd8539a425bf9657fa097344322d1",
         "reviewed_at": "2026-12-01T13:05:12.655496+00:00",
         "operation_id": "muse-backfill-20261201-589-6541"
+      }
+    ],
+    "590:1": [
+      {
+        "reference": {
+          "id": 590,
+          "revision": 1,
+          "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A hardware and infrastructure announcement for orbital computing, aimed at the technical audience that follows AI infrastructure and space systems. muse-intake 2026-12-01: submitted by Diego via X link (@nvidianewsroom status 2127706594309980434, Dec 1 05:09 EST). URL is NVIDIA's own announcement (primary source, read in full; the tweet's link 301-redirects to the canonical -in-partnership-with-spacex URL). Image URL is the announcement's own OG render, verified live (1600x900 JPEG). Ledger pre-check clean: no record contains 'space computing', 'kyber galaxy', 'vera rubin nvl72' or 'nvl72 space' (589 records, checkpoint 589, next_id 590). Distinct from record 556 (FCC approval for SpaceX's Starmind constellation); this is NVIDIA's platform announcement, with the 2027 first launch per Reuters. Announced at GTC Washington, D.C., Dec 1.",
+            "evidence_sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
+          }
+        },
+        "sha256": "95208b21e276b4e42078d0b2aafbcb34eb2908d8a1df1e24ec1a29496ac30838",
+        "reviewed_at": "2026-12-01T13:46:55.175612+00:00",
+        "operation_id": "muse-intake-20261201-nvspace-review-7789"
       }
     ]
   }
