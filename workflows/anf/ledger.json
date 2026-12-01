@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1815,
-  "updated_at": "2026-12-01T12:35:50.068759+00:00",
-  "next_id": 587,
+  "generation": 1816,
+  "updated_at": "2026-12-01T12:42:49.877769+00:00",
+  "next_id": 590,
   "records": [
     {
       "id": 1,
@@ -7788,6 +7788,48 @@
           "source": "openaidevs",
           "request_id": "muse-intake-20261130-codex-cloud-browser-desktop",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 587,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T12:42:49.877769+00:00",
+          "block": "Title: OpenAI Proposes Shared Limits on Superintelligence\nURL: https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill\nSummary: Sam Altman and Greg Brockman proposed shared limits on how far superintelligence could surpass human intelligence. In an OpenAI essay, they said those limits could evolve as confidence in safety methods grows. Advancing beyond capability thresholds would require demonstrated safeguards. They also pledged to forgo building superintelligence if doing so would surrender humanity’s control over its future.",
+          "sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505",
+          "source": "thenextweb.com",
+          "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 588,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T12:42:49.877769+00:00",
+          "block": "Title: Anthropic Reports Pretraining Delay and Proposes AI Safety Rules\nURL: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\nImage URL: https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab\nSummary: Anthropic CEO Dario Amodei says the company delayed its next model’s pretraining until at least January to improve alignment and security. He says no incident prompted the delay. His essay outlines five principles for frontier AI legislation, proposing a 60-to-90-day wait before more capable models help improve successors. Anthropic plans to test a shorter, 14-day waiting period.",
+          "sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524",
+          "source": "darioamodei.com",
+          "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 589,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T12:42:49.877769+00:00",
+          "block": "Title: Anthropic Publishes Research on Post-Quantum Cryptography\nURL: https://cirg.org/statements/1/\nImage URL: https://opengraph.githubassets.com/ec2a0f79b449c7a135f90af9b4d392f1b55e3f970c6fa62e69a45da3115227b3/anthropics/formal-math\nSummary: Anthropic published four papers on lattice cryptography, with results it attributes to an internal Claude model. One proposes a theoretical quantum attack on certain structured lattice problems. Cryptographers reviewing the work say it falls far short of compromising current NIST lattice standards. They recommend continuing the transition to post-quantum cryptography and designing systems that can replace encryption methods.",
+          "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813",
+          "source": "cirg.org",
+          "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -17199,14 +17241,32 @@
       ]
     },
     "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-01T12:35:50.068759+00:00",
       "received_sequence": 532,
       "expected_items": 3,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-01T12:42:49.877769+00:00",
+      "records": [
+        {
+          "id": 587,
+          "revision": 1,
+          "sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505"
+        },
+        {
+          "id": 588,
+          "revision": 1,
+          "sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524"
+        },
+        {
+          "id": 589,
+          "revision": 1,
+          "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+        }
+      ]
     }
   },
   "batches": {
@@ -62303,6 +62363,31 @@
       "result": {
         "status": "received",
         "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42"
+      }
+    },
+    "663226ab07d1345ff35b3f7a2f81ad67540f46ef30f1354c30acf1ce4ff2674e": {
+      "sha256": "6145b5a38605de9dddc5bcef9a3fd1d2cda3828fee05a78bc8e8ca9831077275",
+      "result": {
+        "status": "finalized",
+        "request_id": "dfc51d0d9bdfda9d7604f6bee7043b06d5753920bb4426649ddbd23ba87e1f42",
+        "records": [
+          {
+            "id": 587,
+            "revision": 1,
+            "sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505"
+          },
+          {
+            "id": 588,
+            "revision": 1,
+            "sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524"
+          },
+          {
+            "id": 589,
+            "revision": 1,
+            "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
