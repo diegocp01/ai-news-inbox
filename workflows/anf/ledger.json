@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1826,
-  "updated_at": "2026-12-01T13:46:55.175612+00:00",
-  "next_id": 591,
+  "generation": 1829,
+  "updated_at": "2026-12-01T17:23:08.321513+00:00",
+  "next_id": 592,
   "records": [
     {
       "id": 1,
@@ -7842,6 +7842,19 @@
           "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267",
           "source": "nvidianewsroom",
           "request_id": "muse-intake-20261201-nvidia-space-computing-kyber-galaxy",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 591,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T17:23:07.966840+00:00",
+          "block": "Title: Google DeepMind releases CellGemma to predict cell drug responses\nURL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png\nSummary: Google DeepMind released CellGemma, an open model predicting how human cells react to treatments. Built on Gemma 4 E4B and trained on 564 million cell states, it runs on one workstation GPU. Drugs it prioritized boosted GPNMB on resistant thyroid cancer cells, letting CAR T cells eliminate them. Open weights are live under Apache 2.0.",
+          "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1",
+          "source": "sundarpichai",
+          "request_id": "muse-intake-20261201-google-deepmind-cellgemma",
           "mode": "standard"
         }
       ]
@@ -17295,6 +17308,23 @@
           "id": 590,
           "revision": 1,
           "sha256": "e109894125b84a0753984e9c3ce7c10ddc3bb41552e40e44d6d78feaaef8c267"
+        }
+      ]
+    },
+    "muse-intake-20261201-google-deepmind-cellgemma": {
+      "status": "finalized",
+      "received_at": "2026-12-01T17:23:07.675868+00:00",
+      "received_sequence": 534,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T17:23:07.966840+00:00",
+      "records": [
+        {
+          "id": 591,
+          "revision": 1,
+          "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
         }
       ]
     }
@@ -63121,6 +63151,40 @@
         },
         "editorial_sha256": "95208b21e276b4e42078d0b2aafbcb34eb2908d8a1df1e24ec1a29496ac30838"
       }
+    },
+    "muse-intake-20261201-cellgemma-receive-7466": {
+      "sha256": "7fa49c830ef103b944796a6c9e0fe7c55ba127c9777140d4105706666ae4b10d",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-google-deepmind-cellgemma"
+      }
+    },
+    "muse-intake-20261201-cellgemma-finalize-8414": {
+      "sha256": "100c4d218eba82e24032e4ee0741cbc54b61437b6da3964f1528053665de3f92",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-google-deepmind-cellgemma",
+        "records": [
+          {
+            "id": 591,
+            "revision": 1,
+            "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-cellgemma-review-3626": {
+      "sha256": "ec0300f4449cb82da52b718ca5310e0f99897cbe690a33be341c03848107cdcb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 591,
+          "revision": 1,
+          "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
+        },
+        "editorial_sha256": "27822fd7fcd5c62c10015294284be10f76ba18b8abed0de298661d2cfaa7743d"
+      }
     }
   },
   "migration": {
@@ -77647,6 +77711,26 @@
         "sha256": "95208b21e276b4e42078d0b2aafbcb34eb2908d8a1df1e24ec1a29496ac30838",
         "reviewed_at": "2026-12-01T13:46:55.175612+00:00",
         "operation_id": "muse-intake-20261201-nvspace-review-7789"
+      }
+    ],
+    "591:1": [
+      {
+        "reference": {
+          "id": 591,
+          "revision": 1,
+          "sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An open foundation model for predicting cellular responses to treatments, aimed at the technical audience that follows AI research and computational biology. muse-intake 2026-12-01: submitted by Diego via X link (@sundarpichai status 2127810568619012413, Dec 1 12:02 EST). URL is Google DeepMind's own blog post (primary source, read in full, Dec 1 2026). Image URL is the blog post's own OG title card, verified live (1300x731 PNG). Ledger pre-check clean: no record contains 'cellgemma' or 'cell gemma' (590 records, checkpoint 589, next_id 591). Distinct from last year's C2S-Scale 27B story: CellGemma is its successor, one-sixth the size, announced Dec 1. Lab proof: 1M+ simulations across ~20,000 genes and 15,000 drugs; GPNMB CAR T validation in thyroid cancer cells; open weights live under Apache 2.0.",
+            "evidence_sha256": "879c4ffe642c8c8b9112241f5a8fdae10e366f77098bd17ce6f8fae0569642f1"
+          }
+        },
+        "sha256": "27822fd7fcd5c62c10015294284be10f76ba18b8abed0de298661d2cfaa7743d",
+        "reviewed_at": "2026-12-01T17:23:08.321513+00:00",
+        "operation_id": "muse-intake-20261201-cellgemma-review-3626"
       }
     ]
   }
