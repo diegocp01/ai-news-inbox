@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1847,
-  "updated_at": "2026-12-01T20:33:18.248024+00:00",
-  "next_id": 598,
+  "generation": 1850,
+  "updated_at": "2026-12-01T20:36:49.523711+00:00",
+  "next_id": 599,
   "records": [
     {
       "id": 1,
@@ -7933,6 +7933,19 @@
           "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2",
           "source": "bot",
           "request_id": "muse-intake-20261201-grok-bot-events",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 598,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T20:36:49.259379+00:00",
+          "block": "Title: OpenAI shows Codex debugging live production services\nURL: https://talkwithtech.com/codex-debug-live-services-grafana-kubernetes/\nImage URL: https://i.ytimg.com/vi/RQfg-zo4R-g/maxresdefault.jpg\nSummary: OpenAI published a guide for embedding Codex in production monitoring, using Grafana, Kubernetes and Codex Security to investigate alerts. Codex gathers logs, traces, metrics and deployment history, forms evidence-backed hypotheses and proposes a bounded fix. A named human approves the fix, then Codex verifies recovery and helps write the postmortem.",
+          "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392",
+          "source": "diego",
+          "request_id": "muse-intake-20261201-codex-production-monitoring",
           "mode": "standard"
         }
       ]
@@ -17505,6 +17518,23 @@
           "id": 597,
           "revision": 1,
           "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
+        }
+      ]
+    },
+    "muse-intake-20261201-codex-production-monitoring": {
+      "status": "finalized",
+      "received_at": "2026-12-01T20:36:48.964696+00:00",
+      "received_sequence": 541,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T20:36:49.259379+00:00",
+      "records": [
+        {
+          "id": 598,
+          "revision": 1,
+          "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
         }
       ]
     }
@@ -63569,6 +63599,40 @@
         },
         "editorial_sha256": "dda652605fb7f71ed3e0d79c782495182daad9376170602fda71caaf908f22fb"
       }
+    },
+    "muse-intake-20261201-codexmon-receive-9261": {
+      "sha256": "181d6f69fcef3c8de439810074764509e921ac06a57af71381db03716a10a9b5",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-codex-production-monitoring"
+      }
+    },
+    "muse-intake-20261201-codexmon-finalize-8653": {
+      "sha256": "6ecfb8cf2ffe3a952a34e33fcac5eeb1ad2e18a770b2a43d3d9fe29f894b6944",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-codex-production-monitoring",
+        "records": [
+          {
+            "id": 598,
+            "revision": 1,
+            "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-codexmon-review-7469": {
+      "sha256": "303703fe21cd63e4a0b0fcf8dcead21475f370c0006cc6e364aef9e9c470a776",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 598,
+          "revision": 1,
+          "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
+        },
+        "editorial_sha256": "1cdfb6748c7e5ee8558004e606673a4bf2b23e51fd86b7b00122749d8dfd26e3"
+      }
     }
   },
   "migration": {
@@ -78235,6 +78299,26 @@
         "sha256": "dda652605fb7f71ed3e0d79c782495182daad9376170602fda71caaf908f22fb",
         "reviewed_at": "2026-12-01T20:33:18.248024+00:00",
         "operation_id": "muse-intake-20261201-grokbot-review-7110"
+      }
+    ],
+    "598:1": [
+      {
+        "reference": {
+          "id": 598,
+          "revision": 1,
+          "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A developer workflow guide for on-call engineering, for the technical audience that follows AI coding agents and operations tooling. muse-intake 2026-12-01: submitted by Diego via direct link (OpenAI Developers blog, Dec 1 15:06 EST). The blog was read in full (137 lines). URL is the TalkWithTech article (first usable article for the same story, read in full); openai.com is a forbidden domain, so the blog itself cannot be the learn-more URL. Image URL is the demo video's YouTube thumbnail, verified live (1280x720). Ledger pre-check clean: no record contains 'production monitoring', 'codex production' or 'codex debugging' (596 records, checkpoint 589, next_id 597 at check time; Grok Bot filed as 597 after).",
+            "evidence_sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
+          }
+        },
+        "sha256": "1cdfb6748c7e5ee8558004e606673a4bf2b23e51fd86b7b00122749d8dfd26e3",
+        "reviewed_at": "2026-12-01T20:36:49.523711+00:00",
+        "operation_id": "muse-intake-20261201-codexmon-review-7469"
       }
     ]
   }
