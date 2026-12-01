@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1816,
-  "updated_at": "2026-12-01T12:42:49.877769+00:00",
+  "generation": 1819,
+  "updated_at": "2026-12-01T13:05:12.655496+00:00",
   "next_id": 590,
   "records": [
     {
@@ -62389,6 +62389,42 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261201-587-0728": {
+      "sha256": "9e8200b7e146cd8c8a01d8e4ed4d287285315ffbbffffeb92b43ce6aa99e8cd6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 587,
+          "revision": 1,
+          "sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505"
+        },
+        "editorial_sha256": "fb73040308b544c8c1775cdf6283b0f85204b31a035884fb8f4a3f05a1096f22"
+      }
+    },
+    "muse-backfill-20261201-588-3736": {
+      "sha256": "1dc74b82b86934afadc0694b9092d784b66e6ac5452506e2822205f28270ea44",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 588,
+          "revision": 1,
+          "sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524"
+        },
+        "editorial_sha256": "6f3c9c34c0f6c52d0c750d9d8e6d6d02507814fdc6cf271e4b5895881cb5ad9f"
+      }
+    },
+    "muse-backfill-20261201-589-6541": {
+      "sha256": "6caf8678573546b940ae6b3b12c0749148938b462f6fbd0085a1a2ea92d0afdc",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 589,
+          "revision": 1,
+          "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+        },
+        "editorial_sha256": "4135defcb0a9726e99bd8e290a2ecc0566cbd8539a425bf9657fa097344322d1"
+      }
     }
   },
   "migration": {
@@ -76835,6 +76871,66 @@
         "sha256": "ac9e110460b2367446a9dd79e5bb11cbb41298dc1912e596ffab037f3e23c9d0",
         "reviewed_at": "2026-12-01T03:21:58.659535+00:00",
         "operation_id": "muse-intake-20261130-codexcloud-review-5618"
+      }
+    ],
+    "587:1": [
+      {
+        "reference": {
+          "id": 587,
+          "revision": 1,
+          "sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Sam Altman and Greg Brockman proposed shared limits on how far superintelligence could surpass human intelligence. In an OpenAI essay, they said those limits could evolve as confidence in safety methods grows, advancing beyond capability thresholds would require demonstrated safeguards, and they pledged to forgo building superintelligence if doing so would surrender humanity's control over its future. This is AI policy and safety news about a public essay from OpenAI's leaders, for a general audience. muse-compile-backfill 2026-12-01: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "46a292a068c7334c5cac375035489f28283fb37d13c8afac1ec01ae6e6d50505"
+          }
+        },
+        "sha256": "fb73040308b544c8c1775cdf6283b0f85204b31a035884fb8f4a3f05a1096f22",
+        "reviewed_at": "2026-12-01T13:05:12.016431+00:00",
+        "operation_id": "muse-backfill-20261201-587-0728"
+      }
+    ],
+    "588:1": [
+      {
+        "reference": {
+          "id": 588,
+          "revision": 1,
+          "sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic CEO Dario Amodei says the company delayed its next model's pretraining until at least January to improve alignment and security, with no incident prompting the delay. His essay outlines five principles for frontier AI legislation, proposing a 60-to-90-day wait before more capable models help improve successors, and Anthropic plans to test a shorter 14-day waiting period. This is AI policy and industry news about a public essay from Anthropic's CEO, for a general audience. muse-compile-backfill 2026-12-01: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "7fdd3e8235383adcacda141fc147fb48dc003095c7da3c32e5c5f706060f2524"
+          }
+        },
+        "sha256": "6f3c9c34c0f6c52d0c750d9d8e6d6d02507814fdc6cf271e4b5895881cb5ad9f",
+        "reviewed_at": "2026-12-01T13:05:12.336644+00:00",
+        "operation_id": "muse-backfill-20261201-588-3736"
+      }
+    ],
+    "589:1": [
+      {
+        "reference": {
+          "id": 589,
+          "revision": 1,
+          "sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Anthropic published four papers on lattice cryptography, with results it attributes to an internal Claude model. One proposes a theoretical quantum attack on certain structured lattice problems. Cryptographers reviewing the work say it falls far short of compromising current NIST lattice standards, and recommend continuing the transition to post-quantum cryptography and designing systems that can replace encryption methods. This is technical cryptography research, for research audiences. muse-compile-backfill 2026-12-01: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "29c787ba8db025aa3784d9b58315ed55fa59ca108d32f717f635692c86e66813"
+          }
+        },
+        "sha256": "4135defcb0a9726e99bd8e290a2ecc0566cbd8539a425bf9657fa097344322d1",
+        "reviewed_at": "2026-12-01T13:05:12.655496+00:00",
+        "operation_id": "muse-backfill-20261201-589-6541"
       }
     ]
   }
