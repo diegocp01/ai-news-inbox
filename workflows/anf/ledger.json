@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1835,
-  "updated_at": "2026-12-01T18:17:03.469032+00:00",
-  "next_id": 594,
+  "generation": 1838,
+  "updated_at": "2026-12-01T20:09:26.057429+00:00",
+  "next_id": 595,
   "records": [
     {
       "id": 1,
@@ -7881,6 +7881,19 @@
           "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36",
           "source": "markgurman",
           "request_id": "muse-intake-20261201-meta-muse-charm-gurman-review",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 594,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T20:09:25.793924+00:00",
+          "block": "Title: Amazon launches Ergo, its first homegrown open-weight model\nURL: https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/\nImage URL: https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-ergo.png\nSummary: Amazon released Ergo, its first in-house open-weight model, at re:Invent in Las Vegas. The 1.1 trillion-parameter mixture-of-experts model activates 55 billion parameters per token for coding and agent tasks. Bedrock pricing is $1 per million input tokens and $3 per million output tokens. Weights are available under Amazon's open-weights license, including on your own hardware.",
+          "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6",
+          "source": "jeffbezos",
+          "request_id": "muse-intake-20261201-amazon-ergo",
           "mode": "standard"
         }
       ]
@@ -17385,6 +17398,23 @@
           "id": 593,
           "revision": 1,
           "sha256": "6c355c9d23abcf75d50abdd0edf88d71ae2e33ce70b43b4fa4c15bcc957e2b36"
+        }
+      ]
+    },
+    "muse-intake-20261201-amazon-ergo": {
+      "status": "finalized",
+      "received_at": "2026-12-01T20:09:25.515598+00:00",
+      "received_sequence": 537,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T20:09:25.793924+00:00",
+      "records": [
+        {
+          "id": 594,
+          "revision": 1,
+          "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
         }
       ]
     }
@@ -63313,6 +63343,40 @@
         },
         "editorial_sha256": "f73c2d80527f1b862a9b0b37f982a17a262085082ca20ced5ed92ffe296783ea"
       }
+    },
+    "muse-intake-20261201-ergo-receive-3295": {
+      "sha256": "bf4423934b160e13a9be7fb6c9fc6d3fbe967e9d32d995782155720a98c447c4",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-amazon-ergo"
+      }
+    },
+    "muse-intake-20261201-ergo-finalize-2283": {
+      "sha256": "06bf7af79a8e83aba70d9913a0397f4d4297b0f7b7fcb3cd9416810cb0aeddbf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-amazon-ergo",
+        "records": [
+          {
+            "id": 594,
+            "revision": 1,
+            "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-ergo-review-3890": {
+      "sha256": "a31254e13f6b8acd4898242d0c9f6bf8db478709e3f283530682f584e9c9e37e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 594,
+          "revision": 1,
+          "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
+        },
+        "editorial_sha256": "b5c6caf645a07315e519c93c4eabe45b63ab44608e74538e67d115ff4929a9e9"
+      }
     }
   },
   "migration": {
@@ -77899,6 +77963,26 @@
         "sha256": "f73c2d80527f1b862a9b0b37f982a17a262085082ca20ced5ed92ffe296783ea",
         "reviewed_at": "2026-12-01T18:17:03.469032+00:00",
         "operation_id": "muse-intake-20261201-musecharm-review-6011"
+      }
+    ],
+    "594:1": [
+      {
+        "reference": {
+          "id": 594,
+          "revision": 1,
+          "sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A frontier open-weight model release for software engineering and agentic workflows, aimed at the technical audience that follows AI models and developer tools. muse-intake 2026-12-01: submitted by Diego via X link (@jeffbezos status 2127828099622695164, Dec 1 13:12 EST, 1 of 4 in a thread). URL is the SiliconANGLE article (first article for the same story, read in full). Image URL is the article's OG keynote photo, verified live (1712x956 PNG). Ledger pre-check clean: no record contains 'amazon ergo', 'ergo model' or '1.1 trillion' (593 records, checkpoint 589, next_id 594). The Hugging Face model page is forbidden as a learn-more URL. No 'New AI Model:' prefix: Amazon is not in the flagship-tier list.",
+            "evidence_sha256": "8cf57dda41ab30b276061a74828d06a5bc875c1fc2fd6ce83f92650dcf5e56e6"
+          }
+        },
+        "sha256": "b5c6caf645a07315e519c93c4eabe45b63ab44608e74538e67d115ff4929a9e9",
+        "reviewed_at": "2026-12-01T20:09:26.057429+00:00",
+        "operation_id": "muse-intake-20261201-ergo-review-3890"
       }
     ]
   }
