@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1841,
-  "updated_at": "2026-12-01T20:19:38.133313+00:00",
-  "next_id": 596,
+  "generation": 1844,
+  "updated_at": "2026-12-01T20:27:50.604507+00:00",
+  "next_id": 597,
   "records": [
     {
       "id": 1,
@@ -7907,6 +7907,19 @@
           "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb",
           "source": "wallstengine",
           "request_id": "muse-intake-20261201-aws-claude-onprem",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 596,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T20:27:50.308250+00:00",
+          "block": "Title: Gemini 4 Carbon helps solve 70-year Hadwiger conjecture\nURL: https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture\nImage URL: https://cms.interestingengineering.com/wp-content/uploads/2026/12/Untitled-Design-50.jpg\nSummary: Google researchers say Gemini 4 Carbon helped solve the three-dimensional Hadwiger covering conjecture, posed in 1957. The proof shows eight smaller copies cover any three-dimensional convex shape, down from the previous bound of 14. An experimental harness found the proof, and a second one formally verified it in Lean 4. The preprint is on arXiv.",
+          "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7",
+          "source": "polymarket",
+          "request_id": "muse-intake-20261201-gemini-hadwiger",
           "mode": "standard"
         }
       ]
@@ -17445,6 +17458,23 @@
           "id": 595,
           "revision": 1,
           "sha256": "1d54aad107e1a8ab293ff8762cc0616053ed9dbec296f5d60807defeaa73faeb"
+        }
+      ]
+    },
+    "muse-intake-20261201-gemini-hadwiger": {
+      "status": "finalized",
+      "received_at": "2026-12-01T20:27:50.023870+00:00",
+      "received_sequence": 539,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T20:27:50.308250+00:00",
+      "records": [
+        {
+          "id": 596,
+          "revision": 1,
+          "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
         }
       ]
     }
@@ -63441,6 +63471,40 @@
         },
         "editorial_sha256": "a552d8421b62c711e81eca77288fe9844871a5b6bc7f6ad1191c646999588521"
       }
+    },
+    "muse-intake-20261201-hadwiger-receive-7570": {
+      "sha256": "8ebf75eae6d0b6c9ba6ee2beff4ebc82d90f87d6a76327d365d70d0541be2201",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-gemini-hadwiger"
+      }
+    },
+    "muse-intake-20261201-hadwiger-finalize-3121": {
+      "sha256": "3ce8f60f959644a38553c0e5f4d69ba862b25a6c6689d87d7e04c3036c3aef00",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-gemini-hadwiger",
+        "records": [
+          {
+            "id": 596,
+            "revision": 1,
+            "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-hadwiger-review-6002": {
+      "sha256": "914e1d1ee844cd8aafc3e918e193e8364ea1535d59d2450245665fb996cfe0ea",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 596,
+          "revision": 1,
+          "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
+        },
+        "editorial_sha256": "62ec82c708909a4529bcb1a6f1405e46996a6d56b769f0e44af27ef150426836"
+      }
     }
   },
   "migration": {
@@ -78067,6 +78131,26 @@
         "sha256": "a552d8421b62c711e81eca77288fe9844871a5b6bc7f6ad1191c646999588521",
         "reviewed_at": "2026-12-01T20:19:38.133313+00:00",
         "operation_id": "muse-intake-20261201-onprem-review-5375"
+      }
+    ],
+    "596:1": [
+      {
+        "reference": {
+          "id": 596,
+          "revision": 1,
+          "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A mathematical result discovered with AI assistance and formally verified, for the technical audience that follows AI research and formal methods. muse-intake 2026-12-01: submitted by Diego via X link (@polymarket status 2127839256383193174, Dec 1 13:56 EST). URL is the Interesting Engineering article (first article for the same story, read in full, published 2026-12-01T02:13:34Z). Image URL is the article's OG illustration, verified live (1920x1080 JPEG). Ledger pre-check clean for the Hadwiger story: 'hadwiger' and 'covering conjecture' match no record (595 records, checkpoint 589, next_id 596); the broad probe 'gemini 4 carbon' matches only unrelated Carbon records (252, 257, 395, 433, 500).",
+            "evidence_sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
+          }
+        },
+        "sha256": "62ec82c708909a4529bcb1a6f1405e46996a6d56b769f0e44af27ef150426836",
+        "reviewed_at": "2026-12-01T20:27:50.604507+00:00",
+        "operation_id": "muse-intake-20261201-hadwiger-review-6002"
       }
     ]
   }
