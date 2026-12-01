@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1853,
-  "updated_at": "2026-12-01T21:03:33.784718+00:00",
-  "next_id": 600,
+  "generation": 1856,
+  "updated_at": "2026-12-01T21:37:58.695176+00:00",
+  "next_id": 601,
   "records": [
     {
       "id": 1,
@@ -7959,6 +7959,19 @@
           "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e",
           "source": "9to5mac",
           "request_id": "muse-intake-20261201-claude-apple-watch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 600,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T21:37:58.412079+00:00",
+          "block": "Title: Gemini 4 Neon flags nine-year sign-flip bug in DESeq2\nURL: https://www.whetstone.com.au/deseq2/\nImage URL: https://www.whetstone.com.au/deseq2/figures/fig2_paad_volcano_compare.png\nSummary: Ben Kamholtz says Gemini 4 Neon caught a nine-year-old bug in DESeq2 while running a cancer RNA-seq project overnight. His audit says it flips genes from up to down when cohorts have seven or more replicates, affecting 11 of 12 papers checked. A five-line fix is published; upstream closed it as intended behavior.",
+          "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33",
+          "source": "whetstone",
+          "request_id": "muse-intake-20261201-deseq2-sign-flip",
           "mode": "standard"
         }
       ]
@@ -17565,6 +17578,23 @@
           "id": 599,
           "revision": 1,
           "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
+        }
+      ]
+    },
+    "muse-intake-20261201-deseq2-sign-flip": {
+      "status": "finalized",
+      "received_at": "2026-12-01T21:37:58.122856+00:00",
+      "received_sequence": 543,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T21:37:58.412079+00:00",
+      "records": [
+        {
+          "id": 600,
+          "revision": 1,
+          "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
         }
       ]
     }
@@ -63697,6 +63727,40 @@
         },
         "editorial_sha256": "84668f0720fa2a94ba888653ab76c83c1124ce4b996a43335f0c7c8c1f0bd8e5"
       }
+    },
+    "muse-intake-20261201-deseq2-receive-0567": {
+      "sha256": "1b7c31da02bfb46c7012ca85f6d0f1dbb1074a11c4206920e6c8f8ba7aa434c0",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-deseq2-sign-flip"
+      }
+    },
+    "muse-intake-20261201-deseq2-finalize-9972": {
+      "sha256": "ea38a637ece1141ffa618348ed24c6a3554cbea771e53f0a449dbd8ac735b55c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-deseq2-sign-flip",
+        "records": [
+          {
+            "id": 600,
+            "revision": 1,
+            "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-deseq2-review-9474": {
+      "sha256": "12e4b36bcaa8111b91e23cfa5aa380b78607b9e0f875d681fabdf87483cb63e0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 600,
+          "revision": 1,
+          "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
+        },
+        "editorial_sha256": "3650b06d599ce19a4092a7c155c0cb277ca4bb27cf86239166e3792bec785dd2"
+      }
     }
   },
   "migration": {
@@ -78403,6 +78467,26 @@
         "sha256": "84668f0720fa2a94ba888653ab76c83c1124ce4b996a43335f0c7c8c1f0bd8e5",
         "reviewed_at": "2026-12-01T21:03:33.784718+00:00",
         "operation_id": "muse-intake-20261201-watch-review-0742"
+      }
+    ],
+    "600:1": [
+      {
+        "reference": {
+          "id": 600,
+          "revision": 1,
+          "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A bioinformatics methods finding with a formal proof and a public reproducer, for the technical audience that follows AI research and genomics. muse-intake 2026-12-01: submitted by Diego via X link (@bkamholtz status 2126638050273030367, Nov 28 06:23 EST). URL is the author's audit page (whetstone.com.au/deseq2), read; mechanism, Issue #136 and the maintainer's closure corroborated by the AI Frontier Post same-story article, read in full. Image is the audit's TCGA-PAAD volcano figure, verified live (4140x1920). Ledger pre-check clean for 'deseq2', 'sign-flip', 'lfcshrink' (599 records, checkpoint 589, next_id 600); 'gemini 4 neon' matched only unrelated model records 483/488/530/533/572/574.",
+            "evidence_sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
+          }
+        },
+        "sha256": "3650b06d599ce19a4092a7c155c0cb277ca4bb27cf86239166e3792bec785dd2",
+        "reviewed_at": "2026-12-01T21:37:58.695176+00:00",
+        "operation_id": "muse-intake-20261201-deseq2-review-9474"
       }
     ]
   }
