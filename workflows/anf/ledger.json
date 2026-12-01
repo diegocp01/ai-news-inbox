@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1811,
-  "updated_at": "2026-12-01T02:23:44.280951+00:00",
-  "next_id": 586,
+  "generation": 1814,
+  "updated_at": "2026-12-01T03:21:58.659535+00:00",
+  "next_id": 587,
   "records": [
     {
       "id": 1,
@@ -7774,6 +7774,19 @@
           "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816",
           "source": "itsalltruffles",
           "request_id": "muse-intake-20261130-truffle-1-ai-computer",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 586,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T03:21:58.339187+00:00",
+          "block": "Title: Codex Cloud gains browser and desktop control in VMs\nURL: https://ailetter.ai.kr/en/d/2026-12-01/8\nImage URL: https://ailetter.ai.kr/en/d/2026-12-01/og/8\nSummary: OpenAI gave Codex Cloud browser and desktop control inside its machines, so Codex can launch an app, reproduce a bug and verify a fix while a task runs. A Desktop viewer shows the session, HTTP Previews give a link to try the app, and SSH connects a terminal or editor to the VM.",
+          "sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22",
+          "source": "openaidevs",
+          "request_id": "muse-intake-20261130-codex-cloud-browser-desktop",
           "mode": "standard"
         }
       ]
@@ -17165,6 +17178,23 @@
           "id": 585,
           "revision": 1,
           "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
+        }
+      ]
+    },
+    "muse-intake-20261130-codex-cloud-browser-desktop": {
+      "status": "finalized",
+      "received_at": "2026-12-01T03:21:58.082231+00:00",
+      "received_sequence": 531,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T03:21:58.339187+00:00",
+      "records": [
+        {
+          "id": 586,
+          "revision": 1,
+          "sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22"
         }
       ]
     }
@@ -62223,6 +62253,40 @@
         },
         "editorial_sha256": "ca4802530371044485bcbd09966d02b72a226a71227a4a821f4b821507174666"
       }
+    },
+    "muse-intake-20261130-codexcloud-receive-3495": {
+      "sha256": "56c7cca13fe13620553fbbb8e6b5e50088b4b725d37b1da50374d6771db4a9ae",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-codex-cloud-browser-desktop"
+      }
+    },
+    "muse-intake-20261130-codexcloud-finalize-6853": {
+      "sha256": "f002dd4e2ccf4c476aa3ab81adb6a4985538fb04d022b98cf9b626a0b0da63d1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-codex-cloud-browser-desktop",
+        "records": [
+          {
+            "id": 586,
+            "revision": 1,
+            "sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-codexcloud-review-5618": {
+      "sha256": "f1351d2b0427259db8cfb6f3f431bab99bec5293328721ec44e42de9b9a3e302",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 586,
+          "revision": 1,
+          "sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22"
+        },
+        "editorial_sha256": "ac9e110460b2367446a9dd79e5bb11cbb41298dc1912e596ffab037f3e23c9d0"
+      }
     }
   },
   "migration": {
@@ -76649,6 +76713,26 @@
         "sha256": "ca4802530371044485bcbd09966d02b72a226a71227a4a821f4b821507174666",
         "reviewed_at": "2026-12-01T02:23:44.280951+00:00",
         "operation_id": "muse-intake-20261130-truffle-review-6914"
+      }
+    ],
+    "586:1": [
+      {
+        "reference": {
+          "id": 586,
+          "revision": 1,
+          "sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A developer-tooling release for a coding agent many developers use, aimed at the technical audience that follows AI coding tools. muse-intake 2026-11-30: submitted by Diego via X link (@openaidevs status 2127535412822659537, Nov 30 17:49 EST). URL is the AI Letter article (second article for the same story, read in full, published 2026-11-30T23:03:10Z). The first article, AlphaSignal, is on an .ai domain the ledger policy forbids for URLs and images. The tweet is on x.com (forbidden); its video thumbnail is pbs.twimg.com (forbidden). Image URL is AI Letter's OG title card, verified live (1200x630 PNG). Ledger pre-check clean: no record contains 'codex cloud', 'browser and desktop' or 'codex browser' (585 records, checkpoint 570, next_id 586). Available on Plus, Pro and Business; VMs are 2 vCPUs/8 GiB on Plus and 4 vCPUs/16 GiB/32 GiB on Pro, Business and Enterprise; saved VM state recoverable up to seven days.",
+            "evidence_sha256": "3df869319c09b5b2aefbbd95519fc7239bde3b8ff95ff3e2b8e20e8d5576ad22"
+          }
+        },
+        "sha256": "ac9e110460b2367446a9dd79e5bb11cbb41298dc1912e596ffab037f3e23c9d0",
+        "reviewed_at": "2026-12-01T03:21:58.659535+00:00",
+        "operation_id": "muse-intake-20261130-codexcloud-review-5618"
       }
     ]
   }
