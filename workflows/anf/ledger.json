@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1844,
-  "updated_at": "2026-12-01T20:27:50.604507+00:00",
-  "next_id": 597,
+  "generation": 1847,
+  "updated_at": "2026-12-01T20:33:18.248024+00:00",
+  "next_id": 598,
   "records": [
     {
       "id": 1,
@@ -7920,6 +7920,19 @@
           "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7",
           "source": "polymarket",
           "request_id": "muse-intake-20261201-gemini-hadwiger",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 597,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T20:33:17.973743+00:00",
+          "block": "Title: Grok Bot routines now start on events, not schedules\nURL: https://grokshelf.com/news/grok-bot-1-4-0-update\nImage URL: https://grokshelf.com/news/grok-bot-1-4-0-update/opengraph-image\nSummary: xAI's Grok Bot 1.4.0 lets routines start when an event happens instead of on a schedule. Triggers span Slack, GitHub, Teams, Linear, Sentry, PagerDuty, Gmail and webhooks. Event routines skip empty checks; xAI's HR routine fell from 285 checks a day to 12 runs. Routines can also buy within a limit you set. Rollout starts with 10% of users.",
+          "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2",
+          "source": "bot",
+          "request_id": "muse-intake-20261201-grok-bot-events",
           "mode": "standard"
         }
       ]
@@ -17475,6 +17488,23 @@
           "id": 596,
           "revision": 1,
           "sha256": "0d909b24063c392f3ec8b60b3e1dd53bd3316b5650349f4febd9267980c9afe7"
+        }
+      ]
+    },
+    "muse-intake-20261201-grok-bot-events": {
+      "status": "finalized",
+      "received_at": "2026-12-01T20:33:17.617493+00:00",
+      "received_sequence": 540,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T20:33:17.973743+00:00",
+      "records": [
+        {
+          "id": 597,
+          "revision": 1,
+          "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
         }
       ]
     }
@@ -63505,6 +63535,40 @@
         },
         "editorial_sha256": "62ec82c708909a4529bcb1a6f1405e46996a6d56b769f0e44af27ef150426836"
       }
+    },
+    "muse-intake-20261201-grokbot-receive-5180": {
+      "sha256": "31d498b08f18ad0f995523577ae491670d176c2ab40cb152d6ab10d624d28a70",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-grok-bot-events"
+      }
+    },
+    "muse-intake-20261201-grokbot-finalize-1320": {
+      "sha256": "4ef505ed37910e7ee04a3b704700ae8c1151c8489c1d5894977862cb55e2398b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-grok-bot-events",
+        "records": [
+          {
+            "id": 597,
+            "revision": 1,
+            "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-grokbot-review-7110": {
+      "sha256": "bf56786bf1e67bb7caa5643cf1ba54c91a31f16d809467e692bbaf0da674f106",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 597,
+          "revision": 1,
+          "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
+        },
+        "editorial_sha256": "dda652605fb7f71ed3e0d79c782495182daad9376170602fda71caaf908f22fb"
+      }
     }
   },
   "migration": {
@@ -78151,6 +78215,26 @@
         "sha256": "62ec82c708909a4529bcb1a6f1405e46996a6d56b769f0e44af27ef150426836",
         "reviewed_at": "2026-12-01T20:27:50.604507+00:00",
         "operation_id": "muse-intake-20261201-hadwiger-review-6002"
+      }
+    ],
+    "597:1": [
+      {
+        "reference": {
+          "id": 597,
+          "revision": 1,
+          "sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A new capability for an AI agent product, for the technical audience that follows AI agents and workplace automation. muse-intake 2026-12-01: submitted by Diego via X link (@bot status 2127825509849743636, Dec 1 13:01 EST). URL is the GrokShelf article (first article for the same story, read in full). Image URL is the article's OG title card, verified live (1200x630 PNG). Ledger pre-check clean: no record contains 'grok bot 1.4', 'event routines', 'routines that buy' or 'event happens' (595 records, checkpoint 589, next_id 596 at check time; Hadwiger filed as 596 after). The tweet's video thumbnail is pbs.twimg.com and forbidden.",
+            "evidence_sha256": "6383e03cbc917ad4774041007b1055087f0ece27a579f6358c00bab63def23f2"
+          }
+        },
+        "sha256": "dda652605fb7f71ed3e0d79c782495182daad9376170602fda71caaf908f22fb",
+        "reviewed_at": "2026-12-01T20:33:18.248024+00:00",
+        "operation_id": "muse-intake-20261201-grokbot-review-7110"
       }
     ]
   }
