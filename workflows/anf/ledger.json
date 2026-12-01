@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1808,
-  "updated_at": "2026-12-01T00:18:02.047844+00:00",
-  "next_id": 585,
+  "generation": 1811,
+  "updated_at": "2026-12-01T02:23:44.280951+00:00",
+  "next_id": 586,
   "records": [
     {
       "id": 1,
@@ -7761,6 +7761,19 @@
           "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c",
           "source": "anthropicai",
           "request_id": "muse-intake-20261130-anthropic-lattice-papers",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 585,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T02:23:44.024936+00:00",
+          "block": "Title: Deepshard opens orders for Truffle, a computer that dreams\nURL: https://runtimewire.com/article/truffle-1-personal-computer-nightly-lora-training-orders\nImage URL: https://cdn.sanity.io/images/edxlhhjf/production/d0b4eb0055ef09113bf3c038befa0ca29ac814bf-1200x630.jpg\nSummary: Deepshard opened orders for Truffle 1, a $1,699 AI computer that runs an agent locally and retrains its model on the user's day each night, a process it calls dreaming. The desktop connects to apps like Slack and email, runs a 180-billion-parameter Qwen model on two T1 chips, and ships its first batch January 31.",
+          "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816",
+          "source": "itsalltruffles",
+          "request_id": "muse-intake-20261130-truffle-1-ai-computer",
           "mode": "standard"
         }
       ]
@@ -17135,6 +17148,23 @@
           "id": 584,
           "revision": 1,
           "sha256": "4c8598df7c94355ddbf8364aadaca41a11f6f9ff35e2b9072e027378b5532c0c"
+        }
+      ]
+    },
+    "muse-intake-20261130-truffle-1-ai-computer": {
+      "status": "finalized",
+      "received_at": "2026-12-01T02:23:43.753585+00:00",
+      "received_sequence": 530,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T02:23:44.024936+00:00",
+      "records": [
+        {
+          "id": 585,
+          "revision": 1,
+          "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
         }
       ]
     }
@@ -62159,6 +62189,40 @@
         },
         "editorial_sha256": "2c8a6cc7c90f31fac7ab506cafbaa12cf11d3f18b0ecb7f33a0b98555f8f08ab"
       }
+    },
+    "muse-intake-20261130-truffle-receive-2615": {
+      "sha256": "ba948fe2f41da4a8b3e8e7cb9865c98d0f8925bd0ff29bda2306feac249ebb4e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-truffle-1-ai-computer"
+      }
+    },
+    "muse-intake-20261130-truffle-finalize-2277": {
+      "sha256": "a1055267aa15e2c1c8346ab6010a80da46dbe428cc1c823b13dc0befbbcb7bba",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-truffle-1-ai-computer",
+        "records": [
+          {
+            "id": 585,
+            "revision": 1,
+            "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-truffle-review-6914": {
+      "sha256": "ae256e94490072ca89cb6df70d7d238e3b9a43be8dc1df2888882491eb275a3f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 585,
+          "revision": 1,
+          "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
+        },
+        "editorial_sha256": "ca4802530371044485bcbd09966d02b72a226a71227a4a821f4b821507174666"
+      }
     }
   },
   "migration": {
@@ -76565,6 +76629,26 @@
         "sha256": "2c8a6cc7c90f31fac7ab506cafbaa12cf11d3f18b0ecb7f33a0b98555f8f08ab",
         "reviewed_at": "2026-12-01T00:18:02.047844+00:00",
         "operation_id": "muse-intake-20261130-anthropic-review-1041"
+      }
+    ],
+    "585:1": [
+      {
+        "reference": {
+          "id": 585,
+          "revision": 1,
+          "sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer AI hardware launch, a new kind of personal computer, aimed at the general audience that follows new devices. muse-intake 2026-11-30: submitted by Diego via X link (@itsalltruffles status 2127462675408163315, Nov 30 13:00 EST), his note 'new ai computer'. URL is the RuntimeWire article (first article for the same story, read in full, Nov 30 4:02pm CT). The tweet is on x.com (forbidden); its video thumbnail is pbs.twimg.com (forbidden). Image URL is the Truffle 1 product render from truffle.net's OG image, verified live (1200x630 JPEG). Ledger pre-check clean: no record contains 'truffle', 'context rot', 'dreams' or 'lora on it' (584 records, checkpoint 570, next_id 585). Specs corroborated across coverage: 128GB memory, up to 180B parameters, 96GB dedicated memory, 60W, air-gapped capable; Batch 1 $1,699 sold out, Batch 2 $1,999 ships Feb 28, Batch 3 $2,299 ships Mar 15; Batch 1 ships Jan 31, 2027. Not shipped yet.",
+            "evidence_sha256": "337dc697811e11311336b9cfd5ca89ec8dfd3aada5e33f17494cb492bc03f816"
+          }
+        },
+        "sha256": "ca4802530371044485bcbd09966d02b72a226a71227a4a821f4b821507174666",
+        "reviewed_at": "2026-12-01T02:23:44.280951+00:00",
+        "operation_id": "muse-intake-20261130-truffle-review-6914"
       }
     ]
   }
