@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1856,
-  "updated_at": "2026-12-01T21:37:58.695176+00:00",
-  "next_id": 601,
+  "generation": 1859,
+  "updated_at": "2026-12-01T21:44:30.521895+00:00",
+  "next_id": 602,
   "records": [
     {
       "id": 1,
@@ -7972,6 +7972,19 @@
           "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33",
           "source": "whetstone",
           "request_id": "muse-intake-20261201-deseq2-sign-flip",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 601,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T21:44:30.196298+00:00",
+          "block": "Title: Mirai Labs launches on-device AI assistant for Mac\nURL: https://trymirai.com/\nImage URL: https://trymirai.com/images/og/home.jpg\nSummary: Mirai Labs launched Mirai, an AI assistant that runs fully on device on Apple Silicon Macs with macOS 27 and up. It carries out tasks through the Mac's own operations, with no clicking, and keeps working offline. There is no per-request meter; each request costs a little battery. A closed beta is open for sign-ups.",
+          "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163",
+          "source": "trymirai",
+          "request_id": "muse-intake-20261201-mirai-mac-assistant",
           "mode": "standard"
         }
       ]
@@ -17595,6 +17608,23 @@
           "id": 600,
           "revision": 1,
           "sha256": "c064213ca260e5032ccbff8d6173c1234e88ca36eb148009af41ccabbd940a33"
+        }
+      ]
+    },
+    "muse-intake-20261201-mirai-mac-assistant": {
+      "status": "finalized",
+      "received_at": "2026-12-01T21:44:29.870185+00:00",
+      "received_sequence": 544,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T21:44:30.196298+00:00",
+      "records": [
+        {
+          "id": 601,
+          "revision": 1,
+          "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
         }
       ]
     }
@@ -63761,6 +63791,40 @@
         },
         "editorial_sha256": "3650b06d599ce19a4092a7c155c0cb277ca4bb27cf86239166e3792bec785dd2"
       }
+    },
+    "muse-intake-20261201-mirai-receive-9779": {
+      "sha256": "c67942e525ac838741f5aa13ea33a9fda2cecfdf7c3e976caed0fb6df596208c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-mirai-mac-assistant"
+      }
+    },
+    "muse-intake-20261201-mirai-finalize-7679": {
+      "sha256": "416c1174f6704dc8b8d4f87a8214099c650063476f0d0705c0c238b00959d3ed",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-mirai-mac-assistant",
+        "records": [
+          {
+            "id": 601,
+            "revision": 1,
+            "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-mirai-review-1716": {
+      "sha256": "6b1fd28a137a6cb33ced28c3de6db078e16a51d75b95d139f081b4a354b64558",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 601,
+          "revision": 1,
+          "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
+        },
+        "editorial_sha256": "0060f4e67e177517561e813a63323a2bd4ce8ad29d267f0df1373068c43a1328"
+      }
     }
   },
   "migration": {
@@ -78487,6 +78551,26 @@
         "sha256": "3650b06d599ce19a4092a7c155c0cb277ca4bb27cf86239166e3792bec785dd2",
         "reviewed_at": "2026-12-01T21:37:58.695176+00:00",
         "operation_id": "muse-intake-20261201-deseq2-review-9474"
+      }
+    ],
+    "601:1": [
+      {
+        "reference": {
+          "id": 601,
+          "revision": 1,
+          "sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer Mac app launch, for the general audience that follows Apple and on-device AI. muse-intake 2026-12-01: submitted by Diego via X link (@trymirai status 2127795017045479852, Dec 1 11:00 EST). URL is the company's own site trymirai.com (read; minimal landing page). Web search found no same-story news article yet, only a Threads repost and profiles about the older uzu engine. Image is the site's OG hero, verified live (2400x1342). Ledger pre-check clean: no record contains 'mirai' or 'trymirai' (600 records, checkpoint 589, next_id 601).",
+            "evidence_sha256": "537262f795d3f3e64d8304603dbfb2fbf3805ff53b52affd42f5fd4b0fc65163"
+          }
+        },
+        "sha256": "0060f4e67e177517561e813a63323a2bd4ce8ad29d267f0df1373068c43a1328",
+        "reviewed_at": "2026-12-01T21:44:30.521895+00:00",
+        "operation_id": "muse-intake-20261201-mirai-review-1716"
       }
     ]
   }
