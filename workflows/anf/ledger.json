@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1802,
-  "updated_at": "2026-12-01T00:07:06.304567+00:00",
-  "next_id": 583,
+  "generation": 1805,
+  "updated_at": "2026-12-01T00:12:44.396168+00:00",
+  "next_id": 584,
   "records": [
     {
       "id": 1,
@@ -7735,6 +7735,19 @@
           "sha256": "9cfd7d7665a4d0c536f8d0a88d4721c887f20ddcad4c058998c9c740518ce6df",
           "source": "charliermarsh",
           "request_id": "muse-intake-20261130-codex-app-server-memory",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 583,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T00:12:44.130425+00:00",
+          "block": "Title: Nvidia requires Fleet Intelligence checks for non-US neoclouds\nURL: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\nImage URL: https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800\nSummary: Nvidia will require non-US neocloud providers to use its Fleet Intelligence tool to verify the identity and location of their GPUs, part of expanded export compliance programs announced Monday. The company is also creating chief compliance and chief security officer roles, and a new national security team, ahead of Jensen Huang's congressional appearance Tuesday.",
+          "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93",
+          "source": "kalshi",
+          "request_id": "muse-intake-20261130-nvidia-fleet-intelligence",
           "mode": "standard"
         }
       ]
@@ -17075,6 +17088,23 @@
           "id": 582,
           "revision": 1,
           "sha256": "9cfd7d7665a4d0c536f8d0a88d4721c887f20ddcad4c058998c9c740518ce6df"
+        }
+      ]
+    },
+    "muse-intake-20261130-nvidia-fleet-intelligence": {
+      "status": "finalized",
+      "received_at": "2026-12-01T00:12:43.864235+00:00",
+      "received_sequence": 528,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T00:12:44.130425+00:00",
+      "records": [
+        {
+          "id": 583,
+          "revision": 1,
+          "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
         }
       ]
     }
@@ -62031,6 +62061,40 @@
         },
         "editorial_sha256": "78ae8c57524445d76703c3bc743c4a16f50a033dbcd7fa90cc73dba676721caf"
       }
+    },
+    "muse-intake-20261130-kalshi-receive-7162": {
+      "sha256": "4450d6cc16205f8aab76c8513d9996322bb42b48f58a608648ed4768073b4bf1",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261130-nvidia-fleet-intelligence"
+      }
+    },
+    "muse-intake-20261130-kalshi-finalize-6576": {
+      "sha256": "0d556244d7bae205b052f04734669b2602fa1d3b5608e1067f8142aa917137cf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261130-nvidia-fleet-intelligence",
+        "records": [
+          {
+            "id": 583,
+            "revision": 1,
+            "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261130-kalshi-review-7109": {
+      "sha256": "75bafd1ae9c6295a6531100ea4bd8461cd672f8d3fa8ead59923f78d327ce718",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 583,
+          "revision": 1,
+          "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
+        },
+        "editorial_sha256": "b285e61acfa01670533d1c938316a5794566738b404787bc827e16ea0223eb45"
+      }
     }
   },
   "migration": {
@@ -76397,6 +76461,26 @@
         "sha256": "78ae8c57524445d76703c3bc743c4a16f50a033dbcd7fa90cc73dba676721caf",
         "reviewed_at": "2026-12-01T00:07:06.304567+00:00",
         "operation_id": "muse-intake-20261130-marsh-review-0319"
+      }
+    ],
+    "583:1": [
+      {
+        "reference": {
+          "id": 583,
+          "revision": 1,
+          "sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A GPU export-control and compliance story with a technical verification tool at its center, aimed at the audience that follows chips, cloud infrastructure and AI policy. muse-intake 2026-11-30: submitted by Diego via X link (@kalshi status 2127409819107647558, Nov 30 09:30 EST). URL is Nvidia's own announcement (nvidianews.nvidia.com, not forbidden), read in full; TechCrunch's Nov 30 article (first news article for the same story) adds that Fleet Intelligence does not send data directly to Nvidia and cannot unilaterally identify smuggled inventory. Image URL is TechCrunch's OG photo of an Nvidia building, verified live (1200x800 WebP); the announcement's own OG image is a generic building photo. Ledger pre-check clean: no record contains 'fleet intelligence' or 'neocloud' (582 records, checkpoint 570, next_id 583). Context: announced Nov 30, one day before Huang's scheduled Dec 1 congressional appearance; Huang was reinstated Nov 23 (record 519).",
+            "evidence_sha256": "2f6d300c67a23a9807815feaed15a3470255f07d9f22a0b4d44d4599d1b5cc93"
+          }
+        },
+        "sha256": "b285e61acfa01670533d1c938316a5794566738b404787bc827e16ea0223eb45",
+        "reviewed_at": "2026-12-01T00:12:44.396168+00:00",
+        "operation_id": "muse-intake-20261130-kalshi-review-7109"
       }
     ]
   }
