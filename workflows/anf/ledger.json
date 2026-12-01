@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1850,
-  "updated_at": "2026-12-01T20:36:49.523711+00:00",
-  "next_id": 599,
+  "generation": 1853,
+  "updated_at": "2026-12-01T21:03:33.784718+00:00",
+  "next_id": 600,
   "records": [
     {
       "id": 1,
@@ -7946,6 +7946,19 @@
           "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392",
           "source": "diego",
           "request_id": "muse-intake-20261201-codex-production-monitoring",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 599,
+      "revisions": [
+        {
+          "created_at": "2026-12-01T21:03:33.503422+00:00",
+          "block": "Title: Anthropic brings Claude to the Apple Watch\nURL: https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/\nImage URL: https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628\nSummary: Anthropic released the first Claude app for Apple Watch, bundled with today's iPhone update. It opens straight into voice mode, with model switching and voice settings on the wrist. Past chats can resume with context, and a complication invokes voice mode from the watch face. Anthropic beats OpenAI to the Watch; Meta's Muse arrived earlier.",
+          "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e",
+          "source": "9to5mac",
+          "request_id": "muse-intake-20261201-claude-apple-watch",
           "mode": "standard"
         }
       ]
@@ -17535,6 +17548,23 @@
           "id": 598,
           "revision": 1,
           "sha256": "1ea6bff3d0c5b448de41d73be2c02ad4ec5ee1a8709380589770ee9c1e9ea392"
+        }
+      ]
+    },
+    "muse-intake-20261201-claude-apple-watch": {
+      "status": "finalized",
+      "received_at": "2026-12-01T21:03:33.200448+00:00",
+      "received_sequence": 542,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-01T21:03:33.503422+00:00",
+      "records": [
+        {
+          "id": 599,
+          "revision": 1,
+          "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
         }
       ]
     }
@@ -63633,6 +63663,40 @@
         },
         "editorial_sha256": "1cdfb6748c7e5ee8558004e606673a4bf2b23e51fd86b7b00122749d8dfd26e3"
       }
+    },
+    "muse-intake-20261201-watch-receive-7445": {
+      "sha256": "6dbf613704175c15a1c9a4e53ee3b2d074f7d7658939883bac55e0e62259a819",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-claude-apple-watch"
+      }
+    },
+    "muse-intake-20261201-watch-finalize-8600": {
+      "sha256": "781a0405f0a68dca1ecefbea7ac0b792f26562fa54b94df76efffc2797d2cba6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-claude-apple-watch",
+        "records": [
+          {
+            "id": 599,
+            "revision": 1,
+            "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-watch-review-0742": {
+      "sha256": "7e7e2972d52616aacc1ad47bf092b4c647428e7e5685150756852b81a548a487",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 599,
+          "revision": 1,
+          "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
+        },
+        "editorial_sha256": "84668f0720fa2a94ba888653ab76c83c1124ce4b996a43335f0c7c8c1f0bd8e5"
+      }
     }
   },
   "migration": {
@@ -78319,6 +78383,26 @@
         "sha256": "1cdfb6748c7e5ee8558004e606673a4bf2b23e51fd86b7b00122749d8dfd26e3",
         "reviewed_at": "2026-12-01T20:36:49.523711+00:00",
         "operation_id": "muse-intake-20261201-codexmon-review-7469"
+      }
+    ],
+    "599:1": [
+      {
+        "reference": {
+          "id": 599,
+          "revision": 1,
+          "sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer app launch on a major platform, for the general audience that follows Apple and AI products. muse-intake 2026-12-01: submitted by Diego via X link (@9to5mac status 2127845713010704537, Dec 1 14:22 EST). URL is the 9to5Mac article (read in full, published 2026-12-01T19:22:05Z). Image URL is the article's OG Claude app icon, verified live (1200x628). Ledger pre-check clean: no record contains 'claude apple watch', 'claude watch' or 'apple watch app' (598 records, checkpoint 589, next_id 599). The article's in-body screenshots are 416x521, below the 600-wide minimum.",
+            "evidence_sha256": "d45fcc3ed41a633498c792dcdeeabe5ef66ca6851e473dfb3ca77de105098f1e"
+          }
+        },
+        "sha256": "84668f0720fa2a94ba888653ab76c83c1124ce4b996a43335f0c7c8c1f0bd8e5",
+        "reviewed_at": "2026-12-01T21:03:33.784718+00:00",
+        "operation_id": "muse-intake-20261201-watch-review-0742"
       }
     ]
   }
