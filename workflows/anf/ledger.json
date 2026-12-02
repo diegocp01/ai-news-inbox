@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1913,
-  "updated_at": "2026-12-02T19:18:39.476251+00:00",
-  "next_id": 620,
+  "generation": 1916,
+  "updated_at": "2026-12-02T19:24:20.566246+00:00",
+  "next_id": 621,
   "records": [
     {
       "id": 1,
@@ -8222,6 +8222,19 @@
           "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32",
           "source": "Perplexity blog",
           "request_id": "muse-intake-20261202-perplexity-attacker",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 620,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:24:20.277965+00:00",
+          "block": "Title: AI teaches 11,000-pound loader to perform acrobatics\nURL: https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html\nImage URL: https://cdn.mos.cms.futurecdn.net/xCuvK8cV3WRwhWh3FfgPGN-1920-80.jpg\nSummary: Researchers used reinforcement learning to train a 5-metric-ton John Deere skid-steer loader to perform acrobatics with no driver, according to a paper in Science Robotics. The loader balanced on two wheels, spun in place, and drove over rough terrain. The team says the method could eventually help heavy machinery navigate obstacles on its own.",
+          "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1",
+          "source": "techxplore.com",
+          "request_id": "muse-intake-20261202-cnn-loader-acrobatics",
           "mode": "standard"
         }
       ]
@@ -18145,6 +18158,23 @@
           "id": 619,
           "revision": 1,
           "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
+        }
+      ]
+    },
+    "muse-intake-20261202-cnn-loader-acrobatics": {
+      "status": "finalized",
+      "received_at": "2026-12-02T19:24:19.961742+00:00",
+      "received_sequence": 561,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:24:20.277965+00:00",
+      "records": [
+        {
+          "id": 620,
+          "revision": 1,
+          "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
         }
       ]
     }
@@ -65581,6 +65611,40 @@
         },
         "editorial_sha256": "1aaebc27ba8b2ebb2f4ac0e910dc9d9c1bc8415232c6d139889945de1c35ad2c"
       }
+    },
+    "muse-intake-20261202-cnn-loader-acrobatics-receive-7746": {
+      "sha256": "37909cf47d7f00c572a4f06459550adf21af938847ee9e7133bbb10a44c1e0ad",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-cnn-loader-acrobatics"
+      }
+    },
+    "muse-intake-20261202-cnn-loader-acrobatics-finalize-0988": {
+      "sha256": "032d11c5663ca0a45931f1232a1251aaff058a83e21bc2913914a1dff86cf138",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-cnn-loader-acrobatics",
+        "records": [
+          {
+            "id": 620,
+            "revision": 1,
+            "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-cnn-loader-acrobatics-review-5702": {
+      "sha256": "46edfadae170f8b43e213f97f09694f040b21855f78f658b0010b06fb7f56466",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 620,
+          "revision": 1,
+          "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
+        },
+        "editorial_sha256": "76b2bd1de1baf9cb98abb8448bc717478b366d8181d68e61f5051c5d7e77f567"
+      }
     }
   },
   "migration": {
@@ -80687,6 +80751,26 @@
         "sha256": "1aaebc27ba8b2ebb2f4ac0e910dc9d9c1bc8415232c6d139889945de1c35ad2c",
         "reviewed_at": "2026-12-02T19:18:39.476251+00:00",
         "operation_id": "muse-intake-20261202-perplexity-attacker-review-7042"
+      }
+    ],
+    "620:1": [
+      {
+        "reference": {
+          "id": 620,
+          "revision": 1,
+          "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A robotics application for the general audience: reinforcement learning trained a 5-metric-ton loader to perform acrobatics with no driver, per a Science Robotics paper. The news is the construction-robotics result, not an open model, CS paper, or API/parameters story. muse-intake 2026-12-02: submitted by Diego via Instagram reel link (CNN @cnn reel Dgc4atISzD_, Dec 2); reel read via instagram-cli (HTTP 200, full post record, caption verbatim). URL is the Tech Xplore article (same-story, read in full, Nov 28, 2026); the reel carries no link. Image is the first on-topic Google Images result for 'John Deere loader AI acrobatics' per Diego's Dec 2 image rule; curl HTTP 200, JPEG 1920x1080, sha256 95e06afd. The reel's thumbnail is a signed expiring Instagram CDN URL and is not used. In-run duplicate check ('skid-steer' / 'loader acrobatics' / 'heavy metal acrobatics') against the fresh ledger.",
+            "evidence_sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
+          }
+        },
+        "sha256": "76b2bd1de1baf9cb98abb8448bc717478b366d8181d68e61f5051c5d7e77f567",
+        "reviewed_at": "2026-12-02T19:24:20.566246+00:00",
+        "operation_id": "muse-intake-20261202-cnn-loader-acrobatics-review-5702"
       }
     ]
   }
