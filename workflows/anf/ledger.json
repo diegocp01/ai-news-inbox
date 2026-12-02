@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1916,
-  "updated_at": "2026-12-02T19:24:20.566246+00:00",
-  "next_id": 621,
+  "generation": 1919,
+  "updated_at": "2026-12-02T19:29:38.359226+00:00",
+  "next_id": 622,
   "records": [
     {
       "id": 1,
@@ -8235,6 +8235,19 @@
           "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1",
           "source": "techxplore.com",
           "request_id": "muse-intake-20261202-cnn-loader-acrobatics",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 621,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:29:38.069874+00:00",
+          "block": "Title: North Korea unveils AI chatbot that bars political questions\nURL: https://www.thecooldown.com/green-tech/north-korea-ai-chatbot-question-limits/\nImage URL: https://assets.newatlas.com/dims4/default/3086c5a/2147483647/strip/true/crop/1920x1080+0+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F76%2Faa%2Ffb7656914802ae7e0cbca3f5869d%2Ffig2-williams-26-1118-26-1117-kctv.jpg\nSummary: North Korea showed off its first state-run AI chatbot, Fountain of Wisdom, at a Pyongyang IT exhibition, according to analysis by 38 North. The system answers science and technology questions and warns users not to ask political or uncultured questions. It likely runs on an open-weight model on the country's closed intranet.",
+          "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96",
+          "source": "thecooldown.com",
+          "request_id": "muse-intake-20261202-north-korea-chatbot",
           "mode": "standard"
         }
       ]
@@ -18175,6 +18188,23 @@
           "id": 620,
           "revision": 1,
           "sha256": "0a3c27e423648775def636b8973a4b0cfe131ffd21ae6c167d295268b0fcc9e1"
+        }
+      ]
+    },
+    "muse-intake-20261202-north-korea-chatbot": {
+      "status": "finalized",
+      "received_at": "2026-12-02T19:29:37.781938+00:00",
+      "received_sequence": 562,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:29:38.069874+00:00",
+      "records": [
+        {
+          "id": 621,
+          "revision": 1,
+          "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96"
         }
       ]
     }
@@ -65645,6 +65675,40 @@
         },
         "editorial_sha256": "76b2bd1de1baf9cb98abb8448bc717478b366d8181d68e61f5051c5d7e77f567"
       }
+    },
+    "muse-intake-20261202-north-korea-chatbot-receive-4183": {
+      "sha256": "506edb38bca604a930c9c0d0ac4803723d9cc975e3ebe33bc17b038eb01de0d8",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-north-korea-chatbot"
+      }
+    },
+    "muse-intake-20261202-north-korea-chatbot-finalize-2660": {
+      "sha256": "c1c4e4b922bc9c6e7f0edf82bfd1360f6ac0d78d30fc64315665b272094e5e21",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-north-korea-chatbot",
+        "records": [
+          {
+            "id": 621,
+            "revision": 1,
+            "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-north-korea-chatbot-review-9459": {
+      "sha256": "f40d9e19b7dc14408cb68b5c09348002345a65bab8c5ff230c68c67c0b33d2c9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 621,
+          "revision": 1,
+          "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96"
+        },
+        "editorial_sha256": "df2bf07796a5f8dd9c38b05f594ef8f4f78644f5a312566faf21351b10727eb4"
+      }
     }
   },
   "migration": {
@@ -80771,6 +80835,26 @@
         "sha256": "76b2bd1de1baf9cb98abb8448bc717478b366d8181d68e61f5051c5d7e77f567",
         "reviewed_at": "2026-12-02T19:24:20.566246+00:00",
         "operation_id": "muse-intake-20261202-cnn-loader-acrobatics-review-5702"
+      }
+    ],
+    "621:1": [
+      {
+        "reference": {
+          "id": 621,
+          "revision": 1,
+          "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A state-run chatbot story for the general audience: North Korea's Fountain of Wisdom answers science and technology questions and bars political or uncultured ones. The news is the deployment and the content restriction, not an open model, CS paper, or API/parameters story. muse-intake 2026-12-02: submitted by Diego via X screenshot (Polymarket @Polymarket status 2126938963696820444, Nov 29); tweet text read via FxTwitter (HTTP 200). URL is The Cooldown article (same-story, read in full, Nov 29); the tweet carries no URL or media. The chatbot was exhibited Oct 19-30 and reported Nov 18-19 (38 North/Reuters); the Nov 29 post is the story going viral, so timing is attributed to the exhibition and analysis. Image is the New Atlas hero image (state-TV demo, Ryongnamsan TV/38 North); curl HTTP 200, WebP 1440x810, sha256 5b053206. Google Images returned no on-topic policy-passing result. In-run duplicate check clean.",
+            "evidence_sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96"
+          }
+        },
+        "sha256": "df2bf07796a5f8dd9c38b05f594ef8f4f78644f5a312566faf21351b10727eb4",
+        "reviewed_at": "2026-12-02T19:29:38.359226+00:00",
+        "operation_id": "muse-intake-20261202-north-korea-chatbot-review-9459"
       }
     ]
   }
