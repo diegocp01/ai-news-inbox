@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1905,
-  "updated_at": "2026-12-02T19:10:10.171371+00:00",
-  "next_id": 617,
+  "generation": 1906,
+  "updated_at": "2026-12-02T19:10:54.366086+00:00",
+  "next_id": 618,
   "records": [
     {
       "id": 1,
@@ -8183,6 +8183,19 @@
           "sha256": "13629fceda7cf9b8193a3df35c0d2268d074abbd8f48d3a5b398633b1d568017",
           "source": "Axios",
           "request_id": "anf-f18f5757f2cff70ec53d3d9f922b5543",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 617,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:10:54.366086+00:00",
+          "block": "Title: Federal judge bars AI use during arguments in her courtroom\nURL: https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30/\nImage URL: https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?w=1024\nSummary: U.S. District Judge Nancy Rosenstengel barred lawyers and people representing themselves from using AI during oral arguments or trials in her courtroom. She said an attorney consulted AI on his phone to answer nearly every question at a hearing. She declined to sanction him, and her guidelines still allow AI in written filings if filers verify the content.",
+          "sha256": "bb55be7ecddebc2fb00a602e0497debcd52788de80a728564f6213eaccabb2a6",
+          "source": "Reuters",
+          "request_id": "anf-47fe7fc697483a88970beedfb4ea6221",
           "mode": "standard"
         }
       ]
@@ -18059,13 +18072,21 @@
       ]
     },
     "anf-47fe7fc697483a88970beedfb4ea6221": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T19:10:10.171371+00:00",
       "received_sequence": 558,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:10:54.366086+00:00",
+      "records": [
+        {
+          "id": 617,
+          "revision": 1,
+          "sha256": "bb55be7ecddebc2fb00a602e0497debcd52788de80a728564f6213eaccabb2a6"
+        }
+      ]
     }
   },
   "batches": {
@@ -65404,6 +65425,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-47fe7fc697483a88970beedfb4ea6221"
+      }
+    },
+    "anf-47fe7fc697483a88970beedfb4ea6221-finalize": {
+      "sha256": "ce4146fbaf54f452167958aa0c62fd804f28580b3dd12d92076d5781877acfae",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-47fe7fc697483a88970beedfb4ea6221",
+        "records": [
+          {
+            "id": 617,
+            "revision": 1,
+            "sha256": "bb55be7ecddebc2fb00a602e0497debcd52788de80a728564f6213eaccabb2a6"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
