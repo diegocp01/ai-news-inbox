@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1926,
-  "updated_at": "2026-12-02T21:12:11.757873+00:00",
-  "next_id": 624,
+  "generation": 1927,
+  "updated_at": "2026-12-02T21:12:41.355783+00:00",
+  "next_id": 625,
   "records": [
     {
       "id": 1,
@@ -8274,6 +8274,19 @@
           "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885",
           "source": "Euronews",
           "request_id": "anf-4612dba549a59e3a6dacf556d7510c40",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 624,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T21:12:41.355783+00:00",
+          "block": "Title: Clay Institute undecided on $1 million prize for Claude-assisted proof\nURL: https://www.aol.com/articles/institute-unsure-ai-assisted-mathematician-071523000.html\nImage URL: https://hermes.media.static.aol.com/media/2026/12/02/acdfeded-b6bc-3cb8-92ea-516347d844ca/48a7a603-9445-4121-b877-afbfd13e0bf0.jpg\nSummary: The Clay Mathematics Institute has not decided whether Levent Alpöge can claim the $1 million Riemann Hypothesis prize after using an unreleased version of Claude to develop his proof, its president told BBC News. The prize rules require publication in a qualifying outlet, at least two years after publication, and broad acceptance by mathematicians.",
+          "sha256": "3074a80a2d69228cf067072d48de628994918b03c6871d3ffb2974bcd902366e",
+          "source": "BBC News",
+          "request_id": "576e92b21cbfef6e9c2d918f10bfea48d1bc06fae24a14f0969932190975ac3a",
           "mode": "standard"
         }
       ]
@@ -18269,13 +18282,21 @@
       ]
     },
     "576e92b21cbfef6e9c2d918f10bfea48d1bc06fae24a14f0969932190975ac3a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T21:12:11.757873+00:00",
       "received_sequence": 565,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T21:12:41.355783+00:00",
+      "records": [
+        {
+          "id": 624,
+          "revision": 1,
+          "sha256": "3074a80a2d69228cf067072d48de628994918b03c6871d3ffb2974bcd902366e"
+        }
+      ]
     }
   },
   "batches": {
@@ -65852,6 +65873,21 @@
       "result": {
         "status": "received",
         "request_id": "576e92b21cbfef6e9c2d918f10bfea48d1bc06fae24a14f0969932190975ac3a"
+      }
+    },
+    "23c47b602d6c3932b342e4b72b6e43126b36c983b700b867295aaa3a19c26f02": {
+      "sha256": "d0393f11cdba20450872505aec2a715e41438456215ddb534124134bd361bfb9",
+      "result": {
+        "status": "finalized",
+        "request_id": "576e92b21cbfef6e9c2d918f10bfea48d1bc06fae24a14f0969932190975ac3a",
+        "records": [
+          {
+            "id": 624,
+            "revision": 1,
+            "sha256": "3074a80a2d69228cf067072d48de628994918b03c6871d3ffb2974bcd902366e"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
