@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1889,
-  "updated_at": "2026-12-02T17:10:25.416854+00:00",
-  "next_id": 612,
+  "generation": 1892,
+  "updated_at": "2026-12-02T17:37:51.930052+00:00",
+  "next_id": 613,
   "records": [
     {
       "id": 1,
@@ -8118,6 +8118,19 @@
           "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95",
           "source": "siliconangle",
           "request_id": "muse-intake-20261202-subq-savant",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 612,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T17:37:51.626624+00:00",
+          "block": "Title: New AI Model: Gemini 4 Live adds voice and translation\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png\nSummary: Google DeepMind released Gemini 4 Live and Gemini 4 Live Translate for real-time audio. Google says Live answers first audio in 0.39 seconds, three times faster than Gemini 3.8 Live, while Live Translate starts in under two seconds in 70-plus languages. Both roll out today in the Gemini app and the Gemini Live API.",
+          "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38",
+          "source": "blog.google",
+          "request_id": "muse-intake-20261202-gemini-4-live",
           "mode": "standard"
         }
       ]
@@ -17905,6 +17918,23 @@
           "id": 611,
           "revision": 1,
           "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
+        }
+      ]
+    },
+    "muse-intake-20261202-gemini-4-live": {
+      "status": "finalized",
+      "received_at": "2026-12-02T17:37:51.327948+00:00",
+      "received_sequence": 553,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T17:37:51.626624+00:00",
+      "records": [
+        {
+          "id": 612,
+          "revision": 1,
+          "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38"
         }
       ]
     }
@@ -65069,6 +65099,40 @@
         },
         "editorial_sha256": "0e6231312cd4ff15fffe105e9653e19a8b4a6f847ba05c0eeae4c5d9d5054939"
       }
+    },
+    "muse-intake-20261202-gemini-4-live-receive-7688": {
+      "sha256": "fa26ed930a15b51d8b919ad7b1ac5377afc7ebf873153d4435af7d514d7b37ff",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-gemini-4-live"
+      }
+    },
+    "muse-intake-20261202-gemini-4-live-finalize-5182": {
+      "sha256": "44adf8f4cf55c300e4d07b15be19b2df564cf59ce4346702930b36b577071f1f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-gemini-4-live",
+        "records": [
+          {
+            "id": 612,
+            "revision": 1,
+            "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-gemini-4-live-review-6867": {
+      "sha256": "0aec368234eeeb2041fd78ed96e64cd011cb6cc8d1ce92c3b43bfe8a9709d3c0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 612,
+          "revision": 1,
+          "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38"
+        },
+        "editorial_sha256": "e2b236110d6028ed6ad0f833f2353a4330469a85f7ac1b34e15338ba12b43422"
+      }
     }
   },
   "migration": {
@@ -80015,6 +80079,26 @@
         "sha256": "0e6231312cd4ff15fffe105e9653e19a8b4a6f847ba05c0eeae4c5d9d5054939",
         "reviewed_at": "2026-12-02T17:10:25.416854+00:00",
         "operation_id": "muse-intake-20261202-subq-savant-review-1608"
+      }
+    ],
+    "612:1": [
+      {
+        "reference": {
+          "id": 612,
+          "revision": 1,
+          "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Two new Gemini 4 model tiers for the technical audience: real-time audio models with API parameters (0.39s time to first audio, 79.6% Tau Voice v2) and availability in the Gemini Live API. The news is the models and their API parameters, not a result in another field. muse-intake 2026-12-02: submitted by Diego via X link (@GoogleDeepMind status 2128176059686248660, Dec 2); tweet text read via FxTwitter (HTTP 200). URL is the Google blog post (first same-story article, read in full, published Dec 2, 2026; resolved from the goo.gle link in Google's announcement); the tweet carries no URL and its image is pbs.twimg.com (forbidden) and is not used. Image is the blog og:image, curl HTTP 200, PNG 1300x731, sha256 e9a53b58. Ledger pre-check probe 'gemini 4 live'/'live translate' run against the live ledger: zero matches; in-run duplicate check clean.",
+            "evidence_sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38"
+          }
+        },
+        "sha256": "e2b236110d6028ed6ad0f833f2353a4330469a85f7ac1b34e15338ba12b43422",
+        "reviewed_at": "2026-12-02T17:37:51.930052+00:00",
+        "operation_id": "muse-intake-20261202-gemini-4-live-review-6867"
       }
     ]
   }
