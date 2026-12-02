@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1924,
-  "updated_at": "2026-12-02T20:26:15.207995+00:00",
+  "generation": 1925,
+  "updated_at": "2026-12-02T20:26:37.100749+00:00",
   "next_id": 624,
   "records": [
     {
@@ -65825,6 +65825,18 @@
         ],
         "duplicates": []
       }
+    },
+    "anf-4612dba549a59e3a6dacf556d7510c40-review_record": {
+      "sha256": "10611fab7f1a731997450a4b89d2fb0d93e57d21309b36c6f8788baf378f848e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 623,
+          "revision": 1,
+          "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885"
+        },
+        "editorial_sha256": "0cda526868c80e8358cce001508636b920382aa5333b31c6ff8b8f2fd5defde6"
+      }
     }
   },
   "migration": {
@@ -80991,6 +81003,26 @@
         "sha256": "915d3b534c2fdd1de7499ed50dc2a070f6b07f94cc6b9e767b29828b8729c2f8",
         "reviewed_at": "2026-12-02T19:49:05.517629+00:00",
         "operation_id": "anf-269247ba4b824bf64e22dd3d687c3a4e-review_record"
+      }
+    ],
+    "623:1": [
+      {
+        "reference": {
+          "id": 623,
+          "revision": 1,
+          "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General AI safety news covering the outcome of a government evaluation without implementation details.",
+            "evidence_sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885"
+          }
+        },
+        "sha256": "0cda526868c80e8358cce001508636b920382aa5333b31c6ff8b8f2fd5defde6",
+        "reviewed_at": "2026-12-02T20:26:37.100749+00:00",
+        "operation_id": "anf-4612dba549a59e3a6dacf556d7510c40-review_record"
       }
     ]
   }
