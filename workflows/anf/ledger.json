@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1893,
-  "updated_at": "2026-12-02T18:23:40.837880+00:00",
-  "next_id": 613,
+  "generation": 1894,
+  "updated_at": "2026-12-02T18:24:36.606685+00:00",
+  "next_id": 614,
   "records": [
     {
       "id": 1,
@@ -8131,6 +8131,19 @@
           "sha256": "70520b900b438f9d23c26a9734230588f9debe692320391a52e91a41d369cc38",
           "source": "blog.google",
           "request_id": "muse-intake-20261202-gemini-4-live",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 613,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T18:24:36.606685+00:00",
+          "block": "Title: NSA urges a faster switch to quantum-resistant security\nURL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nImage URL: https://www.nist.gov/sites/default/files/styles/960_x_960_limit/public/images/2023/08/22/PQC_Algo_Pre-standardization-vid.jpg.webp?itok=kgFSbIfO\nSummary: The NSA is urging organizations that run or supply U.S. national security systems to move now to cryptography designed to resist future quantum computers. The agency says adversaries are already collecting encrypted data to try to unlock it later. It also cited new findings from AI companies about weaknesses in some cryptographic systems, without naming the affected systems.",
+          "sha256": "6f4d568576b3bddb13e5fc0821455d6c84a91996be1bc3ffd033e9bf3c483730",
+          "source": "NSA",
+          "request_id": "anf-073f5248c60f3ff0a782f86ad4068f26",
           "mode": "standard"
         }
       ]
@@ -17939,13 +17952,21 @@
       ]
     },
     "anf-073f5248c60f3ff0a782f86ad4068f26": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T18:23:40.837880+00:00",
       "received_sequence": 554,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T18:24:36.606685+00:00",
+      "records": [
+        {
+          "id": 613,
+          "revision": 1,
+          "sha256": "6f4d568576b3bddb13e5fc0821455d6c84a91996be1bc3ffd033e9bf3c483730"
+        }
+      ]
     }
   },
   "batches": {
@@ -65148,6 +65169,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-073f5248c60f3ff0a782f86ad4068f26"
+      }
+    },
+    "anf-073f5248c60f3ff0a782f86ad4068f26-finalize": {
+      "sha256": "4c4e3188cfc5cb6da6c85b660f32ac9a3c7f43e592d86b09eb1f21f1308e68aa",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-073f5248c60f3ff0a782f86ad4068f26",
+        "records": [
+          {
+            "id": 613,
+            "revision": 1,
+            "sha256": "6f4d568576b3bddb13e5fc0821455d6c84a91996be1bc3ffd033e9bf3c483730"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
