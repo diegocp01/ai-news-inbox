@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1900,
-  "updated_at": "2026-12-02T18:45:33.998932+00:00",
+  "generation": 1901,
+  "updated_at": "2026-12-02T18:45:51.929786+00:00",
   "next_id": 616,
   "records": [
     {
@@ -65313,6 +65313,18 @@
         ],
         "duplicates": []
       }
+    },
+    "anf-34faff39860381800b999d4670e19b09-review_record": {
+      "sha256": "48e31300162b3289110beb8640bda8bd031ccd491fc5eb2e16b6e502d1f80b71",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 615,
+          "revision": 1,
+          "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a"
+        },
+        "editorial_sha256": "f1f83f75b0dd9e9d72059efe2e3627f80a2faf8fd0a2291bb628f4d1a7104cd9"
+      }
     }
   },
   "migration": {
@@ -80319,6 +80331,26 @@
         "sha256": "9f345cefd401baae9fd3924563072ab4002ef73b9d46dd35db6cdf7d5703c517",
         "reviewed_at": "2026-12-02T18:27:05.730826+00:00",
         "operation_id": "anf-67117de1e8c48bbf277e569bade340f4-review_record"
+      }
+    ],
+    "615:1": [
+      {
+        "reference": {
+          "id": 615,
+          "revision": 1,
+          "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Enterprise AI availability and data residency news, without an implementation tutorial.",
+            "evidence_sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a"
+          }
+        },
+        "sha256": "f1f83f75b0dd9e9d72059efe2e3627f80a2faf8fd0a2291bb628f4d1a7104cd9",
+        "reviewed_at": "2026-12-02T18:45:51.929786+00:00",
+        "operation_id": "anf-34faff39860381800b999d4670e19b09-review_record"
       }
     ]
   }
