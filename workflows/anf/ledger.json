@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1902,
-  "updated_at": "2026-12-02T18:48:37.108947+00:00",
-  "next_id": 616,
+  "generation": 1903,
+  "updated_at": "2026-12-02T18:49:00.931595+00:00",
+  "next_id": 617,
   "records": [
     {
       "id": 1,
@@ -8170,6 +8170,19 @@
           "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a",
           "source": "Amazon",
           "request_id": "anf-34faff39860381800b999d4670e19b09",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 616,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T18:49:00.931595+00:00",
+          "block": "Title: Bernie Sanders calls for a pause on advanced AI\nURL: https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency\nImage URL: https://images.axios.com/hg-xSZLCVJ4FaPf2JnkfdmbscLo=/0x0:1920x1080/1920x1080/2026/08/21/1787325717210.jpeg?w=3840\nSummary: Sen. Bernie Sanders plans to call AI a national emergency in a Senate floor speech, according to prepared remarks shared with Axios. He plans to reintroduce legislation in 2027 to pause advanced AI development and permanently ban superintelligence. The speech itself would neither declare a federal emergency nor put those restrictions into effect.",
+          "sha256": "13629fceda7cf9b8193a3df35c0d2268d074abbd8f48d3a5b398633b1d568017",
+          "source": "Axios",
+          "request_id": "anf-f18f5757f2cff70ec53d3d9f922b5543",
           "mode": "standard"
         }
       ]
@@ -18029,13 +18042,21 @@
       ]
     },
     "anf-f18f5757f2cff70ec53d3d9f922b5543": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T18:48:37.108947+00:00",
       "received_sequence": 557,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T18:49:00.931595+00:00",
+      "records": [
+        {
+          "id": 616,
+          "revision": 1,
+          "sha256": "13629fceda7cf9b8193a3df35c0d2268d074abbd8f48d3a5b398633b1d568017"
+        }
+      ]
     }
   },
   "batches": {
@@ -65340,6 +65361,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-f18f5757f2cff70ec53d3d9f922b5543"
+      }
+    },
+    "anf-f18f5757f2cff70ec53d3d9f922b5543-finalize": {
+      "sha256": "0d77d11e99adebe1d22d83ebe8abba950745df1ce78600da3e8e5d3bfb3b722d",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-f18f5757f2cff70ec53d3d9f922b5543",
+        "records": [
+          {
+            "id": 616,
+            "revision": 1,
+            "sha256": "13629fceda7cf9b8193a3df35c0d2268d074abbd8f48d3a5b398633b1d568017"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
