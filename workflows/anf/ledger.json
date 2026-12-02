@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1920,
-  "updated_at": "2026-12-02T19:48:22.301200+00:00",
-  "next_id": 622,
+  "generation": 1921,
+  "updated_at": "2026-12-02T19:48:44.549224+00:00",
+  "next_id": 623,
   "records": [
     {
       "id": 1,
@@ -8248,6 +8248,19 @@
           "sha256": "a68c1c8eacb0f325fed321b6e291c178d30c817325aaf5306e714074b383ee96",
           "source": "thecooldown.com",
           "request_id": "muse-intake-20261202-north-korea-chatbot",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 622,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:48:44.549224+00:00",
+          "block": "Title: Anthropic publishes a Lean-checked counterexample to a longstanding math problem\nURL: https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf\nImage URL: https://assets.claude.com/bef57997da7ed04887fc161d08313e997c35b3a6.jpg?fit=max&fm=webp&q=70&w=2560\nSummary: An internal Claude research model constructed a bounded linear operator on a complex Hilbert space whose only closed invariant subspaces are zero and the whole space. That gives a negative answer to the longstanding invariant subspace problem for Hilbert spaces. Anthropic researchers checked the paper’s argument, and the accompanying Lean formalization passed the repository’s verification check.",
+          "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41",
+          "source": "Anthropic",
+          "request_id": "anf-269247ba4b824bf64e22dd3d687c3a4e",
           "mode": "standard"
         }
       ]
@@ -18209,13 +18222,21 @@
       ]
     },
     "anf-269247ba4b824bf64e22dd3d687c3a4e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T19:48:22.301200+00:00",
       "received_sequence": 563,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:48:44.549224+00:00",
+      "records": [
+        {
+          "id": 622,
+          "revision": 1,
+          "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41"
+        }
+      ]
     }
   },
   "batches": {
@@ -65724,6 +65745,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-269247ba4b824bf64e22dd3d687c3a4e"
+      }
+    },
+    "anf-269247ba4b824bf64e22dd3d687c3a4e-finalize": {
+      "sha256": "4903169f3950824f0b81c5e79061766c9ddb8394b46966ce6bca2773d4d5910b",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-269247ba4b824bf64e22dd3d687c3a4e",
+        "records": [
+          {
+            "id": 622,
+            "revision": 1,
+            "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
