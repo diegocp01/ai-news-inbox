@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1883,
-  "updated_at": "2026-12-02T13:36:58.353366+00:00",
-  "next_id": 610,
+  "generation": 1886,
+  "updated_at": "2026-12-02T15:02:05.554765+00:00",
+  "next_id": 611,
   "records": [
     {
       "id": 1,
@@ -8093,6 +8093,19 @@
           "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 610,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T15:02:05.275993+00:00",
+          "block": "Title: OpenAI brings Dots to Plus users and Europe\nURL: https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/\nImage URL: https://techcrunch.com/wp-content/uploads/2026/12/Activity-view-coming-soon.jpeg?w=680\nSummary: OpenAI said Dots, its always-on ChatGPT agents, are now included in Plus plans worldwide at no extra cost, and available for the first time in the European Economic Area, the UK, and Switzerland. A new activity view lets users monitor and stop tasks. The rollout is underway in ChatGPT now.",
+          "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe",
+          "source": "techcrunch",
+          "request_id": "muse-intake-20261202-dots-plus",
+          "mode": "standard"
         }
       ]
     }
@@ -17845,6 +17858,23 @@
           "id": 609,
           "revision": 1,
           "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+        }
+      ]
+    },
+    "muse-intake-20261202-dots-plus": {
+      "status": "finalized",
+      "received_at": "2026-12-02T15:02:04.995572+00:00",
+      "received_sequence": 551,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T15:02:05.275993+00:00",
+      "records": [
+        {
+          "id": 610,
+          "revision": 1,
+          "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
         }
       ]
     }
@@ -64941,6 +64971,40 @@
           "planned_from_head": "2e2cf1aa91ba01952126a677a3ea26cb0d66a8fc"
         }
       }
+    },
+    "muse-intake-20261202-dots-plus-receive-2508": {
+      "sha256": "c88cbdc698a8ace2619978fc4fff5b7fe46d1e029fb9da18584faeb8efe3b753",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-dots-plus"
+      }
+    },
+    "muse-intake-20261202-dots-plus-finalize-8645": {
+      "sha256": "e097a94cb9ab44e63d9c7ecd9b6ba915c18ab0895955b91ffc023fc942a82826",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-dots-plus",
+        "records": [
+          {
+            "id": 610,
+            "revision": 1,
+            "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-dots-plus-review-2572": {
+      "sha256": "8b83f5bb3f4d6260cedea10c00c76bcc5e65ae779b66ca8655b0594662e9853d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 610,
+          "revision": 1,
+          "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
+        },
+        "editorial_sha256": "bf87e6d99a04f027aaa98769c9e24885993897a873cd71089f01679a8b6f6842"
+      }
     }
   },
   "migration": {
@@ -79847,6 +79911,26 @@
         "sha256": "3fc20ee579884b855bc40548c9012c2c6bd3df6ab20dcdd8954295bc49dbe943",
         "reviewed_at": "2026-12-02T13:03:09.737489+00:00",
         "operation_id": "muse-backfill-20261202-609-5567"
+      }
+    ],
+    "610:1": [
+      {
+        "reference": {
+          "id": 610,
+          "revision": 1,
+          "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A ChatGPT plan-availability rollout for the general audience: Dots reach all Plus users and Europe for the first time. muse-intake 2026-12-02: submitted by Diego via X link (@OpenAI status 2128136924430991456, Dec 2); tweet text read via FxTwitter (HTTP 200). URL is the TechCrunch article (first same-story article, read in full, published Dec 2, 2026 14:35 UTC); the tweet's openai.com link is a forbidden domain and is not used. Image is the article's activity-view image, curl HTTP 200, JPEG 680x382, sha256 d8e21a48, visually inspected. Ledger pre-check probe 'dot' run against the live ledger: closest records 498/499 are the Nov 19 Plus test and Business Standard, distinct from today's all-Plus worldwide plus EEA/UK/Switzerland first-time expansion; in-run duplicate check clean.",
+            "evidence_sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
+          }
+        },
+        "sha256": "bf87e6d99a04f027aaa98769c9e24885993897a873cd71089f01679a8b6f6842",
+        "reviewed_at": "2026-12-02T15:02:05.554765+00:00",
+        "operation_id": "muse-intake-20261202-dots-plus-review-2572"
       }
     ]
   }
