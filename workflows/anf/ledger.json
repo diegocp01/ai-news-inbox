@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1886,
-  "updated_at": "2026-12-02T15:02:05.554765+00:00",
-  "next_id": 611,
+  "generation": 1889,
+  "updated_at": "2026-12-02T17:10:25.416854+00:00",
+  "next_id": 612,
   "records": [
     {
       "id": 1,
@@ -8105,6 +8105,19 @@
           "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe",
           "source": "techcrunch",
           "request_id": "muse-intake-20261202-dots-plus",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 611,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T17:10:25.137799+00:00",
+          "block": "Title: Subquadratic launches Savant model with 4M-token context window\nURL: https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/\nImage URL: https://images.siliconangle.com/blogs.dir/1/files/2024/02/ai-generated-8563259_1280.jpg\nSummary: Subquadratic released Savant, its first generally available model, with a 4-million-token context window built on sparse attention instead of dense attention. The company says it scores 92.6 percent on RULER at full context and costs 20 times less than Anthropic's Sonnet at large inputs. It is available now through Subquadratic, AWS SageMaker JumpStart, and BaseTen.",
+          "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95",
+          "source": "siliconangle",
+          "request_id": "muse-intake-20261202-subq-savant",
           "mode": "standard"
         }
       ]
@@ -17875,6 +17888,23 @@
           "id": 610,
           "revision": 1,
           "sha256": "b08197b0744143362fd45f3e7ad23fe16790053f994ee4fa8decba01063ccdfe"
+        }
+      ]
+    },
+    "muse-intake-20261202-subq-savant": {
+      "status": "finalized",
+      "received_at": "2026-12-02T17:10:24.829422+00:00",
+      "received_sequence": 552,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T17:10:25.137799+00:00",
+      "records": [
+        {
+          "id": 611,
+          "revision": 1,
+          "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
         }
       ]
     }
@@ -65005,6 +65035,40 @@
         },
         "editorial_sha256": "bf87e6d99a04f027aaa98769c9e24885993897a873cd71089f01679a8b6f6842"
       }
+    },
+    "muse-intake-20261202-subq-savant-receive-2534": {
+      "sha256": "1a77504f996576f784fc00a3aab8a2b93e80565e6c70531a0f793cf3932afaac",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-subq-savant"
+      }
+    },
+    "muse-intake-20261202-subq-savant-finalize-0837": {
+      "sha256": "50cd6e58398064d2c04a592af7afee467d66dbcd016e09ad68ef8e8b9577ff10",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-subq-savant",
+        "records": [
+          {
+            "id": 611,
+            "revision": 1,
+            "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-subq-savant-review-1608": {
+      "sha256": "a513f89ced7514a35585006c0cfd1978846bae143a7beb1509855bf7a04e49e4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 611,
+          "revision": 1,
+          "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
+        },
+        "editorial_sha256": "0e6231312cd4ff15fffe105e9653e19a8b4a6f847ba05c0eeae4c5d9d5054939"
+      }
     }
   },
   "migration": {
@@ -79931,6 +79995,26 @@
         "sha256": "bf87e6d99a04f027aaa98769c9e24885993897a873cd71089f01679a8b6f6842",
         "reviewed_at": "2026-12-02T15:02:05.554765+00:00",
         "operation_id": "muse-intake-20261202-dots-plus-review-2572"
+      }
+    ],
+    "611:1": [
+      {
+        "reference": {
+          "id": 611,
+          "revision": 1,
+          "sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A new model launch for the technical audience: Subquadratic's first generally available LLM, with API pricing, a 4M-token context window, and benchmark scores. The news is the model and its API parameters, not a result in another field. muse-intake 2026-12-02: submitted by Diego via X link (@alex_whedon status 2128158992551587996, Dec 2); tweet text read via FxTwitter (HTTP 200). URL is the SiliconANGLE article (first same-story article, read in full, published Dec 2, 2026 15:30 UTC); the tweet's subq.ai link is a forbidden .ai domain and is not used. Image is the article's og:image, curl HTTP 200, JPEG 1280x717, sha256 1e10b618. Ledger pre-check probe 'subq'/'savant' run against the live ledger: zero matches; in-run duplicate check clean.",
+            "evidence_sha256": "b99ebd7fc0e4b6fb59740f4a96f199bc94a6af9f6fb6719c26f321c709668d95"
+          }
+        },
+        "sha256": "0e6231312cd4ff15fffe105e9653e19a8b4a6f847ba05c0eeae4c5d9d5054939",
+        "reviewed_at": "2026-12-02T17:10:25.416854+00:00",
+        "operation_id": "muse-intake-20261202-subq-savant-review-1608"
       }
     ]
   }
