@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1932,
-  "updated_at": "2026-12-02T21:26:37.178598+00:00",
-  "next_id": 626,
+  "generation": 1933,
+  "updated_at": "2026-12-02T21:27:08.730154+00:00",
+  "next_id": 627,
   "records": [
     {
       "id": 1,
@@ -8300,6 +8300,19 @@
           "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734",
           "source": "OpenAI",
           "request_id": "a4459b6fd6dab22af296eaf487d4395584d816184c475506c63a291eb783d171",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 626,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T21:27:08.730154+00:00",
+          "block": "Title: Salesforce brings sales workflows to ChatGPT and dots\nURL: https://player.vimeo.com/video/1252091291?h=dfa0a6de5e\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill\nSummary: Salesforce’s expanded ChatGPT plugin is in beta. Teams can use it to review deals, draft campaigns and prepare quotes, or delegate ongoing work to dots under existing Salesforce permissions and approvals. Salesforce also plans to give its developers and knowledge workers ChatGPT Enterprise and Codex, and use OpenAI’s GPT-Live models to power Slack Voice.",
+          "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734",
+          "source": "OpenAI",
+          "request_id": "2bc54d13412de85e82f9198a0e21c70675776ea572d41f4dd20b77288b1cb42d",
           "mode": "standard"
         }
       ]
@@ -18329,13 +18342,21 @@
       ]
     },
     "2bc54d13412de85e82f9198a0e21c70675776ea572d41f4dd20b77288b1cb42d": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T21:25:29.099326+00:00",
       "received_sequence": 567,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T21:27:08.730154+00:00",
+      "records": [
+        {
+          "id": 626,
+          "revision": 1,
+          "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
+        }
+      ]
     }
   },
   "batches": {
@@ -65980,6 +66001,21 @@
           "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
         },
         "editorial_sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb"
+      }
+    },
+    "7b7295c7124d88e7bf919669737a5c5812eef490bf96d04b328d0e9aaef451fd": {
+      "sha256": "60964399f7e897ab65013bde7ee50fc9eb828ecca310f6e7452952486b933434",
+      "result": {
+        "status": "finalized",
+        "request_id": "2bc54d13412de85e82f9198a0e21c70675776ea572d41f4dd20b77288b1cb42d",
+        "records": [
+          {
+            "id": 626,
+            "revision": 1,
+            "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
