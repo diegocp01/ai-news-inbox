@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1921,
-  "updated_at": "2026-12-02T19:48:44.549224+00:00",
+  "generation": 1922,
+  "updated_at": "2026-12-02T19:49:05.517629+00:00",
   "next_id": 623,
   "records": [
     {
@@ -65761,6 +65761,18 @@
         ],
         "duplicates": []
       }
+    },
+    "anf-269247ba4b824bf64e22dd3d687c3a4e-review_record": {
+      "sha256": "ae00aab48aacc32aca8c7388e167ea9e1eb85e1d7cf8e96579d8ec654ce43930",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 622,
+          "revision": 1,
+          "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41"
+        },
+        "editorial_sha256": "915d3b534c2fdd1de7499ed50dc2a070f6b07f94cc6b9e767b29828b8729c2f8"
+      }
     }
   },
   "migration": {
@@ -80907,6 +80919,26 @@
         "sha256": "df2bf07796a5f8dd9c38b05f594ef8f4f78644f5a312566faf21351b10727eb4",
         "reviewed_at": "2026-12-02T19:29:38.359226+00:00",
         "operation_id": "muse-intake-20261202-north-korea-chatbot-review-9459"
+      }
+    ],
+    "622:1": [
+      {
+        "reference": {
+          "id": 622,
+          "revision": 1,
+          "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An original functional analysis research preprint with a machine-checked formal proof.",
+            "evidence_sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41"
+          }
+        },
+        "sha256": "915d3b534c2fdd1de7499ed50dc2a070f6b07f94cc6b9e767b29828b8729c2f8",
+        "reviewed_at": "2026-12-02T19:49:05.517629+00:00",
+        "operation_id": "anf-269247ba4b824bf64e22dd3d687c3a4e-review_record"
       }
     ]
   }
