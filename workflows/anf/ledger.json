@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1934,
-  "updated_at": "2026-12-02T21:27:39.131491+00:00",
-  "next_id": 627,
+  "generation": 1937,
+  "updated_at": "2026-12-02T22:03:59.223839+00:00",
+  "next_id": 628,
   "records": [
     {
       "id": 1,
@@ -8313,6 +8313,19 @@
           "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734",
           "source": "OpenAI",
           "request_id": "2bc54d13412de85e82f9198a0e21c70675776ea572d41f4dd20b77288b1cb42d",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 627,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T22:03:58.936124+00:00",
+          "block": "Title: Instagram cracks down on undisclosed AI-generated content\nURL: https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/\nImage URL: https://techcrunch.com/wp-content/uploads/2026/12/IG_-3-up-AI-notice-and-camera-capture_16x9-black.png?w=680\nSummary: Instagram will limit the reach of realistic AI-generated content that lacks an AI disclosure, Meta announced Wednesday. Undisclosed posts will no longer appear in recommendations, and profiles that repeatedly post them will lose recommendation eligibility entirely. Creators can restore eligibility by adding the disclosure or requesting a review.",
+          "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32",
+          "source": "techcrunch.com",
+          "request_id": "muse-intake-20261202-instagram-ai-crackdown",
           "mode": "standard"
         }
       ]
@@ -18355,6 +18368,23 @@
           "id": 626,
           "revision": 1,
           "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
+        }
+      ]
+    },
+    "muse-intake-20261202-instagram-ai-crackdown": {
+      "status": "finalized",
+      "received_at": "2026-12-02T22:03:58.641388+00:00",
+      "received_sequence": 568,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T22:03:58.936124+00:00",
+      "records": [
+        {
+          "id": 627,
+          "revision": 1,
+          "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
         }
       ]
     }
@@ -66029,6 +66059,40 @@
         },
         "editorial_sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb"
       }
+    },
+    "muse-intake-20261202-instagram-ai-crackdown-receive-4823": {
+      "sha256": "b56ed19e3d62fbf701acb25de87808b715950e1e4cf73898d3c2f6a0c9908d8b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-instagram-ai-crackdown"
+      }
+    },
+    "muse-intake-20261202-instagram-ai-crackdown-finalize-3156": {
+      "sha256": "3f22e10ad2b0b2f42aff6355556a341ad67997318fd0f209c5c448c59f8d8f82",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-instagram-ai-crackdown",
+        "records": [
+          {
+            "id": 627,
+            "revision": 1,
+            "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-instagram-ai-crackdown-review-8233": {
+      "sha256": "1739f3bd47c2b972404ea38c251207dd9c5cbfcdf9eb94e86652833a3e0cbc46",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 627,
+          "revision": 1,
+          "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
+        },
+        "editorial_sha256": "c819220a74e9b1e482f95c6d5b7ccb405f6498ae146596186b3c987b9912674a"
+      }
     }
   },
   "migration": {
@@ -81275,6 +81339,26 @@
         "sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb",
         "reviewed_at": "2026-12-02T21:27:39.131491+00:00",
         "operation_id": "53df45d2a14d2efae5e4a17adf3b60291b657420a962a961e247185f1b96811c"
+      }
+    ],
+    "627:1": [
+      {
+        "reference": {
+          "id": 627,
+          "revision": 1,
+          "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A platform policy story for the general audience: Instagram will restrict the reach of undisclosed realistic AI-generated content and remove repeat offenders from recommendations. The news is the content-moderation policy, not an open model, CS paper, or API/parameters story. muse-intake 2026-12-02: submitted by Diego via X link (@WatcherGuru status 2128175313637273710, Dec 2); tweet text read via FxTwitter (HTTP 200). URL is the TechCrunch article (first same-story article, read in full, Dec 2, 2026); the tweet carries no URL and its photos are pbs.twimg.com (forbidden) and are not used. Image is the article's 16x9 image, curl HTTP 200, PNG 679x372, sha256 4063d0e2. Ledger pre-check probe 'instagram cracks down'/'undisclosed ai'/'ai-generated content'/'instagram ai-generated'/'recommendations page' run against the live ledger: zero matches on all five; in-run duplicate check clean.",
+            "evidence_sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
+          }
+        },
+        "sha256": "c819220a74e9b1e482f95c6d5b7ccb405f6498ae146596186b3c987b9912674a",
+        "reviewed_at": "2026-12-02T22:03:59.223839+00:00",
+        "operation_id": "muse-intake-20261202-instagram-ai-crackdown-review-8233"
       }
     ]
   }
