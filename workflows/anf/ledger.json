@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1876,
-  "updated_at": "2026-12-02T12:44:31.402427+00:00",
+  "generation": 1879,
+  "updated_at": "2026-12-02T13:03:09.737489+00:00",
   "next_id": 610,
   "records": [
     {
@@ -64247,6 +64247,42 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261202-607-9546": {
+      "sha256": "40a905c707e45b4787f87cb1028bb156749004d3ed82160e5da5fd00f4feb592",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 607,
+          "revision": 1,
+          "sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d"
+        },
+        "editorial_sha256": "103f69bb973415452aa0dfd7fc0e6d2b763c8451d06d9a9913986dfce1b86a7c"
+      }
+    },
+    "muse-backfill-20261202-608-4203": {
+      "sha256": "3ea6eea3790cb43e9bec288abac872fbab73b22d8b3f26ae7eefdb1ef226cee3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 608,
+          "revision": 1,
+          "sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c"
+        },
+        "editorial_sha256": "3a9dea2450a0c42169c4979d355410e79d6b69db8c64f18e5a189aa7f10991f1"
+      }
+    },
+    "muse-backfill-20261202-609-5567": {
+      "sha256": "49b5cdf9eaf08aba10d0ecc1be5f46cd49807bac6e9c096ea3fcbab5b7cb776b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 609,
+          "revision": 1,
+          "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+        },
+        "editorial_sha256": "3fc20ee579884b855bc40548c9012c2c6bd3df6ab20dcdd8954295bc49dbe943"
+      }
     }
   },
   "migration": {
@@ -79093,6 +79129,66 @@
         "sha256": "3c4bf485a23e7ea563f52303b1f31b2520070c697935775569fbed59d46af9dc",
         "reviewed_at": "2026-12-02T01:33:00.067278+00:00",
         "operation_id": "muse-intake-20261201-quadrillion-review-0177"
+      }
+    ],
+    "607:1": [
+      {
+        "reference": {
+          "id": 607,
+          "revision": 1,
+          "sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Amazon released Ergo, an open-weights AI model for coding and complex business tasks that companies can download, customize and run on their own hardware under Amazon's license. Amazon says Ergo produces over 400 output tokens per second on Bedrock, with a Turbo version reaching 2,200 output tokens per second in limited preview. This is a technical model release for developers and engineering teams building coding and business applications. muse-compile-backfill 2026-12-02: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d"
+          }
+        },
+        "sha256": "103f69bb973415452aa0dfd7fc0e6d2b763c8451d06d9a9913986dfce1b86a7c",
+        "reviewed_at": "2026-12-02T13:03:09.178100+00:00",
+        "operation_id": "muse-backfill-20261202-607-9546"
+      }
+    ],
+    "608:1": [
+      {
+        "reference": {
+          "id": 608,
+          "revision": 1,
+          "sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Meta opened U.S. orders for Muse Charm, a pocket-sized device for talking to its Muse AI assistant, starting at $299 with purchases through the Muse app. Meta says it works without a phone after setup, includes 12 months of Verizon cellular service and offers up to 24 hours of battery life. This is consumer hardware and product news about a mass-market AI device, for a general audience. muse-compile-backfill 2026-12-02: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c"
+          }
+        },
+        "sha256": "3a9dea2450a0c42169c4979d355410e79d6b69db8c64f18e5a189aa7f10991f1",
+        "reviewed_at": "2026-12-02T13:03:09.458189+00:00",
+        "operation_id": "muse-backfill-20261202-608-4203"
+      }
+    ],
+    "609:1": [
+      {
+        "reference": {
+          "id": 609,
+          "revision": 1,
+          "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Google DeepMind released CellGemma, an AI model for predicting changes in gene activity after drug treatments or genetic changes. Google reports model-guided experiments identified drugs that helped engineered immune cells kill some previously resistant thyroid cancer cells in laboratory tests, an early proof of concept that does not establish safety or effectiveness in patients. This is technical biomedical research, for research audiences. muse-compile-backfill 2026-12-02: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+          }
+        },
+        "sha256": "3fc20ee579884b855bc40548c9012c2c6bd3df6ab20dcdd8954295bc49dbe943",
+        "reviewed_at": "2026-12-02T13:03:09.737489+00:00",
+        "operation_id": "muse-backfill-20261202-609-5567"
       }
     ]
   }
