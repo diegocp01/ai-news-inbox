@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1868,
-  "updated_at": "2026-12-02T01:08:14.317969+00:00",
-  "next_id": 605,
+  "generation": 1871,
+  "updated_at": "2026-12-02T01:21:41.722553+00:00",
+  "next_id": 606,
   "records": [
     {
       "id": 1,
@@ -8024,6 +8024,19 @@
           "sha256": "f073faccaf9d567c2e0602c54747586ebc3893047cd635a40de25b18333f3a16",
           "source": "aboutamazon",
           "request_id": "muse-intake-20261201-gpt62-cyber",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 605,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T01:21:41.426709+00:00",
+          "block": "Title: Nvidia announces Nemotron 4 open-weight models for agents\nURL: https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\nImage URL: https://iprsoftwaremedia.com/219/files/202612/4675fc555fffcc7bf49f870141a3d4ba/6b0e50c13d6332c539d60ca4_NVIDIA%20Open%20Models%20Advance%20Frontier/NVIDIA%20Open%20Models%20Advance%20Frontier_1dca3b34-ef04-401b-9c1d-1c06b4f4ae50-prv.png?v=1dca3b34-ef04-401b-9c1d-1c06b4f4ae50\nSummary: Nvidia announced the Nemotron 4 family of open-weight models for long-running coding and knowledge-work agents at GTC Washington. Nemotron 4 Super debuts first in early 2027, with up to five times higher throughput on coding, math, and multilingual benchmarks. A compact 8-billion-parameter Nemotron 3.5 Decision model for agent routing arrives later this month.",
+          "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483",
+          "source": "nvidianews",
+          "request_id": "muse-intake-20261201-nemotron4",
           "mode": "standard"
         }
       ]
@@ -17715,6 +17728,23 @@
           "id": 604,
           "revision": 1,
           "sha256": "f073faccaf9d567c2e0602c54747586ebc3893047cd635a40de25b18333f3a16"
+        }
+      ]
+    },
+    "muse-intake-20261201-nemotron4": {
+      "status": "finalized",
+      "received_at": "2026-12-02T01:21:41.117764+00:00",
+      "received_sequence": 548,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T01:21:41.426709+00:00",
+      "records": [
+        {
+          "id": 605,
+          "revision": 1,
+          "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
         }
       ]
     }
@@ -64017,6 +64047,40 @@
         },
         "editorial_sha256": "50886636dc29dae59da5d2d6cc4d190b773def0bcbff8c9f2ed5be3641b3a395"
       }
+    },
+    "muse-intake-20261201-nemotron4-receive-4136": {
+      "sha256": "2bd76d672a1e9744225440a9cafb9709341c52c69d3aecadb10f0ff444539f39",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-nemotron4"
+      }
+    },
+    "muse-intake-20261201-nemotron4-finalize-6342": {
+      "sha256": "01c3f2a0ff9ab93b3ea4467dc5ef7a23cd3dfa65584141bb3826475808b57a45",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-nemotron4",
+        "records": [
+          {
+            "id": 605,
+            "revision": 1,
+            "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-nemotron4-review-2328": {
+      "sha256": "4596bb5923721950ab2df620a94d1251e26e1d89329bc18ec74067756567b833",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 605,
+          "revision": 1,
+          "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
+        },
+        "editorial_sha256": "c8dffb7f3fa962a343c2d05f79402a11adce747a821c28b76f023bcb084934c5"
+      }
     }
   },
   "migration": {
@@ -78823,6 +78887,26 @@
         "sha256": "50886636dc29dae59da5d2d6cc4d190b773def0bcbff8c9f2ed5be3641b3a395",
         "reviewed_at": "2026-12-02T01:08:14.317969+00:00",
         "operation_id": "muse-intake-20261201-gpt62-cyber-review-0755"
+      }
+    ],
+    "605:1": [
+      {
+        "reference": {
+          "id": 605,
+          "revision": 1,
+          "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A new open-weight model family for coding agents, for the technical audience that follows frontier models and open weights. muse-intake 2026-12-01: submitted by Diego via X link (@unusual_whales status 2127790072611156387, Dec 1 10:41 EST); tweet text read via FxTwitter (HTTP 200). URL is the NVIDIA Newsroom announcement (primary source, read in full). Image is the article's OG hero (1920x1080, verified live). Facts cross-checked with SiliconANGLE and The Decoder same-day coverage. Ledger pre-check probes 'nemotron 4' and 'nemotron' run against the live ledger; in-run duplicate check clean.",
+            "evidence_sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
+          }
+        },
+        "sha256": "c8dffb7f3fa962a343c2d05f79402a11adce747a821c28b76f023bcb084934c5",
+        "reviewed_at": "2026-12-02T01:21:41.722553+00:00",
+        "operation_id": "muse-intake-20261201-nemotron4-review-2328"
       }
     ]
   }
