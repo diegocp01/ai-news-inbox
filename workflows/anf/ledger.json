@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1907,
-  "updated_at": "2026-12-02T19:11:12.483352+00:00",
-  "next_id": 618,
+  "generation": 1910,
+  "updated_at": "2026-12-02T19:14:37.862547+00:00",
+  "next_id": 619,
   "records": [
     {
       "id": 1,
@@ -8196,6 +8196,19 @@
           "sha256": "bb55be7ecddebc2fb00a602e0497debcd52788de80a728564f6213eaccabb2a6",
           "source": "Reuters",
           "request_id": "anf-47fe7fc697483a88970beedfb4ea6221",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 618,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:14:37.577472+00:00",
+          "block": "Title: Jacob Posel fine-tunes model to write human tweets\nURL: https://www.whatpeoplemade.com/i/a-3-4b-lora-trained-on-619-tweets-beats-opus-5-5-at-soun-712881.html\nImage URL: https://insidepc.tech/wp-content/uploads/2026/11/inkling-2-mini-lokalnyy-zapusk-cover.webp\nSummary: Jacob Posel fine-tuned Thinking Machines' 3.4B Inkling-2-Mini model on 619 real tweets from 64 accounts, training it for free on Tinker. He says it beat Claude Opus 5.5 in 10 of 10 blind comparisons for sounding human, judged by a three-model detector. The model, data, and method are public on Hugging Face.",
+          "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019",
+          "source": "whatpeoplemade",
+          "request_id": "muse-intake-20261202-posel-tweet-lora",
           "mode": "standard"
         }
       ]
@@ -18085,6 +18098,23 @@
           "id": 617,
           "revision": 1,
           "sha256": "bb55be7ecddebc2fb00a602e0497debcd52788de80a728564f6213eaccabb2a6"
+        }
+      ]
+    },
+    "muse-intake-20261202-posel-tweet-lora": {
+      "status": "finalized",
+      "received_at": "2026-12-02T19:14:37.283336+00:00",
+      "received_sequence": 559,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:14:37.577472+00:00",
+      "records": [
+        {
+          "id": 618,
+          "revision": 1,
+          "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
         }
       ]
     }
@@ -65453,6 +65483,40 @@
         },
         "editorial_sha256": "c23f61ae38530e5421f1e150a685836070d6e81e76a1a7e8463d1d836b1db148"
       }
+    },
+    "muse-intake-20261202-posel-tweet-lora-receive-5675": {
+      "sha256": "183ff62cbf54277ded5ab9a6631dacbed26562b2d379ab28be563908a9d7d394",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-posel-tweet-lora"
+      }
+    },
+    "muse-intake-20261202-posel-tweet-lora-finalize-1209": {
+      "sha256": "73044dd92442b059468d73fb359994c53060a729ea6ccad89d6f154f03e292f8",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-posel-tweet-lora",
+        "records": [
+          {
+            "id": 618,
+            "revision": 1,
+            "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-posel-tweet-lora-review-0873": {
+      "sha256": "31e09b87733d954f121893e24bc65459490be15bbd81350857d153f017e0e5c0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 618,
+          "revision": 1,
+          "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
+        },
+        "editorial_sha256": "01a994716370a44f724b0380112e1479798b684d30c623013b6e6776c0fbac34"
+      }
     }
   },
   "migration": {
@@ -80519,6 +80583,26 @@
         "sha256": "c23f61ae38530e5421f1e150a685836070d6e81e76a1a7e8463d1d836b1db148",
         "reviewed_at": "2026-12-02T19:11:12.483352+00:00",
         "operation_id": "anf-47fe7fc697483a88970beedfb4ea6221-review_record"
+      }
+    ],
+    "618:1": [
+      {
+        "reference": {
+          "id": 618,
+          "revision": 1,
+          "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An open fine-tune for the technical audience: a public Inkling-2-Mini LoRA with training recipe, dataset, and detector benchmarks. The news is the model and its parameters, not a result in another field. muse-intake 2026-12-02: submitted by Diego via X link (@jacob_posel status 2127470258923712881, Nov 30); tweet text read via FxTwitter (HTTP 200). URL is the whatpeoplemade page (first usable same-story article, Nov 30); the tweet's links are huggingface.co (forbidden) and its photo is pbs.twimg.com (forbidden). Image is the Inkling 2 Mini base-model launch graphic (insidepc.tech), first matching Google Images result per Diego's Dec 2 image rule; curl HTTP 200, WebP 1200x960, sha256 0cbd2378. Methodology read in full (METHODOLOGY.md). Ledger pre-check probe 'inkling'/'posel': only matches are records 352/507 (Inkling base releases) and 71 (substring match); in-run duplicate check clean.",
+            "evidence_sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
+          }
+        },
+        "sha256": "01a994716370a44f724b0380112e1479798b684d30c623013b6e6776c0fbac34",
+        "reviewed_at": "2026-12-02T19:14:37.862547+00:00",
+        "operation_id": "muse-intake-20261202-posel-tweet-lora-review-0873"
       }
     ]
   }
