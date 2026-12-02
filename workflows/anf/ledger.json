@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1899,
-  "updated_at": "2026-12-02T18:34:52.268488+00:00",
-  "next_id": 615,
+  "generation": 1900,
+  "updated_at": "2026-12-02T18:45:33.998932+00:00",
+  "next_id": 616,
   "records": [
     {
       "id": 1,
@@ -8157,6 +8157,19 @@
           "sha256": "87c2f9382726166eca1b47594306306b2265037a810bc8f02207b3b00c5f8fc4",
           "source": "Anthropic",
           "request_id": "anf-67117de1e8c48bbf277e569bade340f4",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 615,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T18:45:33.998932+00:00",
+          "block": "Title: OpenAI models come to customers’ own data centers\nURL: https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai\nImage URL: https://assets.aboutamazon.com/0d/2a/ae4f02d34ee8802063469fdd210c/aws-openai-amazon-news.jpg\nSummary: Companies can now run OpenAI models in their own data centers through Amazon Bedrock. AWS installs and operates dedicated hardware, while prompts and responses stay within the customer’s security perimeter. Teams use the same Bedrock APIs they already use in the cloud, making this an option for organizations that must keep sensitive data on site.",
+          "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a",
+          "source": "Amazon",
+          "request_id": "anf-34faff39860381800b999d4670e19b09",
           "mode": "standard"
         }
       ]
@@ -17999,13 +18012,21 @@
       ]
     },
     "anf-34faff39860381800b999d4670e19b09": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T18:34:52.268488+00:00",
       "received_sequence": 556,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T18:45:33.998932+00:00",
+      "records": [
+        {
+          "id": 615,
+          "revision": 1,
+          "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a"
+        }
+      ]
     }
   },
   "batches": {
@@ -65276,6 +65297,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-34faff39860381800b999d4670e19b09"
+      }
+    },
+    "anf-34faff39860381800b999d4670e19b09-finalize": {
+      "sha256": "4ba1663dfdd585b812e845f6843c656685028035bb14845cf59edf195baebdb4",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-34faff39860381800b999d4670e19b09",
+        "records": [
+          {
+            "id": 615,
+            "revision": 1,
+            "sha256": "0719f7b3d73448730c0516e4439a17c3ba705180115dad0d1fb846f63576682a"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
