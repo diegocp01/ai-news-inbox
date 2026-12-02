@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1871,
-  "updated_at": "2026-12-02T01:21:41.722553+00:00",
-  "next_id": 606,
+  "generation": 1874,
+  "updated_at": "2026-12-02T01:33:00.067278+00:00",
+  "next_id": 607,
   "records": [
     {
       "id": 1,
@@ -8037,6 +8037,19 @@
           "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483",
           "source": "nvidianews",
           "request_id": "muse-intake-20261201-nemotron4",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 606,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T01:32:59.785432+00:00",
+          "block": "Title: Quadrillion Labs launches autoresearch platform with $18.5M\nURL: https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All\nImage URL: https://mms.businesswire.com/media/20261201000685/en/2986571/5/Quadrillion_logo_-_Business_Wire_3600x1200.jpg\nSummary: Quadrillion Labs launched its autoresearch platform with $18.5 million in funding led by Audacious and Conviction. Its autonomous researcher Qualia lets anyone apply recursive self-improvement to frontier research on their own problems. For the next 24 hours, it is giving everyone 50 free GPU-hours to try vibe research.",
+          "sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3",
+          "source": "businesswire",
+          "request_id": "muse-intake-20261201-quadrillion",
           "mode": "standard"
         }
       ]
@@ -17745,6 +17758,23 @@
           "id": 605,
           "revision": 1,
           "sha256": "8381dc21ac91d7e8f00004741cd6961d221cf042881adad4433c47a0f611f483"
+        }
+      ]
+    },
+    "muse-intake-20261201-quadrillion": {
+      "status": "finalized",
+      "received_at": "2026-12-02T01:32:59.490675+00:00",
+      "received_sequence": 549,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T01:32:59.785432+00:00",
+      "records": [
+        {
+          "id": 606,
+          "revision": 1,
+          "sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3"
         }
       ]
     }
@@ -64081,6 +64111,40 @@
         },
         "editorial_sha256": "c8dffb7f3fa962a343c2d05f79402a11adce747a821c28b76f023bcb084934c5"
       }
+    },
+    "muse-intake-20261201-quadrillion-receive-3460": {
+      "sha256": "cd82816516b1434332eec7b22e82b243b00cee1e88f6a71cf52fdf859bea5185",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-quadrillion"
+      }
+    },
+    "muse-intake-20261201-quadrillion-finalize-7843": {
+      "sha256": "8efe655c1eba66cfbee0b680455e29c9fa07623a5658fc83358179adbda288c0",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-quadrillion",
+        "records": [
+          {
+            "id": 606,
+            "revision": 1,
+            "sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-quadrillion-review-0177": {
+      "sha256": "be9ec60ae7149ba90e72fcbd878779e3fd2214acb76d26f435d19e679142b1e7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 606,
+          "revision": 1,
+          "sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3"
+        },
+        "editorial_sha256": "3c4bf485a23e7ea563f52303b1f31b2520070c697935775569fbed59d46af9dc"
+      }
     }
   },
   "migration": {
@@ -78907,6 +78971,26 @@
         "sha256": "c8dffb7f3fa962a343c2d05f79402a11adce747a821c28b76f023bcb084934c5",
         "reviewed_at": "2026-12-02T01:21:41.722553+00:00",
         "operation_id": "muse-intake-20261201-nemotron4-review-2328"
+      }
+    ],
+    "606:1": [
+      {
+        "reference": {
+          "id": 606,
+          "revision": 1,
+          "sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An autoresearch platform built on recursive self-improvement, for the technical audience that follows AI research tools and RSI. muse-intake 2026-12-01: submitted by Diego via X link (@echinaceous status 2127825053349769663, Dec 1 13:00 EST); tweet text read via FxTwitter (HTTP 200). URL is the Business Wire release (first same-story article, read in full, published Dec 1, 2026). Image is the release's own logo on Business Wire's media CDN, verified rendering in the live browser at 3600x1200 (curl 403s on that CDN; browser renders it). Ledger pre-check probes 'quadrillion', 'autoresearch', 'vibe research' run against the live ledger with no matches; in-run duplicate check clean.",
+            "evidence_sha256": "b00d355ae30dc1f7bfea909f87076c27cc9aa5ef1e912daa5662769e22c215c3"
+          }
+        },
+        "sha256": "3c4bf485a23e7ea563f52303b1f31b2520070c697935775569fbed59d46af9dc",
+        "reviewed_at": "2026-12-02T01:33:00.067278+00:00",
+        "operation_id": "muse-intake-20261201-quadrillion-review-0177"
       }
     ]
   }
