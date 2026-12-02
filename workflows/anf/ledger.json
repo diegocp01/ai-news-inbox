@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1875,
-  "updated_at": "2026-12-02T12:35:43.343224+00:00",
-  "next_id": 607,
+  "generation": 1876,
+  "updated_at": "2026-12-02T12:44:31.402427+00:00",
+  "next_id": 610,
   "records": [
     {
       "id": 1,
@@ -8051,6 +8051,48 @@
           "source": "businesswire",
           "request_id": "muse-intake-20261201-quadrillion",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 607,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T12:44:31.402427+00:00",
+          "block": "Title: Amazon Releases Ergo AI Model for Coding and Business\nURL: https://www.aboutamazon.com/amazon-ergo\nImage URL: https://cdn.geekwire.com/wp-content/uploads/2026/12/desantis-ergo-keynote-wide.jpg\nSummary: Amazon released Ergo, an open-weights AI model for coding and complex business tasks. Companies can download, customize and run it on their own hardware under Amazon’s license. Amazon says Ergo produces over 400 output tokens per second on Bedrock. A Turbo version, which Amazon says reaches 2,200 output tokens per second, is in limited preview.",
+          "sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d",
+          "source": "aboutamazon.com",
+          "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 608,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T12:44:31.402427+00:00",
+          "block": "Title: Meta Opens U.S. Orders for Muse Charm AI Device\nURL: https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/\nImage URL: https://images.macrumors.com/t/02ohApdpPSqbk0OumpAATXKAlC4%3D/400x0/article-new/2026/12/muse-charm.jpg?lossy=\nSummary: Meta has opened U.S. orders for Muse Charm, a pocket-sized device for talking to its Muse AI assistant. The company lists a starting price of $299, with purchases handled through the Muse app. Meta says it works without a phone after setup, includes 12 months of Verizon cellular service and offers up to 24 hours of battery life.",
+          "sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c",
+          "source": "macrumors.com",
+          "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 609,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T12:44:31.402427+00:00",
+          "block": "Title: Google Releases CellGemma for Cell Response Research\nURL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png\nSummary: Google DeepMind released CellGemma, an AI model for predicting changes in gene activity after drug treatments or genetic changes. Google reports that model-guided experiments identified drugs that helped engineered immune cells kill some previously resistant thyroid cancer cells in laboratory tests. These results are an early proof of concept and do not establish safety or effectiveness in patients.",
+          "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed",
+          "source": "blog.google",
+          "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -17779,14 +17821,32 @@
       ]
     },
     "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T12:35:43.343224+00:00",
       "received_sequence": 550,
       "expected_items": 3,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-02T12:44:31.402427+00:00",
+      "records": [
+        {
+          "id": 607,
+          "revision": 1,
+          "sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d"
+        },
+        {
+          "id": 608,
+          "revision": 1,
+          "sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c"
+        },
+        {
+          "id": 609,
+          "revision": 1,
+          "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+        }
+      ]
     }
   },
   "batches": {
@@ -64161,6 +64221,31 @@
       "result": {
         "status": "received",
         "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2"
+      }
+    },
+    "62d833a1efa5bd29023cdbde9d957f7bdc2853a0bbf3fe5c186f52328067405b": {
+      "sha256": "04bbf7fc4674fea06602676f1c4b59da6c87b7af15ccf90ccd1b73f41eb3a92a",
+      "result": {
+        "status": "finalized",
+        "request_id": "f321279c0421f8992a0a12bb6d887549ebd94d668f28cf4d3f80d3c0813c1af2",
+        "records": [
+          {
+            "id": 607,
+            "revision": 1,
+            "sha256": "a7043c2b02ae0d246be11d657518d6ef963e20b0f145f8380df423bcf2c48d9d"
+          },
+          {
+            "id": 608,
+            "revision": 1,
+            "sha256": "862b5a78c61164c98634f5e87a0c0d8c88f6d8f1385d554b875464406c147a8c"
+          },
+          {
+            "id": 609,
+            "revision": 1,
+            "sha256": "178ebfb47959b5e9c8ce799793c719ee233766e225ee1ecb0deb19e77e94f9ed"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
