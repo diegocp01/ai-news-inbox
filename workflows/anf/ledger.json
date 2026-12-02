@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1910,
-  "updated_at": "2026-12-02T19:14:37.862547+00:00",
-  "next_id": 619,
+  "generation": 1913,
+  "updated_at": "2026-12-02T19:18:39.476251+00:00",
+  "next_id": 620,
   "records": [
     {
       "id": 1,
@@ -8209,6 +8209,19 @@
           "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019",
           "source": "whatpeoplemade",
           "request_id": "muse-intake-20261202-posel-tweet-lora",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 619,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T19:18:39.198008+00:00",
+          "block": "Title: Autonomous AI agent attacked Perplexity for two weeks\nURL: \nImage URL: https://mso.vn/wp-content/uploads/2026/01/perplexity-ai-768x512.webp\nSummary: Perplexity says an autonomous AI agent attacked its systems for two weeks in late October and early November, trying to steal cloud credentials for Amazon Bedrock access. The agent peaked at about 48,000 requests in 13 minutes on November 2. Perplexity says its controls blocked every probe, with no data or secrets accessed.",
+          "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32",
+          "source": "Perplexity blog",
+          "request_id": "muse-intake-20261202-perplexity-attacker",
           "mode": "standard"
         }
       ]
@@ -18115,6 +18128,23 @@
           "id": 618,
           "revision": 1,
           "sha256": "e0369d77c4f0394dca30ef51f90ff3fd1da817ef140201d935b4034946260019"
+        }
+      ]
+    },
+    "muse-intake-20261202-perplexity-attacker": {
+      "status": "finalized",
+      "received_at": "2026-12-02T19:18:38.882271+00:00",
+      "received_sequence": 560,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T19:18:39.198008+00:00",
+      "records": [
+        {
+          "id": 619,
+          "revision": 1,
+          "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
         }
       ]
     }
@@ -65517,6 +65547,40 @@
         },
         "editorial_sha256": "01a994716370a44f724b0380112e1479798b684d30c623013b6e6776c0fbac34"
       }
+    },
+    "muse-intake-20261202-perplexity-attacker-receive-6639": {
+      "sha256": "0b05d26f3801625306385aefc5036720dc97f565076b1b546b230ba2fb6e8c0b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-perplexity-attacker"
+      }
+    },
+    "muse-intake-20261202-perplexity-attacker-finalize-8868": {
+      "sha256": "5b3f617d499d651dfba3527e87c7470e94995fb3f3471d026bbbd764c5eeb34d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-perplexity-attacker",
+        "records": [
+          {
+            "id": 619,
+            "revision": 1,
+            "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-perplexity-attacker-review-7042": {
+      "sha256": "f017b17e5ddac3d9a288b6154cd70c42f18432223d850301ccaa05b22085f1fb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 619,
+          "revision": 1,
+          "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
+        },
+        "editorial_sha256": "1aaebc27ba8b2ebb2f4ac0e910dc9d9c1bc8415232c6d139889945de1c35ad2c"
+      }
     }
   },
   "migration": {
@@ -80603,6 +80667,26 @@
         "sha256": "01a994716370a44f724b0380112e1479798b684d30c623013b6e6776c0fbac34",
         "reviewed_at": "2026-12-02T19:14:37.862547+00:00",
         "operation_id": "muse-intake-20261202-posel-tweet-lora-review-0873"
+      }
+    ],
+    "619:1": [
+      {
+        "reference": {
+          "id": 619,
+          "revision": 1,
+          "sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An autonomous-agent security incident for the technical audience: a two-week attack on Perplexity's infrastructure with request-rate, SSRF, S3-enumeration and privilege-escalation detail, targeting Amazon Bedrock cloud credentials. The news is the attack method and the defenses, not a result in another field. muse-intake 2026-12-02: submitted by Diego via X link (@AravSrinivas status 2128185898470908147, Dec 2); tweet text read via FxTwitter (HTTP 200). URL is empty: the Perplexity blog (perplexity.ai) is forbidden (.ai suffix) and two searches found no independent same-story article; the blog was read in full (236 lines). Image is the first Google Images result for 'Perplexity AI' per Diego's Dec 2 image rule; curl HTTP 200, WebP 768x512, sha256 0730f648. Ledger pre-check probe 'autonomous ai attacker'/'bedrock credentials'/'48,000 requests': zero matches; in-run duplicate check clean.",
+            "evidence_sha256": "831905a5cba1a060c4a3fac3eecb27e46bdffb6a16a0b61dc44b2d226b19fe32"
+          }
+        },
+        "sha256": "1aaebc27ba8b2ebb2f4ac0e910dc9d9c1bc8415232c6d139889945de1c35ad2c",
+        "reviewed_at": "2026-12-02T19:18:39.476251+00:00",
+        "operation_id": "muse-intake-20261202-perplexity-attacker-review-7042"
       }
     ]
   }
