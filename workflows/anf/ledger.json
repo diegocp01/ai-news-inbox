@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1862,
-  "updated_at": "2026-12-01T21:50:51.083251+00:00",
-  "next_id": 603,
+  "generation": 1865,
+  "updated_at": "2026-12-02T00:08:59.635989+00:00",
+  "next_id": 604,
   "records": [
     {
       "id": 1,
@@ -7998,6 +7998,19 @@
           "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6",
           "source": "prnewswire",
           "request_id": "muse-intake-20261201-tacit-silent-speech",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 603,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T00:08:59.352940+00:00",
+          "block": "Title: SpaceXSI and Tesla unveil Groktimus computer-use model\nURL: https://teslanorth.com/2026/12/01/groktimus-diablo-iv-livestream/\nImage URL: https://www.basenor.com/cdn/shop/articles/f39990096e27774078b8bb23223f2254.png?v=1795975440\nSummary: SpaceXSI and Tesla unveiled Groktimus, a real-time computer-use model built jointly by their SI teams. It takes live video pixels in and produces raw mouse and keyboard actions end to end, using the same interface as humans. In a livestream it played the new season of Diablo IV alongside human friends, driving every action itself.",
+          "sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3",
+          "source": "teslanorth",
+          "request_id": "muse-intake-20261201-groktimus-diablo",
           "mode": "standard"
         }
       ]
@@ -17655,6 +17668,23 @@
           "id": 602,
           "revision": 1,
           "sha256": "a82452e359ef4c87ca76fa97c8a70e4aa9f1f000e9370e489e5d1b20a75b39e6"
+        }
+      ]
+    },
+    "muse-intake-20261201-groktimus-diablo": {
+      "status": "finalized",
+      "received_at": "2026-12-02T00:08:59.049879+00:00",
+      "received_sequence": 546,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T00:08:59.352940+00:00",
+      "records": [
+        {
+          "id": 603,
+          "revision": 1,
+          "sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3"
         }
       ]
     }
@@ -63889,6 +63919,40 @@
         },
         "editorial_sha256": "4931e91488cc90c0329482f1e753be9bd8bf2bbdda0a3d4c121efadb09ac00f7"
       }
+    },
+    "muse-intake-20261201-groktimus-receive-4933": {
+      "sha256": "788abd2bb89737d6d99c1c3014c5f276e4928cdb7aaf4e6e10ba265fad80972b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261201-groktimus-diablo"
+      }
+    },
+    "muse-intake-20261201-groktimus-finalize-7961": {
+      "sha256": "e226c2ef398d414e7b351ba351ea2ebf40977255b1b960f60d0e29c554461cef",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261201-groktimus-diablo",
+        "records": [
+          {
+            "id": 603,
+            "revision": 1,
+            "sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261201-groktimus-review-9927": {
+      "sha256": "9fe210a03027a86765affb9fa8cf265b5893c7fcb08628cd6fb73e06a5a8c4c6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 603,
+          "revision": 1,
+          "sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3"
+        },
+        "editorial_sha256": "9a0fee9a2fe9a3460ad77049f924473b8432fe41a20c21442bb80f503d8e9e45"
+      }
     }
   },
   "migration": {
@@ -78655,6 +78719,26 @@
         "sha256": "4931e91488cc90c0329482f1e753be9bd8bf2bbdda0a3d4c121efadb09ac00f7",
         "reviewed_at": "2026-12-01T21:50:51.083251+00:00",
         "operation_id": "muse-intake-20261201-tacit-review-7155"
+      }
+    ],
+    "603:1": [
+      {
+        "reference": {
+          "id": 603,
+          "revision": 1,
+          "sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A new computer-use model from the SpaceX and Tesla AI teams, for the technical audience that follows agentic AI and robotics. muse-intake 2026-12-01: submitted by Diego via X link (@spacexsi status 2127833651140583860, Dec 1 13:34 EST); post text recovered via the Twitter syndication endpoint on the TeslaSI quote tweet. TeslaSI quote text verified via syndication (Dec 1 13:57 EST) and corroborated by Diego's paste. URL is the TeslaNorth same-story article (read in full, published 2026-12-01T12:49:24-07:00). Image is the basenor article's OG screenshot of Musk's Groktimus announcement thread, verified live (1096x2160); the livestream thumbnail is pbs.twimg.com (forbidden). Ledger pre-check clean: no record contains 'groktimus', 'diablo' or 'computer use model' (602 records, checkpoint 589, next_id 603).",
+            "evidence_sha256": "f64c504e7ad5d3cb6aab41f4d5c44bbf61521c0ec18ebcbcf9a49a38f00884b3"
+          }
+        },
+        "sha256": "9a0fee9a2fe9a3460ad77049f924473b8432fe41a20c21442bb80f503d8e9e45",
+        "reviewed_at": "2026-12-02T00:08:59.635989+00:00",
+        "operation_id": "muse-intake-20261201-groktimus-review-9927"
       }
     ]
   }
