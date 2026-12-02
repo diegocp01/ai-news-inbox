@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1933,
-  "updated_at": "2026-12-02T21:27:08.730154+00:00",
+  "generation": 1934,
+  "updated_at": "2026-12-02T21:27:39.131491+00:00",
   "next_id": 627,
   "records": [
     {
@@ -66017,6 +66017,18 @@
         ],
         "duplicates": []
       }
+    },
+    "53df45d2a14d2efae5e4a17adf3b60291b657420a962a961e247185f1b96811c": {
+      "sha256": "dac949064e6ad1a5ff7d393a988e8e8f2cf6929ab0cbb7b11ffe4eb4d7847750",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 626,
+          "revision": 1,
+          "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
+        },
+        "editorial_sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb"
+      }
     }
   },
   "migration": {
@@ -81243,6 +81255,26 @@
         "sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb",
         "reviewed_at": "2026-12-02T21:26:37.178598+00:00",
         "operation_id": "1e1f323b77b6d3950c8c04e234995d32aeb02496d2c0d248386c301610ed482d"
+      }
+    ],
+    "626:1": [
+      {
+        "reference": {
+          "id": 626,
+          "revision": 1,
+          "sha256": "0245e75a3a3a54cdd3cfcfafe75a1c092957c244c83167aab2b631350ab44734"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The announcement covers enterprise sales workflows and product adoption for business users, without explaining technical implementation.",
+            "evidence_sha256": "43141d5433d34a01cc0859ecd08f690953528f2757f66c2c8827a3b4ab6660b5"
+          }
+        },
+        "sha256": "6f937ba60b8e7d42aaa6c12477f73bd95855ba2a945564576dd3aea1147acbdb",
+        "reviewed_at": "2026-12-02T21:27:39.131491+00:00",
+        "operation_id": "53df45d2a14d2efae5e4a17adf3b60291b657420a962a961e247185f1b96811c"
       }
     ]
   }
