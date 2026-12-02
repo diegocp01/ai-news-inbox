@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1927,
-  "updated_at": "2026-12-02T21:12:41.355783+00:00",
+  "generation": 1928,
+  "updated_at": "2026-12-02T21:13:13.775852+00:00",
   "next_id": 625,
   "records": [
     {
@@ -65889,6 +65889,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e824f189cc6f4fbca9b3fa62a6d3535becdac2ca32f4bb2fbf0b03192cd3d387": {
+      "sha256": "ff9bc826df488092fdae9077d77e96a917edb68c19fc362985a799f379711dda",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 624,
+          "revision": 1,
+          "sha256": "3074a80a2d69228cf067072d48de628994918b03c6871d3ffb2974bcd902366e"
+        },
+        "editorial_sha256": "5d5019b135331377f6ac3352b39a883c943dda524502a23916ce84fbf22f8a7f"
+      }
     }
   },
   "migration": {
@@ -81075,6 +81087,26 @@
         "sha256": "0cda526868c80e8358cce001508636b920382aa5333b31c6ff8b8f2fd5defde6",
         "reviewed_at": "2026-12-02T20:26:37.100749+00:00",
         "operation_id": "anf-4612dba549a59e3a6dacf556d7510c40-review_record"
+      }
+    ],
+    "624:1": [
+      {
+        "reference": {
+          "id": 624,
+          "revision": 1,
+          "sha256": "3074a80a2d69228cf067072d48de628994918b03c6871d3ffb2974bcd902366e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The story covers attribution and eligibility for a public mathematics prize, rather than the proof methods.",
+            "evidence_sha256": "6cf44906df4ef8943bf703cc5d0c5eac6f347175dd6712deac27317ea7ee507e"
+          }
+        },
+        "sha256": "5d5019b135331377f6ac3352b39a883c943dda524502a23916ce84fbf22f8a7f",
+        "reviewed_at": "2026-12-02T21:13:13.775852+00:00",
+        "operation_id": "e824f189cc6f4fbca9b3fa62a6d3535becdac2ca32f4bb2fbf0b03192cd3d387"
       }
     ]
   }
