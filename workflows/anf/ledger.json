@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1923,
-  "updated_at": "2026-12-02T20:25:34.488115+00:00",
-  "next_id": 623,
+  "generation": 1924,
+  "updated_at": "2026-12-02T20:26:15.207995+00:00",
+  "next_id": 624,
   "records": [
     {
       "id": 1,
@@ -8261,6 +8261,19 @@
           "sha256": "a444508843da14041da0d03d86ab8deaf16ec9b0b50cc007d4b98a9fe2cf1f41",
           "source": "Anthropic",
           "request_id": "anf-269247ba4b824bf64e22dd3d687c3a4e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 623,
+      "revisions": [
+        {
+          "created_at": "2026-12-02T20:26:15.207995+00:00",
+          "block": "Title: OpenAI model completes UK cyber safety test in just over five hours\nURL: https://www.euronews.com/2026/12/02/openai-models-crack-uks-toughest-hacking-test-in-five-hours\nImage URL: https://images.euronews.com/articles/stories/10/01/74/94/1536x864_cmsv2_69d6b8bf-1185-50df-b83f-f843bbb1c694-10017494.jpg\nSummary: GPT-6.2 Astra completed the UK AI Security Institute’s toughest cybersecurity test to date in just over five hours without human help. The earlier GPT-6 Astra also passed. UK AI minister Kanishka Narayan told Sky News that researchers hadn’t expected a model to pass until 2027. The test ran on a fictional company network.",
+          "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885",
+          "source": "Euronews",
+          "request_id": "anf-4612dba549a59e3a6dacf556d7510c40",
           "mode": "standard"
         }
       ]
@@ -18239,13 +18252,21 @@
       ]
     },
     "anf-4612dba549a59e3a6dacf556d7510c40": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-02T20:25:34.488115+00:00",
       "received_sequence": 564,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-02T20:26:15.207995+00:00",
+      "records": [
+        {
+          "id": 623,
+          "revision": 1,
+          "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885"
+        }
+      ]
     }
   },
   "batches": {
@@ -65788,6 +65809,21 @@
       "result": {
         "status": "received",
         "request_id": "anf-4612dba549a59e3a6dacf556d7510c40"
+      }
+    },
+    "anf-4612dba549a59e3a6dacf556d7510c40-finalize": {
+      "sha256": "d1713996f2b204b9684e3c17fc0b0fa481e02a6deb32395dcec8f25bf2afa1cc",
+      "result": {
+        "status": "finalized",
+        "request_id": "anf-4612dba549a59e3a6dacf556d7510c40",
+        "records": [
+          {
+            "id": 623,
+            "revision": 1,
+            "sha256": "090379035732a066020b3125fd4cf71c496721f348ad63d5015f03ffc9de3885"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
