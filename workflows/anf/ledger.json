@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1959,
-  "updated_at": "2026-12-03T16:15:15.426526+00:00",
-  "next_id": 635,
+  "generation": 1960,
+  "updated_at": "2026-12-03T16:16:00.555200+00:00",
+  "next_id": 636,
   "records": [
     {
       "id": 1,
@@ -8419,6 +8419,19 @@
           "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be",
           "source": "Die KI Woche",
           "request_id": "3ac3bb5a492760b0c71cd7a59bfa67643d01eeaba5d15a03e7ec50cfaed98cc2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 635,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T16:16:00.555200+00:00",
+          "block": "Title: MiniMax unveils M4 with a 1 million-token context window\nURL: https://github.com/MiniMax-AI/MiniMax-M4\nImage URL: https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png\nSummary: MiniMax unveiled M4, a multimodal AI model with 2.74 trillion total parameters and 66 billion active per token. It can move some working data to SSDs to reduce reliance on high-bandwidth memory. MiniMax announced API access and said downloadable model weights would follow.",
+          "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32",
+          "source": "MiniMax",
+          "request_id": "636aae26a242cde26a1bfb4c2f090ccfd6e52569ccae9dbcb38cfbdcfc982d1e",
           "mode": "standard"
         }
       ]
@@ -18578,13 +18591,21 @@
       ]
     },
     "636aae26a242cde26a1bfb4c2f090ccfd6e52569ccae9dbcb38cfbdcfc982d1e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T16:15:15.426526+00:00",
       "received_sequence": 574,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T16:16:00.555200+00:00",
+      "records": [
+        {
+          "id": 635,
+          "revision": 1,
+          "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+        }
+      ]
     }
   },
   "batches": {
@@ -67263,6 +67284,21 @@
       "result": {
         "status": "received",
         "request_id": "636aae26a242cde26a1bfb4c2f090ccfd6e52569ccae9dbcb38cfbdcfc982d1e"
+      }
+    },
+    "6926353dafdea0c2d75ee1254ffe6440a3aa8ae632be7df50da4875b9460b654": {
+      "sha256": "787dc0ac5c7ec0500799c0fd8c3fd576a94d9061a30e77ab78e48acf0a20e5b5",
+      "result": {
+        "status": "finalized",
+        "request_id": "636aae26a242cde26a1bfb4c2f090ccfd6e52569ccae9dbcb38cfbdcfc982d1e",
+        "records": [
+          {
+            "id": 635,
+            "revision": 1,
+            "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
