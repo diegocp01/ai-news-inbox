@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1960,
-  "updated_at": "2026-12-03T16:16:00.555200+00:00",
+  "generation": 1961,
+  "updated_at": "2026-12-03T16:16:43.959432+00:00",
   "next_id": 636,
   "records": [
     {
@@ -67300,6 +67300,18 @@
         ],
         "duplicates": []
       }
+    },
+    "fecc0bd61b04c811846225673507df26414521fe9aae6ddf7028484803ccea18": {
+      "sha256": "0f34058c5b423c585193ba24b18f6285e4a9907b94afb213df38ca4d71c364bc",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 635,
+          "revision": 1,
+          "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+        },
+        "editorial_sha256": "4e08e778715cc3aea76b61b5622283b3e3d5b27f7575bfd62baee66618fda16d"
+      }
     }
   },
   "migration": {
@@ -82739,6 +82751,59 @@
         "sha256": "aa6d082490d734d473297e0997b9741ac2df925ce5674ba48fe4e3c6121fa5b5",
         "reviewed_at": "2026-12-03T16:13:49.822075+00:00",
         "operation_id": "f1ba5f4dd29e9ddfe73d94687b73360b1d2a70dfcf13e89f8f604365f6ce7747"
+      }
+    ],
+    "635:1": [
+      {
+        "reference": {
+          "id": 635,
+          "revision": 1,
+          "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Model launch with technical report, sparse mixture-of-experts architecture and SSD-backed attention cache design.",
+            "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0"
+          },
+          "quality": {
+            "article": {
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+              "final_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+              "redirect_chain": [
+                "https://github.com/MiniMax-AI/MiniMax-M4"
+              ],
+              "checked_at": "2026-12-03T16:16:43.959432+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+              "same_event": true
+            },
+            "image": {
+              "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+              "final_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+              "redirect_chain": [
+                "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png"
+              ],
+              "checked_at": "2026-12-03T16:16:43.959432+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+              "content_type": "image/png",
+              "width": 2389,
+              "height": 1155,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "850d5947a16d6214d8223e6720b32b4a0d789bff491e44c17ad0e464b086dc49",
+              "relevance": "story_specific",
+              "relevance_note": "MiniMax technical report chart shows M4 benchmark results and decoding throughput.",
+              "story_specific_available": true
+            }
+          }
+        },
+        "sha256": "4e08e778715cc3aea76b61b5622283b3e3d5b27f7575bfd62baee66618fda16d",
+        "reviewed_at": "2026-12-03T16:16:43.959432+00:00",
+        "operation_id": "fecc0bd61b04c811846225673507df26414521fe9aae6ddf7028484803ccea18"
       }
     ]
   }
