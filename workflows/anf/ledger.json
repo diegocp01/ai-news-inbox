@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1942,
-  "updated_at": "2026-12-03T04:01:24.094280+00:00",
+  "generation": 1943,
+  "updated_at": "2026-12-03T04:01:47.236154+00:00",
   "next_id": 630,
   "records": [
     {
@@ -66209,6 +66209,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d7071b241a55999c9d63e9df29917c0852d9eec4eed408b179231fe51d9d1c24": {
+      "sha256": "133088048ea97d7041afd440f8201bafa44ef4bda14540fd562420293a91a9cd",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 629,
+          "revision": 1,
+          "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752"
+        },
+        "editorial_sha256": "86a32a514719487df3fa5190fefc0fd6352f26c8794dddd28f3501b88433f5e0"
+      }
     }
   },
   "migration": {
@@ -81495,6 +81507,26 @@
         "sha256": "7c24508363a3b50f0a247c0788454f58c5f7b122cd5b8258f40108181c9f4686",
         "reviewed_at": "2026-12-03T00:12:52.089510+00:00",
         "operation_id": "muse-intake-20261202-openai-grokbuild-review-9240"
+      }
+    ],
+    "629:1": [
+      {
+        "reference": {
+          "id": 629,
+          "revision": 1,
+          "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The joint statement reports industry support for a government migration recommendation, not a technical implementation or research result.",
+            "evidence_sha256": "d6ea32dcb489323a38a4305160e812586b5cb68cdd6725822d27211219be98b5"
+          }
+        },
+        "sha256": "86a32a514719487df3fa5190fefc0fd6352f26c8794dddd28f3501b88433f5e0",
+        "reviewed_at": "2026-12-03T04:01:47.236154+00:00",
+        "operation_id": "d7071b241a55999c9d63e9df29917c0852d9eec4eed408b179231fe51d9d1c24"
       }
     ]
   }
