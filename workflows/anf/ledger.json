@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1941,
-  "updated_at": "2026-12-03T03:47:00.695322+00:00",
-  "next_id": 629,
+  "generation": 1942,
+  "updated_at": "2026-12-03T04:01:24.094280+00:00",
+  "next_id": 630,
   "records": [
     {
       "id": 1,
@@ -8339,6 +8339,19 @@
           "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6",
           "source": "therighttrader.com",
           "request_id": "muse-intake-20261202-openai-grokbuild-agreement",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 629,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T04:01:24.094280+00:00",
+          "block": "Title: Eight tech companies back faster shift to quantum-resistant encryption\nURL: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\nImage URL: https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg\nSummary: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed U.S. guidance urging organizations to adopt NIST's quantum-resistant cryptography standards sooner. The companies said they are working with organizations and governments to help make the transition across the internet.",
+          "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752",
+          "source": "Anthropic",
+          "request_id": "ddb2ffe2fd0927217bbbc9a94ead25cb9c3f0d6b609a97a6025177780ebd129e",
           "mode": "standard"
         }
       ]
@@ -18419,13 +18432,21 @@
       ]
     },
     "ddb2ffe2fd0927217bbbc9a94ead25cb9c3f0d6b609a97a6025177780ebd129e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T03:47:00.695322+00:00",
       "received_sequence": 570,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T04:01:24.094280+00:00",
+      "records": [
+        {
+          "id": 629,
+          "revision": 1,
+          "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752"
+        }
+      ]
     }
   },
   "batches": {
@@ -66172,6 +66193,21 @@
       "result": {
         "status": "received",
         "request_id": "ddb2ffe2fd0927217bbbc9a94ead25cb9c3f0d6b609a97a6025177780ebd129e"
+      }
+    },
+    "deb60d085b2f358f2d459fcfc0febf122a892cae28824a8ca54376eba30dcf0c": {
+      "sha256": "f6054eb9662eff9b6e64c40341d3c82965129f0cd2d6b783d987b339ff41521b",
+      "result": {
+        "status": "finalized",
+        "request_id": "ddb2ffe2fd0927217bbbc9a94ead25cb9c3f0d6b609a97a6025177780ebd129e",
+        "records": [
+          {
+            "id": 629,
+            "revision": 1,
+            "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
