@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1961,
-  "updated_at": "2026-12-03T16:16:43.959432+00:00",
-  "next_id": 636,
+  "generation": 1964,
+  "updated_at": "2026-12-03T17:40:22.050263+00:00",
+  "next_id": 637,
   "records": [
     {
       "id": 1,
@@ -8432,6 +8432,19 @@
           "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32",
           "source": "MiniMax",
           "request_id": "636aae26a242cde26a1bfb4c2f090ccfd6e52569ccae9dbcb38cfbdcfc982d1e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 636,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T17:40:21.739069+00:00",
+          "block": "Title: Google releases MedGemma 2 open model for healthcare\nURL: https://blog.google/innovation-and-ai/technology/health/medgemma-2/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1200.format-webp.webp\nSummary: Google released MedGemma 2, its most advanced open model for health AI, built on Gemma 4. The model adds native tool calling so apps can query electronic health records, evaluate clinical scores, and cite guidelines. It ships in a 26B server version and a smaller E4B version for devices. Both are available on Hugging Face.",
+          "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df",
+          "source": "blog.google",
+          "request_id": "muse-intake-20261203-medgemma2",
           "mode": "standard"
         }
       ]
@@ -18604,6 +18617,23 @@
           "id": 635,
           "revision": 1,
           "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+        }
+      ]
+    },
+    "muse-intake-20261203-medgemma2": {
+      "status": "finalized",
+      "received_at": "2026-12-03T17:40:21.435517+00:00",
+      "received_sequence": 575,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T17:40:21.739069+00:00",
+      "records": [
+        {
+          "id": 636,
+          "revision": 1,
+          "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
         }
       ]
     }
@@ -67312,6 +67342,40 @@
         },
         "editorial_sha256": "4e08e778715cc3aea76b61b5622283b3e3d5b27f7575bfd62baee66618fda16d"
       }
+    },
+    "muse-intake-20261203-medgemma2-receive-6315": {
+      "sha256": "95a1a9321d72bfdcf947cd86072c8b152f42a34fbc4c2614e74cce6e3ce12961",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261203-medgemma2"
+      }
+    },
+    "muse-intake-20261203-medgemma2-finalize-9587": {
+      "sha256": "53e20213df4bd228a1c49427d30d3040e23d4a35470e4d174f6c8b3aac23ba19",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261203-medgemma2",
+        "records": [
+          {
+            "id": 636,
+            "revision": 1,
+            "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261203-medgemma2-review-3398": {
+      "sha256": "fdb5df7daaec0dbbb2db3346355a0199c41b2529bbb6e6d06daf136d9ab164dd",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 636,
+          "revision": 1,
+          "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+        },
+        "editorial_sha256": "a30abeab4b0eee84edacfcedf9dcb63163c6445af3bd5d6c16f1cc1c9f0aba28"
+      }
     }
   },
   "migration": {
@@ -82804,6 +82868,26 @@
         "sha256": "4e08e778715cc3aea76b61b5622283b3e3d5b27f7575bfd62baee66618fda16d",
         "reviewed_at": "2026-12-03T16:16:43.959432+00:00",
         "operation_id": "fecc0bd61b04c811846225673507df26414521fe9aae6ddf7028484803ccea18"
+      }
+    ],
+    "636:1": [
+      {
+        "reference": {
+          "id": 636,
+          "revision": 1,
+          "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience healthcare story, not a technical one: MedGemma 2 is an open model, but like CellGemma (records 591/609), its subject is clinical applications, not computing. The news is what developers can build for clinicians, not model architecture or APIs. Per Diego's Dec 2 DS rule, openness alone does not make a story technical. muse-intake 2026-12-03: submitted by Diego via X link (@sundarpichai status 2128536733155479702, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full); tweet has no URL, video is on forbidden twimg.com. Image is the blog hero (storage.googleapis.com, 1200x675, curl HTTP 200, sha256 a6266685). Ledger pre-check probe found zero MedGemma 2 matches; in-run duplicate check clean.",
+            "evidence_sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+          }
+        },
+        "sha256": "a30abeab4b0eee84edacfcedf9dcb63163c6445af3bd5d6c16f1cc1c9f0aba28",
+        "reviewed_at": "2026-12-03T17:40:22.050263+00:00",
+        "operation_id": "muse-intake-20261203-medgemma2-review-3398"
       }
     ]
   }
