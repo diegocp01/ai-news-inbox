@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1946,
-  "updated_at": "2026-12-03T12:37:53.187803+00:00",
-  "next_id": 632,
+  "generation": 1947,
+  "updated_at": "2026-12-03T12:45:23.702446+00:00",
+  "next_id": 634,
   "records": [
     {
       "id": 1,
@@ -8379,6 +8379,34 @@
           "source": "arXiv",
           "request_id": "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 632,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T12:45:23.702446+00:00",
+          "block": "Title: Sanders Urges Congress to Pause Advanced AI Development\nURL: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/\nImage URL: https://images.axios.com/hg-xSZLCVJ4FaPf2JnkfdmbscLo=/0x0:1920x1080/1920x1080/2026/08/21/1787325717210.jpeg?w=3840\nSummary: Senator Bernie Sanders called AI a national emergency in a December 2 Senate floor speech and urged Congress to pause advanced AI development and ban superintelligence. Citing warnings from AI researchers and industry leaders, he argued that the technology could threaten jobs, privacy, democracy and human survival, and called for legislation to address those risks.",
+          "sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a",
+          "source": "sanders.senate.gov",
+          "request_id": "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 633,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T12:45:23.702446+00:00",
+          "block": "Title: Google Introduces Gemini 4 Live and Live Translate\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png\nSummary: Google introduced Gemini 4 Live and Gemini 4 Live Translate for voice conversations and speech translation. Google reports initial audio latency of 0.39 seconds for Live and translation startup below two seconds. Translate supports over 70 languages through any headphones in Google Translate. Both models will power Google’s intelligent eyewear, launching December 10 in the U.S. and South Korea.",
+          "sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae",
+          "source": "blog.google",
+          "request_id": "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -18497,14 +18525,27 @@
       ]
     },
     "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T12:37:53.187803+00:00",
       "received_sequence": 572,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-03T12:45:23.702446+00:00",
+      "records": [
+        {
+          "id": 632,
+          "revision": 1,
+          "sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a"
+        },
+        {
+          "id": 633,
+          "revision": 1,
+          "sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae"
+        }
+      ]
     }
   },
   "batches": {
@@ -66312,6 +66353,26 @@
       "result": {
         "status": "received",
         "request_id": "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397"
+      }
+    },
+    "10b2a99e3380a6c2ee86b44f9b53335ea3128526a5ceb59a132e1929c5b01471": {
+      "sha256": "5940edd9fe75bd682bcad82f3b6fddd348f1fb5ead06f44ce3cc1672343c2f95",
+      "result": {
+        "status": "finalized",
+        "request_id": "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397",
+        "records": [
+          {
+            "id": 632,
+            "revision": 1,
+            "sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a"
+          },
+          {
+            "id": 633,
+            "revision": 1,
+            "sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
