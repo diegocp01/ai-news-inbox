@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1953,
-  "updated_at": "2026-12-03T13:08:14.970526+00:00",
+  "generation": 1954,
+  "updated_at": "2026-12-03T13:16:01.074999+00:00",
   "next_id": 634,
   "records": [
     {
@@ -31661,8 +31661,16 @@
       "txt_sha256": "794a55a6fa7417fdebb65ad0c9c1e16785c1d0ad325c38a1f3aeb47a9dcda120",
       "json_sha256": "b9782acdd2c92615e44e8654af91168556efdb0c2a4ab6b5cccf7440cad49ba8",
       "delivery": {
-        "status": "not_started",
-        "attempts": []
+        "status": "in_flight",
+        "attempts": [
+          {
+            "attempt_id": "muse-delivery-20261203-1313-1335",
+            "started_at": "2026-12-03T13:16:01.074999+00:00",
+            "status": "in_flight",
+            "target_sha256": "6ab5dc4b9cf0f0cde4bcfa58ba6f9aaea81ab5995e590c2a3d4246be7b87002e",
+            "publication_observed_head": "35c82198d3c32e77d222095af741ca36e3be9006"
+          }
+        ]
       },
       "format_version": 2,
       "editorial": [
@@ -67123,6 +67131,16 @@
           "published_at": "2026-12-03T13:08:14.970526+00:00",
           "planned_from_head": "f6a1d1bdda843b766a51b87211c04b597a5302e4"
         }
+      }
+    },
+    "muse-begindel-20261203-1313-3517": {
+      "sha256": "0405657686ff4c53d21348b7446567625fdbcb5232e9c2c4c3ec3026432ee1eb",
+      "result": {
+        "status": "delivery_intent_planned",
+        "batch_id": "84ee9b35c1256ac2193b985b",
+        "attempt_id": "muse-delivery-20261203-1313-1335",
+        "txt_path": "workflows/anf/batches/84ee9b35c1256ac2193b985b.txt",
+        "txt_sha256": "794a55a6fa7417fdebb65ad0c9c1e16785c1d0ad325c38a1f3aeb47a9dcda120"
       }
     }
   },
