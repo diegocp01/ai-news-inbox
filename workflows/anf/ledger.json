@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1937,
-  "updated_at": "2026-12-02T22:03:59.223839+00:00",
-  "next_id": 628,
+  "generation": 1940,
+  "updated_at": "2026-12-03T00:12:52.089510+00:00",
+  "next_id": 629,
   "records": [
     {
       "id": 1,
@@ -8326,6 +8326,19 @@
           "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32",
           "source": "techcrunch.com",
           "request_id": "muse-intake-20261202-instagram-ai-crackdown",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 628,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T00:12:51.799324+00:00",
+          "block": "Title: OpenAI and SpaceX keep Astra models in Grok Build\nURL: https://therighttrader.com/news/openai-spacex-agreement-grok-build-cursor\nImage URL: https://static.cryptobriefing.com/wp-content/uploads/2026/05/26132558/xai-introduces-its-coding-agent-called-grok-build-2-1.jpeg\nSummary: OpenAI and SpaceX reached an agreement that keeps OpenAI models in Grok Build, the coding tool formerly known as Cursor, OpenAI announced Wednesday. The deal reverses OpenAI's August decision to cut Cursor off and expands access to Astra models to more developers and businesses. The agreement adds stronger protections on how the models are used.",
+          "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6",
+          "source": "therighttrader.com",
+          "request_id": "muse-intake-20261202-openai-grokbuild-agreement",
           "mode": "standard"
         }
       ]
@@ -18385,6 +18398,23 @@
           "id": 627,
           "revision": 1,
           "sha256": "edbc168eeb5b4eb5f50952521023db2255360013b93c8de970853913e684fb32"
+        }
+      ]
+    },
+    "muse-intake-20261202-openai-grokbuild-agreement": {
+      "status": "finalized",
+      "received_at": "2026-12-03T00:12:51.515285+00:00",
+      "received_sequence": 569,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T00:12:51.799324+00:00",
+      "records": [
+        {
+          "id": 628,
+          "revision": 1,
+          "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6"
         }
       ]
     }
@@ -66093,6 +66123,40 @@
         },
         "editorial_sha256": "c819220a74e9b1e482f95c6d5b7ccb405f6498ae146596186b3c987b9912674a"
       }
+    },
+    "muse-intake-20261202-openai-grokbuild-receive-2458": {
+      "sha256": "fca659eb80dd0757ad488421444b8b7abeb497ffe2bbf83a3821a1e5b62ff5dd",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261202-openai-grokbuild-agreement"
+      }
+    },
+    "muse-intake-20261202-openai-grokbuild-finalize-5924": {
+      "sha256": "f159d9341744da7c16ccf8ba151c8f1991e9c5623427b7d2e2f8ba081405c8fd",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261202-openai-grokbuild-agreement",
+        "records": [
+          {
+            "id": 628,
+            "revision": 1,
+            "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261202-openai-grokbuild-review-9240": {
+      "sha256": "ce48e067e48561aacfdc2c6471075e2fd92c85f520ac2dd2f6c0449c394ebf17",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 628,
+          "revision": 1,
+          "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6"
+        },
+        "editorial_sha256": "7c24508363a3b50f0a247c0788454f58c5f7b122cd5b8258f40108181c9f4686"
+      }
     }
   },
   "migration": {
@@ -81359,6 +81423,26 @@
         "sha256": "c819220a74e9b1e482f95c6d5b7ccb405f6498ae146596186b3c987b9912674a",
         "reviewed_at": "2026-12-02T22:03:59.223839+00:00",
         "operation_id": "muse-intake-20261202-instagram-ai-crackdown-review-8233"
+      }
+    ],
+    "628:1": [
+      {
+        "reference": {
+          "id": 628,
+          "revision": 1,
+          "sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A developer-facing model-distribution story for the technical audience: OpenAI models, including Astra, stay available in Grok Build under a new agreement with SpaceX, reversing the August cutoff. The news is where OpenAI models are available to developers, not a general-audience policy story. muse-intake 2026-12-02: submitted by Diego via X link (@OpenAI status 2128275305320399293, Dec 2); tweet read via FxTwitter (HTTP 200). URL is The Right Trader article (first same-story article, read in full); tweet has no URL/media, and openai.com is forbidden. Image is a Grok Build screenshot from CryptoBriefing (first policy-passing Google Images result for 'Grok Build'), curl HTTP 200, WebP 1600x840, sha256 edb6ec46. Ledger pre-check probe found zero matches; in-run duplicate check clean.",
+            "evidence_sha256": "07520e7f8d930f93355970ef338cad8723e7df3bbcd3ff48f01d44baa816d3d6"
+          }
+        },
+        "sha256": "7c24508363a3b50f0a247c0788454f58c5f7b122cd5b8258f40108181c9f4686",
+        "reviewed_at": "2026-12-03T00:12:52.089510+00:00",
+        "operation_id": "muse-intake-20261202-openai-grokbuild-review-9240"
       }
     ]
   }
