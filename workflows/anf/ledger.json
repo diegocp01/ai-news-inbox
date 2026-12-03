@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1966,
-  "updated_at": "2026-12-03T20:12:48.705423+00:00",
+  "generation": 1967,
+  "updated_at": "2026-12-03T20:13:17.285956+00:00",
   "next_id": 638,
   "records": [
     {
@@ -67428,6 +67428,18 @@
         ],
         "duplicates": []
       }
+    },
+    "23f0dfefa25737df310b937ed82572eb8a3aad386dd77fe21e37bb33dc7efa8c": {
+      "sha256": "70df09fa13beaa0b9e55198472121673f06d249f2212ee30c07ff6039531dd67",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 637,
+          "revision": 1,
+          "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa"
+        },
+        "editorial_sha256": "dd9397caf095966fc961c6a1e8dc49b56cc47426389608fe625ba4961ae0b26a"
+      }
     }
   },
   "migration": {
@@ -82940,6 +82952,52 @@
         "sha256": "a30abeab4b0eee84edacfcedf9dcb63163c6445af3bd5d6c16f1cc1c9f0aba28",
         "reviewed_at": "2026-12-03T17:40:22.050263+00:00",
         "operation_id": "muse-intake-20261203-medgemma2-review-3398"
+      }
+    ],
+    "637:1": [
+      {
+        "reference": {
+          "id": 637,
+          "revision": 1,
+          "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This AI safety explainer is for a broad audience; it describes the benefits and limitations of three approaches without offering a technical implementation.",
+            "evidence_sha256": "a7914aa2bbdaeac2e6cdd1346089daa1c31e6a6573817c6c83fd16a1f34caf97"
+          },
+          "quality": {
+            "article": {
+              "url": "",
+              "status": "blank_no_compliant_source",
+              "checked_at": "2026-12-03T20:13:17.285956+00:00",
+              "evidence_sha256": "b4deebedeea3e4cc611d50ca2d547c042cfb18a7c49ea43b04528349681efcbc"
+            },
+            "image": {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "final_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "redirect_chain": [
+                "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+              ],
+              "checked_at": "2026-12-03T20:13:17.285956+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "b2d30cea3aabeb56aedabdaa554c1515701bd3ae8396520e019f5be0e0857d3f",
+              "content_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "452677a6969bd6e08478816db4d4a8d4db772f2687d5e1e16d38c156fbc98aab",
+              "relevance": "story_specific",
+              "relevance_note": "The official cover shows the exact article title in white on a blue and purple background."
+            }
+          }
+        },
+        "sha256": "dd9397caf095966fc961c6a1e8dc49b56cc47426389608fe625ba4961ae0b26a",
+        "reviewed_at": "2026-12-03T20:13:17.285956+00:00",
+        "operation_id": "23f0dfefa25737df310b937ed82572eb8a3aad386dd77fe21e37bb33dc7efa8c"
       }
     ]
   }
