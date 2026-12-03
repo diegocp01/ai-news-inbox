@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1947,
-  "updated_at": "2026-12-03T12:45:23.702446+00:00",
+  "generation": 1951,
+  "updated_at": "2026-12-03T13:02:36.416583+00:00",
   "next_id": 634,
   "records": [
     {
@@ -66374,6 +66374,54 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261203-630-1655": {
+      "sha256": "0a9c7177f95192fbf437973ad48660a4ab16e13abd694d3a0749c3b355a1c8f6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 630,
+          "revision": 1,
+          "sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459"
+        },
+        "editorial_sha256": "b1e9db8882656bd834b3f6a4087a20e96cf1d6d61d6be57b53a0fd151258c9e4"
+      }
+    },
+    "muse-backfill-20261203-631-0827": {
+      "sha256": "390ad7835cd372bd2d26d1f8abb92703d3837f188091a3a8b5bf0bfde7082ace",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 631,
+          "revision": 1,
+          "sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a"
+        },
+        "editorial_sha256": "866c23b987738155754b59b93321bf0642e6f898381f8d73a56fb2b3a90edadc"
+      }
+    },
+    "muse-backfill-20261203-632-7028": {
+      "sha256": "3a712895c3b68f687505f998001a0ca8cc29579cbc4eac99a636be7f1f5edcdc",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 632,
+          "revision": 1,
+          "sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a"
+        },
+        "editorial_sha256": "c85c7b67d81168340c13785da294718273045d167afcbfb1f644dbec7de2d2b4"
+      }
+    },
+    "muse-backfill-20261203-633-0041": {
+      "sha256": "1857b348b1f72bc3dd6f67d61be783211495a63f04f5874c339f81c71cd65522",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 633,
+          "revision": 1,
+          "sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae"
+        },
+        "editorial_sha256": "d6548b6d4e457c02538b96016a8c852cc539dce0e0c6c90fb425c1914df98be1"
+      }
     }
   },
   "migration": {
@@ -81680,6 +81728,86 @@
         "sha256": "86a32a514719487df3fa5190fefc0fd6352f26c8794dddd28f3501b88433f5e0",
         "reviewed_at": "2026-12-03T04:01:47.236154+00:00",
         "operation_id": "d7071b241a55999c9d63e9df29917c0852d9eec4eed408b179231fe51d9d1c24"
+      }
+    ],
+    "630:1": [
+      {
+        "reference": {
+          "id": 630,
+          "revision": 1,
+          "sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The authors introduce Freehand, a minimal agent framework with self-managed memory, shell access and resource feedback. Across 11 frontier-model settings, they report a 5.1-point average score gain and 49% lower cost versus first-party frameworks. Weaker models favored the first-party frameworks; host permissions and sandboxing remain separate. This is a computer science paper on agent frameworks, for research audiences. muse-compile-backfill 2026-12-03: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459"
+          }
+        },
+        "sha256": "b1e9db8882656bd834b3f6a4087a20e96cf1d6d61d6be57b53a0fd151258c9e4",
+        "reviewed_at": "2026-12-03T13:02:35.439747+00:00",
+        "operation_id": "muse-backfill-20261203-630-1655"
+      }
+    ],
+    "631:1": [
+      {
+        "reference": {
+          "id": 631,
+          "revision": 1,
+          "sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The authors introduce EmbodiVerse, 1,000 simulated tasks spanning 143 embodiments, including sensor and actuator disruptions. On a 100-task subset, the best tested system achieved 47% success, exposing gaps in physical control. Evaluation pauses during model inference and has no real-world validation, so simulation results do not establish deployment readiness. This is a computer science paper benchmarking embodied AI control, for research audiences. muse-compile-backfill 2026-12-03: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a"
+          }
+        },
+        "sha256": "866c23b987738155754b59b93321bf0642e6f898381f8d73a56fb2b3a90edadc",
+        "reviewed_at": "2026-12-03T13:02:35.773028+00:00",
+        "operation_id": "muse-backfill-20261203-631-0827"
+      }
+    ],
+    "632:1": [
+      {
+        "reference": {
+          "id": 632,
+          "revision": 1,
+          "sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Senator Bernie Sanders called AI a national emergency in a December 2 Senate floor speech and urged Congress to pause advanced AI development and ban superintelligence. Citing warnings from AI researchers and industry leaders, he argued the technology could threaten jobs, privacy, democracy and human survival, and called for legislation to address those risks. This is political and policy news about AI regulation, for a general audience. muse-compile-backfill 2026-12-03: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "cbd491bf79a220b7d7181cd8a8190fca598829932885938c2599be46f3791c2a"
+          }
+        },
+        "sha256": "c85c7b67d81168340c13785da294718273045d167afcbfb1f644dbec7de2d2b4",
+        "reviewed_at": "2026-12-03T13:02:36.112866+00:00",
+        "operation_id": "muse-backfill-20261203-632-7028"
+      }
+    ],
+    "633:1": [
+      {
+        "reference": {
+          "id": 633,
+          "revision": 1,
+          "sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google introduced Gemini 4 Live and Gemini 4 Live Translate for voice conversations and speech translation. Google reports initial audio latency of 0.39 seconds for Live and translation startup below two seconds. Translate supports over 70 languages through any headphones in Google Translate. Both models will power Google's intelligent eyewear, launching December 10 in the U.S. and South Korea. This is consumer product news about a flagship model's voice and translation features, for a general audience. muse-compile-backfill 2026-12-03: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "d40201da6d59a18970dc43b17f5d6eca69155dafeda0631e84015f2e720dddae"
+          }
+        },
+        "sha256": "d6548b6d4e457c02538b96016a8c852cc539dce0e0c6c90fb425c1914df98be1",
+        "reviewed_at": "2026-12-03T13:02:36.416583+00:00",
+        "operation_id": "muse-backfill-20261203-633-0041"
       }
     ]
   }
