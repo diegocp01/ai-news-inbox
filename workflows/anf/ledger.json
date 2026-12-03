@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1967,
-  "updated_at": "2026-12-03T20:13:17.285956+00:00",
-  "next_id": 638,
+  "generation": 1970,
+  "updated_at": "2026-12-03T20:59:00.234193+00:00",
+  "next_id": 639,
   "records": [
     {
       "id": 1,
@@ -8458,6 +8458,19 @@
           "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa",
           "source": "OpenAI",
           "request_id": "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 638,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T20:58:59.938018+00:00",
+          "block": "Title: NSA reportedly asks OpenAI, Anthropic to pause crypto research\nURL: \nImage URL: https://hsbideomwzccmgya.djqgeogzrz.click/s_/media/display/3e20dc32-08ea-11e9-8a38-005056a964fe/w:720/p:16x9/30122015-NSA.jpeg\nSummary: The National Security Agency has reportedly asked OpenAI and Anthropic to pause cryptographic research, according to a report cited by Polymarket. The agency also wants future work limited to a small team coordinating with it. The request follows the labs' disclosures of AI-found encryption weaknesses. Neither the NSA nor the labs has publicly confirmed it.",
+          "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed",
+          "source": "Polymarket X post",
+          "request_id": "muse-intake-20261203-nsa-pause-crypto",
           "mode": "standard"
         }
       ]
@@ -18664,6 +18677,23 @@
           "id": 637,
           "revision": 1,
           "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa"
+        }
+      ]
+    },
+    "muse-intake-20261203-nsa-pause-crypto": {
+      "status": "finalized",
+      "received_at": "2026-12-03T20:58:59.611331+00:00",
+      "received_sequence": 577,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T20:58:59.938018+00:00",
+      "records": [
+        {
+          "id": 638,
+          "revision": 1,
+          "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
         }
       ]
     }
@@ -67440,6 +67470,40 @@
         },
         "editorial_sha256": "dd9397caf095966fc961c6a1e8dc49b56cc47426389608fe625ba4961ae0b26a"
       }
+    },
+    "muse-intake-20261203-nsa-pause-crypto-receive-6496": {
+      "sha256": "43ba5087936c0c85e78846070a8131767cd951fe6a63b43eda9a11b79bb40576",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261203-nsa-pause-crypto"
+      }
+    },
+    "muse-intake-20261203-nsa-pause-crypto-finalize-5866": {
+      "sha256": "26c6d7cf36ddbf8130e395a48f8d7a7341412b980bfc729a25c713bf54618da7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261203-nsa-pause-crypto",
+        "records": [
+          {
+            "id": 638,
+            "revision": 1,
+            "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261203-nsa-pause-crypto-review-1729": {
+      "sha256": "8e8ffd0a3554f3319d9e7e692477af679ef1ec6b30345338eea6c6812a854032",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 638,
+          "revision": 1,
+          "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+        },
+        "editorial_sha256": "ade88cc97e4ed0f6d507ec272a26c332719e75b3a89fb87e07048f8c22d019b7"
+      }
     }
   },
   "migration": {
@@ -82998,6 +83062,26 @@
         "sha256": "dd9397caf095966fc961c6a1e8dc49b56cc47426389608fe625ba4961ae0b26a",
         "reviewed_at": "2026-12-03T20:13:17.285956+00:00",
         "operation_id": "23f0dfefa25737df310b937ed82572eb8a3aad386dd77fe21e37bb33dc7efa8c"
+      }
+    ],
+    "638:1": [
+      {
+        "reference": {
+          "id": 638,
+          "revision": 1,
+          "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience national-security story, not a technical one: the news is the NSA's reported request that two AI labs pause cryptographic research, a government policy development. It is not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the cryptography angle is the policy context, not a computing result. Consistent with record 613 (NSA quantum-resistant security, general). muse-intake 2026-12-03: submitted by Diego via X link (@Polymarket status 2128574535171719216, Dec 3); tweet read via FxTwitter (HTTP 200). URL empty: three searches found no same-story article; the FT piece covers the Dec 2 alert (records 613/629), a related story. Image is the second Google Images result for the NSA headquarters (first, 480x480, fails the 600x315 minimums; this one 720x405, curl HTTP 200, sha256 a8a8bd3d). Ledger pre-check probe found zero pause-request matches; in-run duplicate check clean.",
+            "evidence_sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+          }
+        },
+        "sha256": "ade88cc97e4ed0f6d507ec272a26c332719e75b3a89fb87e07048f8c22d019b7",
+        "reviewed_at": "2026-12-03T20:59:00.234193+00:00",
+        "operation_id": "muse-intake-20261203-nsa-pause-crypto-review-1729"
       }
     ]
   }
