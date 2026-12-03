@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1956,
-  "updated_at": "2026-12-03T15:51:06.970177+00:00",
-  "next_id": 634,
+  "generation": 1957,
+  "updated_at": "2026-12-03T16:13:12.280933+00:00",
+  "next_id": 635,
   "records": [
     {
       "id": 1,
@@ -8407,6 +8407,19 @@
           "request_id": "eb17899e937e10c03a0e500fd94b104f06f8a80b374ee5bac6f7f82adffd6397",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 634,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T16:13:12.280933+00:00",
+          "block": "Title: Gestalt plans designs before coding agents build them\nURL: https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/\nImage URL: https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880\nSummary: The Creativity Company unveiled Gestalt, an AI model that explores design ideas before handing the build to coding agents. The team demonstrated it with ideas submitted during a livestream. Gestalt had already topped Contra Labs’ design benchmark under a stealth label, based on blind comparisons by professional designers.",
+          "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be",
+          "source": "Die KI Woche",
+          "request_id": "3ac3bb5a492760b0c71cd7a59bfa67643d01eeaba5d15a03e7ec50cfaed98cc2",
+          "mode": "standard"
         }
       ]
     }
@@ -18548,13 +18561,21 @@
       ]
     },
     "3ac3bb5a492760b0c71cd7a59bfa67643d01eeaba5d15a03e7ec50cfaed98cc2": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T15:51:06.970177+00:00",
       "received_sequence": 573,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T16:13:12.280933+00:00",
+      "records": [
+        {
+          "id": 634,
+          "revision": 1,
+          "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be"
+        }
+      ]
     }
   },
   "batches": {
@@ -67199,6 +67220,21 @@
       "result": {
         "status": "received",
         "request_id": "3ac3bb5a492760b0c71cd7a59bfa67643d01eeaba5d15a03e7ec50cfaed98cc2"
+      }
+    },
+    "8123da24e5872391bb22484ca8b85b6904f576aa37f42a516240c77b158edbf9": {
+      "sha256": "766afcfe036c94557d3fbd9673798cad53cff2d9726679aaa40614e6a91130b3",
+      "result": {
+        "status": "finalized",
+        "request_id": "3ac3bb5a492760b0c71cd7a59bfa67643d01eeaba5d15a03e7ec50cfaed98cc2",
+        "records": [
+          {
+            "id": 634,
+            "revision": 1,
+            "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
