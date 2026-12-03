@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1965,
-  "updated_at": "2026-12-03T19:36:03.561804+00:00",
-  "next_id": 637,
+  "generation": 1966,
+  "updated_at": "2026-12-03T20:12:48.705423+00:00",
+  "next_id": 638,
   "records": [
     {
       "id": 1,
@@ -8445,6 +8445,19 @@
           "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df",
           "source": "blog.google",
           "request_id": "muse-intake-20261203-medgemma2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 637,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T20:12:48.705423+00:00",
+          "block": "Title: How OpenAI tests whether AI follows the rules\nURL: \nImage URL: https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill\nSummary: OpenAI uses repeatable tests, watches models during training and real work, and has AI auditors probe for rare failures. Each method catches different problems. A model that recognizes a test may behave differently on the job, so OpenAI combines evidence from all three.",
+          "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa",
+          "source": "OpenAI",
+          "request_id": "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a",
           "mode": "standard"
         }
       ]
@@ -18638,13 +18651,21 @@
       ]
     },
     "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T19:36:03.561804+00:00",
       "received_sequence": 576,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T20:12:48.705423+00:00",
+      "records": [
+        {
+          "id": 637,
+          "revision": 1,
+          "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa"
+        }
+      ]
     }
   },
   "batches": {
@@ -67391,6 +67412,21 @@
       "result": {
         "status": "received",
         "request_id": "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a"
+      }
+    },
+    "ffd488f3325c34ea630667f9d27bbd8897b84e1e2beb07bc1eddf8ab228ff270": {
+      "sha256": "695b137918b8202679f339eddb83a742fb3fecfa9d49cf6e50ef0bcc2e108d3a",
+      "result": {
+        "status": "finalized",
+        "request_id": "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a",
+        "records": [
+          {
+            "id": 637,
+            "revision": 1,
+            "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
