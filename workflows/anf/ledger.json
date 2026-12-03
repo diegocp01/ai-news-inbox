@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1944,
-  "updated_at": "2026-12-03T12:01:35+00:00",
-  "next_id": 630,
+  "generation": 1945,
+  "updated_at": "2026-12-03T12:04:15+00:00",
+  "next_id": 632,
   "records": [
     {
       "id": 1,
@@ -8352,6 +8352,32 @@
           "sha256": "4bb341eb152da1bd7a6076370f84f3b8ba0a2f1a63d3420aa2e0e704c5886752",
           "source": "Anthropic",
           "request_id": "ddb2ffe2fd0927217bbbc9a94ead25cb9c3f0d6b609a97a6025177780ebd129e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 630,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T12:04:15+00:00",
+          "block": "Title: Freehand tests a minimal framework for AI agents\nURL: https://arxiv.org/abs/2612.02442\nImage URL: https://arxiv.org/html/2612.02442v1/fig1_teaser.png\nSummary: The authors introduce Freehand, a minimal agent framework with self-managed memory, shell access and resource feedback. Across 11 frontier-model settings, they report a 5.1-point average score gain and 49% lower cost versus first-party frameworks. Weaker models favored the first-party frameworks; host permissions and sandboxing remain separate.",
+          "sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459",
+          "source": "arXiv",
+          "request_id": "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 631,
+      "revisions": [
+        {
+          "created_at": "2026-12-03T12:04:15+00:00",
+          "block": "Title: EmbodiVerse benchmarks AI control across 143 embodiments\nURL: https://arxiv.org/abs/2612.04362\nImage URL: https://arxiv.org/html/2612.04362v1/embodiverse-100.png\nSummary: The authors introduce 1,000 simulated tasks spanning 143 embodiments, including sensor and actuator disruptions. On a 100-task subset, the best tested system achieved 47% success, exposing gaps in physical control. Evaluation pauses during model inference and has no real-world validation, so simulation results do not establish deployment readiness.",
+          "sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a",
+          "source": "arXiv",
+          "request_id": "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f",
           "mode": "standard"
         }
       ]
@@ -18449,13 +18475,26 @@
       ]
     },
     "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-03T12:01:35+00:00",
       "received_sequence": 571,
       "expected_items": 2,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-03T12:04:15+00:00",
+      "records": [
+        {
+          "id": 630,
+          "revision": 1,
+          "sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459"
+        },
+        {
+          "id": 631,
+          "revision": 1,
+          "sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a"
+        }
+      ]
     }
   },
   "batches": {
@@ -66236,6 +66275,26 @@
       "result": {
         "status": "received",
         "request_id": "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f"
+      }
+    },
+    "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f-finalize": {
+      "sha256": "f7ed9658273b0fc5f882878224f618df110c89e622f257265fcc8f8b06fa1f46",
+      "result": {
+        "status": "finalized",
+        "request_id": "980ae497535c2c0df5fc654a29ee10885f97f4a1bd7502a7b12cdfe6fdcf822f",
+        "records": [
+          {
+            "id": 630,
+            "revision": 1,
+            "sha256": "b5b9b8f194ade92d96cd601219b9d3031138c01d3f31e3215b1d595147189459"
+          },
+          {
+            "id": 631,
+            "revision": 1,
+            "sha256": "6f7d28c91a3215af1f9a3b77fa9078f8feaa271379d2ad72927fce49a3de3c9a"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
