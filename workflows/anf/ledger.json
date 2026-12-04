@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2018,
-  "updated_at": "2026-12-04T22:34:45.996478+00:00",
-  "next_id": 653,
+  "generation": 2019,
+  "updated_at": "2026-12-04T22:35:12.449928+00:00",
+  "next_id": 654,
   "records": [
     {
       "id": 1,
@@ -8663,6 +8663,19 @@
           "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7",
           "source": "Liquid X post",
           "request_id": "muse-intake-20261204-shkreli-p-bqp",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 653,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T22:35:12.449928+00:00",
+          "block": "Title: OpenAI’s matrix math paper reveals a limit on checking for duplicates\nURL: https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/\nImage URL: https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg\nSummary: Researchers spotted a separate result in OpenAI’s matrix multiplication preprint. It implies that, for Boolean circuits with at most two inputs per gate, the gates needed to check a list for duplicates grow faster than the number of input bits. The bound is on circuit size, rather than how long an ordinary program takes to run.",
+          "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f",
+          "source": "New Scientist",
+          "request_id": "3d32825dd56337a98713e64472b688a1",
           "mode": "standard"
         }
       ]
@@ -19134,13 +19147,21 @@
       ]
     },
     "3d32825dd56337a98713e64472b688a1": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-04T22:34:45.996478+00:00",
       "received_sequence": 592,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T22:35:12.449928+00:00",
+      "records": [
+        {
+          "id": 653,
+          "revision": 1,
+          "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f"
+        }
+      ]
     }
   },
   "batches": {
@@ -69038,6 +69059,21 @@
       "result": {
         "status": "received",
         "request_id": "3d32825dd56337a98713e64472b688a1"
+      }
+    },
+    "7dcd9739d2e0050482f12b8fb6265f16": {
+      "sha256": "78ebb4223a3cb4b172c7407390d80e8742c505bb1a471b3731917b704b6f7b55",
+      "result": {
+        "status": "finalized",
+        "request_id": "3d32825dd56337a98713e64472b688a1",
+        "records": [
+          {
+            "id": 653,
+            "revision": 1,
+            "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
