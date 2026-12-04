@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1977,
-  "updated_at": "2026-12-04T02:23:15.404030+00:00",
-  "next_id": 640,
+  "generation": 1978,
+  "updated_at": "2026-12-04T02:42:15.948322+00:00",
+  "next_id": 641,
   "records": [
     {
       "id": 1,
@@ -8492,6 +8492,19 @@
           "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765",
           "source": "blog.google",
           "request_id": "muse-intake-20261203-google-labs-pillowfort",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 640,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T02:42:15.948322+00:00",
+          "block": "Title: AI-assisted DoorDash breach exposes user contact information\nURL: https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident\nImage URL: https://halacanada.ca/wp-content/uploads/2026/12/hc-20261203-230300-ohlp-1200x675.webp\nSummary: DoorDash says attackers used automated AI tools to access user data, mostly contact details like names, phone numbers and delivery addresses. Passwords and payment card information were not accessed. DoorDash says it shut down the unauthorized access, patched the affected systems and is warning users to watch for phishing.",
+          "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e",
+          "source": "DoorDash",
+          "request_id": "4d7be113c2920c6c2c1e8a4cca08072e",
           "mode": "standard"
         }
       ]
@@ -18753,13 +18766,21 @@
       ]
     },
     "4d7be113c2920c6c2c1e8a4cca08072e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-04T02:23:15.404030+00:00",
       "received_sequence": 580,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T02:42:15.948322+00:00",
+      "records": [
+        {
+          "id": 640,
+          "revision": 1,
+          "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+        }
+      ]
     }
   },
   "batches": {
@@ -67638,6 +67659,21 @@
       "result": {
         "status": "received",
         "request_id": "4d7be113c2920c6c2c1e8a4cca08072e"
+      }
+    },
+    "212427031821cdc81d63b10586cf7c9c": {
+      "sha256": "27bdf3f6deb094e1f3d38049a36b9720442043eaf9d66bf568a6d4fc78b101e0",
+      "result": {
+        "status": "finalized",
+        "request_id": "4d7be113c2920c6c2c1e8a4cca08072e",
+        "records": [
+          {
+            "id": 640,
+            "revision": 1,
+            "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
