@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1997,
-  "updated_at": "2026-12-04T20:11:36.838994+00:00",
-  "next_id": 646,
+  "generation": 1998,
+  "updated_at": "2026-12-04T20:12:22.240099+00:00",
+  "next_id": 647,
   "records": [
     {
       "id": 1,
@@ -8572,6 +8572,19 @@
           "sha256": "cb616cad4b69f41b8e6e3b6f6b7e1bafa801542aef58eb96ab01fceea16051b7",
           "source": "Sam McCandlish X post",
           "request_id": "muse-intake-20261204-mccandlish-compute",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 646,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T20:12:22.240099+00:00",
+          "block": "Title: Anthropic shares how Claude got better at predicting text\nURL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nImage URL: https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png\nSummary: Anthropic published Claude’s pretraining loss curve, showing how its models got better at predicting text. OpenAI’s curve also falls, but the labs use different data and scales, so the scores can’t be compared directly. Jared Kaplan argues that labs should also measure what models can do after training and how much they speed up AI research.",
+          "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835",
+          "source": "Anthropic",
+          "request_id": "c71d226b8af2aab972cb75a87dca4da6",
           "mode": "standard"
         }
       ]
@@ -18924,13 +18937,21 @@
       ]
     },
     "c71d226b8af2aab972cb75a87dca4da6": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-04T20:11:36.838994+00:00",
       "received_sequence": 585,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T20:12:22.240099+00:00",
+      "records": [
+        {
+          "id": 646,
+          "revision": 1,
+          "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835"
+        }
+      ]
     }
   },
   "batches": {
@@ -68590,6 +68611,21 @@
       "result": {
         "status": "received",
         "request_id": "c71d226b8af2aab972cb75a87dca4da6"
+      }
+    },
+    "7cb0c1568a915b2ac61541b90636c25b": {
+      "sha256": "12c285f0eab34fb972487f9ef703a5f3a3c2d62477769f98d1c7a7684cd036c7",
+      "result": {
+        "status": "finalized",
+        "request_id": "c71d226b8af2aab972cb75a87dca4da6",
+        "records": [
+          {
+            "id": 646,
+            "revision": 1,
+            "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
