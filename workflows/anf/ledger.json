@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2005,
-  "updated_at": "2026-12-04T20:52:36.218397+00:00",
-  "next_id": 649,
+  "generation": 2008,
+  "updated_at": "2026-12-04T20:55:59.977585+00:00",
+  "next_id": 650,
   "records": [
     {
       "id": 1,
@@ -8611,6 +8611,19 @@
           "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa",
           "source": "Grok Bot X post",
           "request_id": "muse-intake-20261204-grokbot-phone-calls",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 649,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T20:55:59.668401+00:00",
+          "block": "Title: Magic Path unveils Juice-1, first design taste model\nURL: \nImage URL: https://www.fsgameo.com/wp-content/uploads/replace/2025/05/30/9d687b8f800c6710a0473dbd57cf0ea2.jpeg\nSummary: Magic Path introduced Juice-1, the first design taste model, CEO Pietro Schirano announced. Unlike traditional language models, Juice was trained to reason and work like a designer. On the company's benchmark, Juice outperforms frontier models including Opus, Fable, Astra and Gemini 4. The benchmark is the company's own and has not been independently verified.",
+          "sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c",
+          "source": "Pietro Schirano X post",
+          "request_id": "muse-intake-20261204-juice1-design-taste-model",
           "mode": "standard"
         }
       ]
@@ -19010,6 +19023,23 @@
           "id": 648,
           "revision": 1,
           "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
+        }
+      ]
+    },
+    "muse-intake-20261204-juice1-design-taste-model": {
+      "status": "finalized",
+      "received_at": "2026-12-04T20:55:59.322930+00:00",
+      "received_sequence": 588,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T20:55:59.668401+00:00",
+      "records": [
+        {
+          "id": 649,
+          "revision": 1,
+          "sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c"
         }
       ]
     }
@@ -68767,6 +68797,40 @@
         },
         "editorial_sha256": "0107e0960d11ec7450cdd96829d246765d8fb542bd6c7a48b72d6cad2c089618"
       }
+    },
+    "muse-intake-20261204-juice1-design-taste-model-receive-8112": {
+      "sha256": "ddece4feb0f89c61d6e4b9e042ab39cb9195b114f2912a51bd3da4c5f56ce1b6",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-juice1-design-taste-model"
+      }
+    },
+    "muse-intake-20261204-juice1-design-taste-model-finalize-7799": {
+      "sha256": "f2f992d2dd103da78c8a7ac194dd73a020f9aa846f2f852d15a00efe7b48f308",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-juice1-design-taste-model",
+        "records": [
+          {
+            "id": 649,
+            "revision": 1,
+            "sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-juice1-design-taste-model-review-4890": {
+      "sha256": "fc0b2a1e64ccd79dcb9e781ac2e59cac02367e8eb116046d54a94922aa391172",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 649,
+          "revision": 1,
+          "sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c"
+        },
+        "editorial_sha256": "bc20a7f203de0eab0c9564dff72e31a9d26efcffb0ad93f1574b28389a83607a"
+      }
     }
   },
   "migration": {
@@ -84597,6 +84661,26 @@
         "sha256": "0107e0960d11ec7450cdd96829d246765d8fb542bd6c7a48b72d6cad2c089618",
         "reviewed_at": "2026-12-04T20:52:36.218397+00:00",
         "operation_id": "muse-intake-20261204-grokbot-phone-calls-review-3861"
+      }
+    ],
+    "649:1": [
+      {
+        "reference": {
+          "id": 649,
+          "revision": 1,
+          "sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: Juice-1 is a proprietary model from a startup, not an open model, a CS paper, or anything about APIs or parameters, so it is general under Diego's Dec 2 DS rule (Dec 4 refinement covers open model releases only). No 'New AI Model:' prefix: that is only for flagship tiers from Meta, Anthropic, OpenAI, SpaceX/xAI and Google DeepMind. muse-intake 2026-12-04: submitted by Diego via X link (@skirano status 2128907172826288167, Dec 4 17:39 UTC); tweet read via FxTwitter (HTTP 200). URL is empty: x.com is a forbidden domain, magicpath.ai is banned by the .ai suffix rule, and no same-story news article exists yet. Image is the second Google Images result for 'MagicPath AI' (first is magicpath.ai, forbidden): fsgameo.com MagicPath homepage screenshot, JPEG 2400x1350, curl HTTP 200, sha256 f3d43c6c. Ledger pre-check probe found zero Juice-1 matches; in-run duplicate check clean.",
+            "evidence_sha256": "3830d8d723913974c49a8301e0e6c26d698c13a3282c5985653fe5bca8c5b27c"
+          }
+        },
+        "sha256": "bc20a7f203de0eab0c9564dff72e31a9d26efcffb0ad93f1574b28389a83607a",
+        "reviewed_at": "2026-12-04T20:55:59.977585+00:00",
+        "operation_id": "muse-intake-20261204-juice1-design-taste-model-review-4890"
       }
     ]
   }
