@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2002,
-  "updated_at": "2026-12-04T20:45:53.195992+00:00",
-  "next_id": 648,
+  "generation": 2005,
+  "updated_at": "2026-12-04T20:52:36.218397+00:00",
+  "next_id": 649,
   "records": [
     {
       "id": 1,
@@ -8598,6 +8598,19 @@
           "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a",
           "source": "ClaudeDevs X post",
           "request_id": "muse-intake-20261204-claude-code-claudemd",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 648,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T20:52:35.921654+00:00",
+          "block": "Title: Grok Bot can now make calls from your number\nURL: \nImage URL: https://www.fantuanforai.com/_next/image?url=%2Farticles%2F2026-09-05-grok-bot%2Fimages%2F01-01-case-08-internal-use-cases.png&w=828&q=75&dpl=dpl_3Nfm86YqC2Umqb3wDaCduk4iVxSP\nSummary: Grok Bot shipped quality-of-life updates, the company announced. Grok Bot can now make calls from your own phone number, letting the agent reach people directly on your behalf. The announcement names phone calling as the headline update, with more quality-of-life changes included. How the calling works was not specified in the post.",
+          "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa",
+          "source": "Grok Bot X post",
+          "request_id": "muse-intake-20261204-grokbot-phone-calls",
           "mode": "standard"
         }
       ]
@@ -18980,6 +18993,23 @@
           "id": 647,
           "revision": 1,
           "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
+        }
+      ]
+    },
+    "muse-intake-20261204-grokbot-phone-calls": {
+      "status": "finalized",
+      "received_at": "2026-12-04T20:52:35.610042+00:00",
+      "received_sequence": 587,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T20:52:35.921654+00:00",
+      "records": [
+        {
+          "id": 648,
+          "revision": 1,
+          "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
         }
       ]
     }
@@ -68703,6 +68733,40 @@
         },
         "editorial_sha256": "33d4b7668fbe0a3a5ad245483c0bb8b2e6e32609e8c3f27dda703d1a5bbded5a"
       }
+    },
+    "muse-intake-20261204-grokbot-phone-calls-receive-8853": {
+      "sha256": "24b722b2297ab18a3345211f265e87eaaef58e97b5cd25de9b718e02db5da04e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-grokbot-phone-calls"
+      }
+    },
+    "muse-intake-20261204-grokbot-phone-calls-finalize-6652": {
+      "sha256": "7cf8f8e893918cd6ff7dd76aea9bf0c787d19a780258fc128fd0907c29114a5a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-grokbot-phone-calls",
+        "records": [
+          {
+            "id": 648,
+            "revision": 1,
+            "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-grokbot-phone-calls-review-3861": {
+      "sha256": "6c9aa386dc99ea686da26709ac003a312ad29c9510f930bb9e2c3fd9d223225b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 648,
+          "revision": 1,
+          "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
+        },
+        "editorial_sha256": "0107e0960d11ec7450cdd96829d246765d8fb542bd6c7a48b72d6cad2c089618"
+      }
     }
   },
   "migration": {
@@ -84513,6 +84577,26 @@
         "sha256": "33d4b7668fbe0a3a5ad245483c0bb8b2e6e32609e8c3f27dda703d1a5bbded5a",
         "reviewed_at": "2026-12-04T20:45:53.195992+00:00",
         "operation_id": "muse-intake-20261204-claude-code-claudemd-review-9461"
+      }
+    ],
+    "648:1": [
+      {
+        "reference": {
+          "id": 648,
+          "revision": 1,
+          "sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: the Grok Bot phone-calling update is a product feature release. It is not an open source model, a CS paper, or anything about APIs or parameters, so it is general under Diego's Dec 2 DS rule (Dec 4 refinement covers open model releases only). muse-intake 2026-12-04: submitted by Diego via X link (@bot status 2128928386970255681, Dec 4 19:04 UTC); tweet read via FxTwitter (HTTP 200). URL is empty: x.com is a forbidden domain and no same-story news article exists yet (search returned only third-party MCP phone guides, a different thing). Image is the first Google Images result for 'Grok Bot': fantuanforai.com logo graphic, PNG 828x466, curl HTTP 200, sha256 615bafe6. Ledger pre-check probe found zero 'own phone number' matches; in-run duplicate check clean. Related: records 220/330/336 cover Grok Bot phone calling generally; this is the own-number caller ID, which record 220 left open.",
+            "evidence_sha256": "a2c993b4a7cda656502ddf1022efa1d159e8acb1f4987ecc625b36fe54ed2aaa"
+          }
+        },
+        "sha256": "0107e0960d11ec7450cdd96829d246765d8fb542bd6c7a48b72d6cad2c089618",
+        "reviewed_at": "2026-12-04T20:52:36.218397+00:00",
+        "operation_id": "muse-intake-20261204-grokbot-phone-calls-review-3861"
       }
     ]
   }
