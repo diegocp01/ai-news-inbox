@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1998,
-  "updated_at": "2026-12-04T20:12:22.240099+00:00",
+  "generation": 1999,
+  "updated_at": "2026-12-04T20:12:42.901259+00:00",
   "next_id": 647,
   "records": [
     {
@@ -68627,6 +68627,18 @@
         ],
         "duplicates": []
       }
+    },
+    "cc8bcc6c120d1260e400a7b9cf3753e2": {
+      "sha256": "5675e4fae09c28fa0d537677adc938b732cf0cd62f22281e93076fe1b29192b5",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 646,
+          "revision": 1,
+          "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835"
+        },
+        "editorial_sha256": "dcb846f03205803149e7929bd07c7fea903581f2d15d2893f00139178c27442e"
+      }
     }
   },
   "migration": {
@@ -84397,6 +84409,26 @@
         "sha256": "67ccdd5334b3ff24123281cff58c7a1bf3965a987b30b36813b723d776df4a4a",
         "reviewed_at": "2026-12-04T18:02:39.490624+00:00",
         "operation_id": "muse-intake-20261204-mccandlish-compute-review-7602"
+      }
+    ],
+    "646:1": [
+      {
+        "reference": {
+          "id": 646,
+          "revision": 1,
+          "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The article publishes pretraining-loss curves and evaluates how to measure model capabilities and research acceleration.",
+            "evidence_sha256": "763e11eb000c727a293cffd3865cc23b1e9d5ac454fde5f920c775214d4f686d"
+          }
+        },
+        "sha256": "dcb846f03205803149e7929bd07c7fea903581f2d15d2893f00139178c27442e",
+        "reviewed_at": "2026-12-04T20:12:42.901259+00:00",
+        "operation_id": "cc8bcc6c120d1260e400a7b9cf3753e2"
       }
     ]
   }
