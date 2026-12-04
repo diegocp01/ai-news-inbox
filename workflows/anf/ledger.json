@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1986,
-  "updated_at": "2026-12-04T13:02:10.991567+00:00",
+  "generation": 1987,
+  "updated_at": "2026-12-04T13:02:30.904104+00:00",
   "next_id": 644,
   "records": [
     {
@@ -32204,9 +32204,263 @@
       },
       "acknowledged_at": "2026-12-03T13:18:55.302915+00:00",
       "checkpoint_after": 633
+    },
+    "9f38f2853bfafca8d366361c": {
+      "batch_id": "9f38f2853bfafca8d366361c",
+      "status": "prepared",
+      "checkpoint_before": 633,
+      "prepared_at": "2026-12-04T13:02:30.904104+00:00",
+      "intake_cutoff": 582,
+      "records": [
+        {
+          "id": 634,
+          "revision": 1,
+          "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be"
+        },
+        {
+          "id": 635,
+          "revision": 1,
+          "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+        },
+        {
+          "id": 636,
+          "revision": 1,
+          "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+        },
+        {
+          "id": 637,
+          "revision": 2,
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        },
+        {
+          "id": 638,
+          "revision": 1,
+          "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+        },
+        {
+          "id": 639,
+          "revision": 1,
+          "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+        },
+        {
+          "id": 640,
+          "revision": 1,
+          "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+        },
+        {
+          "id": 641,
+          "revision": 1,
+          "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+        },
+        {
+          "id": 642,
+          "revision": 1,
+          "sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+        },
+        {
+          "id": 643,
+          "revision": 1,
+          "sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+        }
+      ],
+      "first_id": 634,
+      "last_id": 643,
+      "count": 10,
+      "txt_path": "workflows/anf/batches/9f38f2853bfafca8d366361c.txt",
+      "json_path": "workflows/anf/batches/9f38f2853bfafca8d366361c.json",
+      "txt_sha256": "761b45ecd4ed7a764cce9911f169bb56e019638a818a6e3d6afb6b4b7266b6e8",
+      "json_sha256": "fec5339332d9306db9922a231fffc29249c1287d832a73fce9a2821c7bd7abea",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Public design model announcement and demonstration, without methods, technical usage or API instructions.",
+            "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af"
+          },
+          "quality": {
+            "article": {
+              "url": "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/",
+              "final_url": "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/",
+              "redirect_chain": [
+                "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/"
+              ],
+              "checked_at": "2026-12-03T16:13:49.822075+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af",
+              "same_event": true
+            },
+            "image": {
+              "url": "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880",
+              "final_url": "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880",
+              "redirect_chain": [
+                "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880"
+              ],
+              "checked_at": "2026-12-03T16:13:49.822075+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af",
+              "content_type": "image/png",
+              "width": 3200,
+              "height": 1880,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "82bbf088e102ff599b80b08fe9a1a4f3c62593c6cca6be8d9d6d66356b7ae451",
+              "relevance": "story_specific",
+              "relevance_note": "Contra Labs original comparison chart features Gestalt in its stealth benchmark result.",
+              "story_specific_available": true
+            }
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Model launch with technical report, sparse mixture-of-experts architecture and SSD-backed attention cache design.",
+            "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0"
+          },
+          "quality": {
+            "article": {
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+              "final_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+              "redirect_chain": [
+                "https://github.com/MiniMax-AI/MiniMax-M4"
+              ],
+              "checked_at": "2026-12-03T16:16:43.959432+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+              "same_event": true
+            },
+            "image": {
+              "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+              "final_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+              "redirect_chain": [
+                "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png"
+              ],
+              "checked_at": "2026-12-03T16:16:43.959432+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+              "content_type": "image/png",
+              "width": 2389,
+              "height": 1155,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "850d5947a16d6214d8223e6720b32b4a0d789bff491e44c17ad0e464b086dc49",
+              "relevance": "story_specific",
+              "relevance_note": "MiniMax technical report chart shows M4 benchmark results and decoding throughput.",
+              "story_specific_available": true
+            }
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience healthcare story, not a technical one: MedGemma 2 is an open model, but like CellGemma (records 591/609), its subject is clinical applications, not computing. The news is what developers can build for clinicians, not model architecture or APIs. Per Diego's Dec 2 DS rule, openness alone does not make a story technical. muse-intake 2026-12-03: submitted by Diego via X link (@sundarpichai status 2128536733155479702, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full); tweet has no URL, video is on forbidden twimg.com. Image is the blog hero (storage.googleapis.com, 1200x675, curl HTTP 200, sha256 a6266685). Ledger pre-check probe found zero MedGemma 2 matches; in-run duplicate check clean.",
+            "evidence_sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This AI safety explainer is for a broad audience; it describes the benefits and limitations of three approaches without offering a technical implementation.",
+            "evidence_sha256": "a7914aa2bbdaeac2e6cdd1346089daa1c31e6a6573817c6c83fd16a1f34caf97"
+          },
+          "quality": {
+            "article": {
+              "url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+              "final_url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+              "redirect_chain": [
+                "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits"
+              ],
+              "same_event": true,
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "checked_at": "2026-12-04T00:12:22.824125+00:00",
+              "evidence_sha256": "9d6b1749ae0f7db19888c41da812f24fe97161d61c3a160232879026c3c8aba0"
+            },
+            "image": {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "final_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "redirect_chain": [
+                "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+              ],
+              "checked_at": "2026-12-03T20:13:17.285956+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "b2d30cea3aabeb56aedabdaa554c1515701bd3ae8396520e019f5be0e0857d3f",
+              "content_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "452677a6969bd6e08478816db4d4a8d4db772f2687d5e1e16d38c156fbc98aab",
+              "relevance": "story_specific",
+              "relevance_note": "The official cover shows the exact article title in white on a blue and purple background."
+            }
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience national-security story, not a technical one: the news is the NSA's reported request that two AI labs pause cryptographic research, a government policy development. It is not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the cryptography angle is the policy context, not a computing result. Consistent with record 613 (NSA quantum-resistant security, general). muse-intake 2026-12-03: submitted by Diego via X link (@Polymarket status 2128574535171719216, Dec 3); tweet read via FxTwitter (HTTP 200). URL empty: three searches found no same-story article; the FT piece covers the Dec 2 alert (records 613/629), a related story. Image is the second Google Images result for the NSA headquarters (first, 480x480, fails the 600x315 minimums; this one 720x405, curl HTTP 200, sha256 a8a8bd3d). Ledger pre-check probe found zero pause-request matches; in-run duplicate check clean.",
+            "evidence_sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience product launch, not a technical one: Pillowfort is an experimental game creation canvas for game makers, not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the AI (Gemini 4) is the instrument powering a creator tool, not the subject of a computing story. muse-intake 2026-12-03: submitted by Diego via X link (@GoogleLabs status 2128554301614420249, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full). Image is the blog's own Pillowfort still (storage.googleapis.com, 1300x731, curl HTTP 200, sha256 d1ad46fe); Google Images returned only off-topic results. Ledger pre-check probe found zero Pillowfort matches; in-run duplicate check clean.",
+            "evidence_sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer privacy and business impact; no technical method is described.",
+            "evidence_sha256": "21e65895d53e79a2fb1f2cf826b3b289414837c4d8d4caa865037c26c97e2b6f"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A technical story: Qwen4-35B-A3B is an open-weight model under Apache 2.0, and open source models are explicitly ds:true under Diego's Dec 2 DS rule. The subject is the model itself (architecture, parameters, context window), not AI applied to another field. muse-intake 2026-12-03: submitted by Diego via X link (@Alibaba_Qwen status 2128672205282435077, Dec 4 02:06 UTC); tweet read via FxTwitter (HTTP 200). URL is the official ModelScope model page (curl HTTP 200); the tweet's Hugging Face link is a forbidden domain and no same-story news article exists yet. Image is the first Google Images result for 'Qwen4 Alibaba' (ig.com Qwen branding photo, WebP 6603x4402, curl HTTP 200, sha256 f5d20059). Ledger pre-check probe found zero Qwen4-35B matches; in-run duplicate check clean.",
+            "evidence_sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Apple, Google, OpenAI and other companies urged faster adoption of encryption designed to resist quantum computers. U.S. agencies said AI companies disclosed discoveries affecting some encryption currently used, but assessed no immediate and widespread threat. Cloudflare said it brought forward its target for completing its post-quantum transition from 2029 to the end of 2027. This is industry and policy news about the transition to post-quantum encryption, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Nvidia CEO Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled into China. Questioned about his affair with Alice Huang, he said he had not believed she was a Chinese spy and denied sharing confidential information with her. He also said stopping smuggling requires cooperation between industry and government. This is political and business news about a Senate hearing on export controls, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-04T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "9f38f2853bfafca8d366361c",
   "replacement_batch": null,
   "checkpoint": 633,
   "checkpoint_history": [
@@ -67852,6 +68106,267 @@
           "sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
         },
         "editorial_sha256": "319963ceaadd7eec4f0e001e5336c852d96f793c45c133ccab26ec7c873933a9"
+      }
+    },
+    "muse-compile-20261204-1302-5967": {
+      "sha256": "dcaabc22b5c80b7015a45d858429e5b6a8a4067fc1bcf5cc9e9cb472b0b4aa40",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "9f38f2853bfafca8d366361c",
+          "status": "prepared",
+          "checkpoint_before": 633,
+          "prepared_at": "2026-12-04T13:02:30.904104+00:00",
+          "intake_cutoff": 582,
+          "records": [
+            {
+              "id": 634,
+              "revision": 1,
+              "sha256": "a0a285f17ada32c33a718014d8880feea4250cf72db706a4e9fc79f5539c37be"
+            },
+            {
+              "id": 635,
+              "revision": 1,
+              "sha256": "a0e1e7498afd820f77d8d7861d4c62fa9640eae3d258bac34e7c61213eb85a32"
+            },
+            {
+              "id": 636,
+              "revision": 1,
+              "sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+            },
+            {
+              "id": 637,
+              "revision": 2,
+              "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+            },
+            {
+              "id": 638,
+              "revision": 1,
+              "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+            },
+            {
+              "id": 639,
+              "revision": 1,
+              "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+            },
+            {
+              "id": 640,
+              "revision": 1,
+              "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+            },
+            {
+              "id": 641,
+              "revision": 1,
+              "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+            },
+            {
+              "id": 642,
+              "revision": 1,
+              "sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+            },
+            {
+              "id": 643,
+              "revision": 1,
+              "sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+            }
+          ],
+          "first_id": 634,
+          "last_id": 643,
+          "count": 10,
+          "txt_path": "workflows/anf/batches/9f38f2853bfafca8d366361c.txt",
+          "json_path": "workflows/anf/batches/9f38f2853bfafca8d366361c.json",
+          "txt_sha256": "761b45ecd4ed7a764cce9911f169bb56e019638a818a6e3d6afb6b4b7266b6e8",
+          "json_sha256": "fec5339332d9306db9922a231fffc29249c1287d832a73fce9a2821c7bd7abea",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Public design model announcement and demonstration, without methods, technical usage or API instructions.",
+                "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af"
+              },
+              "quality": {
+                "article": {
+                  "url": "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/",
+                  "final_url": "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/",
+                  "redirect_chain": [
+                    "https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/"
+                  ],
+                  "checked_at": "2026-12-03T16:13:49.822075+00:00",
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af",
+                  "same_event": true
+                },
+                "image": {
+                  "url": "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880",
+                  "final_url": "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880",
+                  "redirect_chain": [
+                    "https://framerusercontent.com/images/q55w1QO6sd2oFaB0jOO3TC3vbTY.png?width=3200&height=1880"
+                  ],
+                  "checked_at": "2026-12-03T16:13:49.822075+00:00",
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "evidence_sha256": "a56bb52d76ce3a623a91542c3e5a057b3148cf955ef30cea4df1f16ec299b7af",
+                  "content_type": "image/png",
+                  "width": 3200,
+                  "height": 1880,
+                  "pixels_inspected": true,
+                  "image_bytes_sha256": "82bbf088e102ff599b80b08fe9a1a4f3c62593c6cca6be8d9d6d66356b7ae451",
+                  "relevance": "story_specific",
+                  "relevance_note": "Contra Labs original comparison chart features Gestalt in its stealth benchmark result.",
+                  "story_specific_available": true
+                }
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Model launch with technical report, sparse mixture-of-experts architecture and SSD-backed attention cache design.",
+                "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0"
+              },
+              "quality": {
+                "article": {
+                  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+                  "final_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+                  "redirect_chain": [
+                    "https://github.com/MiniMax-AI/MiniMax-M4"
+                  ],
+                  "checked_at": "2026-12-03T16:16:43.959432+00:00",
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+                  "same_event": true
+                },
+                "image": {
+                  "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+                  "final_url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png",
+                  "redirect_chain": [
+                    "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/refs/heads/main/figures/M4.png"
+                  ],
+                  "checked_at": "2026-12-03T16:16:43.959432+00:00",
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "evidence_sha256": "ba6d761180e5b8944821127335f7ed3ab9994a97bc7b0796da8d40f4dedd71a0",
+                  "content_type": "image/png",
+                  "width": 2389,
+                  "height": 1155,
+                  "pixels_inspected": true,
+                  "image_bytes_sha256": "850d5947a16d6214d8223e6720b32b4a0d789bff491e44c17ad0e464b086dc49",
+                  "relevance": "story_specific",
+                  "relevance_note": "MiniMax technical report chart shows M4 benchmark results and decoding throughput.",
+                  "story_specific_available": true
+                }
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A general-audience healthcare story, not a technical one: MedGemma 2 is an open model, but like CellGemma (records 591/609), its subject is clinical applications, not computing. The news is what developers can build for clinicians, not model architecture or APIs. Per Diego's Dec 2 DS rule, openness alone does not make a story technical. muse-intake 2026-12-03: submitted by Diego via X link (@sundarpichai status 2128536733155479702, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full); tweet has no URL, video is on forbidden twimg.com. Image is the blog hero (storage.googleapis.com, 1200x675, curl HTTP 200, sha256 a6266685). Ledger pre-check probe found zero MedGemma 2 matches; in-run duplicate check clean.",
+                "evidence_sha256": "b6e4420bf645e6db3557d584c3a91ca584974a3d9b281546d3761e531fc531df"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "This AI safety explainer is for a broad audience; it describes the benefits and limitations of three approaches without offering a technical implementation.",
+                "evidence_sha256": "a7914aa2bbdaeac2e6cdd1346089daa1c31e6a6573817c6c83fd16a1f34caf97"
+              },
+              "quality": {
+                "article": {
+                  "url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+                  "final_url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+                  "redirect_chain": [
+                    "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits"
+                  ],
+                  "same_event": true,
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "checked_at": "2026-12-04T00:12:22.824125+00:00",
+                  "evidence_sha256": "9d6b1749ae0f7db19888c41da812f24fe97161d61c3a160232879026c3c8aba0"
+                },
+                "image": {
+                  "url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+                  "final_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+                  "redirect_chain": [
+                    "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+                  ],
+                  "checked_at": "2026-12-03T20:13:17.285956+00:00",
+                  "status": "accessible_here",
+                  "chase_status": "unknown",
+                  "evidence_sha256": "b2d30cea3aabeb56aedabdaa554c1515701bd3ae8396520e019f5be0e0857d3f",
+                  "content_type": "image/png",
+                  "width": 1600,
+                  "height": 900,
+                  "pixels_inspected": true,
+                  "image_bytes_sha256": "452677a6969bd6e08478816db4d4a8d4db772f2687d5e1e16d38c156fbc98aab",
+                  "relevance": "story_specific",
+                  "relevance_note": "The official cover shows the exact article title in white on a blue and purple background."
+                }
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A general-audience national-security story, not a technical one: the news is the NSA's reported request that two AI labs pause cryptographic research, a government policy development. It is not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the cryptography angle is the policy context, not a computing result. Consistent with record 613 (NSA quantum-resistant security, general). muse-intake 2026-12-03: submitted by Diego via X link (@Polymarket status 2128574535171719216, Dec 3); tweet read via FxTwitter (HTTP 200). URL empty: three searches found no same-story article; the FT piece covers the Dec 2 alert (records 613/629), a related story. Image is the second Google Images result for the NSA headquarters (first, 480x480, fails the 600x315 minimums; this one 720x405, curl HTTP 200, sha256 a8a8bd3d). Ledger pre-check probe found zero pause-request matches; in-run duplicate check clean.",
+                "evidence_sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A general-audience product launch, not a technical one: Pillowfort is an experimental game creation canvas for game makers, not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the AI (Gemini 4) is the instrument powering a creator tool, not the subject of a computing story. muse-intake 2026-12-03: submitted by Diego via X link (@GoogleLabs status 2128554301614420249, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full). Image is the blog's own Pillowfort still (storage.googleapis.com, 1300x731, curl HTTP 200, sha256 d1ad46fe); Google Images returned only off-topic results. Ledger pre-check probe found zero Pillowfort matches; in-run duplicate check clean.",
+                "evidence_sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer privacy and business impact; no technical method is described.",
+                "evidence_sha256": "21e65895d53e79a2fb1f2cf826b3b289414837c4d8d4caa865037c26c97e2b6f"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "A technical story: Qwen4-35B-A3B is an open-weight model under Apache 2.0, and open source models are explicitly ds:true under Diego's Dec 2 DS rule. The subject is the model itself (architecture, parameters, context window), not AI applied to another field. muse-intake 2026-12-03: submitted by Diego via X link (@Alibaba_Qwen status 2128672205282435077, Dec 4 02:06 UTC); tweet read via FxTwitter (HTTP 200). URL is the official ModelScope model page (curl HTTP 200); the tweet's Hugging Face link is a forbidden domain and no same-story news article exists yet. Image is the first Google Images result for 'Qwen4 Alibaba' (ig.com Qwen branding photo, WebP 6603x4402, curl HTTP 200, sha256 f5d20059). Ledger pre-check probe found zero Qwen4-35B matches; in-run duplicate check clean.",
+                "evidence_sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Apple, Google, OpenAI and other companies urged faster adoption of encryption designed to resist quantum computers. U.S. agencies said AI companies disclosed discoveries affecting some encryption currently used, but assessed no immediate and widespread threat. Cloudflare said it brought forward its target for completing its post-quantum transition from 2029 to the end of 2027. This is industry and policy news about the transition to post-quantum encryption, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Nvidia CEO Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled into China. Questioned about his affair with Alice Huang, he said he had not believed she was a Chinese spy and denied sharing confidential information with her. He also said stopping smuggling requires cooperation between industry and government. This is political and business news about a Senate hearing on export controls, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-04T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
