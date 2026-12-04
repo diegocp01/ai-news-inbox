@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1973,
-  "updated_at": "2026-12-04T00:12:22.824125+00:00",
-  "next_id": 639,
+  "generation": 1976,
+  "updated_at": "2026-12-04T02:19:54.188081+00:00",
+  "next_id": 640,
   "records": [
     {
       "id": 1,
@@ -8479,6 +8479,19 @@
           "sha256": "2071e8f4d1e782929c439c7fdc4908650c00a2ae6dfaf0da270830b4d63a64ed",
           "source": "Polymarket X post",
           "request_id": "muse-intake-20261203-nsa-pause-crypto",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 639,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T02:19:53.876787+00:00",
+          "block": "Title: Google Labs launches Pillowfort AI game creation canvas\nURL: https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png\nSummary: Google Labs launched Pillowfort, an experimental canvas for building 2D and 3D games with AI. Built on Gemini 4, it turns ideas or sketches into playable, remixable games while keeping creators in control of mechanics, art, and feel. It is open to users 18 and older in seven countries, with a waitlist elsewhere.",
+          "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765",
+          "source": "blog.google",
+          "request_id": "muse-intake-20261203-google-labs-pillowfort",
           "mode": "standard"
         }
       ]
@@ -18719,6 +18732,23 @@
           "id": 637,
           "revision": 2,
           "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        }
+      ]
+    },
+    "muse-intake-20261203-google-labs-pillowfort": {
+      "status": "finalized",
+      "received_at": "2026-12-04T02:19:53.561046+00:00",
+      "received_sequence": 579,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T02:19:53.876787+00:00",
+      "records": [
+        {
+          "id": 639,
+          "revision": 1,
+          "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
         }
       ]
     }
@@ -67559,6 +67589,40 @@
         },
         "editorial_sha256": "b54385489b320a65781397a7739307f93cd994042c1e27f859bbb68078d15a13"
       }
+    },
+    "muse-intake-20261203-google-labs-pillowfort-receive-5464": {
+      "sha256": "89dbaeb232069a33c87163bb0bade77ccaa996266b16997c925a84c8b61ca796",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261203-google-labs-pillowfort"
+      }
+    },
+    "muse-intake-20261203-google-labs-pillowfort-finalize-9580": {
+      "sha256": "7722c070a3f9aa1075af6e2f529597a6886070707013997ae6bb8de3a901e3c9",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261203-google-labs-pillowfort",
+        "records": [
+          {
+            "id": 639,
+            "revision": 1,
+            "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261203-google-labs-pillowfort-review-8478": {
+      "sha256": "7fbd72db158e77fec79caf4007c76764842c5c1365b45fbd4bc75d5cf6930c89",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 639,
+          "revision": 1,
+          "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+        },
+        "editorial_sha256": "c9b8c0e0bf9b5a7fde460d7a52504cf027c2b2f4d4fd4f28029405c1ab62d5f8"
+      }
     }
   },
   "migration": {
@@ -83189,6 +83253,26 @@
         "sha256": "b54385489b320a65781397a7739307f93cd994042c1e27f859bbb68078d15a13",
         "reviewed_at": "2026-12-04T00:12:22.824125+00:00",
         "operation_id": "dba0990f6b68eb7eb6fa20e543f0939727a442628de3438c772eb898661df636"
+      }
+    ],
+    "639:1": [
+      {
+        "reference": {
+          "id": 639,
+          "revision": 1,
+          "sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general-audience product launch, not a technical one: Pillowfort is an experimental game creation canvas for game makers, not an open source model, a computer science paper, or anything about APIs or parameters. Per Diego's Dec 2 DS rule, the AI (Gemini 4) is the instrument powering a creator tool, not the subject of a computing story. muse-intake 2026-12-03: submitted by Diego via X link (@GoogleLabs status 2128554301614420249, Dec 3); tweet read via FxTwitter (HTTP 200). URL is the Google blog announcement (read in full). Image is the blog's own Pillowfort still (storage.googleapis.com, 1300x731, curl HTTP 200, sha256 d1ad46fe); Google Images returned only off-topic results. Ledger pre-check probe found zero Pillowfort matches; in-run duplicate check clean.",
+            "evidence_sha256": "b9f4146682fd839b64c5aa9bb0db334eca39b4ae8e04d7527c62a955a02eb765"
+          }
+        },
+        "sha256": "c9b8c0e0bf9b5a7fde460d7a52504cf027c2b2f4d4fd4f28029405c1ab62d5f8",
+        "reviewed_at": "2026-12-04T02:19:54.188081+00:00",
+        "operation_id": "muse-intake-20261203-google-labs-pillowfort-review-8478"
       }
     ]
   }
