@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1984,
-  "updated_at": "2026-12-04T12:41:38.525377+00:00",
+  "generation": 1986,
+  "updated_at": "2026-12-04T13:02:10.991567+00:00",
   "next_id": 644,
   "records": [
     {
@@ -67829,6 +67829,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261204-642-1464": {
+      "sha256": "cbb9964e0c5e4cb86ac1bb90f4a9b3849b9ca38841e775aa99d7225106bb273a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 642,
+          "revision": 1,
+          "sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+        },
+        "editorial_sha256": "439afa36f6cc4cd14c30f7d563543bb37099b10d252148dfacd46ce57ff6e7a1"
+      }
+    },
+    "muse-backfill-20261204-643-5521": {
+      "sha256": "75aa7600abddc6a66d4856974c9ef620a1dd5d8f5a26d50f7eb915e7c593cc34",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 643,
+          "revision": 1,
+          "sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+        },
+        "editorial_sha256": "319963ceaadd7eec4f0e001e5336c852d96f793c45c133ccab26ec7c873933a9"
+      }
     }
   },
   "migration": {
@@ -83519,6 +83543,46 @@
         "sha256": "75f28103572d28647d8d25e49089a6550aa46be67e0c51a93cd2995c63d2f17c",
         "reviewed_at": "2026-12-04T02:48:17.768693+00:00",
         "operation_id": "muse-intake-20261203-qwen4-35b-a3b-review-9639"
+      }
+    ],
+    "642:1": [
+      {
+        "reference": {
+          "id": 642,
+          "revision": 1,
+          "sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Apple, Google, OpenAI and other companies urged faster adoption of encryption designed to resist quantum computers. U.S. agencies said AI companies disclosed discoveries affecting some encryption currently used, but assessed no immediate and widespread threat. Cloudflare said it brought forward its target for completing its post-quantum transition from 2029 to the end of 2027. This is industry and policy news about the transition to post-quantum encryption, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "38c8c0a65076ce66d2b1206aa6bd53afdf94d0533f020caa8f1ed4b94877e9e9"
+          }
+        },
+        "sha256": "439afa36f6cc4cd14c30f7d563543bb37099b10d252148dfacd46ce57ff6e7a1",
+        "reviewed_at": "2026-12-04T13:02:10.653832+00:00",
+        "operation_id": "muse-backfill-20261204-642-1464"
+      }
+    ],
+    "643:1": [
+      {
+        "reference": {
+          "id": 643,
+          "revision": 1,
+          "sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Nvidia CEO Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled into China. Questioned about his affair with Alice Huang, he said he had not believed she was a Chinese spy and denied sharing confidential information with her. He also said stopping smuggling requires cooperation between industry and government. This is political and business news about a Senate hearing on export controls, for a general audience. muse-compile-backfill 2026-12-04: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "da64a5d641f439a06ac6c1c834eadb68a65693c6211388016bd1019e99ce41ef"
+          }
+        },
+        "sha256": "319963ceaadd7eec4f0e001e5336c852d96f793c45c133ccab26ec7c873933a9",
+        "reviewed_at": "2026-12-04T13:02:10.991567+00:00",
+        "operation_id": "muse-backfill-20261204-643-5521"
       }
     ]
   }
