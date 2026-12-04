@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1999,
-  "updated_at": "2026-12-04T20:12:42.901259+00:00",
-  "next_id": 647,
+  "generation": 2002,
+  "updated_at": "2026-12-04T20:45:53.195992+00:00",
+  "next_id": 648,
   "records": [
     {
       "id": 1,
@@ -8585,6 +8585,19 @@
           "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835",
           "source": "Anthropic",
           "request_id": "c71d226b8af2aab972cb75a87dca4da6",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 647,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T20:45:52.901285+00:00",
+          "block": "Title: Claude Code desktop app now drafts your CLAUDE.md\nURL: \nImage URL: https://thetricontinental.org/wp-content/uploads/2026/06/10-How-to-Present-Your-Research-From-Notes-to-Slides-17.png\nSummary: Anthropic shipped improvements to the Claude Code desktop app, the company announced. Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. The features are available on paid plans for local folders, as part of a round of quality-of-life updates.",
+          "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a",
+          "source": "ClaudeDevs X post",
+          "request_id": "muse-intake-20261204-claude-code-claudemd",
           "mode": "standard"
         }
       ]
@@ -18950,6 +18963,23 @@
           "id": 646,
           "revision": 1,
           "sha256": "aa997c1eb46a3efc8d56736b86366f49f67f872511acccb7e2ee912138e0b835"
+        }
+      ]
+    },
+    "muse-intake-20261204-claude-code-claudemd": {
+      "status": "finalized",
+      "received_at": "2026-12-04T20:45:52.547711+00:00",
+      "received_sequence": 586,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T20:45:52.901285+00:00",
+      "records": [
+        {
+          "id": 647,
+          "revision": 1,
+          "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
         }
       ]
     }
@@ -68639,6 +68669,40 @@
         },
         "editorial_sha256": "dcb846f03205803149e7929bd07c7fea903581f2d15d2893f00139178c27442e"
       }
+    },
+    "muse-intake-20261204-claude-code-claudemd-receive-3847": {
+      "sha256": "3b38414927228e9d1747a45f7a5b3b8b6342253950b384305520ae26aaddc7f6",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-claude-code-claudemd"
+      }
+    },
+    "muse-intake-20261204-claude-code-claudemd-finalize-5989": {
+      "sha256": "69dc19069d7aa1ef6ac5cf927ba9618454f38d0480f718b9b804500571f05ef5",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-claude-code-claudemd",
+        "records": [
+          {
+            "id": 647,
+            "revision": 1,
+            "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-claude-code-claudemd-review-9461": {
+      "sha256": "28924928c37395b70443590ffeccb886618f57d8caeaced50123ed4b6be01cc8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 647,
+          "revision": 1,
+          "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
+        },
+        "editorial_sha256": "33d4b7668fbe0a3a5ad245483c0bb8b2e6e32609e8c3f27dda703d1a5bbded5a"
+      }
     }
   },
   "migration": {
@@ -84429,6 +84493,26 @@
         "sha256": "dcb846f03205803149e7929bd07c7fea903581f2d15d2893f00139178c27442e",
         "reviewed_at": "2026-12-04T20:12:42.901259+00:00",
         "operation_id": "cc8bcc6c120d1260e400a7b9cf3753e2"
+      }
+    ],
+    "647:1": [
+      {
+        "reference": {
+          "id": 647,
+          "revision": 1,
+          "sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: the Claude Code desktop app update is a developer-tool feature release (in-app CLAUDE.md drafting and editing). It is not an open source model, a CS paper, or anything about APIs or parameters, so it is general under Diego's Dec 2 DS rule (Dec 4 refinement covers open model releases only). muse-intake 2026-12-04: submitted by Diego via X link (@ClaudeDevs status 2128934718662172914, Dec 4 19:29 UTC); tweet read via FxTwitter (HTTP 200). URL is empty: x.com is a forbidden domain and no same-story news article exists yet. Image is the second Google Images result for 'Claude Code desktop app' (first returned an HTML page): thetricontinental.org app screenshot, PNG 2400x1576, curl HTTP 200, sha256 ecbb5f47. Ledger pre-check probe found zero CLAUDE.md matches; in-run duplicate check clean.",
+            "evidence_sha256": "6f256317283f616465b0ec0be897730947d2ecb4fcf5dc689d0da6931f7f8b1a"
+          }
+        },
+        "sha256": "33d4b7668fbe0a3a5ad245483c0bb8b2e6e32609e8c3f27dda703d1a5bbded5a",
+        "reviewed_at": "2026-12-04T20:45:53.195992+00:00",
+        "operation_id": "muse-intake-20261204-claude-code-claudemd-review-9461"
       }
     ]
   }
