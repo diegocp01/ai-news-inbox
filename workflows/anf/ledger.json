@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1978,
-  "updated_at": "2026-12-04T02:42:15.948322+00:00",
+  "generation": 1979,
+  "updated_at": "2026-12-04T02:42:37.907332+00:00",
   "next_id": 641,
   "records": [
     {
@@ -67675,6 +67675,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e2f67fe5b19c8da4f4a8b5f3a5635ac6": {
+      "sha256": "1e3f19555f91998f4922bfe37dabbf798add67820abbc5948f361c737d0ceb33",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 640,
+          "revision": 1,
+          "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+        },
+        "editorial_sha256": "92f8625d28f07c91c018f56d85df35ae14e41610e5d27db5302a305d27780940"
+      }
     }
   },
   "migration": {
@@ -83325,6 +83337,26 @@
         "sha256": "c9b8c0e0bf9b5a7fde460d7a52504cf027c2b2f4d4fd4f28029405c1ab62d5f8",
         "reviewed_at": "2026-12-04T02:19:54.188081+00:00",
         "operation_id": "muse-intake-20261203-google-labs-pillowfort-review-8478"
+      }
+    ],
+    "640:1": [
+      {
+        "reference": {
+          "id": 640,
+          "revision": 1,
+          "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer privacy and business impact; no technical method is described.",
+            "evidence_sha256": "21e65895d53e79a2fb1f2cf826b3b289414837c4d8d4caa865037c26c97e2b6f"
+          }
+        },
+        "sha256": "92f8625d28f07c91c018f56d85df35ae14e41610e5d27db5302a305d27780940",
+        "reviewed_at": "2026-12-04T02:42:37.907332+00:00",
+        "operation_id": "e2f67fe5b19c8da4f4a8b5f3a5635ac6"
       }
     ]
   }
