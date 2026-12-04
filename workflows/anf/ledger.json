@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1972,
-  "updated_at": "2026-12-04T00:12:01.439470+00:00",
+  "generation": 1973,
+  "updated_at": "2026-12-04T00:12:22.824125+00:00",
   "next_id": 639,
   "records": [
     {
@@ -67547,6 +67547,18 @@
           "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
         }
       }
+    },
+    "dba0990f6b68eb7eb6fa20e543f0939727a442628de3438c772eb898661df636": {
+      "sha256": "362c2a563d719092f0e5b8dcc8b5afb3462ef5349fb2c871cd4c86442a456ddb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 637,
+          "revision": 2,
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        },
+        "editorial_sha256": "b54385489b320a65781397a7739307f93cd994042c1e27f859bbb68078d15a13"
+      }
     }
   },
   "migration": {
@@ -83125,6 +83137,58 @@
         "sha256": "ade88cc97e4ed0f6d507ec272a26c332719e75b3a89fb87e07048f8c22d019b7",
         "reviewed_at": "2026-12-03T20:59:00.234193+00:00",
         "operation_id": "muse-intake-20261203-nsa-pause-crypto-review-1729"
+      }
+    ],
+    "637:2": [
+      {
+        "reference": {
+          "id": 637,
+          "revision": 2,
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This AI safety explainer is for a broad audience; it describes the benefits and limitations of three approaches without offering a technical implementation.",
+            "evidence_sha256": "a7914aa2bbdaeac2e6cdd1346089daa1c31e6a6573817c6c83fd16a1f34caf97"
+          },
+          "quality": {
+            "article": {
+              "url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+              "final_url": "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits",
+              "redirect_chain": [
+                "https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits"
+              ],
+              "same_event": true,
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "checked_at": "2026-12-04T00:12:22.824125+00:00",
+              "evidence_sha256": "9d6b1749ae0f7db19888c41da812f24fe97161d61c3a160232879026c3c8aba0"
+            },
+            "image": {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "final_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+              "redirect_chain": [
+                "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+              ],
+              "checked_at": "2026-12-03T20:13:17.285956+00:00",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "b2d30cea3aabeb56aedabdaa554c1515701bd3ae8396520e019f5be0e0857d3f",
+              "content_type": "image/png",
+              "width": 1600,
+              "height": 900,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "452677a6969bd6e08478816db4d4a8d4db772f2687d5e1e16d38c156fbc98aab",
+              "relevance": "story_specific",
+              "relevance_note": "The official cover shows the exact article title in white on a blue and purple background."
+            }
+          }
+        },
+        "sha256": "b54385489b320a65781397a7739307f93cd994042c1e27f859bbb68078d15a13",
+        "reviewed_at": "2026-12-04T00:12:22.824125+00:00",
+        "operation_id": "dba0990f6b68eb7eb6fa20e543f0939727a442628de3438c772eb898661df636"
       }
     ]
   }
