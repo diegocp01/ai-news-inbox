@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2019,
-  "updated_at": "2026-12-04T22:35:12.449928+00:00",
+  "generation": 2020,
+  "updated_at": "2026-12-04T22:35:49.343916+00:00",
   "next_id": 654,
   "records": [
     {
@@ -69075,6 +69075,18 @@
         ],
         "duplicates": []
       }
+    },
+    "99f80990e7f1aaeb3349986e61b26e20": {
+      "sha256": "38c10d3c24541201aeac8156ab3575831527a00c2651a2929465fc3818579523",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 653,
+          "revision": 1,
+          "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f"
+        },
+        "editorial_sha256": "8b1641c0474789f97d358cf39940685ab51110e29eb129f7b342721c91e75e3e"
+      }
     }
   },
   "migration": {
@@ -84985,6 +84997,26 @@
         "sha256": "996fe11226bb64afeb3035146f7417ea457f8f36416369fb5e927ed890d134aa",
         "reviewed_at": "2026-12-04T21:13:07.430966+00:00",
         "operation_id": "muse-intake-20261204-shkreli-p-bqp-review-7321"
+      }
+    ],
+    "653:1": [
+      {
+        "reference": {
+          "id": 653,
+          "revision": 1,
+          "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The article reports a lower bound on Boolean circuit size for element distinctness.",
+            "evidence_sha256": "21cea75dc37eda2e0a5757252df4b4c97df4fba3594a2ca93296d5bfef1c1879"
+          }
+        },
+        "sha256": "8b1641c0474789f97d358cf39940685ab51110e29eb129f7b342721c91e75e3e",
+        "reviewed_at": "2026-12-04T22:35:49.343916+00:00",
+        "operation_id": "99f80990e7f1aaeb3349986e61b26e20"
       }
     ]
   }
