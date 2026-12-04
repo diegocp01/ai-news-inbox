@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 1971,
-  "updated_at": "2026-12-04T00:05:30.145272+00:00",
+  "generation": 1972,
+  "updated_at": "2026-12-04T00:12:01.439470+00:00",
   "next_id": 639,
   "records": [
     {
@@ -8458,6 +8458,14 @@
           "sha256": "58de20f8b6fde1f7b313ada4b81b00afbba1cc3407dcb4134cd123ac71864faa",
           "source": "OpenAI",
           "request_id": "df24cfbd665ad2bc09ab4293b63950b8896349c34aa87f16d8217dc458ebf52a",
+          "mode": "standard"
+        },
+        {
+          "created_at": "2026-12-04T00:12:01.439470+00:00",
+          "block": "Title: How OpenAI tests whether AI follows the rules\nURL: https://superpowerdaily.com/posts/openai-details-ai-safety-test-blind-spots-and-failures-found-by-audits\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill\nSummary: OpenAI uses repeatable tests, watches models during training and real work, and has AI auditors probe for rare failures. Each method catches different problems. A model that recognizes a test may behave differently on the job, so OpenAI combines evidence from all three.",
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8",
+          "source": "Superpower Daily",
+          "request_id": "bfd9d9c5dcecaac9509f460e179215fd88b253d4e49dcc116989a1556dfc5958",
           "mode": "standard"
         }
       ]
@@ -18698,13 +18706,21 @@
       ]
     },
     "bfd9d9c5dcecaac9509f460e179215fd88b253d4e49dcc116989a1556dfc5958": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-04T00:05:30.145272+00:00",
       "received_sequence": 578,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": 637
+      "corrects_record_id": 637,
+      "finalized_at": "2026-12-04T00:12:01.439470+00:00",
+      "records": [
+        {
+          "id": 637,
+          "revision": 2,
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        }
+      ]
     }
   },
   "batches": {
@@ -67519,6 +67535,17 @@
       "result": {
         "status": "received",
         "request_id": "bfd9d9c5dcecaac9509f460e179215fd88b253d4e49dcc116989a1556dfc5958"
+      }
+    },
+    "86b05945a83af4238a8137cc42d335b319c2f56d1057dd3531ab1278b844b167": {
+      "sha256": "3adb60d9e7ee2a9f44ac384f11972e752dd1d7aa770a4c916bc041da8b7ccff1",
+      "result": {
+        "status": "corrected",
+        "record": {
+          "id": 637,
+          "revision": 2,
+          "sha256": "4f7848dfd305bc949e3d187fd7cc97f5de9063f64b890c772a14978f022a74f8"
+        }
       }
     }
   },
