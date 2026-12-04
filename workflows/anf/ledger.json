@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2014,
-  "updated_at": "2026-12-04T21:07:27.531452+00:00",
-  "next_id": 652,
+  "generation": 2017,
+  "updated_at": "2026-12-04T21:13:07.430966+00:00",
+  "next_id": 653,
   "records": [
     {
       "id": 1,
@@ -8650,6 +8650,19 @@
           "sha256": "1957bd3a566a7ae4017fa233027fb3b16405e0c179d866c6a5355bf048541960",
           "source": "Transformer Circuits (Anthropic)",
           "request_id": "muse-intake-20261204-interpretability-priorities",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 652,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T21:13:07.122186+00:00",
+          "block": "Title: Shkreli claims OpenAI proved P equals BQP\nURL: https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/\nImage URL: https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/Qnj5W4VnBDvmZQyqoXSEzP4qEwlzS9km0HcpsXGR.jpg/07caaf65c657da16\nSummary: Martin Shkreli claims OpenAI told the intelligence community it has proved P equals BQP, meaning ordinary computers could efficiently solve any problem quantum computers can. His Godel Terminal says the algorithm is currently galactic, too slow to run, but not expected to stay that way. No proof has been published and the claim is unverified.",
+          "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7",
+          "source": "Liquid X post",
+          "request_id": "muse-intake-20261204-shkreli-p-bqp",
           "mode": "standard"
         }
       ]
@@ -19100,6 +19113,23 @@
           "id": 651,
           "revision": 1,
           "sha256": "1957bd3a566a7ae4017fa233027fb3b16405e0c179d866c6a5355bf048541960"
+        }
+      ]
+    },
+    "muse-intake-20261204-shkreli-p-bqp": {
+      "status": "finalized",
+      "received_at": "2026-12-04T21:13:06.803610+00:00",
+      "received_sequence": 591,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T21:13:07.122186+00:00",
+      "records": [
+        {
+          "id": 652,
+          "revision": 1,
+          "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7"
         }
       ]
     }
@@ -68959,6 +68989,40 @@
         },
         "editorial_sha256": "caabf53fa54d17bad8d4186a210c0becf850862e23c825dcb2e90fe85fb805e6"
       }
+    },
+    "muse-intake-20261204-shkreli-p-bqp-receive-0891": {
+      "sha256": "65836e397b9199fd38e09d716f972afadcdf30033e4a648bac71c8c656b3f708",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-shkreli-p-bqp"
+      }
+    },
+    "muse-intake-20261204-shkreli-p-bqp-finalize-5206": {
+      "sha256": "fa09af5860e3d5c5768979c2538fdb60bb47cbb41eb9daea12b166e6c98d6db4",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-shkreli-p-bqp",
+        "records": [
+          {
+            "id": 652,
+            "revision": 1,
+            "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-shkreli-p-bqp-review-7321": {
+      "sha256": "d874af513a69ab64fe1d3f704882cf22571ec1003801add5e6fc669586c7273d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 652,
+          "revision": 1,
+          "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7"
+        },
+        "editorial_sha256": "996fe11226bb64afeb3035146f7417ea457f8f36416369fb5e927ed890d134aa"
+      }
     }
   },
   "migration": {
@@ -84849,6 +84913,26 @@
         "sha256": "caabf53fa54d17bad8d4186a210c0becf850862e23c825dcb2e90fe85fb805e6",
         "reviewed_at": "2026-12-04T21:07:27.531452+00:00",
         "operation_id": "muse-intake-20261204-interpretability-priorities-review-2445"
+      }
+    ],
+    "652:1": [
+      {
+        "reference": {
+          "id": 652,
+          "revision": 1,
+          "sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: this is an unverified claim about a complexity-theory result, filed as a claim in the crypto-story line (records 565/584/613/629/638 are all general). It is not an open model, a CS paper, or anything about APIs or parameters. The headline carries 'claims' to signal the single-source allegation, and the summary ends on the claim being unverified with no proof published. muse-intake 2026-12-04: submitted by Diego via X link (@liquidtrading status 2128943992825856194, Dec 4 20:06 UTC); tweet read via FxTwitter (HTTP 200). URL is the same-story BeInCrypto article, read in full via browser.open (curl 000, browser read fine): it confirms the claim traces to Shkreli / Godel Terminal, citing unnamed sources, and that no P=BQP proof has been published. Image is the first Google Images result for 'Martin Shkreli': lawcommentary courthouse photo, WebP 953x635, curl HTTP 200, sha256 86312f07. Ledger pre-check probe found zero P=BQP matches; in-run duplicate check clean.",
+            "evidence_sha256": "f07d077010cb6a62a82aeb4804b51699653875298609402bfbda5a6d59ea7fc7"
+          }
+        },
+        "sha256": "996fe11226bb64afeb3035146f7417ea457f8f36416369fb5e927ed890d134aa",
+        "reviewed_at": "2026-12-04T21:13:07.430966+00:00",
+        "operation_id": "muse-intake-20261204-shkreli-p-bqp-review-7321"
       }
     ]
   }
