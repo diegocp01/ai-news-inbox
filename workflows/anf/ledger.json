@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 1979,
-  "updated_at": "2026-12-04T02:42:37.907332+00:00",
-  "next_id": 641,
+  "generation": 1982,
+  "updated_at": "2026-12-04T02:48:17.768693+00:00",
+  "next_id": 642,
   "records": [
     {
       "id": 1,
@@ -8505,6 +8505,19 @@
           "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e",
           "source": "DoorDash",
           "request_id": "4d7be113c2920c6c2c1e8a4cca08072e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 641,
+      "revisions": [
+        {
+          "created_at": "2026-12-04T02:48:17.457775+00:00",
+          "block": "Title: Alibaba releases Qwen4-35B-A3B open model with 1M-token context\nURL: https://modelscope.cn/models/Qwen/Qwen4-35B-A3B\nImage URL: https://www.ig.com/content/dam/publicsites/igcom/uk/images/news-article-image-folder/BB_Alibaba_Qwen_261125.jpg/jcr:content/renditions/original-size.webp\nSummary: Alibaba released Qwen4-35B-A3B, an open-weight model under Apache 2.0, the company announced. The native multimodal mixture-of-experts model has 35 billion parameters with 3 billion activated per token and a 1-million-token context. Alibaba says it beats Qwen3.8-27B and matches Qwen3.8-Flash-Next at about a third of the size, and runs on a single GPU when quantized.",
+          "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf",
+          "source": "modelscope.cn",
+          "request_id": "muse-intake-20261203-qwen4-35b-a3b",
           "mode": "standard"
         }
       ]
@@ -18779,6 +18792,23 @@
           "id": 640,
           "revision": 1,
           "sha256": "903cede4e001cb6197304848bfe1419d27b31cdd1ac9f7699ccf29a66b91fb3e"
+        }
+      ]
+    },
+    "muse-intake-20261203-qwen4-35b-a3b": {
+      "status": "finalized",
+      "received_at": "2026-12-04T02:48:17.142293+00:00",
+      "received_sequence": 581,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-04T02:48:17.457775+00:00",
+      "records": [
+        {
+          "id": 641,
+          "revision": 1,
+          "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
         }
       ]
     }
@@ -67687,6 +67717,40 @@
         },
         "editorial_sha256": "92f8625d28f07c91c018f56d85df35ae14e41610e5d27db5302a305d27780940"
       }
+    },
+    "muse-intake-20261203-qwen4-35b-a3b-receive-2177": {
+      "sha256": "5482fdfc28bef3d20205ea33c9bcbfb851df9b0161ad2df84ed47c82f0efd953",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261203-qwen4-35b-a3b"
+      }
+    },
+    "muse-intake-20261203-qwen4-35b-a3b-finalize-4028": {
+      "sha256": "ac730653017e3815cb1c9524d51acc697f941a7c01473e60ec36756dc66c7f03",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261203-qwen4-35b-a3b",
+        "records": [
+          {
+            "id": 641,
+            "revision": 1,
+            "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261203-qwen4-35b-a3b-review-9639": {
+      "sha256": "1d2b07cd52f177153a05414846ad2b62a566babb7f81ba88a085eacb4b33f620",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 641,
+          "revision": 1,
+          "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+        },
+        "editorial_sha256": "75f28103572d28647d8d25e49089a6550aa46be67e0c51a93cd2995c63d2f17c"
+      }
     }
   },
   "migration": {
@@ -83357,6 +83421,26 @@
         "sha256": "92f8625d28f07c91c018f56d85df35ae14e41610e5d27db5302a305d27780940",
         "reviewed_at": "2026-12-04T02:42:37.907332+00:00",
         "operation_id": "e2f67fe5b19c8da4f4a8b5f3a5635ac6"
+      }
+    ],
+    "641:1": [
+      {
+        "reference": {
+          "id": 641,
+          "revision": 1,
+          "sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A technical story: Qwen4-35B-A3B is an open-weight model under Apache 2.0, and open source models are explicitly ds:true under Diego's Dec 2 DS rule. The subject is the model itself (architecture, parameters, context window), not AI applied to another field. muse-intake 2026-12-03: submitted by Diego via X link (@Alibaba_Qwen status 2128672205282435077, Dec 4 02:06 UTC); tweet read via FxTwitter (HTTP 200). URL is the official ModelScope model page (curl HTTP 200); the tweet's Hugging Face link is a forbidden domain and no same-story news article exists yet. Image is the first Google Images result for 'Qwen4 Alibaba' (ig.com Qwen branding photo, WebP 6603x4402, curl HTTP 200, sha256 f5d20059). Ledger pre-check probe found zero Qwen4-35B matches; in-run duplicate check clean.",
+            "evidence_sha256": "88c0671d106b80150a2b5ef9780ae6cf4cd66252dc76485844a0afcd3a82deaf"
+          }
+        },
+        "sha256": "75f28103572d28647d8d25e49089a6550aa46be67e0c51a93cd2995c63d2f17c",
+        "reviewed_at": "2026-12-04T02:48:17.768693+00:00",
+        "operation_id": "muse-intake-20261203-qwen4-35b-a3b-review-9639"
       }
     ]
   }
