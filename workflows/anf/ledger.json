@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2036,
-  "updated_at": "2026-12-05T17:28:45.106466+00:00",
-  "next_id": 659,
+  "generation": 2037,
+  "updated_at": "2026-12-05T17:29:12.708098+00:00",
+  "next_id": 660,
   "records": [
     {
       "id": 1,
@@ -8741,6 +8741,20 @@
           "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f",
           "source": "Telegram",
           "request_id": "e2f8888481a24429dde3e22d866f571a20616f0175016f86793ceabfff44a436",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 659,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T17:29:12.708098+00:00",
+          "block": "Title: U.S. Agencies Urge Faster Encryption Upgrades\nURL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/\nImage URL: https://static.webuters.com/2026/12/december-2026-pqc-signals-timeline.jpg\nSummary: The NSA, CISA, and the White House cyber office say AI companies disclosed discoveries that affect some of the cryptography in use today. The agencies see no immediate, widespread threat, but are urging government and industry to speed up the shift to security standards designed to withstand future quantum computers.",
+          "sha256": "5775ec0965a78a32c2201fdd40f2c91347a1a4a843e162b60fb3c5476becfd78",
+          "source": "National Security Agency",
+          "request_id": "b230a2b27ce03557a62c28a5e8f97c3cc7bc703a704ce9015964ec3db495c34e",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
         }
@@ -19316,14 +19330,22 @@
       ]
     },
     "b230a2b27ce03557a62c28a5e8f97c3cc7bc703a704ce9015964ec3db495c34e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-05T17:28:45.106466+00:00",
       "received_sequence": 598,
       "expected_items": 1,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "d0cd863d79d8f158544635cba285294ce546859a08afd2d2970823b324bba895"
+      "image_review_deferral_evidence_sha256": "d0cd863d79d8f158544635cba285294ce546859a08afd2d2970823b324bba895",
+      "finalized_at": "2026-12-05T17:29:12.708098+00:00",
+      "records": [
+        {
+          "id": 659,
+          "revision": 1,
+          "sha256": "5775ec0965a78a32c2201fdd40f2c91347a1a4a843e162b60fb3c5476becfd78"
+        }
+      ]
     }
   },
   "batches": {
@@ -69425,6 +69447,21 @@
       "result": {
         "status": "received",
         "request_id": "b230a2b27ce03557a62c28a5e8f97c3cc7bc703a704ce9015964ec3db495c34e"
+      }
+    },
+    "4f137fd66bf5555cb1de20a4928916c9e46ed4173172bbfe8410122dda2e7cbb": {
+      "sha256": "0770a90824d76f87d40e83ac7725206219294969c5a71cd98a720e88661f9a93",
+      "result": {
+        "status": "finalized",
+        "request_id": "b230a2b27ce03557a62c28a5e8f97c3cc7bc703a704ce9015964ec3db495c34e",
+        "records": [
+          {
+            "id": 659,
+            "revision": 1,
+            "sha256": "5775ec0965a78a32c2201fdd40f2c91347a1a4a843e162b60fb3c5476becfd78"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
