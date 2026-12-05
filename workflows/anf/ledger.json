@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2040,
-  "updated_at": "2026-12-05T18:03:12.285599+00:00",
+  "generation": 2041,
+  "updated_at": "2026-12-05T18:03:46.961997+00:00",
   "next_id": 660,
   "records": [
     {
@@ -69520,6 +69520,18 @@
           "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
         }
       }
+    },
+    "c1ab3f1bba249ab44b823abbebef569c61e87c0c576f2f88ccffae73461f2c1a": {
+      "sha256": "3b152243a8b91749f675ffda02e6202982b6a19feac8bfde2c901f60721d6a9e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 659,
+          "revision": 2,
+          "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
+        },
+        "editorial_sha256": "c24f8a8df105cef1b27642c255633a2a999bcf94d015a5776b60c3760e7de200"
+      }
     }
   },
   "migration": {
@@ -85570,6 +85582,26 @@
         "sha256": "43faa0bc79c475a408a3642880e5252265d126f44b2d54727c7256164903237e",
         "reviewed_at": "2026-12-05T17:29:50.154532+00:00",
         "operation_id": "b5b169a1f55a7036af425bd5438c54f05211aac1b3f4ad097bc94afaa60551de"
+      }
+    ],
+    "659:2": [
+      {
+        "reference": {
+          "id": 659,
+          "revision": 2,
+          "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Public security announcement reports a deployment timeline without disclosing the research methods or teaching implementation.",
+            "evidence_sha256": "1753ce402b47f280eb306b5b7aafed8e068e4460bc82fb78e9b96492a8e3b38e"
+          }
+        },
+        "sha256": "c24f8a8df105cef1b27642c255633a2a999bcf94d015a5776b60c3760e7de200",
+        "reviewed_at": "2026-12-05T18:03:46.961997+00:00",
+        "operation_id": "c1ab3f1bba249ab44b823abbebef569c61e87c0c576f2f88ccffae73461f2c1a"
       }
     ]
   }
