@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2029,
-  "updated_at": "2026-12-05T04:21:02.367131+00:00",
-  "next_id": 657,
+  "generation": 2032,
+  "updated_at": "2026-12-05T04:51:46.464797+00:00",
+  "next_id": 658,
   "records": [
     {
       "id": 1,
@@ -8715,6 +8715,19 @@
           "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1",
           "source": "arXiv",
           "request_id": "51092d857f2069452e18c5917db6108f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 657,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T04:51:46.155186+00:00",
+          "block": "Title: PreTrainBench tests whether agents can automate pretraining\nURL: https://pretrainbench.org/\nImage URL: https://www.blog-nouvelles-technologies.fr/wp-content/uploads/2024/10/pretrain_table-scaled.webp\nSummary: Maksym Andriushchenko released PreTrainBench, which gives agents 16 H100 GPUs and 24 hours to train base models scored on 22 few-shot benchmarks. Gemini 4 Neon led at 35.6 percent, just ahead of GPT-6.2 Astra at 34.7 percent, while Fable 5.2 scored at the level of Haiku 5.5. It is the third benchmark tracking recursive self-improvement.",
+          "sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19",
+          "source": "Maksym Andriushchenko X post",
+          "request_id": "muse-intake-20261204-pretrainbench",
           "mode": "standard"
         }
       ]
@@ -19250,6 +19263,23 @@
           "id": 656,
           "revision": 1,
           "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1"
+        }
+      ]
+    },
+    "muse-intake-20261204-pretrainbench": {
+      "status": "finalized",
+      "received_at": "2026-12-05T04:51:45.836330+00:00",
+      "received_sequence": 596,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-05T04:51:46.155186+00:00",
+      "records": [
+        {
+          "id": 657,
+          "revision": 1,
+          "sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19"
         }
       ]
     }
@@ -69279,6 +69309,40 @@
         },
         "editorial_sha256": "9e26f1029a0a74f55bd8065f73a84f3447246b2c4ea816550580454f199a279f"
       }
+    },
+    "muse-intake-20261204-pretrainbench-receive-2124": {
+      "sha256": "2c1b8fddded5642abccdc51562a3250760feae22cbf06fa98c7eb1aef24ddf01",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-pretrainbench"
+      }
+    },
+    "muse-intake-20261204-pretrainbench-finalize-9738": {
+      "sha256": "15eec57c7dc7e8e50e42510a0712310ede50d48a3a7f8b77ebbb81c45e2651c2",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-pretrainbench",
+        "records": [
+          {
+            "id": 657,
+            "revision": 1,
+            "sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-pretrainbench-review-0518": {
+      "sha256": "66deb5121a7654dfd15247fade73dba31836b9bf349bdd94d10d2478ba380547",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 657,
+          "revision": 1,
+          "sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19"
+        },
+        "editorial_sha256": "b6b175dc3f6851e0d4819a74915871ee874caa142f11fee18b117b14a190aaee"
+      }
     }
   },
   "migration": {
@@ -85269,6 +85333,26 @@
         "sha256": "9e26f1029a0a74f55bd8065f73a84f3447246b2c4ea816550580454f199a279f",
         "reviewed_at": "2026-12-05T04:21:02.367131+00:00",
         "operation_id": "59fb1a008045dce459bf097aafcf2f4c"
+      }
+    ],
+    "657:1": [
+      {
+        "reference": {
+          "id": 657,
+          "revision": 1,
+          "sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A technical story: a benchmark evaluating whether agents can automate pre-training, in the line of record 631 (EmbodiVerse benchmark, technical) and record 655 (Million-Bench, technical). It is an evaluation artifact about agent capability and RSI measurement, not a product launch or a general news story. muse-intake 2026-12-04: submitted by Diego via X link (@maksym_andr status 2128897445673234587, Dec 4 17:01 UTC); tweet read via FxTwitter (HTTP 200). URL is the project website from the tweet, curl HTTP 200. Image is the second Google Images result for 'PreTrainBench': benchmark scores table, WebP 2560x840, curl HTTP 200, sha256 e0c58154. First result and most others are gym benches, off-topic. Ledger probe clean; 'pre-train' matches only 157 and 533, different stories.",
+            "evidence_sha256": "3331d89fa225be2e56451dc767a09e7d351ab1c9716c03809abe084bda81cb19"
+          }
+        },
+        "sha256": "b6b175dc3f6851e0d4819a74915871ee874caa142f11fee18b117b14a190aaee",
+        "reviewed_at": "2026-12-05T04:51:46.464797+00:00",
+        "operation_id": "muse-intake-20261204-pretrainbench-review-0518"
       }
     ]
   }
