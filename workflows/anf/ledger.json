@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2039,
-  "updated_at": "2026-12-05T18:02:30.351306+00:00",
+  "generation": 2040,
+  "updated_at": "2026-12-05T18:03:12.285599+00:00",
   "next_id": 660,
   "records": [
     {
@@ -8755,6 +8755,15 @@
           "sha256": "5775ec0965a78a32c2201fdd40f2c91347a1a4a843e162b60fb3c5476becfd78",
           "source": "National Security Agency",
           "request_id": "b230a2b27ce03557a62c28a5e8f97c3cc7bc703a704ce9015964ec3db495c34e",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        },
+        {
+          "created_at": "2026-12-05T18:03:12.285599+00:00",
+          "block": "Title: OpenAI and Anthropic Speed Up Security Upgrades\nURL: https://www.anthropic.com/news/joint-statement-cryptography\nImage URL: https://www.nist.gov/sites/default/files/styles/960_x_960_limit/public/images/2023/08/22/PQC_Algo_Pre-standardization-vid.jpg.webp?itok=kgFSbIfO\nSummary: OpenAI and Anthropic say their researchers separately found weaknesses in some cryptography used to protect the internet while testing unreleased AI models. They say NIST’s post-quantum standards are unaffected. Both companies now plan to move their own systems to those standards in the first half of 2027, with critical systems finishing sooner.",
+          "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6",
+          "source": "Anthropic and OpenAI",
+          "request_id": "c1af6c24c8a36a90938d0a54142615d182e8596939f6e284d101540e8d2b0e28",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
         }
@@ -19348,14 +19357,22 @@
       ]
     },
     "c1af6c24c8a36a90938d0a54142615d182e8596939f6e284d101540e8d2b0e28": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-05T18:02:30.351306+00:00",
       "received_sequence": 599,
       "expected_items": 1,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": 659,
-      "image_review_deferral_evidence_sha256": "b6a26c5fe42d0f478e28bc6470c41e8d748d9d0b45c6a1a31aff58ba3d8816f7"
+      "image_review_deferral_evidence_sha256": "b6a26c5fe42d0f478e28bc6470c41e8d748d9d0b45c6a1a31aff58ba3d8816f7",
+      "finalized_at": "2026-12-05T18:03:12.285599+00:00",
+      "records": [
+        {
+          "id": 659,
+          "revision": 2,
+          "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
+        }
+      ]
     }
   },
   "batches": {
@@ -69491,6 +69508,17 @@
       "result": {
         "status": "received",
         "request_id": "c1af6c24c8a36a90938d0a54142615d182e8596939f6e284d101540e8d2b0e28"
+      }
+    },
+    "db0537a6a1550fb0b233d456600932db7ad0bdea240ff0585f0b3fcaa42c9293": {
+      "sha256": "5d0276f989648a435363c3e9bef42c1886f684eecacd226703b5abe48fabbdd0",
+      "result": {
+        "status": "corrected",
+        "record": {
+          "id": 659,
+          "revision": 2,
+          "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
+        }
       }
     }
   },
