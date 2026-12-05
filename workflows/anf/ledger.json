@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2028,
-  "updated_at": "2026-12-05T04:20:35.942379+00:00",
+  "generation": 2029,
+  "updated_at": "2026-12-05T04:21:02.367131+00:00",
   "next_id": 657,
   "records": [
     {
@@ -69267,6 +69267,18 @@
         ],
         "duplicates": []
       }
+    },
+    "59fb1a008045dce459bf097aafcf2f4c": {
+      "sha256": "09757726b8403f7819583fd29326dc4f9ddeaec3308c4042e85fd7637b7be19d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 656,
+          "revision": 1,
+          "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1"
+        },
+        "editorial_sha256": "9e26f1029a0a74f55bd8065f73a84f3447246b2c4ea816550580454f199a279f"
+      }
     }
   },
   "migration": {
@@ -85237,6 +85249,26 @@
         "sha256": "5ae5c93807cad121236db771759726d97a6e7fbdf337505ba87d2f96a3946502",
         "reviewed_at": "2026-12-05T04:18:36.612940+00:00",
         "operation_id": "muse-intake-20261204-andon-million-bench-review-9488"
+      }
+    ],
+    "656:1": [
+      {
+        "reference": {
+          "id": 656,
+          "revision": 1,
+          "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A reinforcement-learning research paper introduces and evaluates a gradient-based method for explaining changes in model behavior.",
+            "evidence_sha256": "68421cf4a2bcc1ddb34fff7cf42f5972e4e2248ee2bbe4d9806d0ec597ed4e5e"
+          }
+        },
+        "sha256": "9e26f1029a0a74f55bd8065f73a84f3447246b2c4ea816550580454f199a279f",
+        "reviewed_at": "2026-12-05T04:21:02.367131+00:00",
+        "operation_id": "59fb1a008045dce459bf097aafcf2f4c"
       }
     ]
   }
