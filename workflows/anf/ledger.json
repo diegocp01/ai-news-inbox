@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2020,
-  "updated_at": "2026-12-04T22:35:49.343916+00:00",
-  "next_id": 654,
+  "generation": 2023,
+  "updated_at": "2026-12-05T00:06:01.506245+00:00",
+  "next_id": 655,
   "records": [
     {
       "id": 1,
@@ -8676,6 +8676,19 @@
           "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f",
           "source": "New Scientist",
           "request_id": "3d32825dd56337a98713e64472b688a1",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 654,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T00:06:01.183995+00:00",
+          "block": "Title: Claude Duet keeps working on drives via CarPlay\nURL: \nImage URL: https://teknikveckan.fra1.cdn.digitaloceanspaces.com/uploads/2026/09/claude.png\nSummary: Claude Duet now works with CarPlay, Andrew Williams announced. Drivers can ask it to handle something and it keeps working on the task while they are on the road. Duet is Anthropic's proactive agent, which runs on its own cloud computer. The feature is in the latest version in the App Store.",
+          "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571",
+          "source": "Andrew Williams X post",
+          "request_id": "muse-intake-20261204-claude-duet-carplay",
           "mode": "standard"
         }
       ]
@@ -19160,6 +19173,23 @@
           "id": 653,
           "revision": 1,
           "sha256": "2ab343bf10cc3e81eb35a82b2bacc25bdc0d722eedd69160a23071e69316233f"
+        }
+      ]
+    },
+    "muse-intake-20261204-claude-duet-carplay": {
+      "status": "finalized",
+      "received_at": "2026-12-05T00:06:00.878833+00:00",
+      "received_sequence": 593,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-05T00:06:01.183995+00:00",
+      "records": [
+        {
+          "id": 654,
+          "revision": 1,
+          "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
         }
       ]
     }
@@ -69087,6 +69117,40 @@
         },
         "editorial_sha256": "8b1641c0474789f97d358cf39940685ab51110e29eb129f7b342721c91e75e3e"
       }
+    },
+    "muse-intake-20261204-claude-duet-carplay-receive-1436": {
+      "sha256": "e11c10c135a04e398dbc2b83d0f9d75ff1cc910ec6ad29972a2c26e4f00ba464",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-claude-duet-carplay"
+      }
+    },
+    "muse-intake-20261204-claude-duet-carplay-finalize-9906": {
+      "sha256": "b030ad6b9fb2453fb93103791b104579f285face64fa5b223dfa83df7eb22632",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-claude-duet-carplay",
+        "records": [
+          {
+            "id": 654,
+            "revision": 1,
+            "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-claude-duet-carplay-review-3389": {
+      "sha256": "530f4f741d6b342044148c16c42c1853652e65344609ac19aa9f5aa372355d61",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 654,
+          "revision": 1,
+          "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
+        },
+        "editorial_sha256": "e7f6398416b38a54fc9734f148e5850093df2ffd9b87b0fb20b978a7bd6caaa3"
+      }
     }
   },
   "migration": {
@@ -85017,6 +85081,26 @@
         "sha256": "8b1641c0474789f97d358cf39940685ab51110e29eb129f7b342721c91e75e3e",
         "reviewed_at": "2026-12-04T22:35:49.343916+00:00",
         "operation_id": "99f80990e7f1aaeb3349986e61b26e20"
+      }
+    ],
+    "654:1": [
+      {
+        "reference": {
+          "id": 654,
+          "revision": 1,
+          "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: a product feature launch for a proprietary agent app. It is not an open model, a CS paper, or anything about APIs or parameters. Duet is the product here, not the instrument in another field's result. The distinct angle from record 263 (Claude app CarPlay, Sept rollout) is that Duet's background work keeps running while driving. muse-intake 2026-12-04: submitted by Diego via X link (@AWilliamsHere status 2128971315604602895, Dec 4 21:54 UTC); tweet read via FxTwitter (HTTP 200). No same-story article exists yet; the Sept Claude-CarPlay articles cover the app rollout, a related story, so the URL stays empty. Image is the first Google Images result for 'Claude Duet CarPlay': Teknikveckan CarPlay screenshot, PNG 1672x941, curl HTTP 200, sha256 1828a104. Ledger probe found no Duet-on-CarPlay record. Duet verified by search: proactive agent, preview Oct 21 2026, own cloud computer.",
+            "evidence_sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
+          }
+        },
+        "sha256": "e7f6398416b38a54fc9734f148e5850093df2ffd9b87b0fb20b978a7bd6caaa3",
+        "reviewed_at": "2026-12-05T00:06:01.506245+00:00",
+        "operation_id": "muse-intake-20261204-claude-duet-carplay-review-3389"
       }
     ]
   }
