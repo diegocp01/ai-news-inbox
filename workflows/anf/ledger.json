@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2034,
-  "updated_at": "2026-12-05T17:20:37.179113+00:00",
+  "generation": 2035,
+  "updated_at": "2026-12-05T17:21:00.054985+00:00",
   "next_id": 659,
   "records": [
     {
@@ -69397,6 +69397,18 @@
         ],
         "duplicates": []
       }
+    },
+    "11f11af2f1da90ed37f0e924ec91e5c965f38406d2455144a0d2127a00c89daf": {
+      "sha256": "c6e2fc66fc976d70ca301e931cc7828eba0cc5d747b1abbe28851089803812c1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 658,
+          "revision": 1,
+          "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f"
+        },
+        "editorial_sha256": "069b1c4118ac0c1f4886f52e28a03159b1685b8dcdbc192d93fbe92a7bb189e9"
+      }
     }
   },
   "migration": {
@@ -85407,6 +85419,26 @@
         "sha256": "b6b175dc3f6851e0d4819a74915871ee874caa142f11fee18b117b14a190aaee",
         "reviewed_at": "2026-12-05T04:51:46.464797+00:00",
         "operation_id": "muse-intake-20261204-pretrainbench-review-0518"
+      }
+    ],
+    "658:1": [
+      {
+        "reference": {
+          "id": 658,
+          "revision": 1,
+          "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Telegram's Serverless documentation explains JavaScript hosting and database tooling specifically for bot and Mini App developers.",
+            "evidence_sha256": "2824cf2b6441a5397c40e8d48296f59b1258607d6240df8c0c34b1782f529e1b"
+          }
+        },
+        "sha256": "069b1c4118ac0c1f4886f52e28a03159b1685b8dcdbc192d93fbe92a7bb189e9",
+        "reviewed_at": "2026-12-05T17:21:00.054985+00:00",
+        "operation_id": "11f11af2f1da90ed37f0e924ec91e5c965f38406d2455144a0d2127a00c89daf"
       }
     ]
   }
