@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2023,
-  "updated_at": "2026-12-05T00:06:01.506245+00:00",
-  "next_id": 655,
+  "generation": 2026,
+  "updated_at": "2026-12-05T04:18:36.612940+00:00",
+  "next_id": 656,
   "records": [
     {
       "id": 1,
@@ -8689,6 +8689,19 @@
           "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571",
           "source": "Andrew Williams X post",
           "request_id": "muse-intake-20261204-claude-duet-carplay",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 655,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T04:18:36.314027+00:00",
+          "block": "Title: Andon Labs makes AIs build companies with real money\nURL: \nImage URL: https://cdn.flipso.com/p/0v90jrupk_square.jpg\nSummary: Andon Labs launched Make Me a Million-Bench, giving Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Neon $15,000 each and 72 hours to build a real business. Claude made the most revenue, $698 across 11 sales, while Gemini made $128 and GPT made nothing. All three ended unprofitable after ad spend.",
+          "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd",
+          "source": "Andon Labs X post",
+          "request_id": "muse-intake-20261204-andon-million-bench",
           "mode": "standard"
         }
       ]
@@ -19190,6 +19203,23 @@
           "id": 654,
           "revision": 1,
           "sha256": "2a594613e67bf031c2d4d3576ccdb7a7d60894abd8b16624e94976ca1f2da571"
+        }
+      ]
+    },
+    "muse-intake-20261204-andon-million-bench": {
+      "status": "finalized",
+      "received_at": "2026-12-05T04:18:36.006524+00:00",
+      "received_sequence": 594,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-05T04:18:36.314027+00:00",
+      "records": [
+        {
+          "id": 655,
+          "revision": 1,
+          "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd"
         }
       ]
     }
@@ -69151,6 +69181,40 @@
         },
         "editorial_sha256": "e7f6398416b38a54fc9734f148e5850093df2ffd9b87b0fb20b978a7bd6caaa3"
       }
+    },
+    "muse-intake-20261204-andon-million-bench-receive-2175": {
+      "sha256": "a07ef2f7bd6d207bd1f1c6e193d891e0747a5fccca0617a2d4de972cc0a18161",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261204-andon-million-bench"
+      }
+    },
+    "muse-intake-20261204-andon-million-bench-finalize-9652": {
+      "sha256": "7710ab1753b408fcae934f2f11f960daf6ce024c6056c53f6a3adff53facb080",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261204-andon-million-bench",
+        "records": [
+          {
+            "id": 655,
+            "revision": 1,
+            "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261204-andon-million-bench-review-9488": {
+      "sha256": "33d72a5addbb89231844b4e574bee9323da99ec4f5a7f1e387f9b8d336838b40",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 655,
+          "revision": 1,
+          "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd"
+        },
+        "editorial_sha256": "5ae5c93807cad121236db771759726d97a6e7fbdf337505ba87d2f96a3946502"
+      }
     }
   },
   "migration": {
@@ -85101,6 +85165,26 @@
         "sha256": "e7f6398416b38a54fc9734f148e5850093df2ffd9b87b0fb20b978a7bd6caaa3",
         "reviewed_at": "2026-12-05T00:06:01.506245+00:00",
         "operation_id": "muse-intake-20261204-claude-duet-carplay-review-3389"
+      }
+    ],
+    "655:1": [
+      {
+        "reference": {
+          "id": 655,
+          "revision": 1,
+          "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A technical story: a benchmark evaluating frontier agents on a real-world task, in the line of record 631 (EmbodiVerse benchmark, technical). It is an evaluation artifact about agent capability, not a product launch or a general news story. The numbers come from Andon's own benchmark run. muse-intake 2026-12-04: submitted by Diego via X link (@andonlabs status 2129017340528660765, Dec 5 00:57 UTC); tweet read via FxTwitter (HTTP 200). Revenue figures from the Andon video as summarized in a Threads post (Dec 5): Claude $698/11 sales, Gemini $128/1 sale, GPT $0, all unprofitable after ad spend. The Andon blog post exists (whnex listing) but its exact URL did not surface in search, so the URL stays empty. Image is the second Google Images result for 'Andon Labs': Flipso logo, JPEG 640x640, curl HTTP 200, sha256 0a3aaa29. First result 404'd. Ledger probe clean.",
+            "evidence_sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd"
+          }
+        },
+        "sha256": "5ae5c93807cad121236db771759726d97a6e7fbdf337505ba87d2f96a3946502",
+        "reviewed_at": "2026-12-05T04:18:36.612940+00:00",
+        "operation_id": "muse-intake-20261204-andon-million-bench-review-9488"
       }
     ]
   }
