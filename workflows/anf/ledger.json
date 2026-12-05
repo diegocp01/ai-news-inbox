@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2033,
-  "updated_at": "2026-12-05T17:19:48.916619+00:00",
-  "next_id": 658,
+  "generation": 2034,
+  "updated_at": "2026-12-05T17:20:37.179113+00:00",
+  "next_id": 659,
   "records": [
     {
       "id": 1,
@@ -8729,6 +8729,20 @@
           "source": "Maksym Andriushchenko X post",
           "request_id": "muse-intake-20261204-pretrainbench",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 658,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T17:20:37.179113+00:00",
+          "block": "Title: Telegram Offers Free Hosting for Bots and Mini Apps\nURL: https://core.telegram.org/bots/serverless/\nImage URL: https://assets.beincrypto.com/img/8y33Rq0_IcILb-Yp9jOxd5aDyJY=/smart/0b3c80aad1bc456397843c5cac8ecf86\nSummary: Pavel Durov showcased Telegram Serverless at Blockchain Life in Dubai. Developers can host their bots, Mini Apps, and data on Telegram without renting a separate server. AI coding tools can help write the app, but Telegram’s hosting still runs JavaScript.",
+          "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f",
+          "source": "Telegram",
+          "request_id": "e2f8888481a24429dde3e22d866f571a20616f0175016f86793ceabfff44a436",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -19284,14 +19298,22 @@
       ]
     },
     "e2f8888481a24429dde3e22d866f571a20616f0175016f86793ceabfff44a436": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-05T17:19:48.916619+00:00",
       "received_sequence": 597,
       "expected_items": 1,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "520d4b778105145d412849590ba56dbc53f44c5c7159e02019e26b0347feb640"
+      "image_review_deferral_evidence_sha256": "520d4b778105145d412849590ba56dbc53f44c5c7159e02019e26b0347feb640",
+      "finalized_at": "2026-12-05T17:20:37.179113+00:00",
+      "records": [
+        {
+          "id": 658,
+          "revision": 1,
+          "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f"
+        }
+      ]
     }
   },
   "batches": {
@@ -69359,6 +69381,21 @@
       "result": {
         "status": "received",
         "request_id": "e2f8888481a24429dde3e22d866f571a20616f0175016f86793ceabfff44a436"
+      }
+    },
+    "6c77a27c78f4d53c7ae268b5e7e6df0746622f84f30190b31c0efe5af4c9e56f": {
+      "sha256": "a247735a04959dd1347fab30212cdfd08f8aa49d39d509da7d12852dd2fd2100",
+      "result": {
+        "status": "finalized",
+        "request_id": "e2f8888481a24429dde3e22d866f571a20616f0175016f86793ceabfff44a436",
+        "records": [
+          {
+            "id": 658,
+            "revision": 1,
+            "sha256": "c6e7f7ab1dda86d12299dad0f2d9574e953856c5469bafff005921a37654485f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
