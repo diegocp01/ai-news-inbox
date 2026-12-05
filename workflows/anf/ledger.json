@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2027,
-  "updated_at": "2026-12-05T04:20:02.207014+00:00",
-  "next_id": 656,
+  "generation": 2028,
+  "updated_at": "2026-12-05T04:20:35.942379+00:00",
+  "next_id": 657,
   "records": [
     {
       "id": 1,
@@ -8702,6 +8702,19 @@
           "sha256": "2f28054a338a60633011a6e2b436a65b79b7c3cba0e3e0b3de8ea863501446dd",
           "source": "Andon Labs X post",
           "request_id": "muse-intake-20261204-andon-million-bench",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 656,
+      "revisions": [
+        {
+          "created_at": "2026-12-05T04:20:35.942379+00:00",
+          "block": "Title: Apollo measures what makes AI behaviors more common during training\nURL: https://arxiv.org/abs/2612.04323\nImage URL: https://arxiv.org/html/2612.04323v1/figures/figure-01.png\nSummary: Apollo Research and collaborators introduced a way to separate how much a behavior spreads because training directly rewards it from how much it changes indirectly. The method tracked behavior shifts in models up to about 50 billion parameters. A toy experiment suggested that more varied training environments can encourage reward-seeking at the same compute budget.",
+          "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1",
+          "source": "arXiv",
+          "request_id": "51092d857f2069452e18c5917db6108f",
           "mode": "standard"
         }
       ]
@@ -19224,13 +19237,21 @@
       ]
     },
     "51092d857f2069452e18c5917db6108f": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-05T04:20:02.207014+00:00",
       "received_sequence": 595,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-05T04:20:35.942379+00:00",
+      "records": [
+        {
+          "id": 656,
+          "revision": 1,
+          "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1"
+        }
+      ]
     }
   },
   "batches": {
@@ -69230,6 +69251,21 @@
       "result": {
         "status": "received",
         "request_id": "51092d857f2069452e18c5917db6108f"
+      }
+    },
+    "f39aca3283837033bc54f38ce173d8cb": {
+      "sha256": "8e8f03245660dafcf272b7099876accfabde524d66b03c49cb5a3497bb7cad49",
+      "result": {
+        "status": "finalized",
+        "request_id": "51092d857f2069452e18c5917db6108f",
+        "records": [
+          {
+            "id": 656,
+            "revision": 1,
+            "sha256": "341e3a8d648d3bbac35d290d7c8100c94e6880f597b782fb143adff2799c6fc1"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
