@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2041,
-  "updated_at": "2026-12-05T18:03:46.961997+00:00",
-  "next_id": 660,
+  "generation": 2044,
+  "updated_at": "2026-12-06T00:14:28.307887+00:00",
+  "next_id": 661,
   "records": [
     {
       "id": 1,
@@ -8766,6 +8766,19 @@
           "request_id": "c1af6c24c8a36a90938d0a54142615d182e8596939f6e284d101540e8d2b0e28",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 660,
+      "revisions": [
+        {
+          "created_at": "2026-12-06T00:14:28.013737+00:00",
+          "block": "Title: Japanese artist baits hackers with 600 million fake records\nURL: https://www.dexerto.com/entertainment/man-builds-website-to-troll-hackers-with-600-million-ai-generated-fake-personal-records-3434208/\nImage URL: https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/05/Japanese-Artist-Hackable-Website.jpg?width=1200&quality=60&format=auto\nSummary: Japanese artist Sogen Handa built a vulnerable WordPress site holding 600 million AI-generated fake personal records to lure hackers and devalue stolen data, a figure matching Japan's reported leaks this year. Handa calls the project social activism and will exhibit it in January, but whether the flood lowers the price of stolen data is unproven.",
+          "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7",
+          "source": "The Rundown Facebook post",
+          "request_id": "muse-intake-20261205-handa-fake-records",
+          "mode": "standard"
         }
       ]
     }
@@ -19371,6 +19384,23 @@
           "id": 659,
           "revision": 2,
           "sha256": "b26f5fd9b763bd22d3e6f1c09a2ca65604d37002cac3bba1c198010e02c63ad6"
+        }
+      ]
+    },
+    "muse-intake-20261205-handa-fake-records": {
+      "status": "finalized",
+      "received_at": "2026-12-06T00:14:27.668200+00:00",
+      "received_sequence": 600,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-06T00:14:28.013737+00:00",
+      "records": [
+        {
+          "id": 660,
+          "revision": 1,
+          "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
         }
       ]
     }
@@ -69532,6 +69562,40 @@
         },
         "editorial_sha256": "c24f8a8df105cef1b27642c255633a2a999bcf94d015a5776b60c3760e7de200"
       }
+    },
+    "muse-intake-20261205-handa-fake-records-receive-3324": {
+      "sha256": "3cd1b8341904004c379537a41dd9fda0fb5a7d8bb5218253454ebb905b57cdb2",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261205-handa-fake-records"
+      }
+    },
+    "muse-intake-20261205-handa-fake-records-finalize-9980": {
+      "sha256": "d6fabd563e78fcae8a974e093a9556baac926c90a729e398fdaa1c277799e41a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261205-handa-fake-records",
+        "records": [
+          {
+            "id": 660,
+            "revision": 1,
+            "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261205-handa-fake-records-review-1005": {
+      "sha256": "b88fd4c741440199167a41eb62c4fd61b39311f5be1d4453974b6d47a3fe5b88",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 660,
+          "revision": 1,
+          "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
+        },
+        "editorial_sha256": "1ee690efa109b8bcd48c5c3bf0292b597eb6a1ef2973cab91802e67edb007c1d"
+      }
     }
   },
   "migration": {
@@ -85602,6 +85666,26 @@
         "sha256": "c24f8a8df105cef1b27642c255633a2a999bcf94d015a5776b60c3760e7de200",
         "reviewed_at": "2026-12-05T18:03:46.961997+00:00",
         "operation_id": "c1ab3f1bba249ab44b823abbebef569c61e87c0c576f2f88ccffae73461f2c1a"
+      }
+    ],
+    "660:1": [
+      {
+        "reference": {
+          "id": 660,
+          "revision": 1,
+          "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI generated the fake records, but the story is a media-art project about devaluing stolen data, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, AI as the instrument in another field's result is general, as with record 650 (RNA folding) and record 649 (Juice-1). muse-intake 2026-12-05: submitted by Diego via Facebook share link (The Rundown post Dec 4 11:44 EST, fbid 1040070389114746, decoded via facebook-cli link-sharing, read via post read). URL is the first same-story article (Dexerto, read in full). Image is the same-story article's own screenshot from Handa's post, WebP 1200x675, curl HTTP 200, sha256 6bc141d8. Google Images for 'Sogen Handa' returned only off-topic results. Ledger probe clean; 'sogen'/'handa'/'600 million' 0 matches.",
+            "evidence_sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
+          }
+        },
+        "sha256": "1ee690efa109b8bcd48c5c3bf0292b597eb6a1ef2973cab91802e67edb007c1d",
+        "reviewed_at": "2026-12-06T00:14:28.307887+00:00",
+        "operation_id": "muse-intake-20261205-handa-fake-records-review-1005"
       }
     ]
   }
