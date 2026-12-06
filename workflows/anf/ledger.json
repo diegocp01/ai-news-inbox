@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2049,
-  "updated_at": "2026-12-06T01:25:48.940750+00:00",
+  "generation": 2050,
+  "updated_at": "2026-12-06T01:26:43.565806+00:00",
   "next_id": 662,
   "records": [
     {
@@ -69705,6 +69705,18 @@
         ],
         "duplicates": []
       }
+    },
+    "4695b3b1cc1f331815eaf7ddd162624243f23004911a4d24213c0d72cb8ec39c": {
+      "sha256": "8145fdb4a1af5a934203ecac017895098388a20f9f892256948f52ef8ea4ad6b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 661,
+          "revision": 1,
+          "sha256": "fb83e8ecae990f7725a003bea9e8e7ec09fed6a585611db8df0be09d3a6826b3"
+        },
+        "editorial_sha256": "4454830ae9f37a0ed7dd0a1e983e8817256ce87e1ef4551221a0ec862b9df827"
+      }
     }
   },
   "migration": {
@@ -85815,6 +85827,26 @@
         "sha256": "88307afa499527073974d236bc86b17cc0ea64661f5f83324e90743b8d5079c3",
         "reviewed_at": "2026-12-06T00:23:55.001190+00:00",
         "operation_id": "muse-correct-20261205-645-url-review-4050"
+      }
+    ],
+    "661:1": [
+      {
+        "reference": {
+          "id": 661,
+          "revision": 1,
+          "sha256": "fb83e8ecae990f7725a003bea9e8e7ec09fed6a585611db8df0be09d3a6826b3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "A topology preprint and its separate Lean formalization are the central evidence.",
+            "evidence_sha256": "aeff329175f04f07975ec4141cf616fc33dac6c64ad5852c0b8fe3f5086099c1"
+          }
+        },
+        "sha256": "4454830ae9f37a0ed7dd0a1e983e8817256ce87e1ef4551221a0ec862b9df827",
+        "reviewed_at": "2026-12-06T01:26:43.565806+00:00",
+        "operation_id": "4695b3b1cc1f331815eaf7ddd162624243f23004911a4d24213c0d72cb8ec39c"
       }
     ]
   }
