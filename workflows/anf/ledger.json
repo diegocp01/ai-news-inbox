@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2048,
-  "updated_at": "2026-12-06T01:24:42.071694+00:00",
-  "next_id": 661,
+  "generation": 2049,
+  "updated_at": "2026-12-06T01:25:48.940750+00:00",
+  "next_id": 662,
   "records": [
     {
       "id": 1,
@@ -8787,6 +8787,20 @@
           "source": "The Rundown Facebook post",
           "request_id": "muse-intake-20261205-handa-fake-records",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 661,
+      "revisions": [
+        {
+          "created_at": "2026-12-06T01:25:48.940750+00:00",
+          "block": "Title: OpenAI claims a counterexample to the smooth 4D Poincaré conjecture\nURL: https://www.nature.com/articles/d41586-026-03994-0\nImage URL: https://matsguru.com/research/sacnasposter.png\nSummary: OpenAI says an unreleased model found a four-dimensional shape that is topologically equivalent to a sphere but has a different smooth structure. The company released six manuscripts and a separate Lean formalization of the main claim. OpenAI says it did not run Lean while preparing the release. Independent verification is still pending.",
+          "sha256": "fb83e8ecae990f7725a003bea9e8e7ec09fed6a585611db8df0be09d3a6826b3",
+          "source": "Nature",
+          "request_id": "26b43aaf0730eb28529baa4d0cfc63a8d2f40d6e47e7be0ad4d1ca4f936e0912",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -19430,14 +19444,22 @@
       ]
     },
     "26b43aaf0730eb28529baa4d0cfc63a8d2f40d6e47e7be0ad4d1ca4f936e0912": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-06T01:24:42.071694+00:00",
       "received_sequence": 602,
       "expected_items": 1,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "9fd65e407ac66d40a88d1732e34053aa9fd5fe1b237539089a38189a7e621387"
+      "image_review_deferral_evidence_sha256": "9fd65e407ac66d40a88d1732e34053aa9fd5fe1b237539089a38189a7e621387",
+      "finalized_at": "2026-12-06T01:25:48.940750+00:00",
+      "records": [
+        {
+          "id": 661,
+          "revision": 1,
+          "sha256": "fb83e8ecae990f7725a003bea9e8e7ec09fed6a585611db8df0be09d3a6826b3"
+        }
+      ]
     }
   },
   "batches": {
@@ -69667,6 +69689,21 @@
       "result": {
         "status": "received",
         "request_id": "26b43aaf0730eb28529baa4d0cfc63a8d2f40d6e47e7be0ad4d1ca4f936e0912"
+      }
+    },
+    "288c565934b6b5a612fd716eceb0cef45b85f3f062db52a0e0eb308580cf558e": {
+      "sha256": "222c19da052fb2fba4c86f87b2370868d457ec49d396bff5d274408416139a9f",
+      "result": {
+        "status": "finalized",
+        "request_id": "26b43aaf0730eb28529baa4d0cfc63a8d2f40d6e47e7be0ad4d1ca4f936e0912",
+        "records": [
+          {
+            "id": 661,
+            "revision": 1,
+            "sha256": "fb83e8ecae990f7725a003bea9e8e7ec09fed6a585611db8df0be09d3a6826b3"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
