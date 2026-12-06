@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2044,
-  "updated_at": "2026-12-06T00:14:28.307887+00:00",
+  "generation": 2047,
+  "updated_at": "2026-12-06T00:23:55.001190+00:00",
   "next_id": 661,
   "records": [
     {
@@ -8572,6 +8572,14 @@
           "sha256": "cb616cad4b69f41b8e6e3b6f6b7e1bafa801542aef58eb96ab01fceea16051b7",
           "source": "Sam McCandlish X post",
           "request_id": "muse-intake-20261204-mccandlish-compute",
+          "mode": "standard"
+        },
+        {
+          "created_at": "2026-12-06T00:23:54.675946+00:00",
+          "block": "Title: Anthropic reveals Claude models trained under 1e26 FLOPs\nURL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nImage URL: https://skyline.hi-rise.media/images/YSt8ksRBsUpd\nSummary: Anthropic co-founder Sam McCandlish disclosed that most Claude models released this year trained on less than 1e26 FLOPs. Training compute is a weak guide to frontier speed, he argues, since most recent gains came from better algorithms, and rules starting only at 1e26 can miss powerful models. Anthropic has proposed covering large developers' models from 1e25 instead.",
+          "sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9",
+          "source": "Sam McCandlish X post",
+          "request_id": "muse-correct-20261205-645-url",
           "mode": "standard"
         }
       ]
@@ -19401,6 +19409,23 @@
           "id": 660,
           "revision": 1,
           "sha256": "c5ba85ba7952c55928d97081cfeaf546332462d2e58a317ced9f9909c16441b7"
+        }
+      ]
+    },
+    "muse-correct-20261205-645-url": {
+      "status": "finalized",
+      "received_at": "2026-12-06T00:23:54.320282+00:00",
+      "received_sequence": 601,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": 645,
+      "finalized_at": "2026-12-06T00:23:54.675946+00:00",
+      "records": [
+        {
+          "id": 645,
+          "revision": 2,
+          "sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9"
         }
       ]
     }
@@ -69596,6 +69621,36 @@
         },
         "editorial_sha256": "1ee690efa109b8bcd48c5c3bf0292b597eb6a1ef2973cab91802e67edb007c1d"
       }
+    },
+    "muse-correct-20261205-645-url-receive-4282": {
+      "sha256": "005fa2978949cb9d2574c88b9ff73edcd3ca7eabd803c7e7ec293a33209e15bd",
+      "result": {
+        "status": "received",
+        "request_id": "muse-correct-20261205-645-url"
+      }
+    },
+    "muse-correct-20261205-645-url-correct-9477": {
+      "sha256": "93007008687eaf79cc5e6c94e049e641a36184a137d0a7c7fa934c2ff03eadbc",
+      "result": {
+        "status": "corrected",
+        "record": {
+          "id": 645,
+          "revision": 2,
+          "sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9"
+        }
+      }
+    },
+    "muse-correct-20261205-645-url-review-4050": {
+      "sha256": "ea3b7d0f99eb9cd4b743cac513e1c30ce6d798a0d273d5ccfb139f6c85586d88",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 645,
+          "revision": 2,
+          "sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9"
+        },
+        "editorial_sha256": "88307afa499527073974d236bc86b17cc0ea64661f5f83324e90743b8d5079c3"
+      }
     }
   },
   "migration": {
@@ -85686,6 +85741,26 @@
         "sha256": "1ee690efa109b8bcd48c5c3bf0292b597eb6a1ef2973cab91802e67edb007c1d",
         "reviewed_at": "2026-12-06T00:14:28.307887+00:00",
         "operation_id": "muse-intake-20261205-handa-fake-records-review-1005"
+      }
+    ],
+    "645:2": [
+      {
+        "reference": {
+          "id": 645,
+          "revision": 2,
+          "sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: McCandlish's disclosure is a policy and regulation argument about training-compute thresholds (1e26 vs 1e25 FLOPs). It is not an open source model, a CS paper, or anything about APIs or model parameters, so it is general under Diego's Dec 2 DS rule. muse-correct 2026-12-05: Diego approved adding the URL. Anthropic's research page states the McCandlish claim verbatim and links his X post (same story, verified Dec 4 via browser.open full read). Title, summary and image unchanged from revision 1.",
+            "evidence_sha256": "e9109abc7f470ef3a9124eb6e9e87221d6a16435725e12f8ba596430d80bece9"
+          }
+        },
+        "sha256": "88307afa499527073974d236bc86b17cc0ea64661f5f83324e90743b8d5079c3",
+        "reviewed_at": "2026-12-06T00:23:55.001190+00:00",
+        "operation_id": "muse-correct-20261205-645-url-review-4050"
       }
     ]
   }
