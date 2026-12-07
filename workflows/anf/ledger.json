@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2072,
-  "updated_at": "2026-12-07T17:10:14.108166+00:00",
+  "generation": 2073,
+  "updated_at": "2026-12-07T17:10:42.438905+00:00",
   "next_id": 669,
   "records": [
     {
@@ -70837,6 +70837,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e61bf32bc9f6e141354e4d595ede9dcb63bdc5b93bc32a65a63edd1c425d38fb": {
+      "sha256": "5fe3cb54447582c68a54699d7327ed221a978e257e5bc055435878e4d25d34d6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 668,
+          "revision": 1,
+          "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad"
+        },
+        "editorial_sha256": "e4cd7224f8fb63278caece8b485cf362600f83529bc997c70fad363485cdff2a"
+      }
     }
   },
   "migration": {
@@ -87087,6 +87099,26 @@
         "sha256": "148773778e32ddef145ccfab7aac893b1625a15ac8527e9a37d9e075709aa820",
         "reviewed_at": "2026-12-07T15:29:31.188592+00:00",
         "operation_id": "27b03a4d9fd9d5201c52442dbce9e7ba22845bd696efb05a3ab728991d6ba776"
+      }
+    ],
+    "668:1": [
+      {
+        "reference": {
+          "id": 668,
+          "revision": 1,
+          "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The interview is about coordination between AI labs on a proposed safety limit, rather than reporting a new research result or showing how to implement a method.",
+            "evidence_sha256": "8497ec33c25e9e5546a439b2cab57c37266ac43bfd39278bcf9f703903b7148b"
+          }
+        },
+        "sha256": "e4cd7224f8fb63278caece8b485cf362600f83529bc997c70fad363485cdff2a",
+        "reviewed_at": "2026-12-07T17:10:42.438905+00:00",
+        "operation_id": "e61bf32bc9f6e141354e4d595ede9dcb63bdc5b93bc32a65a63edd1c425d38fb"
       }
     ]
   }
