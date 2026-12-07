@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2057,
-  "updated_at": "2026-12-07T12:36:08.996607+00:00",
-  "next_id": 664,
+  "generation": 2058,
+  "updated_at": "2026-12-07T12:43:13.141000+00:00",
+  "next_id": 666,
   "records": [
     {
       "id": 1,
@@ -8827,6 +8827,34 @@
           "source": "sn scratchpad",
           "request_id": "bed6284d576e3619c28e83ce7677a3693c2c34bb77a036898cb1324cf5b98306",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 664,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T12:43:13.141000+00:00",
+          "block": "Title: Report: NSA Reviews AI Amid Encryption Concerns\nURL: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\nImage URL: https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg\nSummary: Axios reports the NSA scrutinizes unreleased AI and the administration requested pauses in encryption research. OpenAI and Anthropic say their findings pose no immediate public threat and leave NIST’s post-quantum standards unaffected. They say they notified Washington and plan to migrate their systems to post-quantum encryption in the first half of 2027.",
+          "sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07",
+          "source": "axios.com",
+          "request_id": "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 665,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T12:43:13.141000+00:00",
+          "block": "Title: Anthropic Shares Model Data for Proposed AI Development Limits\nURL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nImage URL: https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png\nSummary: Anthropic published model progress data in response to OpenAI’s proposal for shared limits on AI development. Chief scientist Jared Kaplan argues that text-prediction scores miss gains from later training. He recommends also measuring models’ overall abilities, their capacity to evade monitoring, and how much they accelerate AI research, including the extent of human oversight.",
+          "sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d",
+          "source": "anthropic.com",
+          "request_id": "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -19522,14 +19550,27 @@
       ]
     },
     "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T12:36:08.996607+00:00",
       "received_sequence": 605,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-07T12:43:13.141000+00:00",
+      "records": [
+        {
+          "id": 664,
+          "revision": 1,
+          "sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07"
+        },
+        {
+          "id": 665,
+          "revision": 1,
+          "sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d"
+        }
+      ]
     }
   },
   "batches": {
@@ -69861,6 +69902,26 @@
       "result": {
         "status": "received",
         "request_id": "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3"
+      }
+    },
+    "be286d4ebbbd39745d31e992d3e147f8bdcc5c761ef1e7245ab47c81842beb2e": {
+      "sha256": "2fb9ffc8b71aefadb98332b21d69fe009e676be74a9620e3a230cb2708ef2673",
+      "result": {
+        "status": "finalized",
+        "request_id": "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3",
+        "records": [
+          {
+            "id": 664,
+            "revision": 1,
+            "sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07"
+          },
+          {
+            "id": 665,
+            "revision": 1,
+            "sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
