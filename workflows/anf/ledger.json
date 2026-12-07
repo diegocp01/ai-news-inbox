@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2085,
-  "updated_at": "2026-12-07T20:06:41.163153+00:00",
-  "next_id": 673,
+  "generation": 2088,
+  "updated_at": "2026-12-07T20:58:38.761787+00:00",
+  "next_id": 674,
   "records": [
     {
       "id": 1,
@@ -8945,6 +8945,19 @@
           "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818",
           "source": "Cofounder",
           "request_id": "a80f4395fc886f9c86d025aa212c90b8627eb7e1948731349ca296ac8c414aeb",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 673,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T20:58:38.442460+00:00",
+          "block": "Title: Nvidia, Microsoft, OpenAI, Notion form agent interoperability group\nURL: https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/\nImage URL: https://public.a2afans.com/blog/images/f09e1bd85d6242c4b78daf2b0e6ba274.png\nSummary: Nvidia, Microsoft, OpenAI and Notion formed a consortium to make AI agents interoperable, Bloomberg reported, committing to standards that let data and context move across agents. The group, called Interoperable Context, builds on protocols such as MCP and invites other firms to join or adopt a compatibility API. It named no new specification or timeline.",
+          "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a",
+          "source": "MTSlive X post",
+          "request_id": "muse-intake-20261207-interoperable-context",
           "mode": "standard"
         }
       ]
@@ -19779,6 +19792,23 @@
           "id": 672,
           "revision": 1,
           "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818"
+        }
+      ]
+    },
+    "muse-intake-20261207-interoperable-context": {
+      "status": "finalized",
+      "received_at": "2026-12-07T20:58:38.085534+00:00",
+      "received_sequence": 613,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T20:58:38.442460+00:00",
+      "records": [
+        {
+          "id": 673,
+          "revision": 1,
+          "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a"
         }
       ]
     }
@@ -71105,6 +71135,40 @@
         },
         "editorial_sha256": "4ffe5d1074309e81815d73866a30051c61c0ceb7940280b8479b2452e5ce3aba"
       }
+    },
+    "muse-intake-20261207-interoperable-context-receive-4134": {
+      "sha256": "a306b0173d2dd64b95868c968c54b9b2fee06e8df46011801eeaeaa54918f90a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261207-interoperable-context"
+      }
+    },
+    "muse-intake-20261207-interoperable-context-finalize-1884": {
+      "sha256": "a52f402de1ebbb76138de9cf446858b8ebb7bf6fb6914f60c514214eebc9278c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261207-interoperable-context",
+        "records": [
+          {
+            "id": 673,
+            "revision": 1,
+            "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261207-interoperable-context-review-8949": {
+      "sha256": "5dcb03ef61b56917f634e50a649b6ccc42646bff9fa92061bdcdf1293686c4cb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 673,
+          "revision": 1,
+          "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a"
+        },
+        "editorial_sha256": "484d5d132b322b465d8cae26f6973a2987d3383d318716b3618c43f52b9c2fe2"
+      }
     }
   },
   "migration": {
@@ -87455,6 +87519,26 @@
         "sha256": "4ffe5d1074309e81815d73866a30051c61c0ceb7940280b8479b2452e5ce3aba",
         "reviewed_at": "2026-12-07T20:06:41.163153+00:00",
         "operation_id": "75d8fadd3f133401aee316352aa120fc8c3f63d820488edc6ea7658108ee124a"
+      }
+    ],
+    "673:1": [
+      {
+        "reference": {
+          "id": 673,
+          "revision": 1,
+          "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consortium announcement and open letter, not an open model, CS paper, API, or parameter release. It names no new specification, no timeline and no governing body, and the compatibility API is a future promise. Per Diego's Dec 2 DS rule. muse-intake 2026-12-07: submitted by Diego via X link (@mtslive status 2129983965742485752, Dec 7 16:58 UTC, read via api.fxtwitter.com HTTP 200). URL is the first same-story article (Reuters reporting on Bloomberg, read via search; corroborated by i10x.ai on the letter's scope). Image is the first Google Images result for 'AI agents interoperable context' (a2afans MCP/A2A illustration), PNG 1672x941, curl HTTP 200, sha256 0b1f32a2. Ledger probe clean; only matches were records 103 and 294 (different stories).",
+            "evidence_sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a"
+          }
+        },
+        "sha256": "484d5d132b322b465d8cae26f6973a2987d3383d318716b3618c43f52b9c2fe2",
+        "reviewed_at": "2026-12-07T20:58:38.761787+00:00",
+        "operation_id": "muse-intake-20261207-interoperable-context-review-8949"
       }
     ]
   }
