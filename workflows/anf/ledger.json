@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2090,
-  "updated_at": "2026-12-07T21:08:52.775058+00:00",
+  "generation": 2091,
+  "updated_at": "2026-12-07T21:09:08.100576+00:00",
   "next_id": 675,
   "records": [
     {
@@ -71221,6 +71221,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ef61a4fdf847fe550f637251f0112999667e947346585f93417e311fe2fd1798": {
+      "sha256": "1a97c00e74fd619c9b41e9ac2f3f4fb15cc1e3d05ca878de6814ac2cb07a17b8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 674,
+          "revision": 1,
+          "sha256": "e9f09cac906a1df2f00f2604281470ed0c3e0e97261410dc19c9cfc2d7a1e3ef"
+        },
+        "editorial_sha256": "4b296d55681d1d53bcc22b4874eb76c0634f2b1b51f89139845b2d2243b9a040"
+      }
     }
   },
   "migration": {
@@ -87591,6 +87603,26 @@
         "sha256": "484d5d132b322b465d8cae26f6973a2987d3383d318716b3618c43f52b9c2fe2",
         "reviewed_at": "2026-12-07T20:58:38.761787+00:00",
         "operation_id": "muse-intake-20261207-interoperable-context-review-8949"
+      }
+    ],
+    "674:1": [
+      {
+        "reference": {
+          "id": 674,
+          "revision": 1,
+          "sha256": "e9f09cac906a1df2f00f2604281470ed0c3e0e97261410dc19c9cfc2d7a1e3ef"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "The Capture plugin gives developers a concrete workflow to record visual changes and attach a reviewed demo to their pull request.",
+            "evidence_sha256": "b85c2bd857f65f7686648bb213e4968cbcfffab58fccf278f0a399e931885116"
+          }
+        },
+        "sha256": "4b296d55681d1d53bcc22b4874eb76c0634f2b1b51f89139845b2d2243b9a040",
+        "reviewed_at": "2026-12-07T21:09:08.100576+00:00",
+        "operation_id": "ef61a4fdf847fe550f637251f0112999667e947346585f93417e311fe2fd1798"
       }
     ]
   }
