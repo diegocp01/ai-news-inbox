@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2079,
-  "updated_at": "2026-12-07T18:45:49.805950+00:00",
-  "next_id": 671,
+  "generation": 2082,
+  "updated_at": "2026-12-07T19:40:13.444074+00:00",
+  "next_id": 672,
   "records": [
     {
       "id": 1,
@@ -8919,6 +8919,19 @@
           "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f",
           "source": "The Wall Street Journal",
           "request_id": "muse-intake-20261207-assure-act",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 671,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T19:40:13.140214+00:00",
+          "block": "Title: Axios CEO coins 'post-comprehensible AI' for frontier era\nURL: https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption\nImage URL: https://www.adexchanger.com/wp-content/uploads/2021/01/Jim_Vandehei_Headshot-1.jpg\nSummary: Axios CEO Jim VandeHei says AI has entered an age of 'post-comprehensible AI,' where breakthroughs in fields move beyond almost anyone's understanding. He says fewer than a thousand people build frontier AI, and points to an Anthropic mathematician's Riemann proof using Claude on November 20. Meta's Alexandr Wang calls this only the dawn of post-comprehension.",
+          "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4",
+          "source": "Polymarket X post",
+          "request_id": "muse-intake-20261207-post-comprehensible-ai",
           "mode": "standard"
         }
       ]
@@ -19719,6 +19732,23 @@
           "id": 670,
           "revision": 1,
           "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
+        }
+      ]
+    },
+    "muse-intake-20261207-post-comprehensible-ai": {
+      "status": "finalized",
+      "received_at": "2026-12-07T19:40:12.827178+00:00",
+      "received_sequence": 611,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T19:40:13.140214+00:00",
+      "records": [
+        {
+          "id": 671,
+          "revision": 1,
+          "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4"
         }
       ]
     }
@@ -70977,6 +71007,40 @@
         },
         "editorial_sha256": "25b1b4231f2edf9cfec8833618e693cadb2eb2485307b15852714f3878468d4f"
       }
+    },
+    "muse-intake-20261207-post-comprehensible-ai-receive-7625": {
+      "sha256": "3f7ee0d3ecbc5eb47471f55a064ae8ed25c362fae717802f79e5955df3a42b6e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261207-post-comprehensible-ai"
+      }
+    },
+    "muse-intake-20261207-post-comprehensible-ai-finalize-6640": {
+      "sha256": "f2acf7ef5955fa2a4e7f6904a17deef3e16b25c7322504aea3483f208e90ddb7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261207-post-comprehensible-ai",
+        "records": [
+          {
+            "id": 671,
+            "revision": 1,
+            "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261207-post-comprehensible-ai-review-1897": {
+      "sha256": "165f52f0c3fb9f47890652c9165468d972ba77624aad7bee6d5706444c7d9b5a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 671,
+          "revision": 1,
+          "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4"
+        },
+        "editorial_sha256": "ab97d3cb65632e3a84daa5894456715d272dffe02b04a46960f23959d9367b21"
+      }
     }
   },
   "migration": {
@@ -87287,6 +87351,26 @@
         "sha256": "25b1b4231f2edf9cfec8833618e693cadb2eb2485307b15852714f3878468d4f",
         "reviewed_at": "2026-12-07T18:45:49.805950+00:00",
         "operation_id": "muse-intake-20261207-assure-act-review-0406"
+      }
+    ],
+    "671:1": [
+      {
+        "reference": {
+          "id": 671,
+          "revision": 1,
+          "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a CEO essay coining a term for AI progress outrunning human understanding, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule and his Dec 7 Nadella rule (CEO essays about AI are general). muse-intake 2026-12-07: submitted by Diego via X link (@Polymarket status 2129947051504906641, Dec 7 14:32 UTC, read via api.fxtwitter.com HTTP 200). URL is the original Axios piece (path confirmed verbatim by biztoc; curl 403 bot wall, content verified via two independent reproductions). Image is the first Google Images result for 'Jim VandeHei Axios CEO' (adexchanger headshot), JPEG 800x800, curl HTTP 200, sha256 c0b4325f. Ledger probe clean; 'post-comprehensible' 0 matches.",
+            "evidence_sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4"
+          }
+        },
+        "sha256": "ab97d3cb65632e3a84daa5894456715d272dffe02b04a46960f23959d9367b21",
+        "reviewed_at": "2026-12-07T19:40:13.444074+00:00",
+        "operation_id": "muse-intake-20261207-post-comprehensible-ai-review-1897"
       }
     ]
   }
