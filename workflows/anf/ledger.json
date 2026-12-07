@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2063,
-  "updated_at": "2026-12-07T14:15:47.612702+00:00",
-  "next_id": 666,
+  "generation": 2064,
+  "updated_at": "2026-12-07T14:21:41.969502+00:00",
+  "next_id": 667,
   "records": [
     {
       "id": 1,
@@ -8855,6 +8855,19 @@
           "request_id": "416c78b8676f377234942fc2b78f2082a95bd58dd0894b35c59bbd58df231ef3",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 666,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T14:21:41.969502+00:00",
+          "block": "Title: An anonymous Lean proof tackles a longstanding geometry problem\nURL: https://www.math.ias.edu/~bhatt/resolutions/index.html\nImage URL: https://runtimewire.com/api/storage/public-objects/inline-images/anonymous-sender-claims-a-4-5-million-line-lean-proof-of-res-87271271.png\nSummary: An anonymous contributor sent Bhargav Bhatt and János Kollár about 4.5 million lines of Lean code claiming proofs of resolution of singularities and semistable reduction in positive and mixed characteristic. The code compiled, but that does not show that its formal statements match the intended theorems. AI wrote the explanations. The authorship and method remain undisclosed.",
+          "sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9",
+          "source": "Institute for Advanced Study",
+          "request_id": "08107f453231eb49b1db0134f4707bd1926d3433ae26220328a18f6c69a64e74",
+          "mode": "standard"
         }
       ]
     }
@@ -19573,13 +19586,21 @@
       ]
     },
     "08107f453231eb49b1db0134f4707bd1926d3433ae26220328a18f6c69a64e74": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T14:15:47.612702+00:00",
       "received_sequence": 606,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T14:21:41.969502+00:00",
+      "records": [
+        {
+          "id": 666,
+          "revision": 1,
+          "sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9"
+        }
+      ]
     }
   },
   "batches": {
@@ -70612,6 +70633,21 @@
       "result": {
         "status": "received",
         "request_id": "08107f453231eb49b1db0134f4707bd1926d3433ae26220328a18f6c69a64e74"
+      }
+    },
+    "5730710f7bf68183996d5022b5c9797eb69a99820c6421c5eb014500cc253c8b": {
+      "sha256": "0ad1ce22e7cdbfd2373c9e6e6b4f809994fe9d899643956bfab64ddfdc6cdf58",
+      "result": {
+        "status": "finalized",
+        "request_id": "08107f453231eb49b1db0134f4707bd1926d3433ae26220328a18f6c69a64e74",
+        "records": [
+          {
+            "id": 666,
+            "revision": 1,
+            "sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
