@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2064,
-  "updated_at": "2026-12-07T14:21:41.969502+00:00",
+  "generation": 2065,
+  "updated_at": "2026-12-07T14:22:30.293506+00:00",
   "next_id": 667,
   "records": [
     {
@@ -70649,6 +70649,18 @@
         ],
         "duplicates": []
       }
+    },
+    "05afd8de213002511481c5560b763ab378a4e6a051bea2ab77fd7cd6331d0821": {
+      "sha256": "cfccb2a16b25e25072d67c6ed286389cc950ffc4f207bb31d78a18af3da50b9a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 666,
+          "revision": 1,
+          "sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9"
+        },
+        "editorial_sha256": "342fd4ffed806cfb14b3c3fe684bca8007b27d718223bb2c9b542ecf344deaca"
+      }
     }
   },
   "migration": {
@@ -86859,6 +86871,26 @@
         "sha256": "58f3c9971fb181aaeaf8d89e4817cfad2188609268e5c33b4aeac03534fd2c61",
         "reviewed_at": "2026-12-07T13:02:48.311980+00:00",
         "operation_id": "muse-backfill-20261207-665-5755"
+      }
+    ],
+    "666:1": [
+      {
+        "reference": {
+          "id": 666,
+          "revision": 1,
+          "sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "The report concerns a technical Lean formalization of claimed results in algebraic geometry and how its proof statements can be verified.",
+            "evidence_sha256": "d39a0b177091bbeea90f950ceab172d7f40fdd616b54aa52f152aa7bcfb83bb9"
+          }
+        },
+        "sha256": "342fd4ffed806cfb14b3c3fe684bca8007b27d718223bb2c9b542ecf344deaca",
+        "reviewed_at": "2026-12-07T14:22:30.293506+00:00",
+        "operation_id": "05afd8de213002511481c5560b763ab378a4e6a051bea2ab77fd7cd6331d0821"
       }
     ]
   }
