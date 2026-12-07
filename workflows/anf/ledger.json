@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2089,
-  "updated_at": "2026-12-07T21:07:24.596819+00:00",
-  "next_id": 674,
+  "generation": 2090,
+  "updated_at": "2026-12-07T21:08:52.775058+00:00",
+  "next_id": 675,
   "records": [
     {
       "id": 1,
@@ -8958,6 +8958,19 @@
           "sha256": "88e0a9996d23e1daf2bd1bc650037a0141564d6056bad0fb9473731cdfafec4a",
           "source": "MTSlive X post",
           "request_id": "muse-intake-20261207-interoperable-context",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 674,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T21:08:52.775058+00:00",
+          "block": "Title: Codex can record video walkthroughs for pull requests\nURL: https://spybara.com/openai/codex/history/docs/en/2026-12-06-2359..2026-12-07-2002/app/review/#show-a-visual-change-with-capture\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/2zN0Ncd3EkWnslWYX4UOQA/77cf390e470ab9f82a5d69f66e06b8ed/m_feature05_dark.png\nSummary: OpenAI’s Capture plugin lets Codex record an app in action, edit the footage, and prepare a short demo for reviewers. Developers can ask for a video or screenshots in Codex, or select Record a demo on a GitHub pull request they opened when the option appears.",
+          "sha256": "e9f09cac906a1df2f00f2604281470ed0c3e0e97261410dc19c9cfc2d7a1e3ef",
+          "source": "OpenAI Developers",
+          "request_id": "cfcef8abc4b00cf5cfcc7dc65f4661aaedfcf6b99ce43a0658f83001084c6cb1",
           "mode": "standard"
         }
       ]
@@ -19813,13 +19826,21 @@
       ]
     },
     "cfcef8abc4b00cf5cfcc7dc65f4661aaedfcf6b99ce43a0658f83001084c6cb1": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T21:07:24.596819+00:00",
       "received_sequence": 614,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T21:08:52.775058+00:00",
+      "records": [
+        {
+          "id": 674,
+          "revision": 1,
+          "sha256": "e9f09cac906a1df2f00f2604281470ed0c3e0e97261410dc19c9cfc2d7a1e3ef"
+        }
+      ]
     }
   },
   "batches": {
@@ -71184,6 +71205,21 @@
       "result": {
         "status": "received",
         "request_id": "cfcef8abc4b00cf5cfcc7dc65f4661aaedfcf6b99ce43a0658f83001084c6cb1"
+      }
+    },
+    "60ff3be04ad345a4fb8197526a6e5495cb9835962b658a593b8baaf28f3fc18f": {
+      "sha256": "bfe33248162c98331a7925468573bce175b2f78009c2b9f24454edee4bdcdfb0",
+      "result": {
+        "status": "finalized",
+        "request_id": "cfcef8abc4b00cf5cfcc7dc65f4661aaedfcf6b99ce43a0658f83001084c6cb1",
+        "records": [
+          {
+            "id": 674,
+            "revision": 1,
+            "sha256": "e9f09cac906a1df2f00f2604281470ed0c3e0e97261410dc19c9cfc2d7a1e3ef"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
