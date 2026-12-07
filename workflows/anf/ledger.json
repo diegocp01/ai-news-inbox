@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2071,
-  "updated_at": "2026-12-07T17:09:32.058088+00:00",
-  "next_id": 668,
+  "generation": 2072,
+  "updated_at": "2026-12-07T17:10:14.108166+00:00",
+  "next_id": 669,
   "records": [
     {
       "id": 1,
@@ -8880,6 +8880,19 @@
           "sha256": "34e83c7673f7bb0365af66bcd772c6222d955a6aec8efc901cb0c82ef380da86",
           "source": "UK Parliament",
           "request_id": "ff8bd5605144a3125f5e0872835200a6395626a00fbae0637cefdc11e2fcd65b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 668,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T17:10:14.108166+00:00",
+          "block": "Title: OpenAI’s chief scientist calls for a limit on how powerful AI can get\nURL: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\nImage URL: https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg\nSummary: In an MIT Technology Review interview, OpenAI’s Jakub Pachocki urged rival AI labs to agree on when to slow development. He proposed using perplexity, a measure of how well models predict text. Anthropic’s Jared Kaplan said it misses some capabilities and favored using multiple measures. No shared limit has been agreed.",
+          "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad",
+          "source": "MIT Technology Review",
+          "request_id": "f0b155cc9ac85ec7c90eedcba1360dca86468c686bdc828d70bd0542799c46c7",
           "mode": "standard"
         }
       ]
@@ -19633,13 +19646,21 @@
       ]
     },
     "f0b155cc9ac85ec7c90eedcba1360dca86468c686bdc828d70bd0542799c46c7": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T17:09:32.058088+00:00",
       "received_sequence": 608,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T17:10:14.108166+00:00",
+      "records": [
+        {
+          "id": 668,
+          "revision": 1,
+          "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad"
+        }
+      ]
     }
   },
   "batches": {
@@ -70800,6 +70821,21 @@
       "result": {
         "status": "received",
         "request_id": "f0b155cc9ac85ec7c90eedcba1360dca86468c686bdc828d70bd0542799c46c7"
+      }
+    },
+    "1c48303c8e0d1674c69166023a1cf7af4f1e16c37e80a9806e1a5cdeefd33634": {
+      "sha256": "a8ebe116ad8f298f4951849cbcde3eb407157548a6ebe2b259d64e174f8c428a",
+      "result": {
+        "status": "finalized",
+        "request_id": "f0b155cc9ac85ec7c90eedcba1360dca86468c686bdc828d70bd0542799c46c7",
+        "records": [
+          {
+            "id": 668,
+            "revision": 1,
+            "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
