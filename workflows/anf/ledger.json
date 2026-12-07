@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2058,
-  "updated_at": "2026-12-07T12:43:13.141000+00:00",
+  "generation": 2060,
+  "updated_at": "2026-12-07T13:02:48.311980+00:00",
   "next_id": 666,
   "records": [
     {
@@ -69923,6 +69923,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261207-664-0807": {
+      "sha256": "56f06dbb31dc7592b006703de5745b2b2088b92c2857f7149a6c03af129356fb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 664,
+          "revision": 1,
+          "sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07"
+        },
+        "editorial_sha256": "59333ca4cc347f07fc9da31294d4f4b7abe38c417579cc0de5d44b640ca75c25"
+      }
+    },
+    "muse-backfill-20261207-665-5755": {
+      "sha256": "99a70df79458bea53f592a834d6876000b64c568ea08dc3cbeebb36976e8a25d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 665,
+          "revision": 1,
+          "sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d"
+        },
+        "editorial_sha256": "58f3c9971fb181aaeaf8d89e4817cfad2188609268e5c33b4aeac03534fd2c61"
+      }
     }
   },
   "migration": {
@@ -86093,6 +86117,46 @@
         "sha256": "b104c3b03b1e032b3d074a03c06ada87f1df12306ef69604f7613aa16414eea9",
         "reviewed_at": "2026-12-07T03:32:31.218425+00:00",
         "operation_id": "edfe9a0800927f4c432e1f8b8f24c76e7a2f77358e312d05f4170ca130297223"
+      }
+    ],
+    "664:1": [
+      {
+        "reference": {
+          "id": 664,
+          "revision": 1,
+          "sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Axios reports the NSA is scrutinizing unreleased AI models and the administration requested pauses in encryption research. OpenAI and Anthropic say their findings pose no immediate public threat and leave NIST post-quantum standards unaffected, and plan to migrate their systems to post-quantum encryption in the first half of 2027. This is industry and policy news about AI and encryption, for a general audience. muse-compile-backfill 2026-12-07: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "ea206c4d54fbf4e9fb965cb1cd14f3edc5b4de480df8d20820dbd757fc3a1d07"
+          }
+        },
+        "sha256": "59333ca4cc347f07fc9da31294d4f4b7abe38c417579cc0de5d44b640ca75c25",
+        "reviewed_at": "2026-12-07T13:02:47.987231+00:00",
+        "operation_id": "muse-backfill-20261207-664-0807"
+      }
+    ],
+    "665:1": [
+      {
+        "reference": {
+          "id": 665,
+          "revision": 1,
+          "sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic published model progress data in response to OpenAI's proposal for shared limits on AI development. Chief scientist Jared Kaplan argues text-prediction scores miss gains from later training and recommends measuring models' overall abilities, their capacity to evade monitoring, and how much they accelerate AI research. This is a policy proposal about pacing frontier AI development, for a general audience, not a computer science paper or an open model release. muse-compile-backfill 2026-12-07: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "63bcb0e73fe43922efb575c0f36e442cbaee4a9c128bc97bf85ba2fd8eb1244d"
+          }
+        },
+        "sha256": "58f3c9971fb181aaeaf8d89e4817cfad2188609268e5c33b4aeac03534fd2c61",
+        "reviewed_at": "2026-12-07T13:02:48.311980+00:00",
+        "operation_id": "muse-backfill-20261207-665-5755"
       }
     ]
   }
