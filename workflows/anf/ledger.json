@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2084,
-  "updated_at": "2026-12-07T20:06:26.708709+00:00",
+  "generation": 2085,
+  "updated_at": "2026-12-07T20:06:41.163153+00:00",
   "next_id": 673,
   "records": [
     {
@@ -71093,6 +71093,18 @@
         ],
         "duplicates": []
       }
+    },
+    "75d8fadd3f133401aee316352aa120fc8c3f63d820488edc6ea7658108ee124a": {
+      "sha256": "bebeb66f6c15eb5d4d4c49b67592d409199ab260836af0320c9253082224c7e4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 672,
+          "revision": 1,
+          "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818"
+        },
+        "editorial_sha256": "4ffe5d1074309e81815d73866a30051c61c0ceb7940280b8479b2452e5ce3aba"
+      }
     }
   },
   "migration": {
@@ -87423,6 +87435,26 @@
         "sha256": "ab97d3cb65632e3a84daa5894456715d272dffe02b04a46960f23959d9367b21",
         "reviewed_at": "2026-12-07T19:40:13.444074+00:00",
         "operation_id": "muse-intake-20261207-post-comprehensible-ai-review-1897"
+      }
+    ],
+    "672:1": [
+      {
+        "reference": {
+          "id": 672,
+          "revision": 1,
+          "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The homepage explains what founders can delegate to a business product, without presenting a technical implementation, method, or research result.",
+            "evidence_sha256": "dcc971d0aef1c3db65569f64fa658fbc429816086ae54515a59e31df21971453"
+          }
+        },
+        "sha256": "4ffe5d1074309e81815d73866a30051c61c0ceb7940280b8479b2452e5ce3aba",
+        "reviewed_at": "2026-12-07T20:06:41.163153+00:00",
+        "operation_id": "75d8fadd3f133401aee316352aa120fc8c3f63d820488edc6ea7658108ee124a"
       }
     ]
   }
