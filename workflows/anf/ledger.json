@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2083,
-  "updated_at": "2026-12-07T20:06:05.551649+00:00",
-  "next_id": 672,
+  "generation": 2084,
+  "updated_at": "2026-12-07T20:06:26.708709+00:00",
+  "next_id": 673,
   "records": [
     {
       "id": 1,
@@ -8932,6 +8932,19 @@
           "sha256": "ca7472c9d4a1fba751f13fdc5f2991d06931fe5df9de28a7d2e19197105774d4",
           "source": "Polymarket X post",
           "request_id": "muse-intake-20261207-post-comprehensible-ai",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 672,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T20:06:26.708709+00:00",
+          "block": "Title: Cofounder gives founders AI agents for building apps and finding customers\nURL: https://cofounder.co/\nImage URL: https://cofounder.co/og/og-home-rooftop.jpg\nSummary: Cofounder lets founders set a business goal and assign AI agents to build apps, contact potential customers, and run ads. Agents work through dedicated tools for email, sales, and payments. Founders can track progress in a dashboard and approve steps such as incorporating a company or opening a bank account.",
+          "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818",
+          "source": "Cofounder",
+          "request_id": "a80f4395fc886f9c86d025aa212c90b8627eb7e1948731349ca296ac8c414aeb",
           "mode": "standard"
         }
       ]
@@ -19753,13 +19766,21 @@
       ]
     },
     "a80f4395fc886f9c86d025aa212c90b8627eb7e1948731349ca296ac8c414aeb": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T20:06:05.551649+00:00",
       "received_sequence": 612,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T20:06:26.708709+00:00",
+      "records": [
+        {
+          "id": 672,
+          "revision": 1,
+          "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818"
+        }
+      ]
     }
   },
   "batches": {
@@ -71056,6 +71077,21 @@
       "result": {
         "status": "received",
         "request_id": "a80f4395fc886f9c86d025aa212c90b8627eb7e1948731349ca296ac8c414aeb"
+      }
+    },
+    "65e670238b112e822294f8c89702aed56049011ba79b0da183ca1b625caf6f9f": {
+      "sha256": "0bf0dc51312046fc3adc5a4f76118ded4a3cb60e25e9affdb40b09742a4440e2",
+      "result": {
+        "status": "finalized",
+        "request_id": "a80f4395fc886f9c86d025aa212c90b8627eb7e1948731349ca296ac8c414aeb",
+        "records": [
+          {
+            "id": 672,
+            "revision": 1,
+            "sha256": "9197e85ca614b039a78dd7294fbf373a2477c64128fc2ca7436070529ef94818"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
