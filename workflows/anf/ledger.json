@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2051,
-  "updated_at": "2026-12-07T00:19:18.910035+00:00",
-  "next_id": 662,
+  "generation": 2052,
+  "updated_at": "2026-12-07T00:19:45.681677+00:00",
+  "next_id": 663,
   "records": [
     {
       "id": 1,
@@ -8801,6 +8801,19 @@
           "request_id": "26b43aaf0730eb28529baa4d0cfc63a8d2f40d6e47e7be0ad4d1ca4f936e0912",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 662,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T00:19:45.681677+00:00",
+          "block": "Title: NSA Weighs Limits on AI Encryption Research\nURL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nImage URL: https://content-media.investing.com/trkd-images/LYNXMPEMB50H9_L.jpg\nSummary: Google, OpenAI and Anthropic paused AI-assisted cryptography research at the NSA’s request, Reuters reported, citing two unnamed sources. The agency is weighing security clearances for sensitive research, limits on what commercial AI tools can help users discover, and advance review of major findings. Reuters could not establish whether the proposals would become formal requirements.",
+          "sha256": "d467f1b2d755f1b8bfb29fb08a73dafb74192477210769471108f4c14873b6a3",
+          "source": "reuters.com",
+          "request_id": "bdd0932250fc012c7fab2cca406d85742faa64b51dc02e9bce3cb58a7838880e",
+          "mode": "standard"
         }
       ]
     }
@@ -19462,13 +19475,21 @@
       ]
     },
     "bdd0932250fc012c7fab2cca406d85742faa64b51dc02e9bce3cb58a7838880e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-07T00:19:18.910035+00:00",
       "received_sequence": 603,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T00:19:45.681677+00:00",
+      "records": [
+        {
+          "id": 662,
+          "revision": 1,
+          "sha256": "d467f1b2d755f1b8bfb29fb08a73dafb74192477210769471108f4c14873b6a3"
+        }
+      ]
     }
   },
   "batches": {
@@ -69732,6 +69753,21 @@
       "result": {
         "status": "received",
         "request_id": "bdd0932250fc012c7fab2cca406d85742faa64b51dc02e9bce3cb58a7838880e"
+      }
+    },
+    "120e5e2b30c726891070deb71459837a9ca4331b8f52862e415787ab0afaf0a6": {
+      "sha256": "e5a0e88692c334c1860f0358d16db76252ee348f3bc0100665378c29db21c0f2",
+      "result": {
+        "status": "finalized",
+        "request_id": "bdd0932250fc012c7fab2cca406d85742faa64b51dc02e9bce3cb58a7838880e",
+        "records": [
+          {
+            "id": 662,
+            "revision": 1,
+            "sha256": "d467f1b2d755f1b8bfb29fb08a73dafb74192477210769471108f4c14873b6a3"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
