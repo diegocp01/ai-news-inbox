@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2067,
-  "updated_at": "2026-12-07T15:27:58.557647+00:00",
+  "generation": 2068,
+  "updated_at": "2026-12-07T15:29:31.188592+00:00",
   "next_id": 668,
   "records": [
     {
@@ -70713,6 +70713,18 @@
         ],
         "duplicates": []
       }
+    },
+    "27b03a4d9fd9d5201c52442dbce9e7ba22845bd696efb05a3ab728991d6ba776": {
+      "sha256": "9e6d9662d259c0199b18f9d41c47a9cb923dc08ca9c8d4c9966825e034e6d0de",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 667,
+          "revision": 1,
+          "sha256": "34e83c7673f7bb0365af66bcd772c6222d955a6aec8efc901cb0c82ef380da86"
+        },
+        "editorial_sha256": "148773778e32ddef145ccfab7aac893b1625a15ac8527e9a37d9e075709aa820"
+      }
     }
   },
   "migration": {
@@ -86943,6 +86955,26 @@
         "sha256": "342fd4ffed806cfb14b3c3fe684bca8007b27d718223bb2c9b542ecf344deaca",
         "reviewed_at": "2026-12-07T14:22:30.293506+00:00",
         "operation_id": "05afd8de213002511481c5560b763ab378a4e6a051bea2ab77fd7cd6331d0821"
+      }
+    ],
+    "667:1": [
+      {
+        "reference": {
+          "id": 667,
+          "revision": 1,
+          "sha256": "34e83c7673f7bb0365af66bcd772c6222d955a6aec8efc901cb0c82ef380da86"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The news is a parliamentary request for confidential disclosure and Anthropic’s response, not a new technical research result.",
+            "evidence_sha256": "34e83c7673f7bb0365af66bcd772c6222d955a6aec8efc901cb0c82ef380da86"
+          }
+        },
+        "sha256": "148773778e32ddef145ccfab7aac893b1625a15ac8527e9a37d9e075709aa820",
+        "reviewed_at": "2026-12-07T15:29:31.188592+00:00",
+        "operation_id": "27b03a4d9fd9d5201c52442dbce9e7ba22845bd696efb05a3ab728991d6ba776"
       }
     ]
   }
