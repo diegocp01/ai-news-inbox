@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2094,
-  "updated_at": "2026-12-07T21:25:47.146501+00:00",
-  "next_id": 676,
+  "generation": 2097,
+  "updated_at": "2026-12-07T22:26:37.105986+00:00",
+  "next_id": 677,
   "records": [
     {
       "id": 1,
@@ -8984,6 +8984,19 @@
           "sha256": "2f96f646e877d8502f0748bdfb01f17a721a63cf235379d3c02776d94bca86dc",
           "source": "Weight Space Labs",
           "request_id": "f2d9430be65b60bce4313e764438401ef5d1cb804522c0cb0e01c0dd57ca944b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 676,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T22:26:36.787710+00:00",
+          "block": "Title: Amodei backs global AI pause only if China joins\nURL: https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html\nImage URL: https://scx2.b-cdn.net/gfx/news/2025/anthropic-led-by-ceo-d.jpg\nSummary: Anthropic CEO Dario Amodei said he would back a global, verifiable pause in AI development if China takes part, ruling out a unilateral pause by Anthropic or the U.S. industry. He called the chances very low but worth trying, and said a slowdown through regulation and export controls is more realistic. Anthropic shares dipped about 3%.",
+          "sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5",
+          "source": "Yahoo Finance Instagram post",
+          "request_id": "muse-intake-20261207-amodei-global-pause",
           "mode": "standard"
         }
       ]
@@ -19869,6 +19882,23 @@
           "id": 675,
           "revision": 1,
           "sha256": "2f96f646e877d8502f0748bdfb01f17a721a63cf235379d3c02776d94bca86dc"
+        }
+      ]
+    },
+    "muse-intake-20261207-amodei-global-pause": {
+      "status": "finalized",
+      "received_at": "2026-12-07T22:26:36.447800+00:00",
+      "received_sequence": 616,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T22:26:36.787710+00:00",
+      "records": [
+        {
+          "id": 676,
+          "revision": 1,
+          "sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5"
         }
       ]
     }
@@ -71297,6 +71327,40 @@
         },
         "editorial_sha256": "d797e91d6ed5c6937d1c0294ede317bf4bf568947eda9d520559604eb0ef82bf"
       }
+    },
+    "muse-intake-20261207-amodei-global-pause-receive-0022": {
+      "sha256": "121e3f0c89e4b4f5f6651bf9f5bdbaaa8ed702f532298f948ee54f5350be916b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261207-amodei-global-pause"
+      }
+    },
+    "muse-intake-20261207-amodei-global-pause-finalize-0403": {
+      "sha256": "27ae60f3bd389c82676bbba00e3d6de0cb66d2bf2335686380f295836d73b5dc",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261207-amodei-global-pause",
+        "records": [
+          {
+            "id": 676,
+            "revision": 1,
+            "sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261207-amodei-global-pause-review-0232": {
+      "sha256": "4f3f70c0e3c6de138808da0aa146ee958591e8a89d853bff7dc516d6fffb094d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 676,
+          "revision": 1,
+          "sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5"
+        },
+        "editorial_sha256": "551a572256476c471ab1f2139940e8c6efc8a5d6a7bd0c9db537936a454cb9d0"
+      }
     }
   },
   "migration": {
@@ -87707,6 +87771,26 @@
         "sha256": "d797e91d6ed5c6937d1c0294ede317bf4bf568947eda9d520559604eb0ef82bf",
         "reviewed_at": "2026-12-07T21:25:47.146501+00:00",
         "operation_id": "789b184c368b75c2ea23e50c71644383d0b1398e69282592400b2b8cd32a05fd"
+      }
+    ],
+    "676:1": [
+      {
+        "reference": {
+          "id": 676,
+          "revision": 1,
+          "sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a CEO's policy position on an AI pause, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule and his Dec 7 Nadella rule (CEO positions about AI are general). muse-intake 2026-12-07: submitted by Diego via Instagram link (@yahoofinance p/DgqOAFzl3b3, Dec 7 11:49 ET, read via instagram-cli). URL is the first same-story article (TechXplore/AFP, read in full). Image is the first Google Images result for 'Dario Amodei Anthropic CEO' (scx2.b-cdn.net WEF photo), JPEG 1280x853, curl HTTP 200, sha256 c2d914eb. Ledger probe clean; only matches were records 194, 571, 588 (different stories).",
+            "evidence_sha256": "1d22ed02990ec5da209d6cff7cd6af0c5e9e77186b571f8f94fa584ed5a215d5"
+          }
+        },
+        "sha256": "551a572256476c471ab1f2139940e8c6efc8a5d6a7bd0c9db537936a454cb9d0",
+        "reviewed_at": "2026-12-07T22:26:37.105986+00:00",
+        "operation_id": "muse-intake-20261207-amodei-global-pause-review-0232"
       }
     ]
   }
