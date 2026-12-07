@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2093,
-  "updated_at": "2026-12-07T21:25:31.344433+00:00",
+  "generation": 2094,
+  "updated_at": "2026-12-07T21:25:47.146501+00:00",
   "next_id": 676,
   "records": [
     {
@@ -71285,6 +71285,18 @@
         ],
         "duplicates": []
       }
+    },
+    "789b184c368b75c2ea23e50c71644383d0b1398e69282592400b2b8cd32a05fd": {
+      "sha256": "ae640577ca85883f524b53d60f13bb2dba4f3ce6f2a628c3d89902bccae2f598",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 675,
+          "revision": 1,
+          "sha256": "2f96f646e877d8502f0748bdfb01f17a721a63cf235379d3c02776d94bca86dc"
+        },
+        "editorial_sha256": "d797e91d6ed5c6937d1c0294ede317bf4bf568947eda9d520559604eb0ef82bf"
+      }
     }
   },
   "migration": {
@@ -87675,6 +87687,26 @@
         "sha256": "4b296d55681d1d53bcc22b4874eb76c0634f2b1b51f89139845b2d2243b9a040",
         "reviewed_at": "2026-12-07T21:09:08.100576+00:00",
         "operation_id": "ef61a4fdf847fe550f637251f0112999667e947346585f93417e311fe2fd1798"
+      }
+    ],
+    "675:1": [
+      {
+        "reference": {
+          "id": 675,
+          "revision": 1,
+          "sha256": "2f96f646e877d8502f0748bdfb01f17a721a63cf235379d3c02776d94bca86dc"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The central news is a model training approach that treats the weights of other neural networks as a data modality, with reported training corpus size and task coverage.",
+            "evidence_sha256": "00fb4184aa77356b4ba06f4cb533344d2a3a326471c9723e1cc64e404feb124d"
+          }
+        },
+        "sha256": "d797e91d6ed5c6937d1c0294ede317bf4bf568947eda9d520559604eb0ef82bf",
+        "reviewed_at": "2026-12-07T21:25:47.146501+00:00",
+        "operation_id": "789b184c368b75c2ea23e50c71644383d0b1398e69282592400b2b8cd32a05fd"
       }
     ]
   }
