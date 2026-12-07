@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2076,
-  "updated_at": "2026-12-07T17:14:47.017032+00:00",
-  "next_id": 670,
+  "generation": 2079,
+  "updated_at": "2026-12-07T18:45:49.805950+00:00",
+  "next_id": 671,
   "records": [
     {
       "id": 1,
@@ -8906,6 +8906,19 @@
           "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65",
           "source": "Muse X post",
           "request_id": "muse-intake-20261207-muse-eu-launch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 670,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T18:45:49.495275+00:00",
+          "block": "Title: California bill would embed auditors inside AI developers\nURL: https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23\nImage URL: https://freedomined.org/wp-content/uploads/2026/01/Screenshot-2026-01-12-at-12.01.27-PM.webp\nSummary: California lawmakers introduced the Assure Act on Monday, a bill that would embed auditors inside large AI developers such as OpenAI and Anthropic and let officials suspend model training or release. Auditors would report at least every 90 days, but the bill is only proposed and earlier California AI safety efforts faced fierce industry opposition.",
+          "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f",
+          "source": "The Wall Street Journal",
+          "request_id": "muse-intake-20261207-assure-act",
           "mode": "standard"
         }
       ]
@@ -19689,6 +19702,23 @@
           "id": 669,
           "revision": 1,
           "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
+        }
+      ]
+    },
+    "muse-intake-20261207-assure-act": {
+      "status": "finalized",
+      "received_at": "2026-12-07T18:45:49.098583+00:00",
+      "received_sequence": 610,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T18:45:49.495275+00:00",
+      "records": [
+        {
+          "id": 670,
+          "revision": 1,
+          "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
         }
       ]
     }
@@ -70913,6 +70943,40 @@
         },
         "editorial_sha256": "f90e40476d4b9dd136979c26bcfeb1e4dfc05bb3229989188015f3b6498ad389"
       }
+    },
+    "muse-intake-20261207-assure-act-receive-2617": {
+      "sha256": "d02b68e4b7e8597b4ab1ea083838a80ffd961edb9fe99d72eb1d5c7e247a4333",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261207-assure-act"
+      }
+    },
+    "muse-intake-20261207-assure-act-finalize-8999": {
+      "sha256": "7bf922ede8072bc4c262a40f4f460bd64935082348b65a7581239d818b9b3f36",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261207-assure-act",
+        "records": [
+          {
+            "id": 670,
+            "revision": 1,
+            "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261207-assure-act-review-0406": {
+      "sha256": "2dbb17cb7d104d359e4995f49b824ea6866f980b44574e3b4c4488c39802eec6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 670,
+          "revision": 1,
+          "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
+        },
+        "editorial_sha256": "25b1b4231f2edf9cfec8833618e693cadb2eb2485307b15852714f3878468d4f"
+      }
     }
   },
   "migration": {
@@ -87203,6 +87267,26 @@
         "sha256": "f90e40476d4b9dd136979c26bcfeb1e4dfc05bb3229989188015f3b6498ad389",
         "reviewed_at": "2026-12-07T17:14:47.017032+00:00",
         "operation_id": "muse-intake-20261207-muse-eu-launch-review-2072"
+      }
+    ],
+    "670:1": [
+      {
+        "reference": {
+          "id": 670,
+          "revision": 1,
+          "sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI safety legislation and regulation, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-07: submitted by Diego via WSJ link, read in full via browser.open (crawled Dec 7 18:08 UTC). URL is the WSJ article itself (wsj.com not forbidden). Image is the first on-topic Google Images result for 'California AI safety law Assure Act' (freedomined.org illustration; first result was an off-topic SB 1047 poll), WebP 996x662, curl HTTP 200, sha256 b8971ee2. Ledger probe clean; 'assure act' 0 matches.",
+            "evidence_sha256": "7f6efa9c6898522d283e74849328050ed0aa6d5dc20ed1bb11f2beabf0d5d58f"
+          }
+        },
+        "sha256": "25b1b4231f2edf9cfec8833618e693cadb2eb2485307b15852714f3878468d4f",
+        "reviewed_at": "2026-12-07T18:45:49.805950+00:00",
+        "operation_id": "muse-intake-20261207-assure-act-review-0406"
       }
     ]
   }
