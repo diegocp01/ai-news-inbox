@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2073,
-  "updated_at": "2026-12-07T17:10:42.438905+00:00",
-  "next_id": 669,
+  "generation": 2076,
+  "updated_at": "2026-12-07T17:14:47.017032+00:00",
+  "next_id": 670,
   "records": [
     {
       "id": 1,
@@ -8893,6 +8893,19 @@
           "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad",
           "source": "MIT Technology Review",
           "request_id": "f0b155cc9ac85ec7c90eedcba1360dca86468c686bdc828d70bd0542799c46c7",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 669,
+      "revisions": [
+        {
+          "created_at": "2026-12-07T17:14:46.690403+00:00",
+          "block": "Title: Meta launches Muse AI agent across European Union\nURL: https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/\nImage URL: https://llm.ge/wp-content/uploads/2026/09/metamuse-768x432.webp\nSummary: Meta launched its Muse AI agent across the European Union on Monday, making it available to adults 18 and over on iOS, Android and muse.ai. The service is free, with paid plans for heavier use, and Meta said conversations are not shared with its advertising systems. It will reach Meta's AI glasses in the months ahead, with no date given.",
+          "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65",
+          "source": "Muse X post",
+          "request_id": "muse-intake-20261207-muse-eu-launch",
           "mode": "standard"
         }
       ]
@@ -19659,6 +19672,23 @@
           "id": 668,
           "revision": 1,
           "sha256": "fc9fa284281447a4046d5794cb755387c18b2ef6f468ea106efe992a0ebb32ad"
+        }
+      ]
+    },
+    "muse-intake-20261207-muse-eu-launch": {
+      "status": "finalized",
+      "received_at": "2026-12-07T17:14:46.350727+00:00",
+      "received_sequence": 609,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-07T17:14:46.690403+00:00",
+      "records": [
+        {
+          "id": 669,
+          "revision": 1,
+          "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
         }
       ]
     }
@@ -70849,6 +70879,40 @@
         },
         "editorial_sha256": "e4cd7224f8fb63278caece8b485cf362600f83529bc997c70fad363485cdff2a"
       }
+    },
+    "muse-intake-20261207-muse-eu-launch-receive-7785": {
+      "sha256": "3b47743c17f70e008e196fe9331d0a93257e26a2779439313ef7ebf71f8af578",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261207-muse-eu-launch"
+      }
+    },
+    "muse-intake-20261207-muse-eu-launch-finalize-2642": {
+      "sha256": "99b24c8690ea43805556e4e6859a9fe707226291de629392802b7f69e281625d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261207-muse-eu-launch",
+        "records": [
+          {
+            "id": 669,
+            "revision": 1,
+            "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261207-muse-eu-launch-review-2072": {
+      "sha256": "44005f14770ef726e618bd67ad5a1849fe380350dc2f52e577259e5ba3d5cb85",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 669,
+          "revision": 1,
+          "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
+        },
+        "editorial_sha256": "f90e40476d4b9dd136979c26bcfeb1e4dfc05bb3229989188015f3b6498ad389"
+      }
     }
   },
   "migration": {
@@ -87119,6 +87183,26 @@
         "sha256": "e4cd7224f8fb63278caece8b485cf362600f83529bc997c70fad363485cdff2a",
         "reviewed_at": "2026-12-07T17:10:42.438905+00:00",
         "operation_id": "e61bf32bc9f6e141354e4d595ede9dcb63bdc5b93bc32a65a63edd1c425d38fb"
+      }
+    ],
+    "669:1": [
+      {
+        "reference": {
+          "id": 669,
+          "revision": 1,
+          "sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a product-availability launch across the EU, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, as with record 503 (Muse Mail rollout). muse-intake 2026-12-07: submitted by Diego via X link (@Muse status 2129940740986098044, Dec 7 14:06 UTC, read via api.fxtwitter.com HTTP 200). URL is the first same-story article (Reuters, read in full). Image is the first Google Images result for 'Muse Meta AI agent' (llm.ge promo graphic), WebP 768x432, curl HTTP 200, sha256 2b37f516. Ledger probe clean; only match was record 503 (Muse Mail, different story).",
+            "evidence_sha256": "2211af9a101fba1b215537a2600c1fb339927ff203215849f792d5a4b5d1ee65"
+          }
+        },
+        "sha256": "f90e40476d4b9dd136979c26bcfeb1e4dfc05bb3229989188015f3b6498ad389",
+        "reviewed_at": "2026-12-07T17:14:47.017032+00:00",
+        "operation_id": "muse-intake-20261207-muse-eu-launch-review-2072"
       }
     ]
   }
