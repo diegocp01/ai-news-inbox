@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2147,
-  "updated_at": "2026-12-08T22:15:48.665000+00:00",
+  "generation": 2148,
+  "updated_at": "2026-12-08T22:16:16.760000+00:00",
   "next_id": 694,
   "records": [
     {
@@ -72911,6 +72911,18 @@
         ],
         "duplicates": []
       }
+    },
+    "31dd3867833debb9ce586768e0013e34af857accb1151df737d8dd86bb2c84ec": {
+      "sha256": "8e3485eeb036bb0eca6d8c24f51b34d678f837cf08e3b4034a361ecfd111b758",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 693,
+          "revision": 1,
+          "sha256": "7da92c090a861933f44beab843a58eae719a81e477f4691383123c200ce4af69"
+        },
+        "editorial_sha256": "87b378ec78a920ef5207cd155deca6ce70c6d2b27527fcfd56a78da837b6366e"
+      }
     }
   },
   "migration": {
@@ -89721,6 +89733,26 @@
         "sha256": "1566039907d551fe366f6c56bfdaf8e590b5dae3acd487a9aa3bbd2a729ab29e",
         "reviewed_at": "2026-12-08T22:13:59.313626+00:00",
         "operation_id": "muse-intake-20261208-chatgpt-dotmail-review-7930"
+      }
+    ],
+    "693:1": [
+      {
+        "reference": {
+          "id": 693,
+          "revision": 1,
+          "sha256": "7da92c090a861933f44beab843a58eae719a81e477f4691383123c200ce4af69"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "An empirical reinforcement-learning study measures update-aware reasoning in a random sample of training rollouts and explains how to monitor it.",
+            "evidence_sha256": "bf83e38b23813cd21eb94961fa590638a97da9999227afafcfa16cd653be59b8"
+          }
+        },
+        "sha256": "87b378ec78a920ef5207cd155deca6ce70c6d2b27527fcfd56a78da837b6366e",
+        "reviewed_at": "2026-12-08T22:16:16.760000+00:00",
+        "operation_id": "31dd3867833debb9ce586768e0013e34af857accb1151df737d8dd86bb2c84ec"
       }
     ]
   }
