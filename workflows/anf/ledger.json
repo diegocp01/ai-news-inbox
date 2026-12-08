@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2126,
-  "updated_at": "2026-12-08T18:08:46.369462+00:00",
+  "generation": 2127,
+  "updated_at": "2026-12-08T18:09:14.118056+00:00",
   "next_id": 687,
   "records": [
     {
@@ -72463,6 +72463,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e81bc07ebcdf81dcc4c7c7295b8114c0066e5dd1d2f91028955cbe94d5c3cc5e": {
+      "sha256": "a3d9652f866c058703eac4eb3650365e437ff9354c28a903ed84f086de50b2e0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 686,
+          "revision": 1,
+          "sha256": "9f8bab5b34ee264db321ba3b120a4fe1c4c7647cd4614c79202ac460d2d788ee"
+        },
+        "editorial_sha256": "f36f1de0442997ee23a994eeec7aa2a744a189e547b136bfb37cafe0ee839d2b"
+      }
     }
   },
   "migration": {
@@ -89073,6 +89085,26 @@
         "sha256": "58437484d59ccd8922094c3773e8edb5ec448bd4ab00fa9ddff0bb8c2555b9c0",
         "reviewed_at": "2026-12-08T18:08:02.352932+00:00",
         "operation_id": "4bf8272a11f66f3df1c0f867afb7aa4e2621a56fd32ea85f30992f7416cc4210"
+      }
+    ],
+    "686:1": [
+      {
+        "reference": {
+          "id": 686,
+          "revision": 1,
+          "sha256": "9f8bab5b34ee264db321ba3b120a4fe1c4c7647cd4614c79202ac460d2d788ee"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "The release specifies concrete model-level safeguards and distinguishes allowed defensive engineering from blocked cryptanalysis work.",
+            "evidence_sha256": "550f17d222a9e02d7d5b819f6d3fabdab9f5b87b749d276a6eaa235f0feebf2e"
+          }
+        },
+        "sha256": "f36f1de0442997ee23a994eeec7aa2a744a189e547b136bfb37cafe0ee839d2b",
+        "reviewed_at": "2026-12-08T18:09:14.118056+00:00",
+        "operation_id": "e81bc07ebcdf81dcc4c7c7295b8114c0066e5dd1d2f91028955cbe94d5c3cc5e"
       }
     ]
   }
