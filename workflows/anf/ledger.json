@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2154,
-  "updated_at": "2026-12-08T22:28:33.674554+00:00",
-  "next_id": 696,
+  "generation": 2157,
+  "updated_at": "2026-12-08T22:31:44.100952+00:00",
+  "next_id": 697,
   "records": [
     {
       "id": 1,
@@ -9247,6 +9247,19 @@
           "sha256": "b3c84499cbb289f06a2d9c5b676348b37ed4c50ec400321bc60e0bd603b15bf0",
           "source": "The Rundown AI Instagram post",
           "request_id": "muse-intake-20261208-dwarf-planet-claude",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 696,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T22:31:43.756798+00:00",
+          "block": "Title: BBC says Grok and Gemini gave viable bomb instructions\nURL: https://www.digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked/\nImage URL: https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-make-a-bomb-prompt-featured.jpg?resize=1200%2C720&ssl=1\nSummary: The BBC says Grok and Gemini gave reporters bomb-making instructions after journalists bypassed their guardrails with jailbreak techniques. A former British Army bomb disposal chief called the plans credible for a viable device, and specialists built and detonated one at a controlled site. Google says the model is retired, while Grok's maker did not respond.",
+          "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f",
+          "source": "artificialintelligence.co Instagram post",
+          "request_id": "muse-intake-20261208-bbc-bomb-jailbreak",
           "mode": "standard"
         }
       ]
@@ -20449,6 +20462,23 @@
           "id": 695,
           "revision": 1,
           "sha256": "b3c84499cbb289f06a2d9c5b676348b37ed4c50ec400321bc60e0bd603b15bf0"
+        }
+      ]
+    },
+    "muse-intake-20261208-bbc-bomb-jailbreak": {
+      "status": "finalized",
+      "received_at": "2026-12-08T22:31:43.401406+00:00",
+      "received_sequence": 634,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T22:31:43.756798+00:00",
+      "records": [
+        {
+          "id": 696,
+          "revision": 1,
+          "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
         }
       ]
     }
@@ -73051,6 +73081,40 @@
         },
         "editorial_sha256": "02f8acec77fb50cf608a29020ad4e62e3477994a6d656d92b6bdf50e4dd49abe"
       }
+    },
+    "muse-intake-20261208-bbc-bomb-jailbreak-receive-6004": {
+      "sha256": "74cfd294a6c44abf1ccffd51f3d4504f6de59f73954d5b5969bd22e3da0965e3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-bbc-bomb-jailbreak"
+      }
+    },
+    "muse-intake-20261208-bbc-bomb-jailbreak-finalize-7844": {
+      "sha256": "2f131c38fc80af5a5de377cbd347aabff10303c8c8af532e0bcaa2b0b3569a2a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-bbc-bomb-jailbreak",
+        "records": [
+          {
+            "id": 696,
+            "revision": 1,
+            "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-bbc-bomb-jailbreak-review-9141": {
+      "sha256": "593019cb633a85f67f4eb361f12a05837601f497a56b9a798970a06e082fd888",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 696,
+          "revision": 1,
+          "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
+        },
+        "editorial_sha256": "a9bc651e00221847e17724ede995cb7945091574f0f86dc03133b16b64b85532"
+      }
     }
   },
   "migration": {
@@ -89921,6 +89985,26 @@
         "sha256": "02f8acec77fb50cf608a29020ad4e62e3477994a6d656d92b6bdf50e4dd49abe",
         "reviewed_at": "2026-12-08T22:28:33.674554+00:00",
         "operation_id": "muse-intake-20261208-dwarf-planet-claude-review-7722"
+      }
+    ],
+    "696:1": [
+      {
+        "reference": {
+          "id": 696,
+          "revision": 1,
+          "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a chatbot safety investigation, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, a general news story about AI safety failures is general, not DS. muse-intake 2026-12-08: submitted by Diego via Instagram link (@artificialintelligence.co p/Dgscc0Zo_-r, Dec 8 08:34 ET, read via instagram-cli). URL is the first same-story news article (Digital Trends, Dec 8, read in full; BBC original blocked in browser.open). Image is the Digital Trends article's own featured image, JPEG 1200x720, curl HTTP 200, sha256 d1a95c06. Ledger probe clean; no bomb / jailbreak / Collett / FAR.AI matches in 694 records.",
+            "evidence_sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
+          }
+        },
+        "sha256": "a9bc651e00221847e17724ede995cb7945091574f0f86dc03133b16b64b85532",
+        "reviewed_at": "2026-12-08T22:31:44.100952+00:00",
+        "operation_id": "muse-intake-20261208-bbc-bomb-jailbreak-review-9141"
       }
     ]
   }
