@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2132,
-  "updated_at": "2026-12-08T19:19:16+00:00",
+  "generation": 2133,
+  "updated_at": "2026-12-08T19:20:00+00:00",
   "next_id": 689,
   "records": [
     {
@@ -72591,6 +72591,18 @@
         ],
         "duplicates": []
       }
+    },
+    "b0894f2ac24fedd726db25683e04ce9713dfa04ed425f203f9df9fc7df0ffc62": {
+      "sha256": "a0f6fb7e72a5c640643ae943bb846e6be367e1f5ca012bd55074b1b1770086a2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 688,
+          "revision": 1,
+          "sha256": "80621fe5b6e8a44481446f672c57d3c396cf4615fb8ee02752f0cf5796bfd75a"
+        },
+        "editorial_sha256": "9b3e6eb890b10748e0ea0a5b3fcf5ae03f97abeea05ea12df1f0f066c546cc99"
+      }
     }
   },
   "migration": {
@@ -89241,6 +89253,58 @@
         "sha256": "67a34839b8e5653cf36a578ec9257bcb5cb85b82d407121ffa395ae8fe7ec0f6",
         "reviewed_at": "2026-12-08T18:15:12.967812+00:00",
         "operation_id": "muse-intake-20261208-respan-span-03-review-4429"
+      }
+    ],
+    "688:1": [
+      {
+        "reference": {
+          "id": 688,
+          "revision": 1,
+          "sha256": "80621fe5b6e8a44481446f672c57d3c396cf4615fb8ee02752f0cf5796bfd75a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "The post centers on agent-runtime design and compares the measured cost of review and delegation patterns, with two audit commands developers can use.",
+            "evidence_sha256": "4412518edd87289a1d019f3aab8d854bd3ffb845de5d16cfef3505874060727a"
+          },
+          "quality": {
+            "article": {
+              "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+              "final_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+              "redirect_chain": [
+                "https://claude.dev/blog/unhobbling-agent-harnesses/"
+              ],
+              "checked_at": "2026-12-08T19:20:00Z",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "fe2024d8095e2a76d569ae0c91807aa86d1ff671aa41b2410b21987bb9b1a8fc",
+              "same_event": true
+            },
+            "image": {
+              "url": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
+              "final_url": "https://claude.dev/blog/unhobbling-agent-harnesses/og.png",
+              "redirect_chain": [
+                "https://claude.dev/blog/unhobbling-agent-harnesses/og.png"
+              ],
+              "checked_at": "2026-12-08T19:20:00Z",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "6f952ef9469cf4dd9d8f7a232175555f003bf2415c76d9d1a395050b81dafd37",
+              "content_type": "image/png",
+              "width": 1200,
+              "height": 630,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "6f952ef9469cf4dd9d8f7a232175555f003bf2415c76d9d1a395050b81dafd37",
+              "relevance": "story_specific",
+              "relevance_note": "The publisher’s official cover displays the exact article title."
+            }
+          }
+        },
+        "sha256": "9b3e6eb890b10748e0ea0a5b3fcf5ae03f97abeea05ea12df1f0f066c546cc99",
+        "reviewed_at": "2026-12-08T19:20:00+00:00",
+        "operation_id": "b0894f2ac24fedd726db25683e04ce9713dfa04ed425f203f9df9fc7df0ffc62"
       }
     ]
   }
