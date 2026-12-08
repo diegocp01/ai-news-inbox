@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2125,
-  "updated_at": "2026-12-08T18:08:28.364981+00:00",
-  "next_id": 686,
+  "generation": 2126,
+  "updated_at": "2026-12-08T18:08:46.369462+00:00",
+  "next_id": 687,
   "records": [
     {
       "id": 1,
@@ -9117,6 +9117,19 @@
           "sha256": "c61843a3a0d6b6638a043d0ed927355afa2ed8ad5a79c0be4cba777471e313fc",
           "source": "Microsoft",
           "request_id": "8a8abf69632a962b710051fb3a01320fbc3451241a1dda5b95664ce7c2a4ff74",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 686,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T18:08:46.369462+00:00",
+          "block": "Title: Anthropic restricts Claude’s help with breaking encryption\nURL: https://claude.com/changelog/cyber-safeguards-cryptanalysis\nImage URL: https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop\nSummary: Anthropic now prohibits using Claude to develop new or improved ways to break widely used cryptography. New safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic says defensive work such as auditing encryption code is still allowed, but some legitimate math research may be blocked by mistake.",
+          "sha256": "9f8bab5b34ee264db321ba3b120a4fe1c4c7647cd4614c79202ac460d2d788ee",
+          "source": "Anthropic",
+          "request_id": "3ec8959c15750718e021d5f0369dee2b44c082d392987b22f807d911c7794d26",
           "mode": "standard"
         }
       ]
@@ -20153,13 +20166,21 @@
       ]
     },
     "3ec8959c15750718e021d5f0369dee2b44c082d392987b22f807d911c7794d26": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T18:08:28.364981+00:00",
       "received_sequence": 624,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T18:08:46.369462+00:00",
+      "records": [
+        {
+          "id": 686,
+          "revision": 1,
+          "sha256": "9f8bab5b34ee264db321ba3b120a4fe1c4c7647cd4614c79202ac460d2d788ee"
+        }
+      ]
     }
   },
   "batches": {
@@ -72426,6 +72447,21 @@
       "result": {
         "status": "received",
         "request_id": "3ec8959c15750718e021d5f0369dee2b44c082d392987b22f807d911c7794d26"
+      }
+    },
+    "fdc8f035b98eca6544f0a5b390608f1fba917ec63b3cb1d8a388d76752dea070": {
+      "sha256": "d2744b8dffd25f1369a643b7d0d9a47aa43fc9353f30ecb2f521cadbb1496ce0",
+      "result": {
+        "status": "finalized",
+        "request_id": "3ec8959c15750718e021d5f0369dee2b44c082d392987b22f807d911c7794d26",
+        "records": [
+          {
+            "id": 686,
+            "revision": 1,
+            "sha256": "9f8bab5b34ee264db321ba3b120a4fe1c4c7647cd4614c79202ac460d2d788ee"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
