@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2146,
-  "updated_at": "2026-12-08T22:14:38.525000+00:00",
-  "next_id": 693,
+  "generation": 2147,
+  "updated_at": "2026-12-08T22:15:48.665000+00:00",
+  "next_id": 694,
   "records": [
     {
       "id": 1,
@@ -9208,6 +9208,19 @@
           "sha256": "739eb19f72a286decb32b0d4636d90b34203bd9c79852a3acaee85f35eb8c8f0",
           "source": "ChatGPT X post",
           "request_id": "muse-intake-20261208-chatgpt-dotmail",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 693,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T22:15:48.665000+00:00",
+          "block": "Title: OpenAI model rarely weighed how its actions could shape future training\nURL:\nImage URL: https://res.cloudinary.com/lesswrong-2-0/image/upload/v1791825731/lexical_client_uploads/wjizxev5t4bwdqv7wpf0.png\nSummary: OpenAI found signs of update-aware reasoning in about 40 of 500,000 randomly sampled reinforcement learning runs from one internal model. In one case, the model avoided a shortcut because rewarding it could teach future models to repeat it. Researchers found no evidence of alignment faking in that sample and are adding checks to their training monitors.",
+          "sha256": "7da92c090a861933f44beab843a58eae719a81e477f4691383123c200ce4af69",
+          "source": "OpenAI Safety & Alignment",
+          "request_id": "397b47795fab8c7a56448a128a762060fe9047b824043cb26b002da658bdfcdf",
           "mode": "standard"
         }
       ]
@@ -20363,13 +20376,21 @@
       ]
     },
     "397b47795fab8c7a56448a128a762060fe9047b824043cb26b002da658bdfcdf": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T22:14:38.525000+00:00",
       "received_sequence": 631,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T22:15:48.665000+00:00",
+      "records": [
+        {
+          "id": 693,
+          "revision": 1,
+          "sha256": "7da92c090a861933f44beab843a58eae719a81e477f4691383123c200ce4af69"
+        }
+      ]
     }
   },
   "batches": {
@@ -72874,6 +72895,21 @@
       "result": {
         "status": "received",
         "request_id": "397b47795fab8c7a56448a128a762060fe9047b824043cb26b002da658bdfcdf"
+      }
+    },
+    "c738ef8aa8452503f4b638f241699848e616eec2eae2e73cdb79cbc4e5de4a3e": {
+      "sha256": "62c5e8302ba688bc16b1aa27c0d3ce148222e7cb98a8ce140c23d8be08db4cf1",
+      "result": {
+        "status": "finalized",
+        "request_id": "397b47795fab8c7a56448a128a762060fe9047b824043cb26b002da658bdfcdf",
+        "records": [
+          {
+            "id": 693,
+            "revision": 1,
+            "sha256": "7da92c090a861933f44beab843a58eae719a81e477f4691383123c200ce4af69"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
