@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2118,
-  "updated_at": "2026-12-08T18:00:13.222605+00:00",
-  "next_id": 684,
+  "generation": 2121,
+  "updated_at": "2026-12-08T18:04:07.201681+00:00",
+  "next_id": 685,
   "records": [
     {
       "id": 1,
@@ -9091,6 +9091,19 @@
           "sha256": "de2e7d2465d33362cf59edbaef6e81a3e94173bf871b3a76e8f3f56dcda500ba",
           "source": "Microsoft",
           "request_id": "8a689a9be6f69f6f3e216dbd32e717d558d4e41b807c5250b3071226e947f906",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 684,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T18:04:06.867296+00:00",
+          "block": "Title: Meta releases Muse Ember 1.1 free through December 15\nURL: https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/\nImage URL: https://www.all-ai.de/images/2-news/11-26/muse-ember-2-1600.webp?4fc335fb228aee9830d5c1ddc9b2a660\nSummary: Meta released Muse Ember 1.1, an update to its smallest model for coding and agent work, free on the Meta Model API through December 15. Meta says it beats Ember 1.0 on agent, coding, and multimodal tests, with token prices 30% lower afterward. Artificial Analysis scored it 41, up from 36, but found it invents answers more often.",
+          "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb",
+          "source": "Mark Zuckerberg X post",
+          "request_id": "muse-intake-20261208-muse-ember-1-1",
           "mode": "standard"
         }
       ]
@@ -20089,6 +20102,23 @@
           "id": 683,
           "revision": 1,
           "sha256": "de2e7d2465d33362cf59edbaef6e81a3e94173bf871b3a76e8f3f56dcda500ba"
+        }
+      ]
+    },
+    "muse-intake-20261208-muse-ember-1-1": {
+      "status": "finalized",
+      "received_at": "2026-12-08T18:04:06.526044+00:00",
+      "received_sequence": 622,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T18:04:06.867296+00:00",
+      "records": [
+        {
+          "id": 684,
+          "revision": 1,
+          "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb"
         }
       ]
     }
@@ -72283,6 +72313,40 @@
         },
         "editorial_sha256": "16c4c6c03ca3ee73e796ea6006834ac9c1502df9546e15516a99d08b5a29e1b9"
       }
+    },
+    "muse-intake-20261208-muse-ember-1-1-receive-7105": {
+      "sha256": "8c75808ebe2b342279e60c8ff72e44883f85b09e4e17cd3b548d4bd818b529e0",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-muse-ember-1-1"
+      }
+    },
+    "muse-intake-20261208-muse-ember-1-1-finalize-6563": {
+      "sha256": "8a4d9c9c2eec973a435b4f95e9818f4d49907f41bd8046ed40de6719b0244907",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-muse-ember-1-1",
+        "records": [
+          {
+            "id": 684,
+            "revision": 1,
+            "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-muse-ember-1-1-review-2156": {
+      "sha256": "e822270d0c8fdfc2957f365a503fb678e5414afca49fabdcf7a8d667f63dfcc1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 684,
+          "revision": 1,
+          "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb"
+        },
+        "editorial_sha256": "f344f6db8cf34063caf849be4fdab695fc237624b0774ba8622155d684305cb7"
+      }
     }
   },
   "migration": {
@@ -88853,6 +88917,26 @@
         "sha256": "16c4c6c03ca3ee73e796ea6006834ac9c1502df9546e15516a99d08b5a29e1b9",
         "reviewed_at": "2026-12-08T18:00:13.222605+00:00",
         "operation_id": "74689738f01e1534e255572cf1a3f9969bdc00823750442f088a7db2eee62636"
+      }
+    ],
+    "684:1": [
+      {
+        "reference": {
+          "id": 684,
+          "revision": 1,
+          "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, not general: an API model release with pricing parameters and benchmark scores. Per Diego's Dec 2 DS rule, APIs/parameters are ds:true. Not open weights, but an API/benchmark story for developers, not AI-as-instrument in another field. muse-intake 2026-12-08: submitted by Diego via X link (@finkd status 2130331586524819547, Dec 8 16:00 UTC, read via FxTwitter). URL is the first same-story news article (9to5mac, Dec 8); dev.meta.ai not used (.ai forbidden). Image is the first on-topic Google Images result for 'Muse Ember 1.1' (all-ai.de promo graphic; first result was an off-topic Unity game character), WebP 1600x900, curl HTTP 200, sha256 5692ea265b09. Ledger probe clean for 'ember 1.1'.",
+            "evidence_sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb"
+          }
+        },
+        "sha256": "f344f6db8cf34063caf849be4fdab695fc237624b0774ba8622155d684305cb7",
+        "reviewed_at": "2026-12-08T18:04:07.201681+00:00",
+        "operation_id": "muse-intake-20261208-muse-ember-1-1-review-2156"
       }
     ]
   }
