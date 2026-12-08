@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2157,
-  "updated_at": "2026-12-08T22:31:44.100952+00:00",
-  "next_id": 697,
+  "generation": 2160,
+  "updated_at": "2026-12-08T23:19:47.836909+00:00",
+  "next_id": 698,
   "records": [
     {
       "id": 1,
@@ -9260,6 +9260,19 @@
           "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f",
           "source": "artificialintelligence.co Instagram post",
           "request_id": "muse-intake-20261208-bbc-bomb-jailbreak",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 697,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T23:19:47.516705+00:00",
+          "block": "Title: Codex traces critical .NET flaw through Exchange and SharePoint\nURL: https://finance.biggo.com/news/6a43b086-595d-4eb7-af0b-9c5f4019f5c6\nImage URL: https://www.codetwo.com/admins-blog/wp-content/uploads/2017/10/Exchange-2016-and-Sharepoint-integration-36.jpg\nSummary: Searchlight Cyber researcher Adam Kues found NemesIIS, a chain of logic flaws in shared .NET code used by Microsoft Exchange and SharePoint, with help from OpenAI's Codex and Daybreak models. OpenAI says lab tests showed unauthenticated code execution on Exchange; SharePoint needed an editing account. Microsoft patched it as CVE-2026-142748, a critical 9.8-rated flaw.",
+          "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9",
+          "source": "OpenAI X post",
+          "request_id": "muse-intake-20261208-openai-dotnet-vulnerability",
           "mode": "standard"
         }
       ]
@@ -20479,6 +20492,23 @@
           "id": 696,
           "revision": 1,
           "sha256": "bb48363c7ddd01c40e17d83ba09b347f31c9db5f46a68149c3d0877ac812484f"
+        }
+      ]
+    },
+    "muse-intake-20261208-openai-dotnet-vulnerability": {
+      "status": "finalized",
+      "received_at": "2026-12-08T23:19:47.175169+00:00",
+      "received_sequence": 635,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T23:19:47.516705+00:00",
+      "records": [
+        {
+          "id": 697,
+          "revision": 1,
+          "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
         }
       ]
     }
@@ -73115,6 +73145,40 @@
         },
         "editorial_sha256": "a9bc651e00221847e17724ede995cb7945091574f0f86dc03133b16b64b85532"
       }
+    },
+    "muse-intake-20261208-openai-dotnet-vulnerability-receive-8688": {
+      "sha256": "dcec9c95b5bd19f70d6399496ae8fa75dfa976fe849c13466f37a8a7d8073be5",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-openai-dotnet-vulnerability"
+      }
+    },
+    "muse-intake-20261208-openai-dotnet-vulnerability-finalize-9158": {
+      "sha256": "59c4b5314b6c5cf193c83d4ea6959384855f4a53fbd74ee6c342a28ca9591f43",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-openai-dotnet-vulnerability",
+        "records": [
+          {
+            "id": 697,
+            "revision": 1,
+            "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-openai-dotnet-vulnerability-review-6553": {
+      "sha256": "f5848eb62d3435d8e9643ea3ef00542066051ead4c4a5a9f1a49c6c779710d88",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 697,
+          "revision": 1,
+          "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
+        },
+        "editorial_sha256": "52586811bb2b56584ea13d1701c6ece160332fe84a4c23b246b914a4329d99cf"
+      }
     }
   },
   "migration": {
@@ -90005,6 +90069,26 @@
         "sha256": "a9bc651e00221847e17724ede995cb7945091574f0f86dc03133b16b64b85532",
         "reviewed_at": "2026-12-08T22:31:44.100952+00:00",
         "operation_id": "muse-intake-20261208-bbc-bomb-jailbreak-review-9141"
+      }
+    ],
+    "697:1": [
+      {
+        "reference": {
+          "id": 697,
+          "revision": 1,
+          "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: a cybersecurity research finding in .NET and ASP.NET runtime code, found with Codex and Daybreak models. Software security research is computer science itself, not AI applied to another field; the subject is the vulnerability, its logic flaws, and the coordinated patch, not a product launch or CEO essay. Per Diego's Dec 2 rule. muse-intake 2026-12-08: submitted by Diego via X link (@OpenAI status 2130429982266843333, Dec 8 22:31 UTC, read via FxTwitter). URL is the first same-story article on an allowed domain (BigGo Finance, read in full); MLQ.ai was rejected by the engine's .ai suffix ban at finalize on the first run (nothing committed). The post's own openai.com link is forbidden. Image is a SharePoint/Exchange integration screenshot from codetwo.com, JPEG 715x507, curl HTTP 200, sha256 1eded410ca49. First Codex and NemesIIS image results were off-topic; first Exchange/SharePoint result was 500x250, below the minimum. Ledger probe clean on story-specific phrases only.",
+            "evidence_sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
+          }
+        },
+        "sha256": "52586811bb2b56584ea13d1701c6ece160332fe84a4c23b246b914a4329d99cf",
+        "reviewed_at": "2026-12-08T23:19:47.836909+00:00",
+        "operation_id": "muse-intake-20261208-openai-dotnet-vulnerability-review-6553"
       }
     ]
   }
