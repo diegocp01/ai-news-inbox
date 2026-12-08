@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2099,
-  "updated_at": "2026-12-08T00:19:09.624896+00:00",
+  "generation": 2100,
+  "updated_at": "2026-12-08T00:19:29.834788+00:00",
   "next_id": 678,
   "records": [
     {
@@ -71413,6 +71413,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c87ba6e0acfb93207a3260384e0a0c9cd06229c363d96d20dd50b2514e524ac9": {
+      "sha256": "9f12798fc192c7c0647bf6528671b5fffe20beae0aa971d65ba09772761a4c82",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 677,
+          "revision": 1,
+          "sha256": "17feebe71aecc1730486cff1e57d846efb596ecbef5fa753ceebc64ebaf24628"
+        },
+        "editorial_sha256": "0fd9f9e590fda811ff2a752013ab81ef90e77ce4c4aef9d6cd473e41aa4a8595"
+      }
     }
   },
   "migration": {
@@ -87843,6 +87855,26 @@
         "sha256": "551a572256476c471ab1f2139940e8c6efc8a5d6a7bd0c9db537936a454cb9d0",
         "reviewed_at": "2026-12-07T22:26:37.105986+00:00",
         "operation_id": "muse-intake-20261207-amodei-global-pause-review-0232"
+      }
+    ],
+    "677:1": [
+      {
+        "reference": {
+          "id": 677,
+          "revision": 1,
+          "sha256": "17feebe71aecc1730486cff1e57d846efb596ecbef5fa753ceebc64ebaf24628"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The alphaXiv announcement documents technical number theory claims and Lean statements without completed proofs.",
+            "evidence_sha256": "a1dbce6b3673b16a972758229a6f56f2a431e10a95aa949e7c2f4031fea795ad"
+          }
+        },
+        "sha256": "0fd9f9e590fda811ff2a752013ab81ef90e77ce4c4aef9d6cd473e41aa4a8595",
+        "reviewed_at": "2026-12-08T00:19:29.834788+00:00",
+        "operation_id": "c87ba6e0acfb93207a3260384e0a0c9cd06229c363d96d20dd50b2514e524ac9"
       }
     ]
   }
