@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2116,
-  "updated_at": "2026-12-08T17:59:27.478735+00:00",
-  "next_id": 683,
+  "generation": 2117,
+  "updated_at": "2026-12-08T17:59:50.493632+00:00",
+  "next_id": 684,
   "records": [
     {
       "id": 1,
@@ -9078,6 +9078,19 @@
           "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8",
           "source": "Google",
           "request_id": "09bbe029a1574b9f0594d7ab57180cbf9e9e241df1b273e9c264cde976898b99",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 683,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T17:59:50.493632+00:00",
+          "block": "Title: Microsoft urges Congress to pass AI safety laws in early 2027\nURL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\nImage URL: https://msblogs.thesourcemediaassets.com/2026/12/JHE00302-1796738030762-002-1024x683.jpg\nSummary: Microsoft proposed five steps for AI safety, including legal limits on dangerous capabilities and mandatory government testing of the most advanced models before release. It also wants cloud providers to verify customers seeking high-risk AI access, better incident response, and closer international coordination. Microsoft urged Congress to pass bipartisan legislation in the first half of 2027.",
+          "sha256": "de2e7d2465d33362cf59edbaef6e81a3e94173bf871b3a76e8f3f56dcda500ba",
+          "source": "Microsoft",
+          "request_id": "8a689a9be6f69f6f3e216dbd32e717d558d4e41b807c5250b3071226e947f906",
           "mode": "standard"
         }
       ]
@@ -20063,13 +20076,21 @@
       ]
     },
     "8a689a9be6f69f6f3e216dbd32e717d558d4e41b807c5250b3071226e947f906": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T17:59:27.478735+00:00",
       "received_sequence": 621,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T17:59:50.493632+00:00",
+      "records": [
+        {
+          "id": 683,
+          "revision": 1,
+          "sha256": "de2e7d2465d33362cf59edbaef6e81a3e94173bf871b3a76e8f3f56dcda500ba"
+        }
+      ]
     }
   },
   "batches": {
@@ -72234,6 +72255,21 @@
       "result": {
         "status": "received",
         "request_id": "8a689a9be6f69f6f3e216dbd32e717d558d4e41b807c5250b3071226e947f906"
+      }
+    },
+    "65f5aa88877699fad7b147faa18346b8d03043c7ef6549e4111d825ede54c8f5": {
+      "sha256": "f5141423b31db2a62cff178b6ddbcd69d6349ba164ca2602944cd1aa4a4e6528",
+      "result": {
+        "status": "finalized",
+        "request_id": "8a689a9be6f69f6f3e216dbd32e717d558d4e41b807c5250b3071226e947f906",
+        "records": [
+          {
+            "id": 683,
+            "revision": 1,
+            "sha256": "de2e7d2465d33362cf59edbaef6e81a3e94173bf871b3a76e8f3f56dcda500ba"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
