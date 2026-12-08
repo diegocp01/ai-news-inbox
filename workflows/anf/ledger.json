@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2160,
-  "updated_at": "2026-12-08T23:19:47.836909+00:00",
+  "generation": 2163,
+  "updated_at": "2026-12-08T23:55:14.070393+00:00",
   "next_id": 698,
   "records": [
     {
@@ -9234,6 +9234,14 @@
           "sha256": "6c9b4fb264f358d8c8102ff67ae4f8a298b8bade7d0a1f62e6d039e91b5ff5b5",
           "source": "Dario Amodei X post",
           "request_id": "muse-intake-20261208-amodei-california-bills",
+          "mode": "standard"
+        },
+        {
+          "created_at": "2026-12-08T23:55:13.739979+00:00",
+          "block": "Title: Amodei welcomes California AI safety bills with caveats\nURL: https://cryptobriefing.com/anthropic-amodei-backs-california-ai-safety-bills/\nImage URL: https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-01/260127-Dario-Amodei-vl-1124a-9869e3.jpg\nSummary: Anthropic CEO Dario Amodei welcomed California's new AI safety bills, including the ASSURE Act, while stopping short of a formal position. He praised the lower 1e25 compute threshold, embedded evaluators, stronger whistleblower protections, and release-blocking powers. He flagged concerns about perverse incentives and said Anthropic will engage legislators directly in the coming weeks.",
+          "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde",
+          "source": "Dario Amodei X post",
+          "request_id": "muse-correct-20261208-694-url",
           "mode": "standard"
         }
       ]
@@ -20509,6 +20517,23 @@
           "id": 697,
           "revision": 1,
           "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9"
+        }
+      ]
+    },
+    "muse-correct-20261208-694-url": {
+      "status": "finalized",
+      "received_at": "2026-12-08T23:55:13.403496+00:00",
+      "received_sequence": 636,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": 694,
+      "finalized_at": "2026-12-08T23:55:13.739979+00:00",
+      "records": [
+        {
+          "id": 694,
+          "revision": 2,
+          "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
         }
       ]
     }
@@ -73179,6 +73204,36 @@
         },
         "editorial_sha256": "52586811bb2b56584ea13d1701c6ece160332fe84a4c23b246b914a4329d99cf"
       }
+    },
+    "muse-correct-20261208-694-url-receive-6214": {
+      "sha256": "65b8323c495975549f74030e0baac34dde3895c4e63129087f8ad9aa53094723",
+      "result": {
+        "status": "received",
+        "request_id": "muse-correct-20261208-694-url"
+      }
+    },
+    "muse-correct-20261208-694-url-correct-3011": {
+      "sha256": "e92a6a232d6e1cb13c4e3ef502deb39c0c0e1674b2f55d6f3d66859af1fd6564",
+      "result": {
+        "status": "corrected",
+        "record": {
+          "id": 694,
+          "revision": 2,
+          "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
+        }
+      }
+    },
+    "muse-correct-20261208-694-url-review-0042": {
+      "sha256": "cb99db707443f62a9fefeedcda67b5151d6b2194b02f2725cfca492f77e7d770",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 694,
+          "revision": 2,
+          "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
+        },
+        "editorial_sha256": "1f4dabaa5ae45196fa9c0a589f5a0079eaf627a0dfb7d3c3c0c6828c68f17cd6"
+      }
     }
   },
   "migration": {
@@ -90089,6 +90144,26 @@
         "sha256": "52586811bb2b56584ea13d1701c6ece160332fe84a4c23b246b914a4329d99cf",
         "reviewed_at": "2026-12-08T23:19:47.836909+00:00",
         "operation_id": "muse-intake-20261208-openai-dotnet-vulnerability-review-6553"
+      }
+    ],
+    "694:2": [
+      {
+        "reference": {
+          "id": 694,
+          "revision": 2,
+          "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A general story: Amodei's reaction is a CEO policy position on California AI safety bills. The 1e25 compute threshold appears as a legislative detail, not the story's subject. It is not an open source model, a CS paper, or anything about APIs or model parameters, so it is general under Diego's Dec 2 DS rule and Dec 7 Nadella rule. muse-correct 2026-12-08: Diego approved adding the URL. Crypto Briefing covers Amodei's Dec 8 reaction itself (same story, verified Dec 8 via browser.open full read). Title, summary, image and audience unchanged from revision 1.",
+            "evidence_sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
+          }
+        },
+        "sha256": "1f4dabaa5ae45196fa9c0a589f5a0079eaf627a0dfb7d3c3c0c6828c68f17cd6",
+        "reviewed_at": "2026-12-08T23:55:14.070393+00:00",
+        "operation_id": "muse-correct-20261208-694-url-review-0042"
       }
     ]
   }
