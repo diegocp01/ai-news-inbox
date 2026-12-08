@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2111,
-  "updated_at": "2026-12-08T15:52:52.858409+00:00",
+  "generation": 2112,
+  "updated_at": "2026-12-08T15:53:29.078246+00:00",
   "next_id": 682,
   "records": [
     {
@@ -72143,6 +72143,18 @@
         ],
         "duplicates": []
       }
+    },
+    "1415d643104a8e70efe3aabbe2fee2f4a4fa41ca2f5811210489af1edc708dc8": {
+      "sha256": "80b394a2804d15e9fdb68132a4ba47d4be328655b76b2604b87c7392f6a26263",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 681,
+          "revision": 1,
+          "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c"
+        },
+        "editorial_sha256": "9040afbfe589562dfb201744385f2e25a837414959f752b9fa3e881ace659fb2"
+      }
     }
   },
   "migration": {
@@ -88653,6 +88665,26 @@
         "sha256": "147663042a745f179f8c2f9a8f60ac06aa5ef8543c7dd6b633e4ce0646a9b46f",
         "reviewed_at": "2026-12-08T13:02:25.139837+00:00",
         "operation_id": "muse-backfill-20261208-680-9688"
+      }
+    ],
+    "681:1": [
+      {
+        "reference": {
+          "id": 681,
+          "revision": 1,
+          "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The announcement describes bookkeeping features for business owners and accountants, not developer implementation or research.",
+            "evidence_sha256": "1026e825375b62728579d6e5dca172ea3dde67c3c8404f417ee2973d49381c60"
+          }
+        },
+        "sha256": "9040afbfe589562dfb201744385f2e25a837414959f752b9fa3e881ace659fb2",
+        "reviewed_at": "2026-12-08T15:53:29.078246+00:00",
+        "operation_id": "1415d643104a8e70efe3aabbe2fee2f4a4fa41ca2f5811210489af1edc708dc8"
       }
     ]
   }
