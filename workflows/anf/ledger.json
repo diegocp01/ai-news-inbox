@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2136,
-  "updated_at": "2026-12-08T21:16:25+00:00",
-  "next_id": 690,
+  "generation": 2139,
+  "updated_at": "2026-12-08T21:19:47.297477+00:00",
+  "next_id": 691,
   "records": [
     {
       "id": 1,
@@ -9169,6 +9169,19 @@
           "sha256": "2a82f08f8d46e67bfabccda7cf61a71a0e2cbb94123c5fd489b59f550d188d35",
           "source": "OpenAI",
           "request_id": "10539a67ab29dfc5b2a0ffb64948d043c26eab3d2c7b44e5a1d364c576c1ecb2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 690,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T21:19:46.896032+00:00",
+          "block": "Title: Google turns NotebookLM notes into revisable multi-panel comics\nURL: https://9to5google.com/2026/12/08/gemini-notebook-redesign/\nImage URL: https://assets.st-note.com/img/1770777626-4pyAQwLFnaRWc96OX1r0S3IB.png?width=1200\nSummary: Google added a Comic option to Gemini Notebook that turns notes and ideas into revisable, multi-panel comics drawn by Nano Banana 3. Users pick a visual style, language, format, and length, then revise the result. Google says it is rolling out today to Pro and Ultra subscribers, with free users to follow.",
+          "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac",
+          "source": "Gemini Notebook X post",
+          "request_id": "muse-intake-20261208-notebooklm-comics",
           "mode": "standard"
         }
       ]
@@ -20269,6 +20282,23 @@
           "id": 689,
           "revision": 1,
           "sha256": "2a82f08f8d46e67bfabccda7cf61a71a0e2cbb94123c5fd489b59f550d188d35"
+        }
+      ]
+    },
+    "muse-intake-20261208-notebooklm-comics": {
+      "status": "finalized",
+      "received_at": "2026-12-08T21:19:46.553268+00:00",
+      "received_sequence": 628,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T21:19:46.896032+00:00",
+      "records": [
+        {
+          "id": 690,
+          "revision": 1,
+          "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
         }
       ]
     }
@@ -72667,6 +72697,40 @@
         },
         "editorial_sha256": "7bcfd3907b9d0bd368518d2e759e85881c4649bea7be38d20234b92edd5f461d"
       }
+    },
+    "muse-intake-20261208-notebooklm-comics-receive-1555": {
+      "sha256": "2d7b970387ba209d8cdd75326cc711f059ba845177937d011c9008c16433eb4a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-notebooklm-comics"
+      }
+    },
+    "muse-intake-20261208-notebooklm-comics-finalize-6247": {
+      "sha256": "53b62aa3fbec3d90aa21a17e0a9a2b3983ca41f7d37dec09714f1b2a9652670f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-notebooklm-comics",
+        "records": [
+          {
+            "id": 690,
+            "revision": 1,
+            "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-notebooklm-comics-review-5038": {
+      "sha256": "a3a35c0dcb694eb2d5c324272933c6c79b1fccf278a6c1f11b5e675f3ec5a0b1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 690,
+          "revision": 1,
+          "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
+        },
+        "editorial_sha256": "1c2a159daaada6cd08d80a55c15c6a90ab42e91a0fc7b29864b9790649b464dc"
+      }
     }
   },
   "migration": {
@@ -89417,6 +89481,26 @@
         "sha256": "7bcfd3907b9d0bd368518d2e759e85881c4649bea7be38d20234b92edd5f461d",
         "reviewed_at": "2026-12-08T21:16:25+00:00",
         "operation_id": "3ce7e28ea418fbf6e1b9600c3fbf14b4d1c3205353a854028b43c74b4d24dc13"
+      }
+    ],
+    "690:1": [
+      {
+        "reference": {
+          "id": 690,
+          "revision": 1,
+          "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer product feature launch (a Comic option in Gemini Notebook), not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-08: submitted by Diego via X link (@Gemini_Notebook status 2130352308068524537, Dec 8 17:22 UTC). URL is the first same-story article (9to5Google, Dec 8, corroborated by Google's own blog post). Image is the first Google Images result for 'NotebookLM comics' (assets.st-note.com 4-panel manga illustration), PNG 782x1298, curl HTTP 200, sha256 b29d5aff5673. Ledger probe clean; record 682 is the Nano Banana 3 model release, a different story.",
+            "evidence_sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
+          }
+        },
+        "sha256": "1c2a159daaada6cd08d80a55c15c6a90ab42e91a0fc7b29864b9790649b464dc",
+        "reviewed_at": "2026-12-08T21:19:47.297477+00:00",
+        "operation_id": "muse-intake-20261208-notebooklm-comics-review-5038"
       }
     ]
   }
