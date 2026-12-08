@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2113,
-  "updated_at": "2026-12-08T17:11:28.751719+00:00",
-  "next_id": 682,
+  "generation": 2114,
+  "updated_at": "2026-12-08T17:11:54.961962+00:00",
+  "next_id": 683,
   "records": [
     {
       "id": 1,
@@ -9065,6 +9065,19 @@
           "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c",
           "source": "Anthropic",
           "request_id": "30ee16e9aa11273b20545874b65c06597f542c5691bc5c23b10fd0ef9ff6fd72",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 682,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T17:11:54.961962+00:00",
+          "block": "Title: Google releases Nano Banana 3 with layers, masks and editable SVG\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png\nSummary: Google released Nano Banana 3 in AI Studio and on the paid Gemini API. Developers can split images into layers, edit masked regions, generate transparent backgrounds, and request editable SVGs. The model also supports hex color and font guidance and can upscale existing images to 8K.",
+          "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8",
+          "source": "Google",
+          "request_id": "09bbe029a1574b9f0594d7ab57180cbf9e9e241df1b273e9c264cde976898b99",
           "mode": "standard"
         }
       ]
@@ -20033,13 +20046,21 @@
       ]
     },
     "09bbe029a1574b9f0594d7ab57180cbf9e9e241df1b273e9c264cde976898b99": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T17:11:28.751719+00:00",
       "received_sequence": 620,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T17:11:54.961962+00:00",
+      "records": [
+        {
+          "id": 682,
+          "revision": 1,
+          "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8"
+        }
+      ]
     }
   },
   "batches": {
@@ -72170,6 +72191,21 @@
       "result": {
         "status": "received",
         "request_id": "09bbe029a1574b9f0594d7ab57180cbf9e9e241df1b273e9c264cde976898b99"
+      }
+    },
+    "4bfc0be3160b90fe73c57b2f90bf51f38b8433b2d409b3a9beb1083c0b3e56ad": {
+      "sha256": "a17beb3adef962da94d4a7d72a166df1dda7361773112f3273a02092a6375274",
+      "result": {
+        "status": "finalized",
+        "request_id": "09bbe029a1574b9f0594d7ab57180cbf9e9e241df1b273e9c264cde976898b99",
+        "records": [
+          {
+            "id": 682,
+            "revision": 1,
+            "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
