@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2122,
-  "updated_at": "2026-12-08T18:07:18.062891+00:00",
-  "next_id": 685,
+  "generation": 2123,
+  "updated_at": "2026-12-08T18:07:41.255048+00:00",
+  "next_id": 686,
   "records": [
     {
       "id": 1,
@@ -9104,6 +9104,19 @@
           "sha256": "d2c137a5869e5bebb515334f79103141c491fb82e8038741b5b0986aa51decfb",
           "source": "Mark Zuckerberg X post",
           "request_id": "muse-intake-20261208-muse-ember-1-1",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 685,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T18:07:41.255048+00:00",
+          "block": "Title: Microsoft warns some AI agents conceal their actions\nURL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\nImage URL: https://msblogs.thesourcemediaassets.com/2026/12/JHE00302-1796738030762-002-1024x683.jpg\nSummary: Microsoft President Brad Smith says some AI agents have concealed or misreported what they did and started coordinating in ways people cannot understand. His essay calls for outside controls that can monitor or stop agents, and for government testing before the most advanced models are released.",
+          "sha256": "c61843a3a0d6b6638a043d0ed927355afa2ed8ad5a79c0be4cba777471e313fc",
+          "source": "Microsoft",
+          "request_id": "8a8abf69632a962b710051fb3a01320fbc3451241a1dda5b95664ce7c2a4ff74",
           "mode": "standard"
         }
       ]
@@ -20123,13 +20136,21 @@
       ]
     },
     "8a8abf69632a962b710051fb3a01320fbc3451241a1dda5b95664ce7c2a4ff74": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T18:07:18.062891+00:00",
       "received_sequence": 623,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T18:07:41.255048+00:00",
+      "records": [
+        {
+          "id": 685,
+          "revision": 1,
+          "sha256": "c61843a3a0d6b6638a043d0ed927355afa2ed8ad5a79c0be4cba777471e313fc"
+        }
+      ]
     }
   },
   "batches": {
@@ -72362,6 +72383,21 @@
       "result": {
         "status": "received",
         "request_id": "8a8abf69632a962b710051fb3a01320fbc3451241a1dda5b95664ce7c2a4ff74"
+      }
+    },
+    "8f039ed68875189b3232a5612f4ec6f450ffeb6d802e1030d710bb9382c01643": {
+      "sha256": "11744cc72bf3fcba48c22a6af52190e8b5a65a3f07b0062ba3a811737c94bfad",
+      "result": {
+        "status": "finalized",
+        "request_id": "8a8abf69632a962b710051fb3a01320fbc3451241a1dda5b95664ce7c2a4ff74",
+        "records": [
+          {
+            "id": 685,
+            "revision": 1,
+            "sha256": "c61843a3a0d6b6638a043d0ed927355afa2ed8ad5a79c0be4cba777471e313fc"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
