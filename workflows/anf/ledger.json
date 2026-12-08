@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2102,
-  "updated_at": "2026-12-08T12:48:49.213681+00:00",
+  "generation": 2105,
+  "updated_at": "2026-12-08T13:02:25.139837+00:00",
   "next_id": 681,
   "records": [
     {
@@ -71527,6 +71527,42 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261208-678-7204": {
+      "sha256": "ae1576b36b14c536ccba575657c760f4c1c36350363610928d2b713c994a0070",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 678,
+          "revision": 1,
+          "sha256": "419b0b3855b6dd1ee1421a27f7c46c3967a7586e1613921698d03d73849fa40b"
+        },
+        "editorial_sha256": "0b470a429d9b958d7ce9b103778551457a5274086d785c52b8b56822b4db122a"
+      }
+    },
+    "muse-backfill-20261208-679-1616": {
+      "sha256": "77fbf7042d5e18d55428ce45718127fd7cf19c3123f95cae839e2a1520e97f2e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 679,
+          "revision": 1,
+          "sha256": "7c80bf4966c0984b2676b8d2f199fe4528458fffcfec2c7ae3e02fc2b111dc6a"
+        },
+        "editorial_sha256": "53ed87d4892626927a699de1115c3c65fc7abf61a13e1672cef86de8b2b8efff"
+      }
+    },
+    "muse-backfill-20261208-680-9688": {
+      "sha256": "473266a6ff6fe43f77a8db15f8a13227eed61f6f63148cda34d2adabe4e32c97",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 680,
+          "revision": 1,
+          "sha256": "b45c699eace7e16debb22687a4b44d0725c0f08c42b607ba6f6004c1388cb7d2"
+        },
+        "editorial_sha256": "147663042a745f179f8c2f9a8f60ac06aa5ef8543c7dd6b633e4ce0646a9b46f"
+      }
     }
   },
   "migration": {
@@ -87977,6 +88013,66 @@
         "sha256": "0fd9f9e590fda811ff2a752013ab81ef90e77ce4c4aef9d6cd473e41aa4a8595",
         "reviewed_at": "2026-12-08T00:19:29.834788+00:00",
         "operation_id": "c87ba6e0acfb93207a3260384e0a0c9cd06229c363d96d20dd50b2514e524ac9"
+      }
+    ],
+    "678:1": [
+      {
+        "reference": {
+          "id": 678,
+          "revision": 1,
+          "sha256": "419b0b3855b6dd1ee1421a27f7c46c3967a7586e1613921698d03d73849fa40b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Shaquille O'Neal shared an Instagram conversation with Emma, an AI video chat character from Nuance Labs that uses Nuplex 1.0 and listens and speaks simultaneously. This is celebrity and entertainment news about an AI avatar product, for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-08: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "419b0b3855b6dd1ee1421a27f7c46c3967a7586e1613921698d03d73849fa40b"
+          }
+        },
+        "sha256": "0b470a429d9b958d7ce9b103778551457a5274086d785c52b8b56822b4db122a",
+        "reviewed_at": "2026-12-08T13:02:24.450913+00:00",
+        "operation_id": "muse-backfill-20261208-678-7204"
+      }
+    ],
+    "679:1": [
+      {
+        "reference": {
+          "id": 679,
+          "revision": 1,
+          "sha256": "7c80bf4966c0984b2676b8d2f199fe4528458fffcfec2c7ae3e02fc2b111dc6a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "CBS News reports Nvidia promised China not to move critical Mellanox technology to the United States to secure approval for its 2020 acquisition, with CEO Jensen Huang calling the agreement nonpublic. This is business and policy news about AI export rules and national security, for a general audience, not a computer science paper or an open model release. muse-compile-backfill 2026-12-08: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "7c80bf4966c0984b2676b8d2f199fe4528458fffcfec2c7ae3e02fc2b111dc6a"
+          }
+        },
+        "sha256": "53ed87d4892626927a699de1115c3c65fc7abf61a13e1672cef86de8b2b8efff",
+        "reviewed_at": "2026-12-08T13:02:24.815103+00:00",
+        "operation_id": "muse-backfill-20261208-679-1616"
+      }
+    ],
+    "680:1": [
+      {
+        "reference": {
+          "id": 680,
+          "revision": 1,
+          "sha256": "b45c699eace7e16debb22687a4b44d0725c0f08c42b607ba6f6004c1388cb7d2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Gods Don't Give Gifts, a science fiction film directed by Zack London and produced with Fable, has begun a limited Los Angeles theater run, with AI generating the imagery while humans handled writing, voices and music. This is entertainment news about an AI-assisted film release, for a general audience, not an open model release, a computer science paper, or an API story. muse-compile-backfill 2026-12-08: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "b45c699eace7e16debb22687a4b44d0725c0f08c42b607ba6f6004c1388cb7d2"
+          }
+        },
+        "sha256": "147663042a745f179f8c2f9a8f60ac06aa5ef8543c7dd6b633e4ce0646a9b46f",
+        "reviewed_at": "2026-12-08T13:02:25.139837+00:00",
+        "operation_id": "muse-backfill-20261208-680-9688"
       }
     ]
   }
