@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2114,
-  "updated_at": "2026-12-08T17:11:54.961962+00:00",
+  "generation": 2115,
+  "updated_at": "2026-12-08T17:12:23.137356+00:00",
   "next_id": 683,
   "records": [
     {
@@ -72207,6 +72207,18 @@
         ],
         "duplicates": []
       }
+    },
+    "7513d61a78916eef4dc4a3464c708f14c06d2f77130021a6e546d9c220c952bf": {
+      "sha256": "8c91eb9aef56b7f5fda324372ff81690df1d9d0a6c24566f98a6b101369b4317",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 682,
+          "revision": 1,
+          "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8"
+        },
+        "editorial_sha256": "a7d01b7ee7128d0745639242291cc2ef75d1049ab276673bcb3739b42cf8239e"
+      }
     }
   },
   "migration": {
@@ -88737,6 +88749,26 @@
         "sha256": "9040afbfe589562dfb201744385f2e25a837414959f752b9fa3e881ace659fb2",
         "reviewed_at": "2026-12-08T15:53:29.078246+00:00",
         "operation_id": "1415d643104a8e70efe3aabbe2fee2f4a4fa41ca2f5811210489af1edc708dc8"
+      }
+    ],
+    "682:1": [
+      {
+        "reference": {
+          "id": 682,
+          "revision": 1,
+          "sha256": "7924ac4f571389dfeac991cce8acb42551cba49377eac6539c82c61c007caca8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "The item focuses on new Gemini API image editing and output controls for builders.",
+            "evidence_sha256": "e9fa98a8994b63970d11f9b976b4dad1ed44ccccc0aab54b3672d15857ce20a1"
+          }
+        },
+        "sha256": "a7d01b7ee7128d0745639242291cc2ef75d1049ab276673bcb3739b42cf8239e",
+        "reviewed_at": "2026-12-08T17:12:23.137356+00:00",
+        "operation_id": "7513d61a78916eef4dc4a3464c708f14c06d2f77130021a6e546d9c220c952bf"
       }
     ]
   }
