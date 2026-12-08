@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2139,
-  "updated_at": "2026-12-08T21:19:47.297477+00:00",
-  "next_id": 691,
+  "generation": 2142,
+  "updated_at": "2026-12-08T21:24:57.931702+00:00",
+  "next_id": 692,
   "records": [
     {
       "id": 1,
@@ -9182,6 +9182,19 @@
           "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac",
           "source": "Gemini Notebook X post",
           "request_id": "muse-intake-20261208-notebooklm-comics",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 691,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T21:24:57.601048+00:00",
+          "block": "Title: Nikita Bier launches Foil to separate agents from bots\nURL: https://runtimewire.com/article/nikita-bier-co-founds-foil-to-tell-trusted-ai-agents-from-fraudulent-ones\nImage URL: https://static.inshorts.com/inshorts/images/v1/variants/webp/m/2025/07_jul/1_tue/img_1751360381058_687.webp?\nSummary: Nikita Bier and Alain Meier launched Foil, a startup that tells trusted AI agents apart from bots. Foil says its detection blocks 99.5% of bot attacks, while its stealth Agent Browser lets agents through sites that flag them. Meier, who founded Cognito, leads the company as CEO, and Bier advises it while staying at X.",
+          "sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5",
+          "source": "Nikita Bier X post",
+          "request_id": "muse-intake-20261208-foil-nikita-bier",
           "mode": "standard"
         }
       ]
@@ -20299,6 +20312,23 @@
           "id": 690,
           "revision": 1,
           "sha256": "211addc7925105b25c9e3f8bd85b81ca37ea05dc201aa4a45314f23c4bb9b6ac"
+        }
+      ]
+    },
+    "muse-intake-20261208-foil-nikita-bier": {
+      "status": "finalized",
+      "received_at": "2026-12-08T21:24:57.245135+00:00",
+      "received_sequence": 629,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T21:24:57.601048+00:00",
+      "records": [
+        {
+          "id": 691,
+          "revision": 1,
+          "sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5"
         }
       ]
     }
@@ -72731,6 +72761,40 @@
         },
         "editorial_sha256": "1c2a159daaada6cd08d80a55c15c6a90ab42e91a0fc7b29864b9790649b464dc"
       }
+    },
+    "muse-intake-20261208-foil-nikita-bier-receive-9913": {
+      "sha256": "1c918077f0855bdb64171e2350e81842a47c5af0e333a6966202f22c7921ffc1",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-foil-nikita-bier"
+      }
+    },
+    "muse-intake-20261208-foil-nikita-bier-finalize-4885": {
+      "sha256": "358b73a8787cc687103a8b3b5134b8e551873e9d53c265ba121ffd05f947c1bc",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-foil-nikita-bier",
+        "records": [
+          {
+            "id": 691,
+            "revision": 1,
+            "sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-foil-nikita-bier-review-8165": {
+      "sha256": "c8f4f6f0dd331e220a1fc6674d6551a55a9d2ae1915ec0b779d6a05e2ae470f7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 691,
+          "revision": 1,
+          "sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5"
+        },
+        "editorial_sha256": "84cfb15348c3131db1815bcad46ba762b8fd13bcdbdc01192d90ce032064c667"
+      }
     }
   },
   "migration": {
@@ -89501,6 +89565,26 @@
         "sha256": "1c2a159daaada6cd08d80a55c15c6a90ab42e91a0fc7b29864b9790649b464dc",
         "reviewed_at": "2026-12-08T21:19:47.297477+00:00",
         "operation_id": "muse-intake-20261208-notebooklm-comics-review-5038"
+      }
+    ],
+    "691:1": [
+      {
+        "reference": {
+          "id": 691,
+          "revision": 1,
+          "sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a startup launch with two products (bot detection, stealth agent browser), not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-08: submitted by Diego via X link (@nikitabier status 2130385992041599239, Dec 8 19:36 UTC, read via FxTwitter). URL is the first same-story article (Runtime Wire, Dec 8). Image is the third Google Images result for 'Foil Nikita Bier' (Inshorts portrait of Bier; first two results 403/404), WebP 1080x810, curl HTTP 200, sha256 cf237e3f. In-run duplicate check clean.",
+            "evidence_sha256": "ba84fc2f17fabffc4903ebce0d2a24b7ea0071403347a33a39d402cc7edb7fe5"
+          }
+        },
+        "sha256": "84cfb15348c3131db1815bcad46ba762b8fd13bcdbdc01192d90ce032064c667",
+        "reviewed_at": "2026-12-08T21:24:57.931702+00:00",
+        "operation_id": "muse-intake-20261208-foil-nikita-bier-review-8165"
       }
     ]
   }
