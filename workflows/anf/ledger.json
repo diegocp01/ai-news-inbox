@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2135,
-  "updated_at": "2026-12-08T21:15:52+00:00",
+  "generation": 2136,
+  "updated_at": "2026-12-08T21:16:25+00:00",
   "next_id": 690,
   "records": [
     {
@@ -72655,6 +72655,18 @@
         ],
         "duplicates": []
       }
+    },
+    "3ce7e28ea418fbf6e1b9600c3fbf14b4d1c3205353a854028b43c74b4d24dc13": {
+      "sha256": "a7dceaf7e0ba82f02b387aa47481f4b0f4a1c75f5394a2355389d9e913df7ae2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 689,
+          "revision": 1,
+          "sha256": "2a82f08f8d46e67bfabccda7cf61a71a0e2cbb94123c5fd489b59f550d188d35"
+        },
+        "editorial_sha256": "7bcfd3907b9d0bd368518d2e759e85881c4649bea7be38d20234b92edd5f461d"
+      }
     }
   },
   "migration": {
@@ -89357,6 +89369,54 @@
         "sha256": "9b3e6eb890b10748e0ea0a5b3fcf5ae03f97abeea05ea12df1f0f066c546cc99",
         "reviewed_at": "2026-12-08T19:20:00+00:00",
         "operation_id": "b0894f2ac24fedd726db25683e04ce9713dfa04ed425f203f9df9fc7df0ffc62"
+      }
+    ],
+    "689:1": [
+      {
+        "reference": {
+          "id": 689,
+          "revision": 1,
+          "sha256": "2a82f08f8d46e67bfabccda7cf61a71a0e2cbb94123c5fd489b59f550d188d35"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The announcement introduces business tools for real estate agents; it does not center on a technical implementation, research result or developer workflow.",
+            "evidence_sha256": "568bf4574f937d123d85c5b928787fd5aec278f0b3bcff0126605a3f134aab1b"
+          },
+          "quality": {
+            "article": {
+              "url": "",
+              "checked_at": "2026-12-08T21:16:25Z",
+              "status": "blank_no_compliant_source",
+              "evidence_sha256": "568bf4574f937d123d85c5b928787fd5aec278f0b3bcff0126605a3f134aab1b"
+            },
+            "image": {
+              "url": "https://www.quickstage.io/examples/wall/80_quickstage_other_shabby_chic_after.jpg",
+              "final_url": "https://www.quickstage.io/examples/wall/80_quickstage_other_shabby_chic_after.jpg",
+              "redirect_chain": [
+                "https://www.quickstage.io/examples/wall/80_quickstage_other_shabby_chic_after.jpg"
+              ],
+              "checked_at": "2026-12-08T21:16:25Z",
+              "status": "accessible_here",
+              "chase_status": "unknown",
+              "evidence_sha256": "feedd346263873e823c27481fde138d24915bb82eade38af8da83931216910f9",
+              "content_type": "image/jpeg",
+              "width": 1536,
+              "height": 1024,
+              "pixels_inspected": true,
+              "image_bytes_sha256": "81b15ead3d629a79db5ae05c27587dd0d309ffbec9d17ed8f96de80d41ddc3a3",
+              "relevance": "topic_specific",
+              "relevance_note": "Virtual staging sample on the announced partner QuickStage’s ChatGPT integration page.",
+              "story_specific_available": false,
+              "fallback_reason": "The official video poster is on a prohibited image host, and no eligible image for the full launch was found."
+            }
+          }
+        },
+        "sha256": "7bcfd3907b9d0bd368518d2e759e85881c4649bea7be38d20234b92edd5f461d",
+        "reviewed_at": "2026-12-08T21:16:25+00:00",
+        "operation_id": "3ce7e28ea418fbf6e1b9600c3fbf14b4d1c3205353a854028b43c74b4d24dc13"
       }
     ]
   }
