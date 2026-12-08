@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2110,
-  "updated_at": "2026-12-08T15:51:56.153527+00:00",
-  "next_id": 681,
+  "generation": 2111,
+  "updated_at": "2026-12-08T15:52:52.858409+00:00",
+  "next_id": 682,
   "records": [
     {
       "id": 1,
@@ -9053,6 +9053,19 @@
           "request_id": "f4f0fc5d5fd6121ab8a51a400ba634527e1874b099424ad5362dbfe8600239bd",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 681,
+      "revisions": [
+        {
+          "created_at": "2026-12-08T15:52:52.858409+00:00",
+          "block": "Title: Claude adds QuickBooks bookkeeping tools for small businesses\nURL: https://claude.com/resources/articles/intuit-quickbooks-in-claude\nImage URL: https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og\nSummary: Anthropic’s new QuickBooks plugin lets U.S. businesses use Claude to categorize transactions, reconcile accounts, and manage bills. It adds direct access to the QuickBooks general ledger, with a review step before proposed changes are saved. It’s available on all U.S. Claude plans, though some features depend on the QuickBooks plan.",
+          "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c",
+          "source": "Anthropic",
+          "request_id": "30ee16e9aa11273b20545874b65c06597f542c5691bc5c23b10fd0ef9ff6fd72",
+          "mode": "standard"
         }
       ]
     }
@@ -20003,13 +20016,21 @@
       ]
     },
     "30ee16e9aa11273b20545874b65c06597f542c5691bc5c23b10fd0ef9ff6fd72": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-08T15:51:56.153527+00:00",
       "received_sequence": 619,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-08T15:52:52.858409+00:00",
+      "records": [
+        {
+          "id": 681,
+          "revision": 1,
+          "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c"
+        }
+      ]
     }
   },
   "batches": {
@@ -72106,6 +72127,21 @@
       "result": {
         "status": "received",
         "request_id": "30ee16e9aa11273b20545874b65c06597f542c5691bc5c23b10fd0ef9ff6fd72"
+      }
+    },
+    "74317c010d80f48340f657de6a0d408e93845f96fb64faac8f7d53da1c4cd78b": {
+      "sha256": "59ed21e621b7814ad1f5fee476dac09cb1a7f56c73756033a072080c547395c2",
+      "result": {
+        "status": "finalized",
+        "request_id": "30ee16e9aa11273b20545874b65c06597f542c5691bc5c23b10fd0ef9ff6fd72",
+        "records": [
+          {
+            "id": 681,
+            "revision": 1,
+            "sha256": "a361454155cddfa7ad82e15687e7d8ce2e6a4c6317d5577ea66e12536d68790c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
