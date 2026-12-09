@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2193,
-  "updated_at": "2026-12-09T20:50:25.321000+00:00",
-  "next_id": 708,
+  "generation": 2196,
+  "updated_at": "2026-12-09T21:12:07.868655+00:00",
+  "next_id": 709,
   "records": [
     {
       "id": 1,
@@ -9414,6 +9414,19 @@
           "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c",
           "source": "Claude Platform Docs",
           "request_id": "b5ca110b84db646b6d9971b323d01892133fc3deaeedf9267ea204b616f843ee",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 708,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T21:12:07.535380+00:00",
+          "block": "Title: OpenAI measures water and power behind ChatGPT queries\nURL: \nImage URL: https://image.coinlive.com/cryptotwits-static/a2e6aaf27cca94717670a16d6342d1cc.jpeg\nSummary: OpenAI says a typical ChatGPT or Codex query used 0.33 watt-hours of electricity and 0.002 milliliters of data-center water in July 2026, with median emissions of 0.15 grams of CO2 equivalent. Averages run far higher because a few long jobs dominate. The study covers just over a quarter of OpenAI's inference capacity and excludes training.",
+          "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937",
+          "source": "OpenAI X post",
+          "request_id": "muse-intake-20261209-openai-energy-water",
           "mode": "standard"
         }
       ]
@@ -20814,6 +20827,23 @@
           "id": 707,
           "revision": 1,
           "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+        }
+      ]
+    },
+    "muse-intake-20261209-openai-energy-water": {
+      "status": "finalized",
+      "received_at": "2026-12-09T21:12:07.173939+00:00",
+      "received_sequence": 645,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T21:12:07.535380+00:00",
+      "records": [
+        {
+          "id": 708,
+          "revision": 1,
+          "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
         }
       ]
     }
@@ -74624,6 +74654,40 @@
         },
         "editorial_sha256": "818a4b047a18b693ccb75928b37fc8fed389cad739eec7fd0591af4480e59e79"
       }
+    },
+    "muse-intake-20261209-openai-energy-water-receive-3425": {
+      "sha256": "ba3257eeb84dc791a3bfc464be8e68e8d30bf85c7fd5b24678b927457cf5d4d7",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-openai-energy-water"
+      }
+    },
+    "muse-intake-20261209-openai-energy-water-finalize-1894": {
+      "sha256": "c114a986ac58baf06711fd50747572879e7bc326dfae6a55deb220a71506426a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-openai-energy-water",
+        "records": [
+          {
+            "id": 708,
+            "revision": 1,
+            "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-openai-energy-water-review-4216": {
+      "sha256": "3d69e09b57f8e46f99603b91d4235c370496b08056acfa58c235876b45aeee24",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 708,
+          "revision": 1,
+          "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+        },
+        "editorial_sha256": "93051809e592229565558db0d6cd8ba3f46e52b30d015d3c532b36aa6cd68c88"
+      }
     }
   },
   "migration": {
@@ -91754,6 +91818,26 @@
         "sha256": "818a4b047a18b693ccb75928b37fc8fed389cad739eec7fd0591af4480e59e79",
         "reviewed_at": "2026-12-09T20:50:25.321000+00:00",
         "operation_id": "ed0a5c4d89fde9c97d98f79e45d05f21b1a49dc6cbe2f4c75a506ff7144d5b57"
+      }
+    ],
+    "708:1": [
+      {
+        "reference": {
+          "id": 708,
+          "revision": 1,
+          "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, not general: OpenAI's own technical report with measured per-query figures for ChatGPT and Codex inference (median, average, 90th percentile for electricity, water, emissions), based on real data-center records. A research publication about AI systems, like Google's Gemini technical paper, not a CEO business essay about AI cost and economics (Diego's Dec 7 Nadella rule, general). muse-intake 2026-12-09: submitted by Diego via X link (@OpenAI status 2130769873542205743, Dec 9 21:01 UTC). Report page read in full via browser.open (July 2026 data, ChatGPT and Codex). URL left empty: openai.com is forbidden and four searches found no dedicated same-story article; no related article substituted. Image is the first Google Images result for 'OpenAI ChatGPT energy water usage' (Coinlive almond/data-center illustration), JPEG 1280x720, curl HTTP 200, sha256 3cc92ed8a71bd6f8. Ledger probe clean.",
+            "evidence_sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+          }
+        },
+        "sha256": "93051809e592229565558db0d6cd8ba3f46e52b30d015d3c532b36aa6cd68c88",
+        "reviewed_at": "2026-12-09T21:12:07.868655+00:00",
+        "operation_id": "muse-intake-20261209-openai-energy-water-review-4216"
       }
     ]
   }
