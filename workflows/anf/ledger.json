@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2192,
-  "updated_at": "2026-12-09T20:50:07.586000+00:00",
+  "generation": 2193,
+  "updated_at": "2026-12-09T20:50:25.321000+00:00",
   "next_id": 708,
   "records": [
     {
@@ -74612,6 +74612,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ed0a5c4d89fde9c97d98f79e45d05f21b1a49dc6cbe2f4c75a506ff7144d5b57": {
+      "sha256": "659609585e5e7d8a04efa593ed063ead1aa7dc27c640a03fc2fe9a99c48f587e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 707,
+          "revision": 1,
+          "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+        },
+        "editorial_sha256": "818a4b047a18b693ccb75928b37fc8fed389cad739eec7fd0591af4480e59e79"
+      }
     }
   },
   "migration": {
@@ -91722,6 +91734,26 @@
         "sha256": "355b39132965a5c25c46c4ac56deb386880104c7aac80f21f0ceba19908cfefa",
         "reviewed_at": "2026-12-09T19:08:08.346779+00:00",
         "operation_id": "muse-intake-20261209-amazon-notetaker-review-7970"
+      }
+    ],
+    "707:1": [
+      {
+        "reference": {
+          "id": 707,
+          "revision": 1,
+          "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Introduces a concrete API capability for nonblocking custom tool calls and a Managed Agents beta.",
+            "evidence_sha256": "cd2130bc7a36546bd7f4bb40143dd2eed9cb3cdd9b6ab8ed695f6d46b17ab1db"
+          }
+        },
+        "sha256": "818a4b047a18b693ccb75928b37fc8fed389cad739eec7fd0591af4480e59e79",
+        "reviewed_at": "2026-12-09T20:50:25.321000+00:00",
+        "operation_id": "ed0a5c4d89fde9c97d98f79e45d05f21b1a49dc6cbe2f4c75a506ff7144d5b57"
       }
     ]
   }
