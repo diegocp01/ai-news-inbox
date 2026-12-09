@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2202,
-  "updated_at": "2026-12-09T22:28:54.010414+00:00",
+  "generation": 2203,
+  "updated_at": "2026-12-09T22:29:10.790003+00:00",
   "next_id": 711,
   "records": [
     {
@@ -74820,6 +74820,18 @@
         ],
         "duplicates": []
       }
+    },
+    "9928308ea52c69c0e36364d85196efbc5809cb1bb465238d0b2db24cdb4102de": {
+      "sha256": "f6910fd3f884d6524e75c4bf8f5e483e99be29d795189d7194d0668fcf4929e3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 710,
+          "revision": 1,
+          "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+        },
+        "editorial_sha256": "150501b8bbd090023522f726e3b0076fcf1e70766db48222c8db29abed398a72"
+      }
     }
   },
   "migration": {
@@ -91990,6 +92002,26 @@
         "sha256": "ac04516cc3aeb09862f1aa0ef742ac0df50a3c564130e456a71017f11da941da",
         "reviewed_at": "2026-12-09T21:29:08.124129+00:00",
         "operation_id": "muse-intake-20261209-chatgpt-health-labs-review-7764"
+      }
+    ],
+    "710:1": [
+      {
+        "reference": {
+          "id": 710,
+          "revision": 1,
+          "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Controlled research-model pretraining data filtering and post-training evaluations measure changes in spontaneous misalignment.",
+            "evidence_sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+          }
+        },
+        "sha256": "150501b8bbd090023522f726e3b0076fcf1e70766db48222c8db29abed398a72",
+        "reviewed_at": "2026-12-09T22:29:10.790003+00:00",
+        "operation_id": "9928308ea52c69c0e36364d85196efbc5809cb1bb465238d0b2db24cdb4102de"
       }
     ]
   }
