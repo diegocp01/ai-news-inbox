@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2187,
-  "updated_at": "2026-12-09T19:03:50.950316+00:00",
-  "next_id": 706,
+  "generation": 2190,
+  "updated_at": "2026-12-09T19:08:08.346779+00:00",
+  "next_id": 707,
   "records": [
     {
       "id": 1,
@@ -9388,6 +9388,19 @@
           "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025",
           "source": "Claude X post",
           "request_id": "muse-intake-20261209-claude-explore",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 706,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T19:08:07.998815+00:00",
+          "block": "Title: Amazon Bee Eclipse puts AI notetaker on phones\nURL: https://memeburn.com/amazon-bee-eclipse/\nImage URL: https://memeburn.com/wp-content/uploads/2026/10/Bee-Eclipse.jpg\nSummary: Amazon's $99.99 Bee Eclipse is an AI notetaker that snaps magnetically onto MagSafe and Qi2 phones and transcribes conversations and both sides of phone calls. It turns speech into summaries and to-dos, deletes audio instead of storing it, and runs up to 21 days per charge. It is on sale in the US now, though reviews flag transcription errors.",
+          "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a",
+          "source": "Polymarket X post",
+          "request_id": "muse-intake-20261209-amazon-notetaker",
           "mode": "standard"
         }
       ]
@@ -20754,6 +20767,23 @@
           "id": 705,
           "revision": 1,
           "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+        }
+      ]
+    },
+    "muse-intake-20261209-amazon-notetaker": {
+      "status": "finalized",
+      "received_at": "2026-12-09T19:08:07.640017+00:00",
+      "received_sequence": 643,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T19:08:07.998815+00:00",
+      "records": [
+        {
+          "id": 706,
+          "revision": 1,
+          "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
         }
       ]
     }
@@ -74496,6 +74526,40 @@
         },
         "editorial_sha256": "5d0a1c37848899c3d21dfc1e5ce6d3f2ec4c4d3bfd6725281bd45001b04ea500"
       }
+    },
+    "muse-intake-20261209-amazon-notetaker-receive-2144": {
+      "sha256": "8db239a7f3b00a75bc9162f34eec7426cd78b82578cdc1a56d1af30d03bc7f08",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-amazon-notetaker"
+      }
+    },
+    "muse-intake-20261209-amazon-notetaker-finalize-3184": {
+      "sha256": "d5e785d898dbf09769a3bdaacc300b4a89f9094042c96ade0f33894cd3625e2e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-amazon-notetaker",
+        "records": [
+          {
+            "id": 706,
+            "revision": 1,
+            "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-amazon-notetaker-review-7970": {
+      "sha256": "ccff6fd5bd2513fcadf1cd4da679cdef51813af7539b9015c0620911d82d0f63",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 706,
+          "revision": 1,
+          "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+        },
+        "editorial_sha256": "355b39132965a5c25c46c4ac56deb386880104c7aac80f21f0ceba19908cfefa"
+      }
     }
   },
   "migration": {
@@ -91586,6 +91650,26 @@
         "sha256": "5d0a1c37848899c3d21dfc1e5ce6d3f2ec4c4d3bfd6725281bd45001b04ea500",
         "reviewed_at": "2026-12-09T19:03:50.950316+00:00",
         "operation_id": "muse-intake-20261209-claude-explore-review-2070"
+      }
+    ],
+    "706:1": [
+      {
+        "reference": {
+          "id": 706,
+          "revision": 1,
+          "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer hardware launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, an AI product in another field is general. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (@Polymarket status 2130685651729420798, Dec 9 15:27 UTC). URL is the first same-story launch article (Memeburn, Oct 19, read in full). Image is the first Google Images result for 'Amazon Bee Eclipse AI notetaker' (memeburn.com, JPEG 768x1174, curl HTTP 200, sha256 fe1534e165f2). Launch was Oct 15; device now on sale in the US with Dec 9 reviews. Ledger probe clean.",
+            "evidence_sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+          }
+        },
+        "sha256": "355b39132965a5c25c46c4ac56deb386880104c7aac80f21f0ceba19908cfefa",
+        "reviewed_at": "2026-12-09T19:08:08.346779+00:00",
+        "operation_id": "muse-intake-20261209-amazon-notetaker-review-7970"
       }
     ]
   }
