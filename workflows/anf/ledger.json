@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2203,
-  "updated_at": "2026-12-09T22:29:10.790003+00:00",
-  "next_id": 711,
+  "generation": 2204,
+  "updated_at": "2026-12-09T22:29:27.068717+00:00",
+  "next_id": 712,
   "records": [
     {
       "id": 1,
@@ -9453,6 +9453,19 @@
           "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072",
           "source": "Anthropic",
           "request_id": "25a3803c0c6fff9d808562dc440e1229607d7d8abaa448a5a6e43f926d5e46be",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 711,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T22:29:27.068717+00:00",
+          "block": "Title: Rivian plans to bring Claude to its in-car assistant\nURL: https://rivian.com/stories/rivian-autonomy-and-ai-day-2026\nImage URL: https://media.rivian.com/image/upload/w_1200,f_jpg,q_auto/v1/papyrus/stories/Frame_1_rwah0c\nSummary: Rivian previewed how drivers could ask Claude by voice to catch up on a work project, send a colleague an update, or add groceries to a pickup cart. The integration is planned for Rivian Assistant, and Rivian did not announce a release date for Claude.",
+          "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515",
+          "source": "Rivian",
+          "request_id": "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f",
           "mode": "standard"
         }
       ]
@@ -20908,13 +20921,21 @@
       ]
     },
     "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-09T22:28:24.037246+00:00",
       "received_sequence": 648,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T22:29:27.068717+00:00",
+      "records": [
+        {
+          "id": 711,
+          "revision": 1,
+          "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+        }
+      ]
     }
   },
   "batches": {
@@ -74831,6 +74852,21 @@
           "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
         },
         "editorial_sha256": "150501b8bbd090023522f726e3b0076fcf1e70766db48222c8db29abed398a72"
+      }
+    },
+    "30b57f7f6a61703874062d25ce56349373f93f12157ee3d57b4bd6eb8ec820be": {
+      "sha256": "1eaf22337f779775351ff40939cad01436df91abaee171c242eea447fa4d29a0",
+      "result": {
+        "status": "finalized",
+        "request_id": "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f",
+        "records": [
+          {
+            "id": 711,
+            "revision": 1,
+            "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
