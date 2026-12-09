@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2184,
-  "updated_at": "2026-12-09T18:27:38.649152+00:00",
-  "next_id": 705,
+  "generation": 2187,
+  "updated_at": "2026-12-09T19:03:50.950316+00:00",
+  "next_id": 706,
   "records": [
     {
       "id": 1,
@@ -9375,6 +9375,19 @@
           "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e",
           "source": "Andrew Curran X post",
           "request_id": "muse-intake-20261209-jpm-market-lab",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 705,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T19:03:50.618304+00:00",
+          "block": "Title: Anthropic launches Claude Explore page for shared artifacts\nURL: https://www.dashline.tech/news/claudes-new-explore-page-shows-tools-your-coworkers-already-built\nImage URL: https://codingkata.tardate.com/ai/claude/assets/web.png\nSummary: Anthropic launched Explore, a Claude page collecting artifacts coworkers already built so teams stop rebuilding the same tools. Team and Enterprise customers get their own private page, and anyone can browse a public page of staff and community artifacts. It is in beta on web and desktop, with no wider rollout date given.",
+          "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025",
+          "source": "Claude X post",
+          "request_id": "muse-intake-20261209-claude-explore",
           "mode": "standard"
         }
       ]
@@ -20724,6 +20737,23 @@
           "id": 704,
           "revision": 1,
           "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+        }
+      ]
+    },
+    "muse-intake-20261209-claude-explore": {
+      "status": "finalized",
+      "received_at": "2026-12-09T19:03:50.273358+00:00",
+      "received_sequence": 642,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T19:03:50.618304+00:00",
+      "records": [
+        {
+          "id": 705,
+          "revision": 1,
+          "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
         }
       ]
     }
@@ -74432,6 +74462,40 @@
         },
         "editorial_sha256": "d79b6a775fdef3c7e672a6bc15410b395474f826c9c51ccb11c8767e43235226"
       }
+    },
+    "muse-intake-20261209-claude-explore-receive-9235": {
+      "sha256": "3196bde877e820400c50b75aebfbd75c2ffd9baeef94d7afc5e8e8aa5127c0db",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-claude-explore"
+      }
+    },
+    "muse-intake-20261209-claude-explore-finalize-5289": {
+      "sha256": "f45c21242637ffd63cbeda1fa52cbf9ae3577105267002db46b1afb5a0bee953",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-claude-explore",
+        "records": [
+          {
+            "id": 705,
+            "revision": 1,
+            "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-claude-explore-review-2070": {
+      "sha256": "07783367ddee77b68af6233725639093237e265afd1d78851500de91e8298eb3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 705,
+          "revision": 1,
+          "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+        },
+        "editorial_sha256": "5d0a1c37848899c3d21dfc1e5ce6d3f2ec4c4d3bfd6725281bd45001b04ea500"
+      }
     }
   },
   "migration": {
@@ -91502,6 +91566,26 @@
         "sha256": "d79b6a775fdef3c7e672a6bc15410b395474f826c9c51ccb11c8767e43235226",
         "reviewed_at": "2026-12-09T18:27:38.649152+00:00",
         "operation_id": "muse-intake-20261209-jpm-market-lab-review-2692"
+      }
+    ],
+    "705:1": [
+      {
+        "reference": {
+          "id": 705,
+          "revision": 1,
+          "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product feature launch for general users, not Claude Code (Diego's always-ds:true rule covers Claude Code specifically), not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@claudeai status 2130738235211129256, Dec 9 18:55 UTC, already fetched). URL is the first same-story article (Dashline, read in full). Image is the first Google Images result for 'Claude Explore artifacts' (codingkata.tardate.com artifacts gallery screenshot), PNG 2562x2136, curl HTTP 200, sha256 d76c3d9df5e1a20cae00fa638e80a444489e7a70a4d9e29be92b1343acc3f4fd. Ledger probe clean.",
+            "evidence_sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+          }
+        },
+        "sha256": "5d0a1c37848899c3d21dfc1e5ce6d3f2ec4c4d3bfd6725281bd45001b04ea500",
+        "reviewed_at": "2026-12-09T19:03:50.950316+00:00",
+        "operation_id": "muse-intake-20261209-claude-explore-review-2070"
       }
     ]
   }
