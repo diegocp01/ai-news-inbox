@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2191,
-  "updated_at": "2026-12-09T20:49:49.506000+00:00",
-  "next_id": 707,
+  "generation": 2192,
+  "updated_at": "2026-12-09T20:50:07.586000+00:00",
+  "next_id": 708,
   "records": [
     {
       "id": 1,
@@ -9401,6 +9401,19 @@
           "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a",
           "source": "Polymarket X post",
           "request_id": "muse-intake-20261209-amazon-notetaker",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 707,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T20:50:07.586000+00:00",
+          "block": "Title: Claude adds async tools to the Messages API and Managed Agents\nURL: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools\nImage URL: https://platform.claude.com/web-api/og/docs/en/agents-and-tools/tool-use/async-tools?design-rev=5\nSummary: Claude can answer users or call other tools while a long job, such as a test suite, runs. In the Messages API, the app marks a custom call as running and sends its final result later. In the Managed Agents public beta, the feature also works with built-in and MCP tools.",
+          "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c",
+          "source": "Claude Platform Docs",
+          "request_id": "b5ca110b84db646b6d9971b323d01892133fc3deaeedf9267ea204b616f843ee",
           "mode": "standard"
         }
       ]
@@ -20788,13 +20801,21 @@
       ]
     },
     "b5ca110b84db646b6d9971b323d01892133fc3deaeedf9267ea204b616f843ee": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-09T20:49:49.506000+00:00",
       "received_sequence": 644,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T20:50:07.586000+00:00",
+      "records": [
+        {
+          "id": 707,
+          "revision": 1,
+          "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+        }
+      ]
     }
   },
   "batches": {
@@ -74575,6 +74596,21 @@
       "result": {
         "status": "received",
         "request_id": "b5ca110b84db646b6d9971b323d01892133fc3deaeedf9267ea204b616f843ee"
+      }
+    },
+    "91ab17ed573d6d8d642aea03738a28e0606f2d359c6da3b3881d30b754834cb0": {
+      "sha256": "20cb308e855b1f269b41b10a30f4db806dff477b28966ecad6a7b366cf53c40f",
+      "result": {
+        "status": "finalized",
+        "request_id": "b5ca110b84db646b6d9971b323d01892133fc3deaeedf9267ea204b616f843ee",
+        "records": [
+          {
+            "id": 707,
+            "revision": 1,
+            "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
