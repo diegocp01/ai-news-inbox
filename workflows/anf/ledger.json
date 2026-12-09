@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2181,
-  "updated_at": "2026-12-09T16:41:48.524484+00:00",
-  "next_id": 704,
+  "generation": 2184,
+  "updated_at": "2026-12-09T18:27:38.649152+00:00",
+  "next_id": 705,
   "records": [
     {
       "id": 1,
@@ -9362,6 +9362,19 @@
           "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90",
           "source": "Polymarket X post",
           "request_id": "muse-intake-20261209-google-minis",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 704,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T18:27:38.304116+00:00",
+          "block": "Title: JPMorgan builds AI lab to predict market price moves\nURL: https://cryptobriefing.com/jpmorgan-market-prediction-models-challenge/\nImage URL: https://www.nasdaq.com/sites/acquia.prod/files/styles/720x400/public/rttnews_article/jp-19072025-m.jpg?1781431946444729593\nSummary: JPMorgan Chase is building foundation models trained on market data to predict price moves across asset classes, NYU professor Xi Chen told Bloomberg. Chen leads the bank's AI Market Lab, which is recruiting researchers from high-frequency trading firms. The bank plans to use the forecasts in market-making, inventory management and hedging, with no model or deployment date disclosed yet.",
+          "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e",
+          "source": "Andrew Curran X post",
+          "request_id": "muse-intake-20261209-jpm-market-lab",
           "mode": "standard"
         }
       ]
@@ -20694,6 +20707,23 @@
           "id": 703,
           "revision": 1,
           "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+        }
+      ]
+    },
+    "muse-intake-20261209-jpm-market-lab": {
+      "status": "finalized",
+      "received_at": "2026-12-09T18:27:37.953283+00:00",
+      "received_sequence": 641,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T18:27:38.304116+00:00",
+      "records": [
+        {
+          "id": 704,
+          "revision": 1,
+          "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
         }
       ]
     }
@@ -74368,6 +74398,40 @@
         },
         "editorial_sha256": "c7200277f68c06474769c06f33c43e7851d49c4c4e2350985cbf0919ef9df6cf"
       }
+    },
+    "muse-intake-20261209-jpm-market-lab-receive-0606": {
+      "sha256": "78af1a174487befdae0d222c23e12dbcf3ee11f86f9952ff71952b7665db56a3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-jpm-market-lab"
+      }
+    },
+    "muse-intake-20261209-jpm-market-lab-finalize-7208": {
+      "sha256": "095de2f7cd7ce507361b0448013bb3596d1d1f4ea7e687fd7a3cf5db20826835",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-jpm-market-lab",
+        "records": [
+          {
+            "id": 704,
+            "revision": 1,
+            "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-jpm-market-lab-review-2692": {
+      "sha256": "a2e6e0d8fdf01791c523eb6616ec66c9e091d2ac9a47fdfa2cea34872f4e4255",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 704,
+          "revision": 1,
+          "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+        },
+        "editorial_sha256": "d79b6a775fdef3c7e672a6bc15410b395474f826c9c51ccb11c8767e43235226"
+      }
     }
   },
   "migration": {
@@ -91418,6 +91482,26 @@
         "sha256": "c7200277f68c06474769c06f33c43e7851d49c4c4e2350985cbf0919ef9df6cf",
         "reviewed_at": "2026-12-09T16:41:48.524484+00:00",
         "operation_id": "muse-intake-20261209-google-minis-review-9227"
+      }
+    ],
+    "704:1": [
+      {
+        "reference": {
+          "id": 704,
+          "revision": 1,
+          "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a corporate AI lab launch announced via a Bloomberg report, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule and his Dec 7 Nadella rule (business stories about AI are general). muse-intake 2026-12-09: submitted by Diego via X link (@andrewcurran_ status 2130715203239281097, Dec 9). URL is the first same-story article (Crypto Briefing, Bloomberg-based, read in full). Image is the second Google Images result for 'JPMorgan AI Market Lab' (Nasdaq graphic; first result was a 480px YouTube thumbnail, third a banned .ai domain), JPEG 720x400, curl HTTP 200, sha256 1a8d489a4aa9. Ledger probe clean; no record mentions 'ai market lab' or 'jpmorgan foundation models'.",
+            "evidence_sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+          }
+        },
+        "sha256": "d79b6a775fdef3c7e672a6bc15410b395474f826c9c51ccb11c8767e43235226",
+        "reviewed_at": "2026-12-09T18:27:38.649152+00:00",
+        "operation_id": "muse-intake-20261209-jpm-market-lab-review-2692"
       }
     ]
   }
