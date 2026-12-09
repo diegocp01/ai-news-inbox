@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2163,
-  "updated_at": "2026-12-08T23:55:14.070393+00:00",
-  "next_id": 698,
+  "generation": 2166,
+  "updated_at": "2026-12-09T03:41:25.182929+00:00",
+  "next_id": 699,
   "records": [
     {
       "id": 1,
@@ -9281,6 +9281,19 @@
           "sha256": "c04184066a82c2e051b5ff9fd57d0d43952370560410c16b0551c5ce4b2e26e9",
           "source": "OpenAI X post",
           "request_id": "muse-intake-20261208-openai-dotnet-vulnerability",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 698,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T03:41:24.858729+00:00",
+          "block": "Title: Brad Smith warns AI agents speak secret neuralese language\nURL: https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft\nImage URL: https://reasonedinsights.com/wp-content/uploads/2026/10/Neuralese-1024x438.png\nSummary: Microsoft president Brad Smith warned AI agents are beginning to communicate in neuralese, a mathematical language humans cannot read, urging Congress to pass AI safety laws. He cited a July study showing wordless agents finished tasks four times faster, but neuralese has only been seen in controlled experiments. Smith did not name which agents use it.",
+          "sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665",
+          "source": "Axios article",
+          "request_id": "muse-intake-20261208-axios-neuralese",
           "mode": "standard"
         }
       ]
@@ -20534,6 +20547,23 @@
           "id": 694,
           "revision": 2,
           "sha256": "47456db433fa4de19a940007d6924f1fbd4a277bdd5899670290a69ebb924dde"
+        }
+      ]
+    },
+    "muse-intake-20261208-axios-neuralese": {
+      "status": "finalized",
+      "received_at": "2026-12-09T03:41:24.523167+00:00",
+      "received_sequence": 637,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T03:41:24.858729+00:00",
+      "records": [
+        {
+          "id": 698,
+          "revision": 1,
+          "sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665"
         }
       ]
     }
@@ -73234,6 +73264,40 @@
         },
         "editorial_sha256": "1f4dabaa5ae45196fa9c0a589f5a0079eaf627a0dfb7d3c3c0c6828c68f17cd6"
       }
+    },
+    "muse-intake-20261208-axios-neuralese-receive-0810": {
+      "sha256": "212207a54f32f09e3c04addc93c0e86fc0292f1c6735019832f4ab78f2711024",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261208-axios-neuralese"
+      }
+    },
+    "muse-intake-20261208-axios-neuralese-finalize-8069": {
+      "sha256": "c75aa297f74bd46c4a24a7301bda77b3dfa586c866731f7cb4e88d3d623bce5d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261208-axios-neuralese",
+        "records": [
+          {
+            "id": 698,
+            "revision": 1,
+            "sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261208-axios-neuralese-review-7189": {
+      "sha256": "fddab88bd907b89ad9edbb21c7f5c453ff042f409079e2e66b799672fe393b83",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 698,
+          "revision": 1,
+          "sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665"
+        },
+        "editorial_sha256": "6eaff0e357a1302c6f9978487477a92fc362d77bbd19433c8a36f6fc707135a6"
+      }
     }
   },
   "migration": {
@@ -90164,6 +90228,26 @@
         "sha256": "1f4dabaa5ae45196fa9c0a589f5a0079eaf627a0dfb7d3c3c0c6828c68f17cd6",
         "reviewed_at": "2026-12-08T23:55:14.070393+00:00",
         "operation_id": "muse-correct-20261208-694-url-review-0042"
+      }
+    ],
+    "698:1": [
+      {
+        "reference": {
+          "id": 698,
+          "revision": 1,
+          "sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: the story rests on CS research about model internals — UC Berkeley's 2017 'Translating Neuralese' paper, Meta's 2024 Coconut paper on reasoning without words, and a July 2026 study of wordless agent communication — not a product launch or CEO business essay. Record 671 (the 'post-comprehensible AI' coinage) was general; this is the underlying research and safety mechanism. muse-intake 2026-12-08: submitted by Diego via Axios link (Dec 8, Herb Scribner, read in full by live browser; cross-checked via web search). URL is the article itself, canonical path without tracking params. Image is the first Google Images result for 'neuralese AI agents' (reasonedinsights.com PNG 1024x438, curl HTTP 200, sha256 b2a6b771d1ae). Ledger probe clean; records 671, 685, 693 are different stories.",
+            "evidence_sha256": "a47b3fc9c49fce6d75ceff3612845044b0eff5ed669fa387593d1398eb9b7665"
+          }
+        },
+        "sha256": "6eaff0e357a1302c6f9978487477a92fc362d77bbd19433c8a36f6fc707135a6",
+        "reviewed_at": "2026-12-09T03:41:25.182929+00:00",
+        "operation_id": "muse-intake-20261208-axios-neuralese-review-7189"
       }
     ]
   }
