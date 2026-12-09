@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2206,
-  "updated_at": "2026-12-09T23:26:06.044597+00:00",
-  "next_id": 712,
+  "generation": 2207,
+  "updated_at": "2026-12-09T23:26:37.994240+00:00",
+  "next_id": 713,
   "records": [
     {
       "id": 1,
@@ -9466,6 +9466,19 @@
           "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515",
           "source": "Rivian",
           "request_id": "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 712,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T23:26:37.994240+00:00",
+          "block": "Title: Cellino unveils Nebula for automated stem cell production\nURL: https://cellinobio.com/our-technology\nImage URL: https://cellinobio.com/static/img/science-technology/hero.jpg\nSummary: Cellino unveiled Nebula, a machine designed to automate making stem cells from a patient’s own adult cells. It uses AI to analyze images of growing cells and lasers to remove unwanted cells. CEO Nabiha Saklayen says Nebula follows 10 years of research and more than $100 million in funding. The announcement was about manufacturing, not an approved treatment.",
+          "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48",
+          "source": "Cellino",
+          "request_id": "de2ab8ffd48e3963bf64079d2e9f33d76a843d3cd2fe99799390d1f7cd363e04",
           "mode": "standard"
         }
       ]
@@ -20938,13 +20951,21 @@
       ]
     },
     "de2ab8ffd48e3963bf64079d2e9f33d76a843d3cd2fe99799390d1f7cd363e04": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-09T23:26:06.044597+00:00",
       "received_sequence": 649,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T23:26:37.994240+00:00",
+      "records": [
+        {
+          "id": 712,
+          "revision": 1,
+          "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+        }
+      ]
     }
   },
   "batches": {
@@ -74895,6 +74916,21 @@
       "result": {
         "status": "received",
         "request_id": "de2ab8ffd48e3963bf64079d2e9f33d76a843d3cd2fe99799390d1f7cd363e04"
+      }
+    },
+    "650dcd2aa78af9f8cbf85fd82fc424c2fb61e80998a88bdf8195f38f30167770": {
+      "sha256": "bfb4704b81f3addf7233558d0ec4d4baf9bc68aac1435783b8fcc95ba59f06b6",
+      "result": {
+        "status": "finalized",
+        "request_id": "de2ab8ffd48e3963bf64079d2e9f33d76a843d3cd2fe99799390d1f7cd363e04",
+        "records": [
+          {
+            "id": 712,
+            "revision": 1,
+            "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
