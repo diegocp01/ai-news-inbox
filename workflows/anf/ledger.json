@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2174,
-  "updated_at": "2026-12-09T13:15:05.916313+00:00",
+  "generation": 2175,
+  "updated_at": "2026-12-09T13:18:34.104690+00:00",
   "next_id": 702,
   "records": [
     {
@@ -34846,7 +34846,7 @@
     },
     "48c5712f14aaae9c75829d4a": {
       "batch_id": "48c5712f14aaae9c75829d4a",
-      "status": "published",
+      "status": "delivered",
       "checkpoint_before": 680,
       "prepared_at": "2026-12-09T13:03:04.187484+00:00",
       "intake_cutoff": 638,
@@ -34965,14 +34965,24 @@
       "txt_sha256": "5a6ffdd8cf7f2fd1d7ef8d81c88589a62cbf6a601c276a886537e301a0901be8",
       "json_sha256": "2a0f981722d42ecb52105318d6de4ad53742ce8587b0ee6fd3e261acad92a7b9",
       "delivery": {
-        "status": "in_flight",
+        "status": "accepted",
         "attempts": [
           {
             "attempt_id": "muse-delivery-20261209-1312-1893",
             "started_at": "2026-12-09T13:15:05.916313+00:00",
-            "status": "in_flight",
+            "status": "accepted",
             "target_sha256": "6ab5dc4b9cf0f0cde4bcfa58ba6f9aaea81ab5995e590c2a3d4246be7b87002e",
-            "publication_observed_head": "3c95e545500fbc292bb2e5832ccd9835970c4f5a"
+            "publication_observed_head": "3c95e545500fbc292bb2e5832ccd9835970c4f5a",
+            "receipt": {
+              "channel": "chatgpt",
+              "accepted": true,
+              "accepted_at": "2026-12-09T13:15:21.641645+00:00",
+              "attachment_sha256": "5a6ffdd8cf7f2fd1d7ef8d81c88589a62cbf6a601c276a886537e301a0901be8",
+              "target_sha256": "6ab5dc4b9cf0f0cde4bcfa58ba6f9aaea81ab5995e590c2a3d4246be7b87002e",
+              "message_receipt_sha256": "c2739399b7bcf0332543a2d11fa2ea7511f74d178e7a864391f84388ae57b12d",
+              "native_attachment_receipt_sha256": "90f47862dfc846df5ee70ba0daa716773e3414d5df9a07f09f5a03d4a0310b9d"
+            },
+            "outcome_at": "2026-12-09T13:18:34.104690+00:00"
           }
         ]
       },
@@ -35215,12 +35225,14 @@
         "sha256": "2a0f981722d42ecb52105318d6de4ad53742ce8587b0ee6fd3e261acad92a7b9",
         "published_at": "2026-12-09T13:09:20.741446+00:00",
         "planned_from_head": "ea10cf17b23291783fba9ad33d48c7a199797eb2"
-      }
+      },
+      "acknowledged_at": "2026-12-09T13:18:34.104690+00:00",
+      "checkpoint_after": 701
     }
   },
-  "pending_batch_id": "48c5712f14aaae9c75829d4a",
+  "pending_batch_id": null,
   "replacement_batch": null,
-  "checkpoint": 680,
+  "checkpoint": 701,
   "checkpoint_history": [
     {
       "kind": "delivery_acknowledgment",
@@ -36023,6 +36035,22 @@
         "target_sha256": "6ab5dc4b9cf0f0cde4bcfa58ba6f9aaea81ab5995e590c2a3d4246be7b87002e",
         "message_receipt_sha256": "57f43d0ae8b6f6d8668eaa1d7491e4afb8b6ff8b3e93e6f6f99fe2891adc46fb",
         "native_attachment_receipt_sha256": "b89102e9c7de6bd27245a2c53bf4acb37bca4080b7ece909d34630ba0babdec6"
+      }
+    },
+    {
+      "kind": "delivery_acknowledgment",
+      "before": 680,
+      "checkpoint": 701,
+      "at": "2026-12-09T13:18:34.104690+00:00",
+      "batch_id": "48c5712f14aaae9c75829d4a",
+      "receipt": {
+        "channel": "chatgpt",
+        "accepted": true,
+        "accepted_at": "2026-12-09T13:15:21.641645+00:00",
+        "attachment_sha256": "5a6ffdd8cf7f2fd1d7ef8d81c88589a62cbf6a601c276a886537e301a0901be8",
+        "target_sha256": "6ab5dc4b9cf0f0cde4bcfa58ba6f9aaea81ab5995e590c2a3d4246be7b87002e",
+        "message_receipt_sha256": "c2739399b7bcf0332543a2d11fa2ea7511f74d178e7a864391f84388ae57b12d",
+        "native_attachment_receipt_sha256": "90f47862dfc846df5ee70ba0daa716773e3414d5df9a07f09f5a03d4a0310b9d"
       }
     }
   ],
@@ -74197,6 +74225,20 @@
         "attempt_id": "muse-delivery-20261209-1312-1893",
         "txt_path": "workflows/anf/batches/48c5712f14aaae9c75829d4a.txt",
         "txt_sha256": "5a6ffdd8cf7f2fd1d7ef8d81c88589a62cbf6a601c276a886537e301a0901be8"
+      }
+    },
+    "muse-ack-20261209-1315-6713": {
+      "sha256": "1493675ebe18b3fc7bd0b0af8611f3d8b41a2149a41b1302b502d4e06113fb89",
+      "result": {
+        "status": "acknowledgment_planned",
+        "checkpoint": 701,
+        "batch_id": "48c5712f14aaae9c75829d4a",
+        "publication": {
+          "path": "items/2026-12-09.json",
+          "sha256": "2a0f981722d42ecb52105318d6de4ad53742ce8587b0ee6fd3e261acad92a7b9",
+          "published_at": "2026-12-09T13:09:20.741446+00:00",
+          "planned_from_head": "ea10cf17b23291783fba9ad33d48c7a199797eb2"
+        }
       }
     }
   },
