@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2207,
-  "updated_at": "2026-12-09T23:26:37.994240+00:00",
+  "generation": 2208,
+  "updated_at": "2026-12-09T23:26:54.423803+00:00",
   "next_id": 713,
   "records": [
     {
@@ -74932,6 +74932,18 @@
         ],
         "duplicates": []
       }
+    },
+    "992f9152f38c635a95ac7aaaf4198fd2d15457417e8add97548ad7bbc5ce09fb": {
+      "sha256": "ef4452814485fea418bb210920ba219d09a55b29ef9c8d10bb086f881f009791",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 712,
+          "revision": 1,
+          "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+        },
+        "editorial_sha256": "a95fe66750a70b9da929657da39ad100926dd2fcd0eef6257b2a371378ea6a1d"
+      }
     }
   },
   "migration": {
@@ -92142,6 +92154,26 @@
         "sha256": "dfe879e36b4fd2fb010106d05b8bae641ae1b9921591c0a3d278f3a9bb0bdc0e",
         "reviewed_at": "2026-12-09T22:29:44.134764+00:00",
         "operation_id": "965d33abd9e69fd996e6a89e4bf997411377c405586a51e2d34b1f1328cc38e8"
+      }
+    ],
+    "712:1": [
+      {
+        "reference": {
+          "id": 712,
+          "revision": 1,
+          "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is a biotech equipment unveiling; it explains the role of AI and lasers but does not present a technical study, new model or developer workflow.",
+            "evidence_sha256": "6cbfd94e749ff5b0995579e6962febd94a8dfd8e61140339f056bb2fc49d8d24"
+          }
+        },
+        "sha256": "a95fe66750a70b9da929657da39ad100926dd2fcd0eef6257b2a371378ea6a1d",
+        "reviewed_at": "2026-12-09T23:26:54.423803+00:00",
+        "operation_id": "992f9152f38c635a95ac7aaaf4198fd2d15457417e8add97548ad7bbc5ce09fb"
       }
     ]
   }
