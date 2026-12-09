@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2196,
-  "updated_at": "2026-12-09T21:12:07.868655+00:00",
-  "next_id": 709,
+  "generation": 2199,
+  "updated_at": "2026-12-09T21:29:08.124129+00:00",
+  "next_id": 710,
   "records": [
     {
       "id": 1,
@@ -9427,6 +9427,19 @@
           "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937",
           "source": "OpenAI X post",
           "request_id": "muse-intake-20261209-openai-energy-water",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 709,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T21:29:07.771812+00:00",
+          "block": "Title: ChatGPT Health connects Labcorp and Quest lab results\nURL: https://www.prnewswire.com/news-releases/labcorp-integrates-with-chatgpt-to-help-consumers-access-lab-results-and-laboratory-testing-services-302962292.html\nImage URL: https://www.wsk-werbung.de/wp-content/uploads/2026/01/IMG_6015-1.jpg\nSummary: OpenAI says ChatGPT Health now connects lab results from Labcorp and Quest Diagnostics, alongside Function, so users can track changes over time or prepare questions for a doctor. Users can also find doctor appointments through Zocdoc and book lab visits through Labcorp and Quest. Labcorp's link is permission-based and removable at any time.",
+          "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955",
+          "source": "ChatGPT X post",
+          "request_id": "muse-intake-20261209-chatgpt-health-labs",
           "mode": "standard"
         }
       ]
@@ -20844,6 +20857,23 @@
           "id": 708,
           "revision": 1,
           "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+        }
+      ]
+    },
+    "muse-intake-20261209-chatgpt-health-labs": {
+      "status": "finalized",
+      "received_at": "2026-12-09T21:29:07.395940+00:00",
+      "received_sequence": 646,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T21:29:07.771812+00:00",
+      "records": [
+        {
+          "id": 709,
+          "revision": 1,
+          "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
         }
       ]
     }
@@ -74688,6 +74718,40 @@
         },
         "editorial_sha256": "93051809e592229565558db0d6cd8ba3f46e52b30d015d3c532b36aa6cd68c88"
       }
+    },
+    "muse-intake-20261209-chatgpt-health-labs-receive-0591": {
+      "sha256": "d6a0c2ecdf277ff83830046a1d89249ea608e08a780fe1f3e795b9ca5d2a0a94",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-chatgpt-health-labs"
+      }
+    },
+    "muse-intake-20261209-chatgpt-health-labs-finalize-7536": {
+      "sha256": "9460ea8c88d3f09ec5b813718eb3c695e7ceaf64e48dc9c6c357db5fa60f2684",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-chatgpt-health-labs",
+        "records": [
+          {
+            "id": 709,
+            "revision": 1,
+            "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-chatgpt-health-labs-review-7764": {
+      "sha256": "dbb694dc3ebdb8947865b545968f05ffb45eaabddff2e63620a1f0a0bf88276f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 709,
+          "revision": 1,
+          "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+        },
+        "editorial_sha256": "ac04516cc3aeb09862f1aa0ef742ac0df50a3c564130e456a71017f11da941da"
+      }
     }
   },
   "migration": {
@@ -91838,6 +91902,26 @@
         "sha256": "93051809e592229565558db0d6cd8ba3f46e52b30d015d3c532b36aa6cd68c88",
         "reviewed_at": "2026-12-09T21:12:07.868655+00:00",
         "operation_id": "muse-intake-20261209-openai-energy-water-review-4216"
+      }
+    ],
+    "709:1": [
+      {
+        "reference": {
+          "id": 709,
+          "revision": 1,
+          "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer health product feature launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@ChatGPT status 2130773889240440918, Dec 9 21:17 UTC, read via FxTwitter). URL is the first same-story article (Labcorp PR Newswire, Dec 9, read in full). Image is the first Google Images result for 'ChatGPT Health lab results' (wsk-werbung.de ChatGPT Health mockup), JPEG 906x620, curl HTTP 200, sha256 ef481e8a607cf87e. Ledger probe clean.",
+            "evidence_sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+          }
+        },
+        "sha256": "ac04516cc3aeb09862f1aa0ef742ac0df50a3c564130e456a71017f11da941da",
+        "reviewed_at": "2026-12-09T21:29:08.124129+00:00",
+        "operation_id": "muse-intake-20261209-chatgpt-health-labs-review-7764"
       }
     ]
   }
