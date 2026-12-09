@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2201,
-  "updated_at": "2026-12-09T22:28:24.037246+00:00",
-  "next_id": 710,
+  "generation": 2202,
+  "updated_at": "2026-12-09T22:28:54.010414+00:00",
+  "next_id": 711,
   "records": [
     {
       "id": 1,
@@ -9440,6 +9440,19 @@
           "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955",
           "source": "ChatGPT X post",
           "request_id": "muse-intake-20261209-chatgpt-health-labs",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 710,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T22:28:54.010414+00:00",
+          "block": "Title: Anthropic finds pretraining filters reduce spontaneous misalignment\nURL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nImage URL: https://alignment.anthropic.com/2026/pretraining-misalignment/og.png\nSummary: In one set of research-model runs, replacing 3% of pretraining tokens lowered the share of outputs flagged for spontaneous misalignment from 1–2% to 0.3–0.9% on prompts designed to elicit it. The benefit persisted after post-training, but Anthropic found no consistent improvement on its other agent safety tests.",
+          "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072",
+          "source": "Anthropic",
+          "request_id": "25a3803c0c6fff9d808562dc440e1229607d7d8abaa448a5a6e43f926d5e46be",
           "mode": "standard"
         }
       ]
@@ -20878,13 +20891,21 @@
       ]
     },
     "25a3803c0c6fff9d808562dc440e1229607d7d8abaa448a5a6e43f926d5e46be": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-09T22:27:56.363705+00:00",
       "received_sequence": 647,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T22:28:54.010414+00:00",
+      "records": [
+        {
+          "id": 710,
+          "revision": 1,
+          "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+        }
+      ]
     },
     "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f": {
       "status": "received",
@@ -74783,6 +74804,21 @@
       "result": {
         "status": "received",
         "request_id": "da57dc75b75f907dc1aec72d6ad8854493923d52f64ea0dcf06e76c7ccf2ef8f"
+      }
+    },
+    "8c5595dc7409014567ecd226df35edb7ec45a586915c410ceebd8114872493dd": {
+      "sha256": "abb96bf4a12db513a4ed140214aa5ccc7c97de31547843c65a718d702b667c94",
+      "result": {
+        "status": "finalized",
+        "request_id": "25a3803c0c6fff9d808562dc440e1229607d7d8abaa448a5a6e43f926d5e46be",
+        "records": [
+          {
+            "id": 710,
+            "revision": 1,
+            "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
