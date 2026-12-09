@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2175,
-  "updated_at": "2026-12-09T13:18:34.104690+00:00",
-  "next_id": 702,
+  "generation": 2178,
+  "updated_at": "2026-12-09T16:37:33.748562+00:00",
+  "next_id": 703,
   "records": [
     {
       "id": 1,
@@ -9337,6 +9337,19 @@
           "request_id": "81fb4327cfd1cea0f17156a5c1e6beccf42c3d0458442809294c64722e5c58e6",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 702,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T16:37:33.402153+00:00",
+          "block": "Title: OpenAI Astra redesigns Mazda crash parts in simulation\nURL: https://aitechnews.digital/story/how-mazda-and-openai-are-rethinking-automotive-design-with-astra-cb517d005a38/\nImage URL: https://jurelist.com/public/articles/openai-expands-engineering-tests-of-gpt-6-astra-with-mazda-and-chip-ganassi-raci-db12a9d6/cover.webp?w=1200&v=2026-11-03T20%3A27%3A37.818Z\nSummary: OpenAI says its Astra agent helped Mazda redesign a crash can that absorbed nearly twice the energy of a rectangular blank in simulation, at lower weight and the same peak force. Astra also cut a nose panel's pressure deficit 12.8%, though whole-car drag rose. Agent teams estimated 9.3% lower drag on a 2017 CX-5.",
+          "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9",
+          "source": "OpenAI blog post",
+          "request_id": "muse-intake-20261209-mazda-astra",
+          "mode": "standard"
         }
       ]
     }
@@ -20634,6 +20647,23 @@
           "id": 701,
           "revision": 1,
           "sha256": "00f501a894e993e04e80a4ac52c6aa4442ed02f54aec75074bb307be1c3ca880"
+        }
+      ]
+    },
+    "muse-intake-20261209-mazda-astra": {
+      "status": "finalized",
+      "received_at": "2026-12-09T16:37:32.996797+00:00",
+      "received_sequence": 639,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T16:37:33.402153+00:00",
+      "records": [
+        {
+          "id": 702,
+          "revision": 1,
+          "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
         }
       ]
     }
@@ -74240,6 +74270,40 @@
           "planned_from_head": "ea10cf17b23291783fba9ad33d48c7a199797eb2"
         }
       }
+    },
+    "muse-intake-20261209-mazda-astra-receive-3855": {
+      "sha256": "815008c5f6b60086676181cde722a5cf11348bb1ab54123172b984e39e33ab07",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-mazda-astra"
+      }
+    },
+    "muse-intake-20261209-mazda-astra-finalize-7984": {
+      "sha256": "5348d662c1a40b4b7b7ef43c2d89fe64362121ae626c724cfb08e64c0763a2da",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-mazda-astra",
+        "records": [
+          {
+            "id": 702,
+            "revision": 1,
+            "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-mazda-astra-review-8706": {
+      "sha256": "d7278edab9ac5a2decde124177f46e50c60d609354b3805b2b13fa297b0aa87e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 702,
+          "revision": 1,
+          "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+        },
+        "editorial_sha256": "2448f11ff949cc5004a481cec9d7e2c2b6015bff906098831875cb4fd7a818b5"
+      }
     }
   },
   "migration": {
@@ -91250,6 +91314,26 @@
         "sha256": "2363b58abc61bcb18e9645dd32e4d04664421b4679dd2605a47e986d30b2fecc",
         "reviewed_at": "2026-12-09T13:02:43.580224+00:00",
         "operation_id": "muse-backfill-20261209-701-8287"
+      }
+    ],
+    "702:1": [
+      {
+        "reference": {
+          "id": 702,
+          "revision": 1,
+          "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: Astra is the instrument producing automotive engineering results (crash-can shape, drag) in another field, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2, 2026 correction (CellGemma biology, Gemini DESeq2 genomics, Gemini Hadwiger math were all general), AI applied to another field's result is general even when the AI work is sophisticated. muse-intake 2026-12-09: submitted by Diego via OpenAI blog link (openai.com forbidden as learn-more URL). URL is the first same-story article (aitechnews.digital, read in full). Image is the first Google Images result for 'Mazda OpenAI Astra' (jurelist.com cover, WebP 1200x800, curl HTTP 200, sha256 3efedc21f088). Ledger probe clean: no record mentions 'mazda', 'crash can', 'drivaerml', or 'cx-5'.",
+            "evidence_sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+          }
+        },
+        "sha256": "2448f11ff949cc5004a481cec9d7e2c2b6015bff906098831875cb4fd7a818b5",
+        "reviewed_at": "2026-12-09T16:37:33.748562+00:00",
+        "operation_id": "muse-intake-20261209-mazda-astra-review-8706"
       }
     ]
   }
