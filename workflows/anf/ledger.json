@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2178,
-  "updated_at": "2026-12-09T16:37:33.748562+00:00",
-  "next_id": 703,
+  "generation": 2181,
+  "updated_at": "2026-12-09T16:41:48.524484+00:00",
+  "next_id": 704,
   "records": [
     {
       "id": 1,
@@ -9349,6 +9349,19 @@
           "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9",
           "source": "OpenAI blog post",
           "request_id": "muse-intake-20261209-mazda-astra",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 703,
+      "revisions": [
+        {
+          "created_at": "2026-12-09T16:41:48.169781+00:00",
+          "block": "Title: Google launches Gemini minis to automate routine work\nURL: https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/\nImage URL: https://desbugados.com.br/portal/cover/e1c833d7-a43e-41bc-bce0-370d964c0f0c.img\nSummary: Google launched minis, specialized coworker agents for its Gemini agent in Workspace, in preview today. Personal minis act as private extensions of a user's agent, while team minis coordinate work across people and systems. Google says minis get their own email address and Drive account. Google has not said when the preview opens more broadly.",
+          "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90",
+          "source": "Polymarket X post",
+          "request_id": "muse-intake-20261209-google-minis",
           "mode": "standard"
         }
       ]
@@ -20664,6 +20677,23 @@
           "id": 702,
           "revision": 1,
           "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+        }
+      ]
+    },
+    "muse-intake-20261209-google-minis": {
+      "status": "finalized",
+      "received_at": "2026-12-09T16:41:47.789328+00:00",
+      "received_sequence": 640,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-09T16:41:48.169781+00:00",
+      "records": [
+        {
+          "id": 703,
+          "revision": 1,
+          "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
         }
       ]
     }
@@ -74304,6 +74334,40 @@
         },
         "editorial_sha256": "2448f11ff949cc5004a481cec9d7e2c2b6015bff906098831875cb4fd7a818b5"
       }
+    },
+    "muse-intake-20261209-google-minis-receive-5488": {
+      "sha256": "53b7801e4fd26f0363fd7c071f879353683bb26a852ae0b12852baecaa9d2185",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-google-minis"
+      }
+    },
+    "muse-intake-20261209-google-minis-finalize-2389": {
+      "sha256": "805b085520d40f6b056ba72ca7fe0547de5c9dc469990efb22d68ac857c79c79",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-google-minis",
+        "records": [
+          {
+            "id": 703,
+            "revision": 1,
+            "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-google-minis-review-9227": {
+      "sha256": "283b619eedde75009833f3be02b5d06b55a310b4760d248f1cb53172083219d2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 703,
+          "revision": 1,
+          "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+        },
+        "editorial_sha256": "c7200277f68c06474769c06f33c43e7851d49c4c4e2350985cbf0919ef9df6cf"
+      }
     }
   },
   "migration": {
@@ -91334,6 +91398,26 @@
         "sha256": "2448f11ff949cc5004a481cec9d7e2c2b6015bff906098831875cb4fd7a818b5",
         "reviewed_at": "2026-12-09T16:37:33.748562+00:00",
         "operation_id": "muse-intake-20261209-mazda-astra-review-8706"
+      }
+    ],
+    "703:1": [
+      {
+        "reference": {
+          "id": 703,
+          "revision": 1,
+          "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a product launch of specialized Workspace agents, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (Dec 9 15:49 UTC, status 2130691188030321006). URL is the first same-story news article (TechCrunch, Dec 9, read in full). Image: Google Images 'Google minis AI agents' — first result 404, second was the unrelated 2024 Gemini mini phone assistant, third (desbugados.com.br AI Agents screenshot) verified JPEG 1024x576, curl HTTP 200, sha256 9768a6a9475e. Ledger probe clean.",
+            "evidence_sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+          }
+        },
+        "sha256": "c7200277f68c06474769c06f33c43e7851d49c4c4e2350985cbf0919ef9df6cf",
+        "reviewed_at": "2026-12-09T16:41:48.524484+00:00",
+        "operation_id": "muse-intake-20261209-google-minis-review-9227"
       }
     ]
   }
