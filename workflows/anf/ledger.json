@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2236,
-  "updated_at": "2026-12-10T16:55:58.219530+00:00",
-  "next_id": 721,
+  "generation": 2239,
+  "updated_at": "2026-12-10T17:03:17.081117+00:00",
+  "next_id": 722,
   "records": [
     {
       "id": 1,
@@ -9583,6 +9583,19 @@
           "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a",
           "source": "CNN",
           "request_id": "muse-intake-20261210-ai-unemployment-attacks",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 721,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T17:03:16.745174+00:00",
+          "block": "Title: Meta releases open Universal Brain Model for brain scans\nURL: https://kartalio.com/kartaworld/pulse/meta-fair-universal-brain-model-2026\nImage URL: https://raw.githubusercontent.com/facebookresearch/universal-brain/main/assets/hero_paper.webp\nSummary: Meta says its Universal Brain Model reads brain recordings from five devices with one encoder, trained on 113,000 hours from 526 studies. It ranked first on all five device benchmarks against 60 models in Meta's NeuralBench test. Code is MIT-licensed and four checkpoints are available for non-commercial use, while the large model is coming soon.",
+          "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746",
+          "source": "Technology Instagram post",
+          "request_id": "muse-intake-20261210-universal-brain-model",
           "mode": "standard"
         }
       ]
@@ -21204,6 +21217,23 @@
           "id": 720,
           "revision": 1,
           "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+        }
+      ]
+    },
+    "muse-intake-20261210-universal-brain-model": {
+      "status": "finalized",
+      "received_at": "2026-12-10T17:03:16.408928+00:00",
+      "received_sequence": 658,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T17:03:16.745174+00:00",
+      "records": [
+        {
+          "id": 721,
+          "revision": 1,
+          "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
         }
       ]
     }
@@ -75984,6 +76014,40 @@
         },
         "editorial_sha256": "cb81af76d0bcce62488a6566ec283e2af48694fc6b142c753d05669589cabcaf"
       }
+    },
+    "muse-intake-20261210-universal-brain-model-receive-1985": {
+      "sha256": "8fd8cca9c714c856969a11228f96641d2b22ed96d9efa4ef15c71367e8e57907",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-universal-brain-model"
+      }
+    },
+    "muse-intake-20261210-universal-brain-model-finalize-0741": {
+      "sha256": "feaadb2899de2f28e8dc7f74c4032eba015676634f08c7f59af3eeaac1008ae0",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-universal-brain-model",
+        "records": [
+          {
+            "id": 721,
+            "revision": 1,
+            "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-universal-brain-model-review-9460": {
+      "sha256": "d2001cbabff46dbe58d07af1f39fb2fe864c8f0e4eeeb56160bf3973a5c63e45",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 721,
+          "revision": 1,
+          "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+        },
+        "editorial_sha256": "10176bd56abd3ec5ff098b43db4612d969260a64304a386e7482a1aceeca4219"
+      }
     }
   },
   "migration": {
@@ -93374,6 +93438,26 @@
         "sha256": "cb81af76d0bcce62488a6566ec283e2af48694fc6b142c753d05669589cabcaf",
         "reviewed_at": "2026-12-10T16:55:58.219530+00:00",
         "operation_id": "muse-intake-20261210-ai-unemployment-attacks-review-6650"
+      }
+    ],
+    "721:1": [
+      {
+        "reference": {
+          "id": 721,
+          "revision": 1,
+          "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: an open foundation model release with MIT-licensed code, Hugging Face weights and an accompanying paper, per Diego's Dec 2 DS rule (open source models, CS papers, APIs or parameters are ds:true) and the Dec 4 refinement that an open model release is ds:true even in another domain (MedGemma 2, record 636). This is the model release itself, not an AI-produced result in another field. muse-intake 2026-12-10: submitted by Diego via Instagram link (@technology p/DgwIdM3jRLY, Dec 9 18:56 ET, read via instagram-cli). URL is a same-story article (Kartalio, Dec 9, read in full; corroborated by Glitchwire and Explainx, also read in full). Image is the paper's hero figure from Meta's official repo, WEBP 2000x622, curl HTTP 200, sha256 d9864530. Ledger probe clean; no universal brain / NeuralBench / 113,000 hours matches in 720 records.",
+            "evidence_sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+          }
+        },
+        "sha256": "10176bd56abd3ec5ff098b43db4612d969260a64304a386e7482a1aceeca4219",
+        "reviewed_at": "2026-12-10T17:03:17.081117+00:00",
+        "operation_id": "muse-intake-20261210-universal-brain-model-review-9460"
       }
     ]
   }
