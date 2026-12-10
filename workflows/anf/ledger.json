@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2224,
-  "updated_at": "2026-12-10T13:17:34.429657+00:00",
-  "next_id": 717,
+  "generation": 2227,
+  "updated_at": "2026-12-10T15:28:32.920768+00:00",
+  "next_id": 718,
   "records": [
     {
       "id": 1,
@@ -9531,6 +9531,19 @@
           "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8",
           "source": "Sen. Elissa Slotkin",
           "request_id": "1bf7f5a1533eea18552ee2f057f0dbc6ae133cbbda16d71479d81f3bd1e04b48",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 717,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T15:28:32.582055+00:00",
+          "block": "Title: AlphaFold Kinome maps the cell's kinase signaling network\nURL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/?utm_source=x&utm_medium=social&utm_campaign=&utm_content=\nImage URL: https://cdn.nerdist.com/wp-content/uploads/2021/07/12215950/AlphaFold-feature-image-07262021.jpg\nSummary: DeepMind introduced AlphaFold Kinome, an AlphaFold 3 model that predicts which kinase flips protein switches in cell signaling. It ranks the known kinase in the top 12 of 372 candidates, versus top 33 for wet-lab screens. With EMBL-EBI it released over 150 million predictions across six species in the AlphaFold Database, free for non-commercial research.",
+          "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c",
+          "source": "DeepMind blog",
+          "request_id": "muse-intake-20261210-alphafold-kinome",
           "mode": "standard"
         }
       ]
@@ -21084,6 +21097,23 @@
           "id": 716,
           "revision": 1,
           "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+        }
+      ]
+    },
+    "muse-intake-20261210-alphafold-kinome": {
+      "status": "finalized",
+      "received_at": "2026-12-10T15:28:32.160399+00:00",
+      "received_sequence": 654,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T15:28:32.582055+00:00",
+      "records": [
+        {
+          "id": 717,
+          "revision": 1,
+          "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
         }
       ]
     }
@@ -75728,6 +75758,40 @@
           "planned_from_head": "646153b0258cf0faad13ddbff3d563600bab6701"
         }
       }
+    },
+    "muse-intake-20261210-alphafold-kinome-receive-5829": {
+      "sha256": "61ca6a85ac34e372065516f2c9929dbca50c411fd154c17a58c1ea1af52d2997",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-alphafold-kinome"
+      }
+    },
+    "muse-intake-20261210-alphafold-kinome-finalize-9073": {
+      "sha256": "6f88b945ac0637a960fe5f05f67c4affc517e75997c36c68e5a62a2822dcf8ae",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-alphafold-kinome",
+        "records": [
+          {
+            "id": 717,
+            "revision": 1,
+            "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-alphafold-kinome-review-5603": {
+      "sha256": "4461ae50e4ca2fda6697bee62b824174aaee3aefdd321f1f7ae729313666be17",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 717,
+          "revision": 1,
+          "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+        },
+        "editorial_sha256": "20e4d2baf7f928857ff2ba7d08c9aefc87d433df9b6e9e15a4caaf160df2b634"
+      }
     }
   },
   "migration": {
@@ -93038,6 +93102,26 @@
         "sha256": "db6f9a28f43614a880ab78f653ab32d4f6729f3af215edf216743e4a8973f0a0",
         "reviewed_at": "2026-12-10T01:54:57.062687+00:00",
         "operation_id": "e60d5ae1f1276872a358b94850c65af1535e417c441ba95547e0069354f93633"
+      }
+    ],
+    "717:1": [
+      {
+        "reference": {
+          "id": 717,
+          "revision": 1,
+          "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a biology capability where AI is the instrument (kinase signaling predictions, validated in live yeast cells); the release is prediction data, not open model weights, so the Dec 4 open-model refinement does not apply. Per Diego's Dec 2 DS rule and the CellGemma correction. muse-intake 2026-12-10: submitted by Diego via DeepMind blog link. Blog read in full. Image is the first Google Images result for 'AlphaFold Kinome' (Nerdist AlphaFold feature image), JPEG 1200x676, curl HTTP 200, sha256 bf8a61070a6f90ff41a9f321fa3c8d779377eab2e8e4da2664184cbb77af1be9. Ledger probe clean; next_id was 717 at probe.",
+            "evidence_sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+          }
+        },
+        "sha256": "20e4d2baf7f928857ff2ba7d08c9aefc87d433df9b6e9e15a4caaf160df2b634",
+        "reviewed_at": "2026-12-10T15:28:32.920768+00:00",
+        "operation_id": "muse-intake-20261210-alphafold-kinome-review-5603"
       }
     ]
   }
