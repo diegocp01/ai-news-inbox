@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2242,
-  "updated_at": "2026-12-10T17:16:42.534047+00:00",
-  "next_id": 723,
+  "generation": 2245,
+  "updated_at": "2026-12-10T17:32:43.533376+00:00",
+  "next_id": 724,
   "records": [
     {
       "id": 1,
@@ -9609,6 +9609,19 @@
           "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb",
           "source": "Google",
           "request_id": "muse-intake-20261210-gemini-transcribe",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 723,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T17:32:43.180374+00:00",
+          "block": "Title: Anthropic survey finds safety tops global AI wishes\nURL: https://institute.anthropic.com/your-thoughts-on-ai/\nImage URL: https://www.creativeainews.com/content/images/size/w2000/2026/03/anthropic-institute.jpg\nSummary: Anthropic asked people worldwide what it should do differently, and its Institute published the answers. Globally the top ask was safer AI, but in lower-income countries it was better access, with sub-Saharan Africans four times as likely as North Americans to call AI too expensive. 187,098 participants shared full interviews, with the data downloadable.",
+          "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261210-anthropic-thoughts-on-ai",
           "mode": "standard"
         }
       ]
@@ -21264,6 +21277,23 @@
           "id": 722,
           "revision": 1,
           "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+        }
+      ]
+    },
+    "muse-intake-20261210-anthropic-thoughts-on-ai": {
+      "status": "finalized",
+      "received_at": "2026-12-10T17:32:42.818545+00:00",
+      "received_sequence": 660,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T17:32:43.180374+00:00",
+      "records": [
+        {
+          "id": 723,
+          "revision": 1,
+          "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
         }
       ]
     }
@@ -76112,6 +76142,40 @@
         },
         "editorial_sha256": "a723638badafa3ced5ec82c39a0690c0097558c9f82c659e0c2de06f6e52fe6f"
       }
+    },
+    "muse-intake-20261210-anthropic-thoughts-on-ai-receive-4497": {
+      "sha256": "001feb0e606215063b29cf2e45461cff341775c47b5ded23ced29f4051c3ceb9",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-anthropic-thoughts-on-ai"
+      }
+    },
+    "muse-intake-20261210-anthropic-thoughts-on-ai-finalize-6844": {
+      "sha256": "882dc6481ea9627021f7e5c46f5538202be403db6be4e0804ff05145248f4ad7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-anthropic-thoughts-on-ai",
+        "records": [
+          {
+            "id": 723,
+            "revision": 1,
+            "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-anthropic-thoughts-on-ai-review-1361": {
+      "sha256": "71c57fb7acecb6a1190e3d561eca764544847e969f910be1e60fb73bc9ed85cc",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 723,
+          "revision": 1,
+          "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+        },
+        "editorial_sha256": "ca5ec4ff0117f52dc2866e98b0132be07358545f39bd861804c01af566fc1e54"
+      }
     }
   },
   "migration": {
@@ -93542,6 +93606,26 @@
         "sha256": "a723638badafa3ced5ec82c39a0690c0097558c9f82c659e0c2de06f6e52fe6f",
         "reviewed_at": "2026-12-10T17:16:42.534047+00:00",
         "operation_id": "muse-intake-20261210-gemini-transcribe-review-3595"
+      }
+    ],
+    "723:1": [
+      {
+        "reference": {
+          "id": 723,
+          "revision": 1,
+          "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Anthropic Institute public-attitudes survey release, not an open model, CS paper, API, or parameter story. Per the Dec 2 DS rule, a research/survey finding about attitudes to AI is general. muse-intake 2026-12-10: submitted by Diego via institute.anthropic.com link. Institute page read in full. Image is the first Google Images result for 'Anthropic Institute' (Institute promo graphic), JPEG 2000x1116, curl HTTP 200, sha256 d7a1ccb65222e5cf6f14234334e17128c2719997d94d8a29016e0fde2e5d75ab. Ledger probe clean; next_id was 723 at probe.",
+            "evidence_sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+          }
+        },
+        "sha256": "ca5ec4ff0117f52dc2866e98b0132be07358545f39bd861804c01af566fc1e54",
+        "reviewed_at": "2026-12-10T17:32:43.533376+00:00",
+        "operation_id": "muse-intake-20261210-anthropic-thoughts-on-ai-review-1361"
       }
     ]
   }
