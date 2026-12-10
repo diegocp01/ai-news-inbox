@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2209,
-  "updated_at": "2026-12-10T00:41:33.238989+00:00",
-  "next_id": 713,
+  "generation": 2210,
+  "updated_at": "2026-12-10T00:42:03.416622+00:00",
+  "next_id": 714,
   "records": [
     {
       "id": 1,
@@ -9479,6 +9479,19 @@
           "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48",
           "source": "Cellino",
           "request_id": "de2ab8ffd48e3963bf64079d2e9f33d76a843d3cd2fe99799390d1f7cd363e04",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 713,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T00:42:03.416622+00:00",
+          "block": "Title: Rivian starts rolling out hands-free Point to Point driving\nURL: https://rivian.com/stories/rivian-autonomy-and-ai-day-2026\nImage URL: https://media.rivian.com/image/upload/f_jpg,q_auto,c_fill,g_auto,w_1200,h_630/v1/papyrus/stories/P2P_Static_2_maohn3\nSummary: Rivian will open early access to Point to Point in select markets the week of December 14, with a wider rollout expected in mid-2027. The system follows a route and handles steering, acceleration, stoplights and intersections while the driver stays attentive. Rivian trains its driving model on camera and radar data from its fleet.",
+          "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a",
+          "source": "Rivian",
+          "request_id": "dcc69f6d81765050bace3f4360c5ef7442dd496bd1a8a36ae9357257c50cdc66",
           "mode": "standard"
         }
       ]
@@ -20968,13 +20981,21 @@
       ]
     },
     "dcc69f6d81765050bace3f4360c5ef7442dd496bd1a8a36ae9357257c50cdc66": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-10T00:41:33.238989+00:00",
       "received_sequence": 650,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T00:42:03.416622+00:00",
+      "records": [
+        {
+          "id": 713,
+          "revision": 1,
+          "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+        }
+      ]
     }
   },
   "batches": {
@@ -74959,6 +74980,21 @@
       "result": {
         "status": "received",
         "request_id": "dcc69f6d81765050bace3f4360c5ef7442dd496bd1a8a36ae9357257c50cdc66"
+      }
+    },
+    "b24df359ff76df9b7b8d19fb1e9482e63b6f48224f39f342469efd1ee0d68eb3": {
+      "sha256": "5e24cb38cd90685a8f7057302e17e0433272095185f1701ea6bf556cc75c9a8c",
+      "result": {
+        "status": "finalized",
+        "request_id": "dcc69f6d81765050bace3f4360c5ef7442dd496bd1a8a36ae9357257c50cdc66",
+        "records": [
+          {
+            "id": 713,
+            "revision": 1,
+            "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
