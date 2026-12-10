@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2230,
-  "updated_at": "2026-12-10T15:38:30.472711+00:00",
-  "next_id": 719,
+  "generation": 2233,
+  "updated_at": "2026-12-10T16:50:32.846634+00:00",
+  "next_id": 720,
   "records": [
     {
       "id": 1,
@@ -9557,6 +9557,19 @@
           "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e",
           "source": "Reuters",
           "request_id": "muse-intake-20261210-amodei-time-person-year",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 719,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T16:50:32.507460+00:00",
+          "block": "Title: Claude gets one changelog for apps, Code and Platform\nURL: https://claude.com/changelog\nImage URL: https://www.social-media-for-you.com/wp-content/uploads/2025/03/claude_ai-786x450.webp\nSummary: Anthropic launched a changelog for Claude at claude.com/changelog, gathering updates for the Claude apps, Claude Code, and Claude Platform in one place. Readers can filter entries by product or launch stage and subscribe by RSS. Entries cover the Explore page beta, async tools, and the Compliance API's Microsoft Purview labels. The page is live now.",
+          "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261210-claude-changelog",
           "mode": "standard"
         }
       ]
@@ -21144,6 +21157,23 @@
           "id": 718,
           "revision": 1,
           "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+        }
+      ]
+    },
+    "muse-intake-20261210-claude-changelog": {
+      "status": "finalized",
+      "received_at": "2026-12-10T16:50:32.152937+00:00",
+      "received_sequence": 656,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T16:50:32.507460+00:00",
+      "records": [
+        {
+          "id": 719,
+          "revision": 1,
+          "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
         }
       ]
     }
@@ -75856,6 +75886,40 @@
         },
         "editorial_sha256": "a9d576dd3d9967abd6b61dce7e6c9fa52affddab5795ba6904e80c120120daae"
       }
+    },
+    "muse-intake-20261210-claude-changelog-receive-2821": {
+      "sha256": "739b4cc4309b22f10c1f0b578d2c93a3a974feb6b0ed4f8fb8180204b5a55433",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-claude-changelog"
+      }
+    },
+    "muse-intake-20261210-claude-changelog-finalize-9587": {
+      "sha256": "64ff33b2ba0d126e27325ccb838bd82b056eafb24fff418ea070bcf593b5cad5",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-claude-changelog",
+        "records": [
+          {
+            "id": 719,
+            "revision": 1,
+            "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-claude-changelog-review-4676": {
+      "sha256": "08f70ffc2abbbf4393c76f2565eb103335152313d6808281c905f2551593eafa",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 719,
+          "revision": 1,
+          "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+        },
+        "editorial_sha256": "4f88fd988b7414a16743a0fdde18dd7d708b4c6c2850cc0a18b517a3781c395d"
+      }
     }
   },
   "migration": {
@@ -93206,6 +93270,26 @@
         "sha256": "a9d576dd3d9967abd6b61dce7e6c9fa52affddab5795ba6904e80c120120daae",
         "reviewed_at": "2026-12-10T15:38:30.472711+00:00",
         "operation_id": "muse-intake-20261210-amodei-time-poty-review-7291"
+      }
+    ],
+    "719:1": [
+      {
+        "reference": {
+          "id": 719,
+          "revision": 1,
+          "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product feature (a changelog page), not an open model release, CS paper, API, or parameter story, and not a Claude Code story per se. Same kind of story as record 705 (Claude Explore page), filed general. muse-intake 2026-12-10: submitted by Diego via @claudeai X post link. Changelog page read live in full (entries Dec 3-9, 2026). Image is the second Google Images result for 'Claude Anthropic' (Claude logo graphic), WebP 786x450, curl HTTP 200, sha256 aa81f7150375cd7d3cd60bf2c26df0a4b03fbe7c8c42886667ddb12925dc2c37. Ledger probe clean; next_id was 719 at probe.",
+            "evidence_sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+          }
+        },
+        "sha256": "4f88fd988b7414a16743a0fdde18dd7d708b4c6c2850cc0a18b517a3781c395d",
+        "reviewed_at": "2026-12-10T16:50:32.846634+00:00",
+        "operation_id": "muse-intake-20261210-claude-changelog-review-4676"
       }
     ]
   }
