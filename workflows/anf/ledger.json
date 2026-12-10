@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2218,
-  "updated_at": "2026-12-10T01:53:18.789748+00:00",
-  "next_id": 716,
+  "generation": 2219,
+  "updated_at": "2026-12-10T01:54:35.052365+00:00",
+  "next_id": 717,
   "records": [
     {
       "id": 1,
@@ -9518,6 +9518,19 @@
           "sha256": "27e496e06df6775b0af8f674ac68a3b1ecec421e3792df1cf84de37f6e8e4161",
           "source": "Office of Rep. Josh Gottheimer",
           "request_id": "385263d283d11db6652a7f214ac38f3ce93d7fabe17b9c3d19d84e11ccca579b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 716,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T01:54:35.052365+00:00",
+          "block": "Title: Senate Democrats back proposed congressional AI committee\nURL: https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety\nImage URL: https://images.axios.com/IcYeFG-ineIGjOgeS6hOvhB_6Y0=/0x0:1616x909/1920x1080/2026/12/09/1796830197643.jpeg\nSummary: Sen. Elissa Slotkin says incoming Senate Democrats voted to back a proposal for a joint AI committee. Modeled on the 1946 Joint Committee on Atomic Energy, it would include both parties and chambers and have legislative authority. The caucus vote did not establish the panel; Slotkin says she still needs support from Senate Republicans and the House.",
+          "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8",
+          "source": "Sen. Elissa Slotkin",
+          "request_id": "1bf7f5a1533eea18552ee2f057f0dbc6ae133cbbda16d71479d81f3bd1e04b48",
           "mode": "standard"
         }
       ]
@@ -21058,13 +21071,21 @@
       ]
     },
     "1bf7f5a1533eea18552ee2f057f0dbc6ae133cbbda16d71479d81f3bd1e04b48": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-10T01:53:18.789748+00:00",
       "received_sequence": 653,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T01:54:35.052365+00:00",
+      "records": [
+        {
+          "id": 716,
+          "revision": 1,
+          "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+        }
+      ]
     }
   },
   "batches": {
@@ -75151,6 +75172,21 @@
       "result": {
         "status": "received",
         "request_id": "1bf7f5a1533eea18552ee2f057f0dbc6ae133cbbda16d71479d81f3bd1e04b48"
+      }
+    },
+    "53f2790bb269a3d8d1ff25d5056e2e94a94ea2642fde0981cda2cd78e9b6e1b6": {
+      "sha256": "33b0af741da67d6298add2b19bd67896eb997e361d2cb561922bd9024d689831",
+      "result": {
+        "status": "finalized",
+        "request_id": "1bf7f5a1533eea18552ee2f057f0dbc6ae133cbbda16d71479d81f3bd1e04b48",
+        "records": [
+          {
+            "id": 716,
+            "revision": 1,
+            "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
