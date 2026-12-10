@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2219,
-  "updated_at": "2026-12-10T01:54:35.052365+00:00",
+  "generation": 2220,
+  "updated_at": "2026-12-10T01:54:57.062687+00:00",
   "next_id": 717,
   "records": [
     {
@@ -75188,6 +75188,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e60d5ae1f1276872a358b94850c65af1535e417c441ba95547e0069354f93633": {
+      "sha256": "9ead876eaaabd4238bf73b4d030879ba0839856e7c5964cf281aab6bdb26d353",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 716,
+          "revision": 1,
+          "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+        },
+        "editorial_sha256": "db6f9a28f43614a880ab78f653ab32d4f6729f3af215edf216743e4a8973f0a0"
+      }
     }
   },
   "migration": {
@@ -92478,6 +92490,26 @@
         "sha256": "022b3fe85cb4a96cccdef78a657fb8a0de9db8611d779c90fde13ea4d9266e17",
         "reviewed_at": "2026-12-10T01:38:34.321996+00:00",
         "operation_id": "4fdac31026cde8dc1f3a7238bfa856e3b5030f63b0745f62fd1783a6499a5fb2"
+      }
+    ],
+    "716:1": [
+      {
+        "reference": {
+          "id": 716,
+          "revision": 1,
+          "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is a caucus vote and proposed congressional oversight structure, not a technical AI result or workflow.",
+            "evidence_sha256": "f5611f3b8689961c67fa628822acbff57e723db6fdd9d5e1486819812735609f"
+          }
+        },
+        "sha256": "db6f9a28f43614a880ab78f653ab32d4f6729f3af215edf216743e4a8973f0a0",
+        "reviewed_at": "2026-12-10T01:54:57.062687+00:00",
+        "operation_id": "e60d5ae1f1276872a358b94850c65af1535e417c441ba95547e0069354f93633"
       }
     ]
   }
