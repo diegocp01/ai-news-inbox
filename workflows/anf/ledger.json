@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2252,
-  "updated_at": "2026-12-10T19:16:43.194308+00:00",
-  "next_id": 726,
+  "generation": 2253,
+  "updated_at": "2026-12-10T19:25:48.343635+00:00",
+  "next_id": 728,
   "records": [
     {
       "id": 1,
@@ -9649,6 +9649,34 @@
           "source": "Anthropic",
           "request_id": "muse-intake-20261210-claude-duet",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 726,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T19:25:48.343635+00:00",
+          "block": "Title: OpenAI Publishes ChatGPT and Codex Water and Electricity Estimates\nURL: https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill\nSummary: Using July 2026 data, OpenAI estimates median ChatGPT and Codex request consumption at 0.33 watt-hours of electricity and 0.002 milliliters of onsite water. For U.S. sites, estimated median water consumption from electricity generation was 0.91 milliliters per request. The study covers over a quarter of its capacity for answering requests; headline figures exclude training, chipmaking and data center construction.",
+          "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc",
+          "source": "interestingengineering.com",
+          "request_id": "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 727,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T19:25:48.343635+00:00",
+          "block": "Title: Google Rolls Out Gemini Agent and Previews Team Minis\nURL: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent\nImage URL: https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png\nSummary: Google began a phased global rollout of its Gemini agent, including access within Gmail and Docs for eligible Workspace plans. Google says the agent shares memory across apps and completes multistep tasks. It also began previewing team minis, specialized agents with their own Workspace accounts and email addresses that initially access only information explicitly shared with them.",
+          "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f",
+          "source": "cloud.google.com",
+          "request_id": "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -21358,14 +21386,27 @@
       ]
     },
     "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-10T19:16:43.194308+00:00",
       "received_sequence": 663,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-10T19:25:48.343635+00:00",
+      "records": [
+        {
+          "id": 726,
+          "revision": 1,
+          "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+        },
+        {
+          "id": 727,
+          "revision": 1,
+          "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+        }
+      ]
     }
   },
   "batches": {
@@ -76320,6 +76361,26 @@
       "result": {
         "status": "received",
         "request_id": "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b"
+      }
+    },
+    "c7a2c88bd04ba6dc3e737f5112398531726eb225f8c2d10cae0eed6617869bf4": {
+      "sha256": "62d1e604d88d373d2a385cef59bf396706667e3194b7420a67de365b9624efd1",
+      "result": {
+        "status": "finalized",
+        "request_id": "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b",
+        "records": [
+          {
+            "id": 726,
+            "revision": 1,
+            "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+          },
+          {
+            "id": 727,
+            "revision": 1,
+            "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
