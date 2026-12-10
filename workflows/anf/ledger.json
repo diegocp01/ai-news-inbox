@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2248,
-  "updated_at": "2026-12-10T17:37:27.298000+00:00",
-  "next_id": 725,
+  "generation": 2251,
+  "updated_at": "2026-12-10T18:54:33.976945+00:00",
+  "next_id": 726,
   "records": [
     {
       "id": 1,
@@ -9635,6 +9635,19 @@
           "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9",
           "source": "Axios",
           "request_id": "bfb48d611fa913ae82ffc14b4a9fbd877405aa44133a2fdb0e9bf007f89ed147",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 725,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T18:54:33.633598+00:00",
+          "block": "Title: Claude Duet drops waitlist in more than 150 countries\nURL: https://claude.com/resources/articles/claude-duet-waitlist-lifted\nImage URL: https://www.punto-informatico.it/app/uploads/2026/10/Claude-Duet-2120x848.jpg\nSummary: Anthropic took Claude Duet out of research preview and lifted its waitlist. The agent checks connected email and calendar tools and picks up tasks without waiting to be asked. It is now available in more than 150 countries for Pro, Max, Ultra, and Team subscribers. The EEA, UK, and Switzerland are next.",
+          "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261210-claude-duet",
           "mode": "standard"
         }
       ]
@@ -21324,6 +21337,23 @@
           "id": 724,
           "revision": 1,
           "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+        }
+      ]
+    },
+    "muse-intake-20261210-claude-duet": {
+      "status": "finalized",
+      "received_at": "2026-12-10T18:54:33.280586+00:00",
+      "received_sequence": 662,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T18:54:33.633598+00:00",
+      "records": [
+        {
+          "id": 725,
+          "revision": 1,
+          "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
         }
       ]
     }
@@ -76240,6 +76270,40 @@
         },
         "editorial_sha256": "752852176a859309b21e08e5687cd4247d8d6cf157643b8935dc22148b749929"
       }
+    },
+    "muse-intake-20261210-claude-duet-receive-5500": {
+      "sha256": "faa67e836c600b2ae74671ca4eb2f0bd3887e276f0d322b73a6138363a1ee3c3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-claude-duet"
+      }
+    },
+    "muse-intake-20261210-claude-duet-finalize-2168": {
+      "sha256": "32ab624fd50db75131888378bcaefa20272440f617357456ffbeb4345834e517",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-claude-duet",
+        "records": [
+          {
+            "id": 725,
+            "revision": 1,
+            "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-claude-duet-review-7034": {
+      "sha256": "4154d22a22c5c04e40b97afbe7539c8bdc7d705385d9ad8bb5561bd38483fbaf",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 725,
+          "revision": 1,
+          "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+        },
+        "editorial_sha256": "02540fe56f78d14c1a720acd2afa07a984d5744d49ab1079f99dd8a5dd6d65ad"
+      }
     }
   },
   "migration": {
@@ -93710,6 +93774,26 @@
         "sha256": "752852176a859309b21e08e5687cd4247d8d6cf157643b8935dc22148b749929",
         "reviewed_at": "2026-12-10T17:37:27.298000+00:00",
         "operation_id": "c590da25ae4dbcb0047cf29b64147037b7c07eba522129ad68debfd091fb1b22"
+      }
+    ],
+    "725:1": [
+      {
+        "reference": {
+          "id": 725,
+          "revision": 1,
+          "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product launch (a proactive agent feature going generally available), not an open model, CS paper, API, or parameter story. Same kind as records 705 and 719, both general. Not a Claude Code story, and not an agent benchmark or evaluation artifact. muse-intake 2026-12-10: submitted by Diego via claudeai X link. Anthropic announcement read in full (claude.com, published 2026-12-10); 9to5Mac corroborates 150+ countries. Image is the second Google Images result for 'Claude Duet' (branding graphic), JPEG 2120x848, curl HTTP 200, sha256 6e4d13f528519afd22afe89e53c501fdefb96f7dc3398b30de76ae74efaae0ab; first result 403'd. Ledger probe clean; next_id was 725 at probe.",
+            "evidence_sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+          }
+        },
+        "sha256": "02540fe56f78d14c1a720acd2afa07a984d5744d49ab1079f99dd8a5dd6d65ad",
+        "reviewed_at": "2026-12-10T18:54:33.976945+00:00",
+        "operation_id": "muse-intake-20261210-claude-duet-review-7034"
       }
     ]
   }
