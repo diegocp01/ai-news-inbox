@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2210,
-  "updated_at": "2026-12-10T00:42:03.416622+00:00",
+  "generation": 2211,
+  "updated_at": "2026-12-10T00:42:20.448100+00:00",
   "next_id": 714,
   "records": [
     {
@@ -74996,6 +74996,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d9d9b2cf76cab8283bbfb1873e3b5cae8e1a6f667d8218b496b2c9105d8fc6df": {
+      "sha256": "fce770067a8a51b602adef0169f11ba5107251f0aa82eaece2b2a5391f37cfb2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 713,
+          "revision": 1,
+          "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+        },
+        "editorial_sha256": "28d2f59603ae1962e7286e985d69ae2581b6724fdd78a1e8d58439740c24fab8"
+      }
     }
   },
   "migration": {
@@ -92226,6 +92238,26 @@
         "sha256": "a95fe66750a70b9da929657da39ad100926dd2fcd0eef6257b2a371378ea6a1d",
         "reviewed_at": "2026-12-09T23:26:54.423803+00:00",
         "operation_id": "992f9152f38c635a95ac7aaaf4198fd2d15457417e8add97548ad7bbc5ce09fb"
+      }
+    ],
+    "713:1": [
+      {
+        "reference": {
+          "id": 713,
+          "revision": 1,
+          "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer-facing rollout of supervised driver assistance; the fleet-sensor detail explains the feature but the story does not center a technical result or practitioner workflow.",
+            "evidence_sha256": "ecfae19dd1e997a9dda50ca6a9c47f018c462525cb29b756c6cd56b3cb5aa336"
+          }
+        },
+        "sha256": "28d2f59603ae1962e7286e985d69ae2581b6724fdd78a1e8d58439740c24fab8",
+        "reviewed_at": "2026-12-10T00:42:20.448100+00:00",
+        "operation_id": "d9d9b2cf76cab8283bbfb1873e3b5cae8e1a6f667d8218b496b2c9105d8fc6df"
       }
     ]
   }
