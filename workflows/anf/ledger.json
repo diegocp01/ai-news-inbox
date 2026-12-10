@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2227,
-  "updated_at": "2026-12-10T15:28:32.920768+00:00",
-  "next_id": 718,
+  "generation": 2230,
+  "updated_at": "2026-12-10T15:38:30.472711+00:00",
+  "next_id": 719,
   "records": [
     {
       "id": 1,
@@ -9544,6 +9544,19 @@
           "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c",
           "source": "DeepMind blog",
           "request_id": "muse-intake-20261210-alphafold-kinome",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 718,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T15:38:30.124029+00:00",
+          "block": "Title: TIME names Amodei its 2026 Person of the Year\nURL: https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/\nImage URL: https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-01/260127-Dario-Amodei-vl-1124a-9869e3.jpg\nSummary: TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role pioneering a new form of intelligence while warning of its risks. Editor-in-chief Sam Jacobs called Amodei a prophet of the AI age. The choice follows Anthropic's record IPO, and TIME notes Claude is now used in classrooms, boardrooms and biolabs.",
+          "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e",
+          "source": "Reuters",
+          "request_id": "muse-intake-20261210-amodei-time-person-year",
           "mode": "standard"
         }
       ]
@@ -21114,6 +21127,23 @@
           "id": 717,
           "revision": 1,
           "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+        }
+      ]
+    },
+    "muse-intake-20261210-amodei-time-person-year": {
+      "status": "finalized",
+      "received_at": "2026-12-10T15:38:29.771370+00:00",
+      "received_sequence": 655,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T15:38:30.124029+00:00",
+      "records": [
+        {
+          "id": 718,
+          "revision": 1,
+          "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
         }
       ]
     }
@@ -75792,6 +75822,40 @@
         },
         "editorial_sha256": "20e4d2baf7f928857ff2ba7d08c9aefc87d433df9b6e9e15a4caaf160df2b634"
       }
+    },
+    "muse-intake-20261210-amodei-time-poty-receive-2816": {
+      "sha256": "4ef2bef5a6a6a4e69de7824c786a28b0fbd29b3d013778ad22e3bf5da950b123",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-amodei-time-person-year"
+      }
+    },
+    "muse-intake-20261210-amodei-time-poty-finalize-4311": {
+      "sha256": "d3fbabc8c2de82cfaff58d3af3c6b687b2ed9dfc6534a4ef7040c1a64f014643",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-amodei-time-person-year",
+        "records": [
+          {
+            "id": 718,
+            "revision": 1,
+            "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-amodei-time-poty-review-7291": {
+      "sha256": "a1b4403d56309fa70caf4fa4990a822ac8989ca064132009340d5d11c6219f13",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 718,
+          "revision": 1,
+          "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+        },
+        "editorial_sha256": "a9d576dd3d9967abd6b61dce7e6c9fa52affddab5795ba6904e80c120120daae"
+      }
     }
   },
   "migration": {
@@ -93122,6 +93186,26 @@
         "sha256": "20e4d2baf7f928857ff2ba7d08c9aefc87d433df9b6e9e15a4caaf160df2b634",
         "reviewed_at": "2026-12-10T15:28:32.920768+00:00",
         "operation_id": "muse-intake-20261210-alphafold-kinome-review-5603"
+      }
+    ],
+    "718:1": [
+      {
+        "reference": {
+          "id": 718,
+          "revision": 1,
+          "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a person-of-the-year profile about an AI CEO and Anthropic's year, not an open model release, CS paper, API, or parameter story. The bioscience angle is AI as the instrument in biology (Claude used in biolabs), which per Diego's Dec 2 DS rule is general, not DS. muse-intake 2026-12-10: submitted by Diego via AndrewCurran_ X thread link. Reuters article read in full; TIME announcement corroborated by USA Today, TheWrap, CNN and NBC. Image is the first Google Images result for 'Dario Amodei' (NBC News photo), JPEG 1500x1000, curl HTTP 200, sha256 debe4715c0879da4bdf4a125655ef265915d230f3368ac8ae496a8906e32ad57. Ledger probe clean; next_id was 718 at probe.",
+            "evidence_sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+          }
+        },
+        "sha256": "a9d576dd3d9967abd6b61dce7e6c9fa52affddab5795ba6904e80c120120daae",
+        "reviewed_at": "2026-12-10T15:38:30.472711+00:00",
+        "operation_id": "muse-intake-20261210-amodei-time-poty-review-7291"
       }
     ]
   }
