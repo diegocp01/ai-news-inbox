@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2253,
-  "updated_at": "2026-12-10T19:25:48.343635+00:00",
-  "next_id": 728,
+  "generation": 2256,
+  "updated_at": "2026-12-10T21:03:51.743081+00:00",
+  "next_id": 729,
   "records": [
     {
       "id": 1,
@@ -9677,6 +9677,19 @@
           "request_id": "8f4eb812335eb806fe8d274a94890cc16ab0b1666d53541cb01ceee05cbd261b",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 728,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T21:03:51.394022+00:00",
+          "block": "Title: Astra rebuilds protein maps from cryo-EM data in hours\nURL: https://aiparabellum.com/openai-gpt-6-2-astra-cryo-em-analysis-benchmark/\nImage URL: https://img2.wtftime.ru/store/2026/11/17/rmPR8Xlr_amp_poster.jpg.webp\nSummary: GPT-6.2 Astra wrote software to turn raw cryo-electron microscopy images into 3D protein maps in hours, work that usually takes scientists weeks. It matched expert resolution on samples, reaching 1.50 angstroms for apoferritin. OpenAI built the 100-task CryoAnalysisBench with Ligo Biosciences to grade the work, but no independent lab has yet repeated the results.",
+          "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273",
+          "source": "AI Parabellum",
+          "request_id": "muse-intake-20261210-astra-cryo-em",
+          "mode": "standard"
         }
       ]
     }
@@ -21405,6 +21418,23 @@
           "id": 727,
           "revision": 1,
           "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+        }
+      ]
+    },
+    "muse-intake-20261210-astra-cryo-em": {
+      "status": "finalized",
+      "received_at": "2026-12-10T21:03:51.032059+00:00",
+      "received_sequence": 664,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T21:03:51.394022+00:00",
+      "records": [
+        {
+          "id": 728,
+          "revision": 1,
+          "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
         }
       ]
     }
@@ -76382,6 +76412,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261210-astra-cryo-em-receive-7649": {
+      "sha256": "b389e3b2091b736e8457cdbd90fc0f09255c5b15e70d844b4b41cce931281fc3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-astra-cryo-em"
+      }
+    },
+    "muse-intake-20261210-astra-cryo-em-finalize-7868": {
+      "sha256": "5f94bd8b6877c5c96dcde916e39e29d7e221c8181063cd62b11b028f6f4c6a2a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-astra-cryo-em",
+        "records": [
+          {
+            "id": 728,
+            "revision": 1,
+            "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-astra-cryo-em-review-4232": {
+      "sha256": "4b287cca12c4aa1854b9b3ad47bcfbf327a807907028ca4a6aeae9741d42bf3b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 728,
+          "revision": 1,
+          "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+        },
+        "editorial_sha256": "3c3c1b28e9337fae0bdc33ce1ad7322700e4da5d3a1bfc964fd1c26745a0894d"
+      }
     }
   },
   "migration": {
@@ -93872,6 +93936,26 @@
         "sha256": "02540fe56f78d14c1a720acd2afa07a984d5744d49ab1079f99dd8a5dd6d65ad",
         "reviewed_at": "2026-12-10T18:54:33.976945+00:00",
         "operation_id": "muse-intake-20261210-claude-duet-review-7034"
+      }
+    ],
+    "728:1": [
+      {
+        "reference": {
+          "id": 728,
+          "revision": 1,
+          "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: the story's center is the capability demo, Astra as the instrument doing cryo-EM analysis in hours, a result in structural biology and drug discovery. Under Diego's Dec 2 rule (CellGemma 591/609, DESeq2 600) that is general, as was record 702 (Astra in automotive engineering). CryoAnalysisBench is the measurement vehicle, not the headline; the benchmark-evaluation rule covers stories whose substance is the evaluation artifact itself. muse-intake 2026-12-10: submitted by Diego via @OpenAI X link. OpenAI article read in full (openai.com, Dec 10, 2026; openai.com is a forbidden URL domain, so the learn-more URL is the first same-story news article, AI Parabellum, also read in full). Image is the first Google Images result for 'GPT-6.2 Astra' (promo graphic), WEBP 1282x532, curl HTTP 200, sha256 cf02c214a4e9e3d245f2cdee4125f491d7fc3096f2e620a20ee3d005a461e296. Ledger probe clean; next_id was 728 at probe.",
+            "evidence_sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+          }
+        },
+        "sha256": "3c3c1b28e9337fae0bdc33ce1ad7322700e4da5d3a1bfc964fd1c26745a0894d",
+        "reviewed_at": "2026-12-10T21:03:51.743081+00:00",
+        "operation_id": "muse-intake-20261210-astra-cryo-em-review-4232"
       }
     ]
   }
