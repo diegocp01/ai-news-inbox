@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2233,
-  "updated_at": "2026-12-10T16:50:32.846634+00:00",
-  "next_id": 720,
+  "generation": 2236,
+  "updated_at": "2026-12-10T16:55:58.219530+00:00",
+  "next_id": 721,
   "records": [
     {
       "id": 1,
@@ -9570,6 +9570,19 @@
           "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5",
           "source": "Anthropic",
           "request_id": "muse-intake-20261210-claude-changelog",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 720,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T16:55:57.886561+00:00",
+          "block": "Title: AI attacks hit unemployment systems across 17 states\nURL: https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk\nImage URL: https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/1091/2020/04/03104359/iStock_4320_UnemploymentBenApp.jpg\nSummary: A government official told the Associated Press that AI attacks hit unemployment systems in at least 17 states over six days, forcing at least seven to go offline. The attacks surfaced through changes to claimants' email and banking records and claims filed for dead people. The Labor Department confirmed an open criminal investigation is underway.",
+          "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a",
+          "source": "CNN",
+          "request_id": "muse-intake-20261210-ai-unemployment-attacks",
           "mode": "standard"
         }
       ]
@@ -21174,6 +21187,23 @@
           "id": 719,
           "revision": 1,
           "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+        }
+      ]
+    },
+    "muse-intake-20261210-ai-unemployment-attacks": {
+      "status": "finalized",
+      "received_at": "2026-12-10T16:55:57.541242+00:00",
+      "received_sequence": 657,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T16:55:57.886561+00:00",
+      "records": [
+        {
+          "id": 720,
+          "revision": 1,
+          "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
         }
       ]
     }
@@ -75920,6 +75950,40 @@
         },
         "editorial_sha256": "4f88fd988b7414a16743a0fdde18dd7d708b4c6c2850cc0a18b517a3781c395d"
       }
+    },
+    "muse-intake-20261210-ai-unemployment-attacks-receive-5333": {
+      "sha256": "f01e57562524cf6aeae46cdaa68310ca184c420e63f90f2c8e1eae4ba62ec2f1",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-ai-unemployment-attacks"
+      }
+    },
+    "muse-intake-20261210-ai-unemployment-attacks-finalize-4353": {
+      "sha256": "d462d6aa38496955af67202bb58fd0daa9c775e37d123fa218544e3263967188",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-ai-unemployment-attacks",
+        "records": [
+          {
+            "id": 720,
+            "revision": 1,
+            "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-ai-unemployment-attacks-review-6650": {
+      "sha256": "0fc6443ec887eb38935a9f8bd2700a51439db63d8bb5a858faa1f007e5704c54",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 720,
+          "revision": 1,
+          "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+        },
+        "editorial_sha256": "cb81af76d0bcce62488a6566ec283e2af48694fc6b142c753d05669589cabcaf"
+      }
     }
   },
   "migration": {
@@ -93290,6 +93354,26 @@
         "sha256": "4f88fd988b7414a16743a0fdde18dd7d708b4c6c2850cc0a18b517a3781c395d",
         "reviewed_at": "2026-12-10T16:50:32.846634+00:00",
         "operation_id": "muse-intake-20261210-claude-changelog-review-4676"
+      }
+    ],
+    "720:1": [
+      {
+        "reference": {
+          "id": 720,
+          "revision": 1,
+          "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a cybersecurity / AI-abuse story about attacks on state unemployment systems, not an open model release, CS paper, API, or parameter story. AI is the instrument of the attack, not a research artifact. muse-intake 2026-12-10: submitted by Diego via CNN on Threads link. CNN article read in full. Image is the first Google Images result for 'unemployment benefits' (application form photo), JPEG 630x354, curl HTTP 200, sha256 1982eda4c0bab0a923a9ae93b87b6e14da32990d7a9190d3d8261aba3396a628. Ledger probe clean; next_id was 720 at probe.",
+            "evidence_sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+          }
+        },
+        "sha256": "cb81af76d0bcce62488a6566ec283e2af48694fc6b142c753d05669589cabcaf",
+        "reviewed_at": "2026-12-10T16:55:58.219530+00:00",
+        "operation_id": "muse-intake-20261210-ai-unemployment-attacks-review-6650"
       }
     ]
   }
