@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2216,
-  "updated_at": "2026-12-10T01:38:15.006856+00:00",
+  "generation": 2217,
+  "updated_at": "2026-12-10T01:38:34.321996+00:00",
   "next_id": 716,
   "records": [
     {
@@ -75124,6 +75124,18 @@
         ],
         "duplicates": []
       }
+    },
+    "4fdac31026cde8dc1f3a7238bfa856e3b5030f63b0745f62fd1783a6499a5fb2": {
+      "sha256": "b2f03ab398c6dc40ad9420b01da34f72c1217d0045830ac2f9d7dabcb47d166e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 715,
+          "revision": 1,
+          "sha256": "27e496e06df6775b0af8f674ac68a3b1ecec421e3792df1cf84de37f6e8e4161"
+        },
+        "editorial_sha256": "022b3fe85cb4a96cccdef78a657fb8a0de9db8611d779c90fde13ea4d9266e17"
+      }
     }
   },
   "migration": {
@@ -92394,6 +92406,26 @@
         "sha256": "7d87f61ffb5269e6816c9a49b474b4200d4688adb706626aee3fa53a1c91d32a",
         "reviewed_at": "2026-12-10T01:04:33.979094+00:00",
         "operation_id": "muse-intake-20261209-cia-ai-firms-review-4776"
+      }
+    ],
+    "715:1": [
+      {
+        "reference": {
+          "id": 715,
+          "revision": 1,
+          "sha256": "27e496e06df6775b0af8f674ac68a3b1ecec421e3792df1cf84de37f6e8e4161"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is coverage of proposed legislation and what platforms would have to do, not a technical model, research result or developer workflow.",
+            "evidence_sha256": "2dc5321991430347cae13e409c098ffc4adb97fd54e69456a89be3ec28ce1c28"
+          }
+        },
+        "sha256": "022b3fe85cb4a96cccdef78a657fb8a0de9db8611d779c90fde13ea4d9266e17",
+        "reviewed_at": "2026-12-10T01:38:34.321996+00:00",
+        "operation_id": "4fdac31026cde8dc1f3a7238bfa856e3b5030f63b0745f62fd1783a6499a5fb2"
       }
     ]
   }
