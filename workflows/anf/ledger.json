@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2246,
-  "updated_at": "2026-12-10T17:36:38.202000+00:00",
-  "next_id": 724,
+  "generation": 2247,
+  "updated_at": "2026-12-10T17:37:08.524000+00:00",
+  "next_id": 725,
   "records": [
     {
       "id": 1,
@@ -9622,6 +9622,19 @@
           "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed",
           "source": "Anthropic",
           "request_id": "muse-intake-20261210-anthropic-thoughts-on-ai",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 724,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T17:37:08.524000+00:00",
+          "block": "Title: U.S. officials raise concerns about security at frontier AI labs\nURL: https://www.axios.com/2026/12/10/ai-nsa-safety-offices\nImage URL: https://images.axios.com/xN8C6QsKKAOW_CQw776GBQiopiA=/0x0:1920x1080/1920x1080/2026/12/07/1796659546854.jpeg?w=3840\nSummary: U.S. national security officials told Axios they worry that broad employee access to unreleased models and limited restrictions in some AI offices leave labs vulnerable to espionage. Axios reports that the NSA tests models before release while companies largely set their own security rules. The column proposes options including federal licensing and tighter access controls.",
+          "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9",
+          "source": "Axios",
+          "request_id": "bfb48d611fa913ae82ffc14b4a9fbd877405aa44133a2fdb0e9bf007f89ed147",
           "mode": "standard"
         }
       ]
@@ -21298,13 +21311,21 @@
       ]
     },
     "bfb48d611fa913ae82ffc14b4a9fbd877405aa44133a2fdb0e9bf007f89ed147": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-10T17:36:38.202000+00:00",
       "received_sequence": 661,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T17:37:08.524000+00:00",
+      "records": [
+        {
+          "id": 724,
+          "revision": 1,
+          "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+        }
+      ]
     }
   },
   "batches": {
@@ -76191,6 +76212,21 @@
       "result": {
         "status": "received",
         "request_id": "bfb48d611fa913ae82ffc14b4a9fbd877405aa44133a2fdb0e9bf007f89ed147"
+      }
+    },
+    "cd430c8fd3bc9ebe0a36fb7258aa12e27efa59b1f2b25ee6e1b02e82aef43cb9": {
+      "sha256": "7328a27468b04fa88c21f916ae578ee97a3075f4c4e753df2bb342a3272b20af",
+      "result": {
+        "status": "finalized",
+        "request_id": "bfb48d611fa913ae82ffc14b4a9fbd877405aa44133a2fdb0e9bf007f89ed147",
+        "records": [
+          {
+            "id": 724,
+            "revision": 1,
+            "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
