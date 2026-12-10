@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2211,
-  "updated_at": "2026-12-10T00:42:20.448100+00:00",
-  "next_id": 714,
+  "generation": 2214,
+  "updated_at": "2026-12-10T01:04:33.979094+00:00",
+  "next_id": 715,
   "records": [
     {
       "id": 1,
@@ -9492,6 +9492,19 @@
           "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a",
           "source": "Rivian",
           "request_id": "dcc69f6d81765050bace3f4360c5ef7442dd496bd1a8a36ae9357257c50cdc66",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 714,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T01:04:33.640688+00:00",
+          "block": "Title: Washington Post says CIA briefs AI firms on China\nURL: https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545\nImage URL: https://www.carriermanagement.com/assets/artificial-intelligence-CIA-AP-620x413.jpg\nSummary: The Washington Post reports the CIA is sharing top-secret intelligence on China's AI work with leading U.S. AI firms, including OpenAI, Anthropic, Google, Meta and xAI. The briefings break a decades-old policy against passing foreign trade secrets to private companies. The Post could not confirm which firms take part or how detailed the material is.",
+          "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c",
+          "source": "MTSlive X post",
+          "request_id": "muse-intake-20261209-cia-ai-firms",
           "mode": "standard"
         }
       ]
@@ -20994,6 +21007,23 @@
           "id": 713,
           "revision": 1,
           "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+        }
+      ]
+    },
+    "muse-intake-20261209-cia-ai-firms": {
+      "status": "finalized",
+      "received_at": "2026-12-10T01:04:33.271421+00:00",
+      "received_sequence": 651,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T01:04:33.640688+00:00",
+      "records": [
+        {
+          "id": 714,
+          "revision": 1,
+          "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
         }
       ]
     }
@@ -75008,6 +75038,40 @@
         },
         "editorial_sha256": "28d2f59603ae1962e7286e985d69ae2581b6724fdd78a1e8d58439740c24fab8"
       }
+    },
+    "muse-intake-20261209-cia-ai-firms-receive-9306": {
+      "sha256": "5dc198ee4fb0448b11dd952214f84c4d11717e02e4dc52317426daba8e4aed30",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261209-cia-ai-firms"
+      }
+    },
+    "muse-intake-20261209-cia-ai-firms-finalize-6943": {
+      "sha256": "d1ea653acdf275921915cf067c6e91dac42ba9fea7e1279f7ccb7a7db8a59a77",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261209-cia-ai-firms",
+        "records": [
+          {
+            "id": 714,
+            "revision": 1,
+            "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261209-cia-ai-firms-review-4776": {
+      "sha256": "b5ee725acfc8a768a408b659734a4388670bef0159abb571c7ef3a84156e2ef7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 714,
+          "revision": 1,
+          "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+        },
+        "editorial_sha256": "7d87f61ffb5269e6816c9a49b474b4200d4688adb706626aee3fa53a1c91d32a"
+      }
     }
   },
   "migration": {
@@ -92258,6 +92322,26 @@
         "sha256": "28d2f59603ae1962e7286e985d69ae2581b6724fdd78a1e8d58439740c24fab8",
         "reviewed_at": "2026-12-10T00:42:20.448100+00:00",
         "operation_id": "d9d9b2cf76cab8283bbfb1873e3b5cae8e1a6f667d8218b496b2c9105d8fc6df"
+      }
+    ],
+    "714:1": [
+      {
+        "reference": {
+          "id": 714,
+          "revision": 1,
+          "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an intelligence-policy story about AI firms, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@MTSlive status 2130514820961370518, Dec 9 04:08 UTC). URL is the first same-story article (Gizmodo, read in full, reporting the Washington Post Dec 8 story). Image is the second Google Images result for 'CIA artificial intelligence' (carriermanagement.com AP photo), JPEG 620x413, curl HTTP 200, sha256 c0f9ccc96c0e; first result 404'd. Ledger probe clean; next_id was 714 at probe (records 710-713 from other filers).",
+            "evidence_sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+          }
+        },
+        "sha256": "7d87f61ffb5269e6816c9a49b474b4200d4688adb706626aee3fa53a1c91d32a",
+        "reviewed_at": "2026-12-10T01:04:33.979094+00:00",
+        "operation_id": "muse-intake-20261209-cia-ai-firms-review-4776"
       }
     ]
   }
