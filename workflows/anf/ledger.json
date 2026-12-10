@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2256,
-  "updated_at": "2026-12-10T21:03:51.743081+00:00",
-  "next_id": 729,
+  "generation": 2259,
+  "updated_at": "2026-12-10T21:08:01.710453+00:00",
+  "next_id": 730,
   "records": [
     {
       "id": 1,
@@ -9689,6 +9689,19 @@
           "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273",
           "source": "AI Parabellum",
           "request_id": "muse-intake-20261210-astra-cryo-em",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 729,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T21:08:01.343712+00:00",
+          "block": "Title: Grok Bot arrives on Apple Watch with voice calls\nURL: https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/\nImage URL: https://lookatworth.com/wp-content/uploads/2026/08/can-the-new-grok-bot-from-spacexai-automate-your-app-workflows-find-out-featured.jpg\nSummary: Grok Bot is now available on Apple Watch, bringing voice calls with your bot to your wrist. The watch app has a call button and settings, shows the bot's replies as text, and lets you mute the microphone or end the call from the watch. Updating to the latest Grok Bot mobile app unlocks it.",
+          "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b",
+          "source": "9to5Mac",
+          "request_id": "muse-intake-20261210-grok-bot-apple-watch",
           "mode": "standard"
         }
       ]
@@ -21435,6 +21448,23 @@
           "id": 728,
           "revision": 1,
           "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+        }
+      ]
+    },
+    "muse-intake-20261210-grok-bot-apple-watch": {
+      "status": "finalized",
+      "received_at": "2026-12-10T21:08:00.989507+00:00",
+      "received_sequence": 665,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T21:08:01.343712+00:00",
+      "records": [
+        {
+          "id": 729,
+          "revision": 1,
+          "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
         }
       ]
     }
@@ -76446,6 +76476,40 @@
         },
         "editorial_sha256": "3c3c1b28e9337fae0bdc33ce1ad7322700e4da5d3a1bfc964fd1c26745a0894d"
       }
+    },
+    "muse-intake-20261210-grok-bot-apple-watch-receive-1639": {
+      "sha256": "7fbf0a6e9f296e44c3480036931263490d08f24cd1171e0179b1493991422947",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-grok-bot-apple-watch"
+      }
+    },
+    "muse-intake-20261210-grok-bot-apple-watch-finalize-3598": {
+      "sha256": "00833fac176a28275801fb93abee421ed579534c31c508afedaf627308c8e8d7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-grok-bot-apple-watch",
+        "records": [
+          {
+            "id": 729,
+            "revision": 1,
+            "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-grok-bot-apple-watch-review-2257": {
+      "sha256": "0ff7310d8337f8a241234025ff7a5b35da16d55f2b184b383b41f36cdd2c11ac",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 729,
+          "revision": 1,
+          "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+        },
+        "editorial_sha256": "1cfaf6e99d7776e07840fc5ed2cd0db3835c88914c773a8186bb06e57d103066"
+      }
     }
   },
   "migration": {
@@ -93956,6 +94020,26 @@
         "sha256": "3c3c1b28e9337fae0bdc33ce1ad7322700e4da5d3a1bfc964fd1c26745a0894d",
         "reviewed_at": "2026-12-10T21:03:51.743081+00:00",
         "operation_id": "muse-intake-20261210-astra-cryo-em-review-4232"
+      }
+    ],
+    "729:1": [
+      {
+        "reference": {
+          "id": 729,
+          "revision": 1,
+          "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Grok Bot product and platform launch (Apple Watch availability), not an open model release, CS paper, API, or parameter story. Same kind as records 407 and 599 (Muse and Claude on Apple Watch), both general. muse-intake 2026-12-10: submitted by Diego via @bot X link. 9to5Mac same-story article read in full (Dec 10, 2026). Image is the first Google Images result for 'Grok Bot Apple Watch' (Grok device product shot with Apple Watch), JPEG 1024x576, curl HTTP 200, sha256 551de24af57d499307151159c63048879c133a81c06a4c9e933eda5c6461c5cc. Ledger probe clean; next_id was 728 at probe.",
+            "evidence_sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+          }
+        },
+        "sha256": "1cfaf6e99d7776e07840fc5ed2cd0db3835c88914c773a8186bb06e57d103066",
+        "reviewed_at": "2026-12-10T21:08:01.710453+00:00",
+        "operation_id": "muse-intake-20261210-grok-bot-apple-watch-review-2257"
       }
     ]
   }
