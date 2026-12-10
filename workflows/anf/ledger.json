@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2220,
-  "updated_at": "2026-12-10T01:54:57.062687+00:00",
+  "generation": 2221,
+  "updated_at": "2026-12-10T13:03:37.525666+00:00",
   "next_id": 717,
   "records": [
     {
@@ -35678,9 +35678,230 @@
       },
       "acknowledged_at": "2026-12-09T13:18:34.104690+00:00",
       "checkpoint_after": 701
+    },
+    "5e215f91a761f362171e96e7": {
+      "batch_id": "5e215f91a761f362171e96e7",
+      "status": "prepared",
+      "checkpoint_before": 701,
+      "prepared_at": "2026-12-10T13:03:37.525666+00:00",
+      "intake_cutoff": 653,
+      "records": [
+        {
+          "id": 702,
+          "revision": 1,
+          "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+        },
+        {
+          "id": 703,
+          "revision": 1,
+          "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+        },
+        {
+          "id": 704,
+          "revision": 1,
+          "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+        },
+        {
+          "id": 705,
+          "revision": 1,
+          "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+        },
+        {
+          "id": 706,
+          "revision": 1,
+          "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+        },
+        {
+          "id": 707,
+          "revision": 1,
+          "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+        },
+        {
+          "id": 708,
+          "revision": 1,
+          "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+        },
+        {
+          "id": 709,
+          "revision": 1,
+          "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+        },
+        {
+          "id": 710,
+          "revision": 1,
+          "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+        },
+        {
+          "id": 711,
+          "revision": 1,
+          "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+        },
+        {
+          "id": 712,
+          "revision": 1,
+          "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+        },
+        {
+          "id": 713,
+          "revision": 1,
+          "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+        },
+        {
+          "id": 714,
+          "revision": 1,
+          "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+        },
+        {
+          "id": 715,
+          "revision": 1,
+          "sha256": "27e496e06df6775b0af8f674ac68a3b1ecec421e3792df1cf84de37f6e8e4161"
+        },
+        {
+          "id": 716,
+          "revision": 1,
+          "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+        }
+      ],
+      "first_id": 702,
+      "last_id": 716,
+      "count": 15,
+      "txt_path": "workflows/anf/batches/5e215f91a761f362171e96e7.txt",
+      "json_path": "workflows/anf/batches/5e215f91a761f362171e96e7.json",
+      "txt_sha256": "e87b3070c9813601de59a0c30f3d00e335af8211a9c2c837da70b67692355043",
+      "json_sha256": "20d3a38bcca5102c99de3260139e207e23af2b146279acf6c8a6d50deee8f28b",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: Astra is the instrument producing automotive engineering results (crash-can shape, drag) in another field, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2, 2026 correction (CellGemma biology, Gemini DESeq2 genomics, Gemini Hadwiger math were all general), AI applied to another field's result is general even when the AI work is sophisticated. muse-intake 2026-12-09: submitted by Diego via OpenAI blog link (openai.com forbidden as learn-more URL). URL is the first same-story article (aitechnews.digital, read in full). Image is the first Google Images result for 'Mazda OpenAI Astra' (jurelist.com cover, WebP 1200x800, curl HTTP 200, sha256 3efedc21f088). Ledger probe clean: no record mentions 'mazda', 'crash can', 'drivaerml', or 'cx-5'.",
+            "evidence_sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a product launch of specialized Workspace agents, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (Dec 9 15:49 UTC, status 2130691188030321006). URL is the first same-story news article (TechCrunch, Dec 9, read in full). Image: Google Images 'Google minis AI agents' — first result 404, second was the unrelated 2024 Gemini mini phone assistant, third (desbugados.com.br AI Agents screenshot) verified JPEG 1024x576, curl HTTP 200, sha256 9768a6a9475e. Ledger probe clean.",
+            "evidence_sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a corporate AI lab launch announced via a Bloomberg report, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule and his Dec 7 Nadella rule (business stories about AI are general). muse-intake 2026-12-09: submitted by Diego via X link (@andrewcurran_ status 2130715203239281097, Dec 9). URL is the first same-story article (Crypto Briefing, Bloomberg-based, read in full). Image is the second Google Images result for 'JPMorgan AI Market Lab' (Nasdaq graphic; first result was a 480px YouTube thumbnail, third a banned .ai domain), JPEG 720x400, curl HTTP 200, sha256 1a8d489a4aa9. Ledger probe clean; no record mentions 'ai market lab' or 'jpmorgan foundation models'.",
+            "evidence_sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product feature launch for general users, not Claude Code (Diego's always-ds:true rule covers Claude Code specifically), not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@claudeai status 2130738235211129256, Dec 9 18:55 UTC, already fetched). URL is the first same-story article (Dashline, read in full). Image is the first Google Images result for 'Claude Explore artifacts' (codingkata.tardate.com artifacts gallery screenshot), PNG 2562x2136, curl HTTP 200, sha256 d76c3d9df5e1a20cae00fa638e80a444489e7a70a4d9e29be92b1343acc3f4fd. Ledger probe clean.",
+            "evidence_sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer hardware launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, an AI product in another field is general. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (@Polymarket status 2130685651729420798, Dec 9 15:27 UTC). URL is the first same-story launch article (Memeburn, Oct 19, read in full). Image is the first Google Images result for 'Amazon Bee Eclipse AI notetaker' (memeburn.com, JPEG 768x1174, curl HTTP 200, sha256 fe1534e165f2). Launch was Oct 15; device now on sale in the US with Dec 9 reviews. Ledger probe clean.",
+            "evidence_sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Introduces a concrete API capability for nonblocking custom tool calls and a Managed Agents beta.",
+            "evidence_sha256": "cd2130bc7a36546bd7f4bb40143dd2eed9cb3cdd9b6ab8ed695f6d46b17ab1db"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, not general: OpenAI's own technical report with measured per-query figures for ChatGPT and Codex inference (median, average, 90th percentile for electricity, water, emissions), based on real data-center records. A research publication about AI systems, like Google's Gemini technical paper, not a CEO business essay about AI cost and economics (Diego's Dec 7 Nadella rule, general). muse-intake 2026-12-09: submitted by Diego via X link (@OpenAI status 2130769873542205743, Dec 9 21:01 UTC). Report page read in full via browser.open (July 2026 data, ChatGPT and Codex). URL left empty: openai.com is forbidden and four searches found no dedicated same-story article; no related article substituted. Image is the first Google Images result for 'OpenAI ChatGPT energy water usage' (Coinlive almond/data-center illustration), JPEG 1280x720, curl HTTP 200, sha256 3cc92ed8a71bd6f8. Ledger probe clean.",
+            "evidence_sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer health product feature launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@ChatGPT status 2130773889240440918, Dec 9 21:17 UTC, read via FxTwitter). URL is the first same-story article (Labcorp PR Newswire, Dec 9, read in full). Image is the first Google Images result for 'ChatGPT Health lab results' (wsk-werbung.de ChatGPT Health mockup), JPEG 906x620, curl HTTP 200, sha256 ef481e8a607cf87e. Ledger probe clean.",
+            "evidence_sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Controlled research-model pretraining data filtering and post-training evaluations measure changes in spontaneous misalignment.",
+            "evidence_sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product preview of a voice assistant integration; no implementation or developer workflow.",
+            "evidence_sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is a biotech equipment unveiling; it explains the role of AI and lasers but does not present a technical study, new model or developer workflow.",
+            "evidence_sha256": "6cbfd94e749ff5b0995579e6962febd94a8dfd8e61140339f056bb2fc49d8d24"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer-facing rollout of supervised driver assistance; the fleet-sensor detail explains the feature but the story does not center a technical result or practitioner workflow.",
+            "evidence_sha256": "ecfae19dd1e997a9dda50ca6a9c47f018c462525cb29b756c6cd56b3cb5aa336"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an intelligence-policy story about AI firms, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@MTSlive status 2130514820961370518, Dec 9 04:08 UTC). URL is the first same-story article (Gizmodo, read in full, reporting the Washington Post Dec 8 story). Image is the second Google Images result for 'CIA artificial intelligence' (carriermanagement.com AP photo), JPEG 620x413, curl HTTP 200, sha256 c0f9ccc96c0e; first result 404'd. Ledger probe clean; next_id was 714 at probe (records 710-713 from other filers).",
+            "evidence_sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is coverage of proposed legislation and what platforms would have to do, not a technical model, research result or developer workflow.",
+            "evidence_sha256": "2dc5321991430347cae13e409c098ffc4adb97fd54e69456a89be3ec28ce1c28"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is a caucus vote and proposed congressional oversight structure, not a technical AI result or workflow.",
+            "evidence_sha256": "f5611f3b8689961c67fa628822acbff57e723db6fdd9d5e1486819812735609f"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-10T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "5e215f91a761f362171e96e7",
   "replacement_batch": null,
   "checkpoint": 701,
   "checkpoint_history": [
@@ -75199,6 +75420,234 @@
           "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
         },
         "editorial_sha256": "db6f9a28f43614a880ab78f653ab32d4f6729f3af215edf216743e4a8973f0a0"
+      }
+    },
+    "muse-compile-20261210-1303-6488": {
+      "sha256": "58aeee10602a56199890323fb99d26dc8ef90b8ba081ec480f8962546731a6e1",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "5e215f91a761f362171e96e7",
+          "status": "prepared",
+          "checkpoint_before": 701,
+          "prepared_at": "2026-12-10T13:03:37.525666+00:00",
+          "intake_cutoff": 653,
+          "records": [
+            {
+              "id": 702,
+              "revision": 1,
+              "sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+            },
+            {
+              "id": 703,
+              "revision": 1,
+              "sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+            },
+            {
+              "id": 704,
+              "revision": 1,
+              "sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+            },
+            {
+              "id": 705,
+              "revision": 1,
+              "sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+            },
+            {
+              "id": 706,
+              "revision": 1,
+              "sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+            },
+            {
+              "id": 707,
+              "revision": 1,
+              "sha256": "645e2929ccdbad7caf316e91739a3b0429f3558fc7f9c6cf60f0238ce550c55c"
+            },
+            {
+              "id": 708,
+              "revision": 1,
+              "sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+            },
+            {
+              "id": 709,
+              "revision": 1,
+              "sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+            },
+            {
+              "id": 710,
+              "revision": 1,
+              "sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+            },
+            {
+              "id": 711,
+              "revision": 1,
+              "sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+            },
+            {
+              "id": 712,
+              "revision": 1,
+              "sha256": "6ef5b0522e955377cbe87dd32357df8232782daacff161920a64ef6297d53a48"
+            },
+            {
+              "id": 713,
+              "revision": 1,
+              "sha256": "8a7b0fbdb31ed843646d4a05a1e81460654569aa54214bccd08521f691ae8e9a"
+            },
+            {
+              "id": 714,
+              "revision": 1,
+              "sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+            },
+            {
+              "id": 715,
+              "revision": 1,
+              "sha256": "27e496e06df6775b0af8f674ac68a3b1ecec421e3792df1cf84de37f6e8e4161"
+            },
+            {
+              "id": 716,
+              "revision": 1,
+              "sha256": "3c1ac37538c8ecc19c9ed168f52aacbe4090145cf611bd1b41d819af39e6c3a8"
+            }
+          ],
+          "first_id": 702,
+          "last_id": 716,
+          "count": 15,
+          "txt_path": "workflows/anf/batches/5e215f91a761f362171e96e7.txt",
+          "json_path": "workflows/anf/batches/5e215f91a761f362171e96e7.json",
+          "txt_sha256": "e87b3070c9813601de59a0c30f3d00e335af8211a9c2c837da70b67692355043",
+          "json_sha256": "20d3a38bcca5102c99de3260139e207e23af2b146279acf6c8a6d50deee8f28b",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: Astra is the instrument producing automotive engineering results (crash-can shape, drag) in another field, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2, 2026 correction (CellGemma biology, Gemini DESeq2 genomics, Gemini Hadwiger math were all general), AI applied to another field's result is general even when the AI work is sophisticated. muse-intake 2026-12-09: submitted by Diego via OpenAI blog link (openai.com forbidden as learn-more URL). URL is the first same-story article (aitechnews.digital, read in full). Image is the first Google Images result for 'Mazda OpenAI Astra' (jurelist.com cover, WebP 1200x800, curl HTTP 200, sha256 3efedc21f088). Ledger probe clean: no record mentions 'mazda', 'crash can', 'drivaerml', or 'cx-5'.",
+                "evidence_sha256": "ec1c8ac1737f6c024459b7d74f0e4a9e00f5823ea9ee4c1ca8c88e90b7403cf9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a product launch of specialized Workspace agents, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (Dec 9 15:49 UTC, status 2130691188030321006). URL is the first same-story news article (TechCrunch, Dec 9, read in full). Image: Google Images 'Google minis AI agents' — first result 404, second was the unrelated 2024 Gemini mini phone assistant, third (desbugados.com.br AI Agents screenshot) verified JPEG 1024x576, curl HTTP 200, sha256 9768a6a9475e. Ledger probe clean.",
+                "evidence_sha256": "c592a6f3533d09ab5150e133da0783e097b9a42b4099be92916daccdc099bf90"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a corporate AI lab launch announced via a Bloomberg report, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule and his Dec 7 Nadella rule (business stories about AI are general). muse-intake 2026-12-09: submitted by Diego via X link (@andrewcurran_ status 2130715203239281097, Dec 9). URL is the first same-story article (Crypto Briefing, Bloomberg-based, read in full). Image is the second Google Images result for 'JPMorgan AI Market Lab' (Nasdaq graphic; first result was a 480px YouTube thumbnail, third a banned .ai domain), JPEG 720x400, curl HTTP 200, sha256 1a8d489a4aa9. Ledger probe clean; no record mentions 'ai market lab' or 'jpmorgan foundation models'.",
+                "evidence_sha256": "2ab3e12a234fcebd324cc4b178792398b9a3312143859dc3aecaef2ad28ce78e"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a Claude product feature launch for general users, not Claude Code (Diego's always-ds:true rule covers Claude Code specifically), not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@claudeai status 2130738235211129256, Dec 9 18:55 UTC, already fetched). URL is the first same-story article (Dashline, read in full). Image is the first Google Images result for 'Claude Explore artifacts' (codingkata.tardate.com artifacts gallery screenshot), PNG 2562x2136, curl HTTP 200, sha256 d76c3d9df5e1a20cae00fa638e80a444489e7a70a4d9e29be92b1343acc3f4fd. Ledger probe clean.",
+                "evidence_sha256": "4535f88f34797e7460b5fb0979b05827620207304b3c7278d102ba79895c0025"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a consumer hardware launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule, an AI product in another field is general. muse-intake 2026-12-09: submitted by Diego via Polymarket X post (@Polymarket status 2130685651729420798, Dec 9 15:27 UTC). URL is the first same-story launch article (Memeburn, Oct 19, read in full). Image is the first Google Images result for 'Amazon Bee Eclipse AI notetaker' (memeburn.com, JPEG 768x1174, curl HTTP 200, sha256 fe1534e165f2). Launch was Oct 15; device now on sale in the US with Dec 9 reviews. Ledger probe clean.",
+                "evidence_sha256": "83175828846edfd8a9fc847c5d8a2cff41331b63fb880148a04acf9035839e4a"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "api",
+                "rationale": "Introduces a concrete API capability for nonblocking custom tool calls and a Managed Agents beta.",
+                "evidence_sha256": "cd2130bc7a36546bd7f4bb40143dd2eed9cb3cdd9b6ab8ed695f6d46b17ab1db"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, not general: OpenAI's own technical report with measured per-query figures for ChatGPT and Codex inference (median, average, 90th percentile for electricity, water, emissions), based on real data-center records. A research publication about AI systems, like Google's Gemini technical paper, not a CEO business essay about AI cost and economics (Diego's Dec 7 Nadella rule, general). muse-intake 2026-12-09: submitted by Diego via X link (@OpenAI status 2130769873542205743, Dec 9 21:01 UTC). Report page read in full via browser.open (July 2026 data, ChatGPT and Codex). URL left empty: openai.com is forbidden and four searches found no dedicated same-story article; no related article substituted. Image is the first Google Images result for 'OpenAI ChatGPT energy water usage' (Coinlive almond/data-center illustration), JPEG 1280x720, curl HTTP 200, sha256 3cc92ed8a71bd6f8. Ledger probe clean.",
+                "evidence_sha256": "1202d10995f1045c55941174c5e03ec8e64d6979acb046ab13547086d98c7937"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a consumer health product feature launch, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@ChatGPT status 2130773889240440918, Dec 9 21:17 UTC, read via FxTwitter). URL is the first same-story article (Labcorp PR Newswire, Dec 9, read in full). Image is the first Google Images result for 'ChatGPT Health lab results' (wsk-werbung.de ChatGPT Health mockup), JPEG 906x620, curl HTTP 200, sha256 ef481e8a607cf87e. Ledger probe clean.",
+                "evidence_sha256": "3443f28a481a0247dd1eaffcd2d4193ee25f5300185a853b931032054a8c2955"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Controlled research-model pretraining data filtering and post-training evaluations measure changes in spontaneous misalignment.",
+                "evidence_sha256": "5f06d2a1e1d5206cca20d74df7cf2bc794d049b3acc1a16b672f3d6b48796072"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer product preview of a voice assistant integration; no implementation or developer workflow.",
+                "evidence_sha256": "698212acf7ac066117295b5835deacb39045f75cddacb654002900a60404c515"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "This is a biotech equipment unveiling; it explains the role of AI and lasers but does not present a technical study, new model or developer workflow.",
+                "evidence_sha256": "6cbfd94e749ff5b0995579e6962febd94a8dfd8e61140339f056bb2fc49d8d24"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A consumer-facing rollout of supervised driver assistance; the fleet-sensor detail explains the feature but the story does not center a technical result or practitioner workflow.",
+                "evidence_sha256": "ecfae19dd1e997a9dda50ca6a9c47f018c462525cb29b756c6cd56b3cb5aa336"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: an intelligence-policy story about AI firms, not an open model, CS paper, API, or parameter release. Per Diego's Dec 2 DS rule. muse-intake 2026-12-09: submitted by Diego via X link (@MTSlive status 2130514820961370518, Dec 9 04:08 UTC). URL is the first same-story article (Gizmodo, read in full, reporting the Washington Post Dec 8 story). Image is the second Google Images result for 'CIA artificial intelligence' (carriermanagement.com AP photo), JPEG 620x413, curl HTTP 200, sha256 c0f9ccc96c0e; first result 404'd. Ledger probe clean; next_id was 714 at probe (records 710-713 from other filers).",
+                "evidence_sha256": "171dcecc7e01bccb4d6a0c642f2ed74b63a8f689d3ce6d8615bbe7bf7290358c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "This is coverage of proposed legislation and what platforms would have to do, not a technical model, research result or developer workflow.",
+                "evidence_sha256": "2dc5321991430347cae13e409c098ffc4adb97fd54e69456a89be3ec28ce1c28"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "This is a caucus vote and proposed congressional oversight structure, not a technical AI result or workflow.",
+                "evidence_sha256": "f5611f3b8689961c67fa628822acbff57e723db6fdd9d5e1486819812735609f"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-10T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
