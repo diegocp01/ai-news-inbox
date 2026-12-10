@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2239,
-  "updated_at": "2026-12-10T17:03:17.081117+00:00",
-  "next_id": 722,
+  "generation": 2242,
+  "updated_at": "2026-12-10T17:16:42.534047+00:00",
+  "next_id": 723,
   "records": [
     {
       "id": 1,
@@ -9596,6 +9596,19 @@
           "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746",
           "source": "Technology Instagram post",
           "request_id": "muse-intake-20261210-universal-brain-model",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 722,
+      "revisions": [
+        {
+          "created_at": "2026-12-10T17:16:42.202288+00:00",
+          "block": "Title: Google launches Gemini Transcribe 1 and Live 1\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\nImage URL: https://edicion.parentesis.com/imagesPosts/20260123173834.jpg\nSummary: Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models. Live 1 serves voice agents and phone calls in 88 languages, ranking first for streaming accuracy on Voice Arena. Transcribe 1 handles pre-recorded audio up to 8 hours in 93 languages, with timestamps and 8-speaker separation. Both are live via the Gemini API.",
+          "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb",
+          "source": "Google",
+          "request_id": "muse-intake-20261210-gemini-transcribe",
           "mode": "standard"
         }
       ]
@@ -21234,6 +21247,23 @@
           "id": 721,
           "revision": 1,
           "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+        }
+      ]
+    },
+    "muse-intake-20261210-gemini-transcribe": {
+      "status": "finalized",
+      "received_at": "2026-12-10T17:16:41.853797+00:00",
+      "received_sequence": 659,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-10T17:16:42.202288+00:00",
+      "records": [
+        {
+          "id": 722,
+          "revision": 1,
+          "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
         }
       ]
     }
@@ -76048,6 +76078,40 @@
         },
         "editorial_sha256": "10176bd56abd3ec5ff098b43db4612d969260a64304a386e7482a1aceeca4219"
       }
+    },
+    "muse-intake-20261210-gemini-transcribe-receive-3722": {
+      "sha256": "c528971615f6ffdde0a986489ba98f98a700911cf770d9e504fa6ed4672b359f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-gemini-transcribe"
+      }
+    },
+    "muse-intake-20261210-gemini-transcribe-finalize-8721": {
+      "sha256": "dedb454ef5b39dccd381f95b6b6b2ac703c9dbd5c30d66d923e4e1f7724c8e10",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-gemini-transcribe",
+        "records": [
+          {
+            "id": 722,
+            "revision": 1,
+            "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-gemini-transcribe-review-3595": {
+      "sha256": "a8449c6ffcba479c31fbd75a69f02137b67e64f3fa1891ceae79c8fb139331a9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 722,
+          "revision": 1,
+          "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+        },
+        "editorial_sha256": "a723638badafa3ced5ec82c39a0690c0097558c9f82c659e0c2de06f6e52fe6f"
+      }
     }
   },
   "migration": {
@@ -93458,6 +93522,26 @@
         "sha256": "10176bd56abd3ec5ff098b43db4612d969260a64304a386e7482a1aceeca4219",
         "reviewed_at": "2026-12-10T17:03:17.081117+00:00",
         "operation_id": "muse-intake-20261210-universal-brain-model-review-9460"
+      }
+    ],
+    "722:1": [
+      {
+        "reference": {
+          "id": 722,
+          "revision": 1,
+          "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a proprietary (not open-weight) speech-to-text model launch from a flagship lab, available via the Gemini API like all flagship models. Per the Dec 2 DS rule and the record 633 precedent (Gemini 4 Live, general), a proprietary model launch is not an open model, CS paper, or API/parameter story, and its benchmark numbers are product accuracy claims, not an evaluation artifact of a frontier agent. muse-intake 2026-12-10: submitted by Diego via @GoogleAI X link. Google blog post read in full. Image is the first Google Images result for 'Gemini Transcribe' (Gemini transcription promo on Pixel), JPEG 800x400, curl HTTP 200, sha256 d46c8766319845c18970010c5e9e507e5c1934900db8b8b1a4d238c38ab570f2. Ledger probe clean; next_id was 722 at probe.",
+            "evidence_sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+          }
+        },
+        "sha256": "a723638badafa3ced5ec82c39a0690c0097558c9f82c659e0c2de06f6e52fe6f",
+        "reviewed_at": "2026-12-10T17:16:42.534047+00:00",
+        "operation_id": "muse-intake-20261210-gemini-transcribe-review-3595"
       }
     ]
   }
