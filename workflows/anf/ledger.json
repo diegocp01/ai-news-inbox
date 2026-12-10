@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2247,
-  "updated_at": "2026-12-10T17:37:08.524000+00:00",
+  "generation": 2248,
+  "updated_at": "2026-12-10T17:37:27.298000+00:00",
   "next_id": 725,
   "records": [
     {
@@ -76228,6 +76228,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c590da25ae4dbcb0047cf29b64147037b7c07eba522129ad68debfd091fb1b22": {
+      "sha256": "bab9826216be29679803a279d5d73eb89e5f8544c67eb9bdc18585e766ab90fb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 724,
+          "revision": 1,
+          "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+        },
+        "editorial_sha256": "752852176a859309b21e08e5687cd4247d8d6cf157643b8935dc22148b749929"
+      }
     }
   },
   "migration": {
@@ -93678,6 +93690,26 @@
         "sha256": "ca5ec4ff0117f52dc2866e98b0132be07358545f39bd861804c01af566fc1e54",
         "reviewed_at": "2026-12-10T17:32:43.533376+00:00",
         "operation_id": "muse-intake-20261210-anthropic-thoughts-on-ai-review-1361"
+      }
+    ],
+    "724:1": [
+      {
+        "reference": {
+          "id": 724,
+          "revision": 1,
+          "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The column reports officials' concerns about lab security and discusses oversight options. It does not present a technical result or a practitioner workflow.",
+            "evidence_sha256": "20ca98001898004ee223750f0ffb5d4330d7df4e6026fd57b489a2adf401bb4b"
+          }
+        },
+        "sha256": "752852176a859309b21e08e5687cd4247d8d6cf157643b8935dc22148b749929",
+        "reviewed_at": "2026-12-10T17:37:27.298000+00:00",
+        "operation_id": "c590da25ae4dbcb0047cf29b64147037b7c07eba522129ad68debfd091fb1b22"
       }
     ]
   }
