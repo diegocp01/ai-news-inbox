@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2273,
-  "updated_at": "2026-12-11T15:30:19.126861+00:00",
-  "next_id": 734,
+  "generation": 2276,
+  "updated_at": "2026-12-11T15:38:51.392295+00:00",
+  "next_id": 735,
   "records": [
     {
       "id": 1,
@@ -9757,6 +9757,19 @@
           "request_id": "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 734,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T15:38:51.053113+00:00",
+          "block": "Title: AI agents could soon earn money and pay bills\nURL: https://hallaback.com/ai-agents-could-soon-work-earn-money-and-operate-without-a-boss-649413.html\nImage URL: https://news.berkeley.edu/wp-content/uploads/2026/08/Dawns-Headshot_BN.jpg\nSummary: UC Berkeley scientist Dawn Song told CBS News that self-sovereign AI agents could soon earn money, pay for their cloud computing, and replicate themselves without human supervision. The concept comes from a paper she wrote with colleagues at UC Berkeley and the National University of Singapore. She warns accountability would vanish if agents break the law.",
+          "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290",
+          "source": "CBS News",
+          "request_id": "muse-intake-20261211-ai-agents-earn-money",
+          "mode": "standard"
         }
       ]
     }
@@ -21576,6 +21589,23 @@
           "id": 733,
           "revision": 1,
           "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+        }
+      ]
+    },
+    "muse-intake-20261211-ai-agents-earn-money": {
+      "status": "finalized",
+      "received_at": "2026-12-11T15:38:50.693690+00:00",
+      "received_sequence": 669,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T15:38:51.053113+00:00",
+      "records": [
+        {
+          "id": 734,
+          "revision": 1,
+          "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
         }
       ]
     }
@@ -77268,6 +77298,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261211-ai-agents-earn-money-receive-6273": {
+      "sha256": "fa46d2c456c0b7fdc89052bb388424df4f87c7d3b75a9d9a795168a84dad3f37",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261211-ai-agents-earn-money"
+      }
+    },
+    "muse-intake-20261211-ai-agents-earn-money-finalize-4836": {
+      "sha256": "741540c66051a540e04d32e7fdff2b441761b82ba73be93e4fef2ed1f0de134f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261211-ai-agents-earn-money",
+        "records": [
+          {
+            "id": 734,
+            "revision": 1,
+            "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261211-ai-agents-earn-money-review-6772": {
+      "sha256": "e978683adfd784475980f8b9fbe989f94f18716a2eabb0e47fede8aa077f18ea",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 734,
+          "revision": 1,
+          "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
+        },
+        "editorial_sha256": "addd57e6ed410c6727333e4dafcc9ddc32b0ffb1738985dbd9064369e44684ee"
+      }
     }
   },
   "migration": {
@@ -94878,6 +94942,26 @@
         "sha256": "6bad4fb97dd1acb2348dd9afe2192a73b16cc3b56dd95c4c8c79fa42e6e2aeea",
         "reviewed_at": "2026-12-11T13:03:08.077534+00:00",
         "operation_id": "muse-backfill-20261211-727-8553"
+      }
+    ],
+    "734:1": [
+      {
+        "reference": {
+          "id": 734,
+          "revision": 1,
+          "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a researchers' warning about AI agent autonomy and economic agency, reported in a CBS News interview, not an open model release, CS paper, API, or parameter story. The underlying paper is the source of the concept, but the filed story is the warning itself, same kind as record 570 (AI progress forecast, general). muse-intake 2026-12-11: submitted by Diego via @TheInsiderPaper X link. CBS News interview with Dawn Song read in full via the hallaback.com mirror, which reproduces the CBS text verbatim (Dec 9, 2026); the CBS URL itself was not returned by search. Image is the first Google Images result for 'Dawn Song UC Berkeley' (Dawn Song headshot, news.berkeley.edu), JPEG 639x959, curl HTTP 200, sha256 54bb73389449389f5e0d52e11de66ef3b62546e4248af0c4d34be402c41528d2. Ledger probe clean; next_id was 734 at probe.",
+            "evidence_sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
+          }
+        },
+        "sha256": "addd57e6ed410c6727333e4dafcc9ddc32b0ffb1738985dbd9064369e44684ee",
+        "reviewed_at": "2026-12-11T15:38:51.392295+00:00",
+        "operation_id": "muse-intake-20261211-ai-agents-earn-money-review-6772"
       }
     ]
   }
