@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2282,
-  "updated_at": "2026-12-11T19:31:36.296700+00:00",
-  "next_id": 737,
+  "generation": 2285,
+  "updated_at": "2026-12-11T19:44:14.070889+00:00",
+  "next_id": 738,
   "records": [
     {
       "id": 1,
@@ -9795,6 +9795,19 @@
           "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40",
           "source": "Reuters",
           "request_id": "muse-intake-20261211-gpt-6-3-astra",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 737,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T19:44:13.726167+00:00",
+          "block": "Title: ChatGPT spots stroke in unrelated tech support chat\nURL: https://www.bbc.com/news/articles/ckpdw3zzvg26o\nImage URL: https://v.wpimg.pl/MDA3ZGVjYiUgUSx0eRFvMGMJeC4_SGFmNBFgZXlbf3RxS2xwY0UrLS1WKCImBWMjM0YqJiEaYzQtHDs3P0U7dW5XMzQmBiw9blY3JTMOYnUgBW10NVp4aScDO3F7Xn5ydR44cmAPYHIlCmp3YQ4oJ3EHY2Ur\nSummary: During a tech-support chat, ChatGPT noticed a 60-year-old man's wording was incoherent and urged him to call an ambulance, warning of a possible neurological episode. Doctors at Jerusalem's Shaare Zedek hospital confirmed a transient ischemic attack, or mini-stroke. Its neurology chief called it the first recorded case of ChatGPT spotting illness in an unrelated prompt.",
+          "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee",
+          "source": "BBC",
+          "request_id": "muse-intake-20261211-chatgpt-stroke",
           "mode": "standard"
         }
       ]
@@ -21666,6 +21679,23 @@
           "id": 736,
           "revision": 1,
           "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
+        }
+      ]
+    },
+    "muse-intake-20261211-chatgpt-stroke": {
+      "status": "finalized",
+      "received_at": "2026-12-11T19:44:13.372831+00:00",
+      "received_sequence": 672,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T19:44:13.726167+00:00",
+      "records": [
+        {
+          "id": 737,
+          "revision": 1,
+          "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee"
         }
       ]
     }
@@ -77460,6 +77490,40 @@
         },
         "editorial_sha256": "ed34fe16f6fb5eb5403035f06e7cde25342e4987cf3403180c1d6b79f96a4c24"
       }
+    },
+    "muse-intake-20261211-chatgpt-stroke-receive-2884": {
+      "sha256": "3ff5a74ac255b6e94576f089f44073ef7f4f388e25db711528089deaefbba6ac",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261211-chatgpt-stroke"
+      }
+    },
+    "muse-intake-20261211-chatgpt-stroke-finalize-4343": {
+      "sha256": "e83a51ee2a4e0b6fc89e36f5751877847d5888f18588f54eb88223eeece496c0",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261211-chatgpt-stroke",
+        "records": [
+          {
+            "id": 737,
+            "revision": 1,
+            "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261211-chatgpt-stroke-review-7948": {
+      "sha256": "99dc225c95629ff51da132d0454c8801a9649be857511d494aa5147a2d602c77",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 737,
+          "revision": 1,
+          "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee"
+        },
+        "editorial_sha256": "434ddde8fd169f8859242813c8eeba9b363cadf039c9898f34fea2521c10ac35"
+      }
     }
   },
   "migration": {
@@ -95130,6 +95194,26 @@
         "sha256": "ed34fe16f6fb5eb5403035f06e7cde25342e4987cf3403180c1d6b79f96a4c24",
         "reviewed_at": "2026-12-11T19:31:36.296700+00:00",
         "operation_id": "muse-intake-20261211-gpt-6-3-astra-review-2944"
+      }
+    ],
+    "737:1": [
+      {
+        "reference": {
+          "id": 737,
+          "revision": 1,
+          "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a ChatGPT product story with a health angle, not an open model release, CS paper, API, or parameter story. AI as instrument in a medical outcome reads general under Diego's Dec 2 rule. muse-intake 2026-12-11: submitted by Diego via the BBC article link. BBC article read in full via the live browser (Matt Spivey, Dec 10, 2026). Image is the second Google Images result for 'ChatGPT' (phone showing ChatGPT logo), JPEG 1200x675, curl HTTP 200, sha256 b9b48e8d97c0fcbe5b98b00652fceee1d878c2af71b30a5aeb31af634e29eaec; first result was 512x512, below the 600x315 minimums. Ledger probe clean; next_id was 737 at probe.",
+            "evidence_sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee"
+          }
+        },
+        "sha256": "434ddde8fd169f8859242813c8eeba9b363cadf039c9898f34fea2521c10ac35",
+        "reviewed_at": "2026-12-11T19:44:14.070889+00:00",
+        "operation_id": "muse-intake-20261211-chatgpt-stroke-review-7948"
       }
     ]
   }
