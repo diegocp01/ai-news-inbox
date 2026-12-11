@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2279,
-  "updated_at": "2026-12-11T18:31:08.624926+00:00",
-  "next_id": 736,
+  "generation": 2282,
+  "updated_at": "2026-12-11T19:31:36.296700+00:00",
+  "next_id": 737,
   "records": [
     {
       "id": 1,
@@ -9782,6 +9782,19 @@
           "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2",
           "source": "iPhone in Canada",
           "request_id": "muse-intake-20261211-grok-bot-screen-context",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 736,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T19:31:35.948166+00:00",
+          "block": "Title: New AI Model: GPT-6.3 Astra tops rivals on coding and professional benchmarks\nURL: https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/\nImage URL: https://digital-report.ru/wp-content/uploads/2026/09/digital_report_2026-09-04_14-48-06-702x336.png\nSummary: OpenAI launched GPT-6.3 Astra, its new flagship model, rolling out today in ChatGPT, Codex, and the API. It scores 67.3% on Terminal-Bench 4.1, ahead of Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task. A new persistent mode lets it work on one problem for more than a day.",
+          "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40",
+          "source": "Reuters",
+          "request_id": "muse-intake-20261211-gpt-6-3-astra",
           "mode": "standard"
         }
       ]
@@ -21636,6 +21649,23 @@
           "id": 735,
           "revision": 1,
           "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
+        }
+      ]
+    },
+    "muse-intake-20261211-gpt-6-3-astra": {
+      "status": "finalized",
+      "received_at": "2026-12-11T19:31:35.585422+00:00",
+      "received_sequence": 671,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T19:31:35.948166+00:00",
+      "records": [
+        {
+          "id": 736,
+          "revision": 1,
+          "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
         }
       ]
     }
@@ -77396,6 +77426,40 @@
         },
         "editorial_sha256": "bf48c5114a103c63ccd448dcdc1ef9b10725ff193e08807f611b89d246bdb00a"
       }
+    },
+    "muse-intake-20261211-gpt-6-3-astra-receive-5562": {
+      "sha256": "d48e8b4e42403c8759c655318b19ce4534d3f38ae86988fe0ed7158d1730d0eb",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261211-gpt-6-3-astra"
+      }
+    },
+    "muse-intake-20261211-gpt-6-3-astra-finalize-5689": {
+      "sha256": "62b438af04b32f30e30d9442eb6ff85692cdfd3474810a18d23e1b44ddb58efe",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261211-gpt-6-3-astra",
+        "records": [
+          {
+            "id": 736,
+            "revision": 1,
+            "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261211-gpt-6-3-astra-review-2944": {
+      "sha256": "2cf41fb8cdfc4ecd92c58742b0bf9a52ab373e933e7ecb8840e2e5546c56ff6c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 736,
+          "revision": 1,
+          "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
+        },
+        "editorial_sha256": "ed34fe16f6fb5eb5403035f06e7cde25342e4987cf3403180c1d6b79f96a4c24"
+      }
     }
   },
   "migration": {
@@ -95046,6 +95110,26 @@
         "sha256": "bf48c5114a103c63ccd448dcdc1ef9b10725ff193e08807f611b89d246bdb00a",
         "reviewed_at": "2026-12-11T18:31:08.624926+00:00",
         "operation_id": "muse-intake-20261211-grok-bot-screen-context-review-1265"
+      }
+    ],
+    "736:1": [
+      {
+        "reference": {
+          "id": 736,
+          "revision": 1,
+          "sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a new proprietary flagship model launch, not an open model release, CS paper, API, or parameter story. The native audio/video understanding is a capability of the flagship model, not a standalone STT/TTS model launch, so the Dec 11 record-722 STT/TTS rule does not trigger. muse-intake 2026-12-11: submitted by Diego via the OpenAI announcement link. Announcement page read in full; learn-more URL is the first same-story news article (Reuters, Dec 11, 2026, read in full) because openai.com is forbidden. Image is the first Google Images result for 'GPT-6.3 Astra' (Astra graphic), PNG 702x336, curl HTTP 200, sha256 f7346feeb735c80f95654b16e6b540daf1c783e2ce1cb6e756251f4605ef30bc. Ledger probe clean; next_id was 736 at probe.",
+            "evidence_sha256": "000454d75edb52f3123505f05fe1a34176653f523a5d90ac8125c7f2d1ea1e40"
+          }
+        },
+        "sha256": "ed34fe16f6fb5eb5403035f06e7cde25342e4987cf3403180c1d6b79f96a4c24",
+        "reviewed_at": "2026-12-11T19:31:36.296700+00:00",
+        "operation_id": "muse-intake-20261211-gpt-6-3-astra-review-2944"
       }
     ]
   }
