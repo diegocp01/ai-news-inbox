@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2263,
-  "updated_at": "2026-12-11T00:45:33.483000+00:00",
-  "next_id": 731,
+  "generation": 2264,
+  "updated_at": "2026-12-11T00:46:23.395000+00:00",
+  "next_id": 732,
   "records": [
     {
       "id": 1,
@@ -9715,6 +9715,19 @@
           "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2",
           "source": "Anthropic",
           "request_id": "muse-intake-20261210-anthropic-2028-capabilities",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 731,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T00:46:23.395000+00:00",
+          "block": "Title: Anthropic calls catastrophic risk from automated AI research uncertain\nURL: https://www.anthropic.com/news/risk-report-updates\nImage URL: https://assets.claude.com/cca912f901ccde07d8e0f9a88b3ad8412bb40949.jpg?fit=max&fm=webp&q=70&w=2560\nSummary: Anthropic still rates catastrophic risk from misalignment as low, though it says the risk has risen since August. It now rates the risk from automated AI research as uncertain. Some AI-generated improvements have reached production, but the company says its models still cannot build their successors from scratch.",
+          "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937",
+          "source": "https://www.anthropic.com/news/risk-report-updates",
+          "request_id": "5b10efdbacee782ee468c42a98f692a2e63f4a02a56f3529d5af380879342669",
           "mode": "standard"
         }
       ]
@@ -21499,13 +21512,21 @@
       ]
     },
     "5b10efdbacee782ee468c42a98f692a2e63f4a02a56f3529d5af380879342669": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-11T00:45:33.483000+00:00",
       "received_sequence": 667,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T00:46:23.395000+00:00",
+      "records": [
+        {
+          "id": 731,
+          "revision": 1,
+          "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+        }
+      ]
     }
   },
   "batches": {
@@ -76589,6 +76610,21 @@
       "result": {
         "status": "received",
         "request_id": "5b10efdbacee782ee468c42a98f692a2e63f4a02a56f3529d5af380879342669"
+      }
+    },
+    "e01ddc2dc5d5786bae47e367da0278f53f2df13b84035652a011d6b6c4f3dda8": {
+      "sha256": "32537bd4318aac5b62f8938cfa4717f5ae3e2364c280ab2a6e2f09aa3b06a088",
+      "result": {
+        "status": "finalized",
+        "request_id": "5b10efdbacee782ee468c42a98f692a2e63f4a02a56f3529d5af380879342669",
+        "records": [
+          {
+            "id": 731,
+            "revision": 1,
+            "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
