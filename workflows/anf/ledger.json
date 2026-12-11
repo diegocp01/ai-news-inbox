@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2264,
-  "updated_at": "2026-12-11T00:46:23.395000+00:00",
+  "generation": 2265,
+  "updated_at": "2026-12-11T00:46:45.918000+00:00",
   "next_id": 732,
   "records": [
     {
@@ -76626,6 +76626,18 @@
         ],
         "duplicates": []
       }
+    },
+    "330285d85610199383127a740a7947a27165fc40cdf098594e571016d04bdc59": {
+      "sha256": "85f3c12c79fe4d0dd09f1b36fed7ba92cf34a6eb439b2b7b443c21efdd1fb009",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 731,
+          "revision": 1,
+          "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+        },
+        "editorial_sha256": "53422f06874be110b5a02af90ed2c6b7afb007973275014f8e734a74863d9a73"
+      }
     }
   },
   "migration": {
@@ -94176,6 +94188,26 @@
         "sha256": "db24369c66a39348eaed0c3e9f5e39c648826e6b0616457e1162f6c3739dd512",
         "reviewed_at": "2026-12-11T00:02:50.550164+00:00",
         "operation_id": "muse-intake-20261210-anthropic-2028-review-8129"
+      }
+    ],
+    "731:1": [
+      {
+        "reference": {
+          "id": 731,
+          "revision": 1,
+          "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The main news is Anthropic’s revised risk judgments. The announcement does not center on a new technical method or benchmark.",
+            "evidence_sha256": "314e73cbaa47a99a6693eb038296357801fa1812580c81c43530b1334ef79638"
+          }
+        },
+        "sha256": "53422f06874be110b5a02af90ed2c6b7afb007973275014f8e734a74863d9a73",
+        "reviewed_at": "2026-12-11T00:46:45.918000+00:00",
+        "operation_id": "330285d85610199383127a740a7947a27165fc40cdf098594e571016d04bdc59"
       }
     ]
   }
