@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2272,
-  "updated_at": "2026-12-11T15:19:19.074156+00:00",
-  "next_id": 732,
+  "generation": 2273,
+  "updated_at": "2026-12-11T15:30:19.126861+00:00",
+  "next_id": 734,
   "records": [
     {
       "id": 1,
@@ -9729,6 +9729,34 @@
           "source": "https://www.anthropic.com/news/risk-report-updates",
           "request_id": "5b10efdbacee782ee468c42a98f692a2e63f4a02a56f3529d5af380879342669",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 732,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T15:30:19.126861+00:00",
+          "block": "Title: TIME Names Dario Amodei Its 2026 Person of the Year\nURL: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/\nImage URL: https://static.time.com/v3/assets/bltea6093859af6183b/blt016d16eb5468ea20/6b1a9b97d0ef4324724ed7e7/main-2026-finals-05.JPG?auto=webp&branch=production&crop=4%3A5&quality=75&width=1200\nSummary: TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role in AI development. Its profile reports criticism from former employees and early investors over whether Anthropic’s actions match its safety promises. Amodei rejects that characterization, arguing that building powerful AI lets Anthropic study its dangers and make the technology safer.",
+          "sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453",
+          "source": "time.com",
+          "request_id": "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 733,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T15:30:19.126861+00:00",
+          "block": "Title: Anthropic Expands Claude Duet to More Than 150 Countries\nURL: https://claude.com/resources/articles/claude-duet-waitlist-lifted\nImage URL: https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png\nSummary: Anthropic has removed Claude Duet’s waitlist in more than 150 countries for Pro, Max and Ultra subscribers. The company says its assistant checks connected email and calendars and starts tasks proactively. Team access is scheduled for December 17; owners can enable it earlier or keep it off. Duet remains unavailable in the European Economic Area, the UK and Switzerland.",
+          "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037",
+          "source": "claude.com",
+          "request_id": "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -21529,14 +21557,27 @@
       ]
     },
     "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-11T15:19:19.074156+00:00",
       "received_sequence": 668,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-11T15:30:19.126861+00:00",
+      "records": [
+        {
+          "id": 732,
+          "revision": 1,
+          "sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453"
+        },
+        {
+          "id": 733,
+          "revision": 1,
+          "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+        }
+      ]
     }
   },
   "batches": {
@@ -77206,6 +77247,26 @@
       "result": {
         "status": "received",
         "request_id": "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89"
+      }
+    },
+    "fab84fdc2efb0971315a2f36b4eec988ea300b8abdbf78f5fd8398aa70d2e026": {
+      "sha256": "9c8f6f89578eba1555772001951495ad07b304a31fca6afd7acb2832a3d5db66",
+      "result": {
+        "status": "finalized",
+        "request_id": "2d399133d921b576cdbba106a409c335af948bc1bab330428f24223a61034b89",
+        "records": [
+          {
+            "id": 732,
+            "revision": 1,
+            "sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453"
+          },
+          {
+            "id": 733,
+            "revision": 1,
+            "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
