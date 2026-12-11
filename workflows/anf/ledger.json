@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2267,
-  "updated_at": "2026-12-11T13:03:08.077534+00:00",
+  "generation": 2268,
+  "updated_at": "2026-12-11T13:03:29.974151+00:00",
   "next_id": 732,
   "records": [
     {
@@ -36366,9 +36366,230 @@
       },
       "acknowledged_at": "2026-12-10T13:17:34.429657+00:00",
       "checkpoint_after": 716
+    },
+    "41401264e8e4278c3e028d7a": {
+      "batch_id": "41401264e8e4278c3e028d7a",
+      "status": "prepared",
+      "checkpoint_before": 716,
+      "prepared_at": "2026-12-11T13:03:29.974151+00:00",
+      "intake_cutoff": 667,
+      "records": [
+        {
+          "id": 717,
+          "revision": 1,
+          "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+        },
+        {
+          "id": 718,
+          "revision": 1,
+          "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+        },
+        {
+          "id": 719,
+          "revision": 1,
+          "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+        },
+        {
+          "id": 720,
+          "revision": 1,
+          "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+        },
+        {
+          "id": 721,
+          "revision": 1,
+          "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+        },
+        {
+          "id": 722,
+          "revision": 1,
+          "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+        },
+        {
+          "id": 723,
+          "revision": 1,
+          "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+        },
+        {
+          "id": 724,
+          "revision": 1,
+          "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+        },
+        {
+          "id": 725,
+          "revision": 1,
+          "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+        },
+        {
+          "id": 726,
+          "revision": 1,
+          "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+        },
+        {
+          "id": 727,
+          "revision": 1,
+          "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+        },
+        {
+          "id": 728,
+          "revision": 1,
+          "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+        },
+        {
+          "id": 729,
+          "revision": 1,
+          "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+        },
+        {
+          "id": 730,
+          "revision": 1,
+          "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+        },
+        {
+          "id": 731,
+          "revision": 1,
+          "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+        }
+      ],
+      "first_id": 717,
+      "last_id": 731,
+      "count": 15,
+      "txt_path": "workflows/anf/batches/41401264e8e4278c3e028d7a.txt",
+      "json_path": "workflows/anf/batches/41401264e8e4278c3e028d7a.json",
+      "txt_sha256": "197f2bc71965247302723ba38dd9dc6594a54252b59bda6105e1fb4cbfea9afd",
+      "json_sha256": "d757ef2e90ed4468876103266582c82c994fbc26e917951b5361acecf97e5d32",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a biology capability where AI is the instrument (kinase signaling predictions, validated in live yeast cells); the release is prediction data, not open model weights, so the Dec 4 open-model refinement does not apply. Per Diego's Dec 2 DS rule and the CellGemma correction. muse-intake 2026-12-10: submitted by Diego via DeepMind blog link. Blog read in full. Image is the first Google Images result for 'AlphaFold Kinome' (Nerdist AlphaFold feature image), JPEG 1200x676, curl HTTP 200, sha256 bf8a61070a6f90ff41a9f321fa3c8d779377eab2e8e4da2664184cbb77af1be9. Ledger probe clean; next_id was 717 at probe.",
+            "evidence_sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a person-of-the-year profile about an AI CEO and Anthropic's year, not an open model release, CS paper, API, or parameter story. The bioscience angle is AI as the instrument in biology (Claude used in biolabs), which per Diego's Dec 2 DS rule is general, not DS. muse-intake 2026-12-10: submitted by Diego via AndrewCurran_ X thread link. Reuters article read in full; TIME announcement corroborated by USA Today, TheWrap, CNN and NBC. Image is the first Google Images result for 'Dario Amodei' (NBC News photo), JPEG 1500x1000, curl HTTP 200, sha256 debe4715c0879da4bdf4a125655ef265915d230f3368ac8ae496a8906e32ad57. Ledger probe clean; next_id was 718 at probe.",
+            "evidence_sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product feature (a changelog page), not an open model release, CS paper, API, or parameter story, and not a Claude Code story per se. Same kind of story as record 705 (Claude Explore page), filed general. muse-intake 2026-12-10: submitted by Diego via @claudeai X post link. Changelog page read live in full (entries Dec 3-9, 2026). Image is the second Google Images result for 'Claude Anthropic' (Claude logo graphic), WebP 786x450, curl HTTP 200, sha256 aa81f7150375cd7d3cd60bf2c26df0a4b03fbe7c8c42886667ddb12925dc2c37. Ledger probe clean; next_id was 719 at probe.",
+            "evidence_sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a cybersecurity / AI-abuse story about attacks on state unemployment systems, not an open model release, CS paper, API, or parameter story. AI is the instrument of the attack, not a research artifact. muse-intake 2026-12-10: submitted by Diego via CNN on Threads link. CNN article read in full. Image is the first Google Images result for 'unemployment benefits' (application form photo), JPEG 630x354, curl HTTP 200, sha256 1982eda4c0bab0a923a9ae93b87b6e14da32990d7a9190d3d8261aba3396a628. Ledger probe clean; next_id was 720 at probe.",
+            "evidence_sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: an open foundation model release with MIT-licensed code, Hugging Face weights and an accompanying paper, per Diego's Dec 2 DS rule (open source models, CS papers, APIs or parameters are ds:true) and the Dec 4 refinement that an open model release is ds:true even in another domain (MedGemma 2, record 636). This is the model release itself, not an AI-produced result in another field. muse-intake 2026-12-10: submitted by Diego via Instagram link (@technology p/DgwIdM3jRLY, Dec 9 18:56 ET, read via instagram-cli). URL is a same-story article (Kartalio, Dec 9, read in full; corroborated by Glitchwire and Explainx, also read in full). Image is the paper's hero figure from Meta's official repo, WEBP 2000x622, curl HTTP 200, sha256 d9864530. Ledger probe clean; no universal brain / NeuralBench / 113,000 hours matches in 720 records.",
+            "evidence_sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a proprietary (not open-weight) speech-to-text model launch from a flagship lab, available via the Gemini API like all flagship models. Per the Dec 2 DS rule and the record 633 precedent (Gemini 4 Live, general), a proprietary model launch is not an open model, CS paper, or API/parameter story, and its benchmark numbers are product accuracy claims, not an evaluation artifact of a frontier agent. muse-intake 2026-12-10: submitted by Diego via @GoogleAI X link. Google blog post read in full. Image is the first Google Images result for 'Gemini Transcribe' (Gemini transcription promo on Pixel), JPEG 800x400, curl HTTP 200, sha256 d46c8766319845c18970010c5e9e507e5c1934900db8b8b1a4d238c38ab570f2. Ledger probe clean; next_id was 722 at probe.",
+            "evidence_sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Anthropic Institute public-attitudes survey release, not an open model, CS paper, API, or parameter story. Per the Dec 2 DS rule, a research/survey finding about attitudes to AI is general. muse-intake 2026-12-10: submitted by Diego via institute.anthropic.com link. Institute page read in full. Image is the first Google Images result for 'Anthropic Institute' (Institute promo graphic), JPEG 2000x1116, curl HTTP 200, sha256 d7a1ccb65222e5cf6f14234334e17128c2719997d94d8a29016e0fde2e5d75ab. Ledger probe clean; next_id was 723 at probe.",
+            "evidence_sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The column reports officials' concerns about lab security and discusses oversight options. It does not present a technical result or a practitioner workflow.",
+            "evidence_sha256": "20ca98001898004ee223750f0ffb5d4330d7df4e6026fd57b489a2adf401bb4b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Claude product launch (a proactive agent feature going generally available), not an open model, CS paper, API, or parameter story. Same kind as records 705 and 719, both general. Not a Claude Code story, and not an agent benchmark or evaluation artifact. muse-intake 2026-12-10: submitted by Diego via claudeai X link. Anthropic announcement read in full (claude.com, published 2026-12-10); 9to5Mac corroborates 150+ countries. Image is the second Google Images result for 'Claude Duet' (branding graphic), JPEG 2120x848, curl HTTP 200, sha256 6e4d13f528519afd22afe89e53c501fdefb96f7dc3398b30de76ae74efaae0ab; first result 403'd. Ledger probe clean; next_id was 725 at probe.",
+            "evidence_sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI published estimates of median ChatGPT and Codex request consumption, 0.33 watt-hours of electricity and 0.002 milliliters of onsite water per request, based on July 2026 data. This is a resource-consumption measurement study about AI systems, not an open model release, a computer science paper, or an API or parameters story, so it is general per Diego's Dec 2 DS rule. Note: record 708 covers the same study and carries ds:true from its intake-side review; the label differs across the two records. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google began a phased global rollout of its Gemini agent in Gmail and Docs for eligible Workspace plans and began previewing team minis, specialized agents with their own Workspace accounts and email addresses. This is a proprietary model product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: the story's center is the capability demo, Astra as the instrument doing cryo-EM analysis in hours, a result in structural biology and drug discovery. Under Diego's Dec 2 rule (CellGemma 591/609, DESeq2 600) that is general, as was record 702 (Astra in automotive engineering). CryoAnalysisBench is the measurement vehicle, not the headline; the benchmark-evaluation rule covers stories whose substance is the evaluation artifact itself. muse-intake 2026-12-10: submitted by Diego via @OpenAI X link. OpenAI article read in full (openai.com, Dec 10, 2026; openai.com is a forbidden URL domain, so the learn-more URL is the first same-story news article, AI Parabellum, also read in full). Image is the first Google Images result for 'GPT-6.2 Astra' (promo graphic), WEBP 1282x532, curl HTTP 200, sha256 cf02c214a4e9e3d245f2cdee4125f491d7fc3096f2e620a20ee3d005a461e296. Ledger probe clean; next_id was 728 at probe.",
+            "evidence_sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Grok Bot product and platform launch (Apple Watch availability), not an open model release, CS paper, API, or parameter story. Same kind as records 407 and 599 (Muse and Claude on Apple Watch), both general. muse-intake 2026-12-10: submitted by Diego via @bot X link. 9to5Mac same-story article read in full (Dec 10, 2026). Image is the first Google Images result for 'Grok Bot Apple Watch' (Grok device product shot with Apple Watch), JPEG 1024x576, curl HTTP 200, sha256 551de24af57d499307151159c63048879c133a81c06a4c9e933eda5c6461c5cc. Ledger probe clean; next_id was 728 at probe.",
+            "evidence_sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Anthropic Institute working paper's research claim about AI capability timelines, not an open model release, CS paper, API, or parameter story. The forecast is an economics model, and the paper states the views are the authors' own. Same kind as record 397 (AI 2027 forecast) and record 570 (AI progress forecast). muse-intake 2026-12-10: submitted by Diego via @MTSlive X link. Anthropic research page read in full (Dec 10, 2026; working paper 2026-04). Image is the first Google Images result for 'Anthropic' (logo on a phone), WEBP 1500x1000, curl HTTP 200, sha256 71bf4b893ecead9b5de8274652f9ab0f290030cee1d7cd4a56f31a6c9d48fcc7. Ledger probe clean; next_id was 730 at probe.",
+            "evidence_sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The main news is Anthropic’s revised risk judgments. The announcement does not center on a new technical method or benchmark.",
+            "evidence_sha256": "314e73cbaa47a99a6693eb038296357801fa1812580c81c43530b1334ef79638"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-11T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "41401264e8e4278c3e028d7a",
   "replacement_batch": null,
   "checkpoint": 716,
   "checkpoint_history": [
@@ -76661,6 +76882,234 @@
           "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
         },
         "editorial_sha256": "6bad4fb97dd1acb2348dd9afe2192a73b16cc3b56dd95c4c8c79fa42e6e2aeea"
+      }
+    },
+    "muse-compile-20261211-1303-7975": {
+      "sha256": "c5348a6149b3dbd823f3f6d83b93c021e813646b89bd890f9c1609add5f13e90",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "41401264e8e4278c3e028d7a",
+          "status": "prepared",
+          "checkpoint_before": 716,
+          "prepared_at": "2026-12-11T13:03:29.974151+00:00",
+          "intake_cutoff": 667,
+          "records": [
+            {
+              "id": 717,
+              "revision": 1,
+              "sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+            },
+            {
+              "id": 718,
+              "revision": 1,
+              "sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+            },
+            {
+              "id": 719,
+              "revision": 1,
+              "sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+            },
+            {
+              "id": 720,
+              "revision": 1,
+              "sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+            },
+            {
+              "id": 721,
+              "revision": 1,
+              "sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+            },
+            {
+              "id": 722,
+              "revision": 1,
+              "sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+            },
+            {
+              "id": 723,
+              "revision": 1,
+              "sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+            },
+            {
+              "id": 724,
+              "revision": 1,
+              "sha256": "4bc92fabdf6ae8e5629baceefd9fb067bf7da0ec03db3c17242abd11d3bcfee9"
+            },
+            {
+              "id": 725,
+              "revision": 1,
+              "sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+            },
+            {
+              "id": 726,
+              "revision": 1,
+              "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+            },
+            {
+              "id": 727,
+              "revision": 1,
+              "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+            },
+            {
+              "id": 728,
+              "revision": 1,
+              "sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+            },
+            {
+              "id": 729,
+              "revision": 1,
+              "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+            },
+            {
+              "id": 730,
+              "revision": 1,
+              "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+            },
+            {
+              "id": 731,
+              "revision": 1,
+              "sha256": "837f527d8ab48c34452a9a00301d5aa12cc799492b48e340767a39fb6fe35937"
+            }
+          ],
+          "first_id": 717,
+          "last_id": 731,
+          "count": 15,
+          "txt_path": "workflows/anf/batches/41401264e8e4278c3e028d7a.txt",
+          "json_path": "workflows/anf/batches/41401264e8e4278c3e028d7a.json",
+          "txt_sha256": "197f2bc71965247302723ba38dd9dc6594a54252b59bda6105e1fb4cbfea9afd",
+          "json_sha256": "d757ef2e90ed4468876103266582c82c994fbc26e917951b5361acecf97e5d32",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a biology capability where AI is the instrument (kinase signaling predictions, validated in live yeast cells); the release is prediction data, not open model weights, so the Dec 4 open-model refinement does not apply. Per Diego's Dec 2 DS rule and the CellGemma correction. muse-intake 2026-12-10: submitted by Diego via DeepMind blog link. Blog read in full. Image is the first Google Images result for 'AlphaFold Kinome' (Nerdist AlphaFold feature image), JPEG 1200x676, curl HTTP 200, sha256 bf8a61070a6f90ff41a9f321fa3c8d779377eab2e8e4da2664184cbb77af1be9. Ledger probe clean; next_id was 717 at probe.",
+                "evidence_sha256": "854e0478693a24a3e6c61435fa298dfcb0036af7656cdc7b1cf5d28775f1b91c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a person-of-the-year profile about an AI CEO and Anthropic's year, not an open model release, CS paper, API, or parameter story. The bioscience angle is AI as the instrument in biology (Claude used in biolabs), which per Diego's Dec 2 DS rule is general, not DS. muse-intake 2026-12-10: submitted by Diego via AndrewCurran_ X thread link. Reuters article read in full; TIME announcement corroborated by USA Today, TheWrap, CNN and NBC. Image is the first Google Images result for 'Dario Amodei' (NBC News photo), JPEG 1500x1000, curl HTTP 200, sha256 debe4715c0879da4bdf4a125655ef265915d230f3368ac8ae496a8906e32ad57. Ledger probe clean; next_id was 718 at probe.",
+                "evidence_sha256": "46e0c88d8391740234eb52069bed293c2929e845525e5200dae16d71bfd72b0e"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a Claude product feature (a changelog page), not an open model release, CS paper, API, or parameter story, and not a Claude Code story per se. Same kind of story as record 705 (Claude Explore page), filed general. muse-intake 2026-12-10: submitted by Diego via @claudeai X post link. Changelog page read live in full (entries Dec 3-9, 2026). Image is the second Google Images result for 'Claude Anthropic' (Claude logo graphic), WebP 786x450, curl HTTP 200, sha256 aa81f7150375cd7d3cd60bf2c26df0a4b03fbe7c8c42886667ddb12925dc2c37. Ledger probe clean; next_id was 719 at probe.",
+                "evidence_sha256": "fd581f272b948b55a91078cedc6516922a5df4087a77c17d4021249fb1a75da5"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a cybersecurity / AI-abuse story about attacks on state unemployment systems, not an open model release, CS paper, API, or parameter story. AI is the instrument of the attack, not a research artifact. muse-intake 2026-12-10: submitted by Diego via CNN on Threads link. CNN article read in full. Image is the first Google Images result for 'unemployment benefits' (application form photo), JPEG 630x354, curl HTTP 200, sha256 1982eda4c0bab0a923a9ae93b87b6e14da32990d7a9190d3d8261aba3396a628. Ledger probe clean; next_id was 720 at probe.",
+                "evidence_sha256": "393bd9c0d4a48cee6811a0213a3c74557330ecb3d88a1fd783a23f7de29faa4a"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical: an open foundation model release with MIT-licensed code, Hugging Face weights and an accompanying paper, per Diego's Dec 2 DS rule (open source models, CS papers, APIs or parameters are ds:true) and the Dec 4 refinement that an open model release is ds:true even in another domain (MedGemma 2, record 636). This is the model release itself, not an AI-produced result in another field. muse-intake 2026-12-10: submitted by Diego via Instagram link (@technology p/DgwIdM3jRLY, Dec 9 18:56 ET, read via instagram-cli). URL is a same-story article (Kartalio, Dec 9, read in full; corroborated by Glitchwire and Explainx, also read in full). Image is the paper's hero figure from Meta's official repo, WEBP 2000x622, curl HTTP 200, sha256 d9864530. Ledger probe clean; no universal brain / NeuralBench / 113,000 hours matches in 720 records.",
+                "evidence_sha256": "8d7b81c9a204179d9a75150e1bd835820a969cc3689a7b154482942546ee3746"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a proprietary (not open-weight) speech-to-text model launch from a flagship lab, available via the Gemini API like all flagship models. Per the Dec 2 DS rule and the record 633 precedent (Gemini 4 Live, general), a proprietary model launch is not an open model, CS paper, or API/parameter story, and its benchmark numbers are product accuracy claims, not an evaluation artifact of a frontier agent. muse-intake 2026-12-10: submitted by Diego via @GoogleAI X link. Google blog post read in full. Image is the first Google Images result for 'Gemini Transcribe' (Gemini transcription promo on Pixel), JPEG 800x400, curl HTTP 200, sha256 d46c8766319845c18970010c5e9e507e5c1934900db8b8b1a4d238c38ab570f2. Ledger probe clean; next_id was 722 at probe.",
+                "evidence_sha256": "b877b543c2e35829ebd6038718a21f988eae2865fb61b5464bd0053798528adb"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: an Anthropic Institute public-attitudes survey release, not an open model, CS paper, API, or parameter story. Per the Dec 2 DS rule, a research/survey finding about attitudes to AI is general. muse-intake 2026-12-10: submitted by Diego via institute.anthropic.com link. Institute page read in full. Image is the first Google Images result for 'Anthropic Institute' (Institute promo graphic), JPEG 2000x1116, curl HTTP 200, sha256 d7a1ccb65222e5cf6f14234334e17128c2719997d94d8a29016e0fde2e5d75ab. Ledger probe clean; next_id was 723 at probe.",
+                "evidence_sha256": "fcf4e56372e14b9785fee4b7490fd0955b60198f877b5923d1729a6fee5ff9ed"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "The column reports officials' concerns about lab security and discusses oversight options. It does not present a technical result or a practitioner workflow.",
+                "evidence_sha256": "20ca98001898004ee223750f0ffb5d4330d7df4e6026fd57b489a2adf401bb4b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a Claude product launch (a proactive agent feature going generally available), not an open model, CS paper, API, or parameter story. Same kind as records 705 and 719, both general. Not a Claude Code story, and not an agent benchmark or evaluation artifact. muse-intake 2026-12-10: submitted by Diego via claudeai X link. Anthropic announcement read in full (claude.com, published 2026-12-10); 9to5Mac corroborates 150+ countries. Image is the second Google Images result for 'Claude Duet' (branding graphic), JPEG 2120x848, curl HTTP 200, sha256 6e4d13f528519afd22afe89e53c501fdefb96f7dc3398b30de76ae74efaae0ab; first result 403'd. Ledger probe clean; next_id was 725 at probe.",
+                "evidence_sha256": "c9693398487c0f65e7306d7c673243b10f3c9778ae5b2aabbd00f00ed3d3a0ae"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "OpenAI published estimates of median ChatGPT and Codex request consumption, 0.33 watt-hours of electricity and 0.002 milliliters of onsite water per request, based on July 2026 data. This is a resource-consumption measurement study about AI systems, not an open model release, a computer science paper, or an API or parameters story, so it is general per Diego's Dec 2 DS rule. Note: record 708 covers the same study and carries ds:true from its intake-side review; the label differs across the two records. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Google began a phased global rollout of its Gemini agent in Gmail and Docs for eligible Workspace plans and began previewing team minis, specialized agents with their own Workspace accounts and email addresses. This is a proprietary model product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: the story's center is the capability demo, Astra as the instrument doing cryo-EM analysis in hours, a result in structural biology and drug discovery. Under Diego's Dec 2 rule (CellGemma 591/609, DESeq2 600) that is general, as was record 702 (Astra in automotive engineering). CryoAnalysisBench is the measurement vehicle, not the headline; the benchmark-evaluation rule covers stories whose substance is the evaluation artifact itself. muse-intake 2026-12-10: submitted by Diego via @OpenAI X link. OpenAI article read in full (openai.com, Dec 10, 2026; openai.com is a forbidden URL domain, so the learn-more URL is the first same-story news article, AI Parabellum, also read in full). Image is the first Google Images result for 'GPT-6.2 Astra' (promo graphic), WEBP 1282x532, curl HTTP 200, sha256 cf02c214a4e9e3d245f2cdee4125f491d7fc3096f2e620a20ee3d005a461e296. Ledger probe clean; next_id was 728 at probe.",
+                "evidence_sha256": "9095ccc11f7049dca7d475f487c4d5a627373c746f0d001a6481cc951dff1273"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a Grok Bot product and platform launch (Apple Watch availability), not an open model release, CS paper, API, or parameter story. Same kind as records 407 and 599 (Muse and Claude on Apple Watch), both general. muse-intake 2026-12-10: submitted by Diego via @bot X link. 9to5Mac same-story article read in full (Dec 10, 2026). Image is the first Google Images result for 'Grok Bot Apple Watch' (Grok device product shot with Apple Watch), JPEG 1024x576, curl HTTP 200, sha256 551de24af57d499307151159c63048879c133a81c06a4c9e933eda5c6461c5cc. Ledger probe clean; next_id was 728 at probe.",
+                "evidence_sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: an Anthropic Institute working paper's research claim about AI capability timelines, not an open model release, CS paper, API, or parameter story. The forecast is an economics model, and the paper states the views are the authors' own. Same kind as record 397 (AI 2027 forecast) and record 570 (AI progress forecast). muse-intake 2026-12-10: submitted by Diego via @MTSlive X link. Anthropic research page read in full (Dec 10, 2026; working paper 2026-04). Image is the first Google Images result for 'Anthropic' (logo on a phone), WEBP 1500x1000, curl HTTP 200, sha256 71bf4b893ecead9b5de8274652f9ab0f290030cee1d7cd4a56f31a6c9d48fcc7. Ledger probe clean; next_id was 730 at probe.",
+                "evidence_sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "The main news is Anthropic’s revised risk judgments. The announcement does not center on a new technical method or benchmark.",
+                "evidence_sha256": "314e73cbaa47a99a6693eb038296357801fa1812580c81c43530b1334ef79638"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-11T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
