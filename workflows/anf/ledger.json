@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2286,
-  "updated_at": "2026-12-11T20:47:25+00:00",
-  "next_id": 738,
+  "generation": 2287,
+  "updated_at": "2026-12-11T20:50:56+00:00",
+  "next_id": 740,
   "records": [
     {
       "id": 1,
@@ -9808,6 +9808,32 @@
           "sha256": "ad6710855e5a11d7697d2548a264b7c1f0b8d0df1dc9a14d09f035c3c02cacee",
           "source": "BBC",
           "request_id": "muse-intake-20261211-chatgpt-stroke",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 738,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T20:50:56+00:00",
+          "block": "Title: Scaling Looped Language Models: Regularization and Efficiency in Depth\nURL: https://arxiv.org/abs/2612.13385\nImage URL: https://thumbnails.assets.alphaxiv.org/card-previews/01a261f8-c25d-79f3-bfbe-f269db59a456.webp\nSummary: Xiaomi and Shanghai Jiao Tong University researchers report that an expert-sharing loop improves a 700B-parameter model’s agent benchmark results while adding 0.74% parameters. It generated 11–36% fewer tokens per rollout than the unlooped baseline. The study supports parameter-efficient added depth, not a demonstrated reduction in total inference compute or latency.",
+          "sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6",
+          "source": "arXiv",
+          "request_id": "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 739,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T20:50:56+00:00",
+          "block": "Title: OpticsLab: Can LLM Agents Run Laboratory Experiments?\nURL: https://arxiv.org/abs/2612.13082\nImage URL: https://runlab.live/assets/figures/fig_benchmark.png?v=9048d257\nSummary: The OpticsLab authors introduce 20 simulated optics laboratories with hidden physical states, instrument imperfections and deterministic grading. Across 200 tasks, the strongest of 18 evaluated models passed 55% under strict calibration requirements. Real-data validation covered limited measurement channels; the study did not demonstrate agents operating physical instruments.",
+          "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5",
+          "source": "arXiv",
+          "request_id": "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490",
           "mode": "standard"
         }
       ]
@@ -21700,13 +21726,26 @@
       ]
     },
     "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-11T20:47:25+00:00",
       "received_sequence": 673,
       "expected_items": 2,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T20:50:56+00:00",
+      "records": [
+        {
+          "id": 738,
+          "revision": 1,
+          "sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6"
+        },
+        {
+          "id": 739,
+          "revision": 1,
+          "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+        }
+      ]
     }
   },
   "batches": {
@@ -77539,6 +77578,26 @@
       "result": {
         "status": "received",
         "request_id": "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490"
+      }
+    },
+    "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490-finalize": {
+      "sha256": "40a314f5f13e98bf0bf3b89e830c1b71f1d881fdcabf3db2bc1bd5df2d645a69",
+      "result": {
+        "status": "finalized",
+        "request_id": "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490",
+        "records": [
+          {
+            "id": 738,
+            "revision": 1,
+            "sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6"
+          },
+          {
+            "id": 739,
+            "revision": 1,
+            "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
