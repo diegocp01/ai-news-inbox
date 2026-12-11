@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2276,
-  "updated_at": "2026-12-11T15:38:51.392295+00:00",
-  "next_id": 735,
+  "generation": 2279,
+  "updated_at": "2026-12-11T18:31:08.624926+00:00",
+  "next_id": 736,
   "records": [
     {
       "id": 1,
@@ -9769,6 +9769,19 @@
           "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290",
           "source": "CBS News",
           "request_id": "muse-intake-20261211-ai-agents-earn-money",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 735,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T18:31:08.271123+00:00",
+          "block": "Title: Grok Bot points at screen items to answer questions\nURL: https://www.iphoneincanada.ca/2026/12/11/grok-bot-desktop-screen-selection/\nImage URL: https://www.fantuanforai.com/_next/image?url=%2Farticles%2F2026-09-05-grok-bot%2Fimages%2F01-01-case-08-internal-use-cases.png&w=828&q=75&dpl=dpl_3Nfm86YqC2Umqb3wDaCduk4iVxSP\nSummary: Grok Bot can now answer questions about a specific part of your screen. Select a Slack thread, a spreadsheet table, or a day on your calendar and ask about it without switching apps. The December 11 update is live on Mac, Windows, and Linux. Update the desktop app to the latest version to try it.",
+          "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2",
+          "source": "iPhone in Canada",
+          "request_id": "muse-intake-20261211-grok-bot-screen-context",
           "mode": "standard"
         }
       ]
@@ -21606,6 +21619,23 @@
           "id": 734,
           "revision": 1,
           "sha256": "487335b7b0c55eea676ec5867e8da0dd4880112277627a5f63606076b33d5290"
+        }
+      ]
+    },
+    "muse-intake-20261211-grok-bot-screen-context": {
+      "status": "finalized",
+      "received_at": "2026-12-11T18:31:07.864621+00:00",
+      "received_sequence": 670,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T18:31:08.271123+00:00",
+      "records": [
+        {
+          "id": 735,
+          "revision": 1,
+          "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
         }
       ]
     }
@@ -77332,6 +77362,40 @@
         },
         "editorial_sha256": "addd57e6ed410c6727333e4dafcc9ddc32b0ffb1738985dbd9064369e44684ee"
       }
+    },
+    "muse-intake-20261211-grok-bot-screen-context-receive-3395": {
+      "sha256": "cdd76af1c5a6552e0f96c8c8580432bacfca8c0cf386f8d90279a548eed51779",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261211-grok-bot-screen-context"
+      }
+    },
+    "muse-intake-20261211-grok-bot-screen-context-finalize-4721": {
+      "sha256": "eae02230b70a5af6ee2a210c6b4ccf209af359955141552967e303381a8bc137",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261211-grok-bot-screen-context",
+        "records": [
+          {
+            "id": 735,
+            "revision": 1,
+            "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261211-grok-bot-screen-context-review-1265": {
+      "sha256": "cc7510efc61a2b6d0a2137e418e6fe52ba76f1f4124f23c3c5f07cf194dace91",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 735,
+          "revision": 1,
+          "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
+        },
+        "editorial_sha256": "bf48c5114a103c63ccd448dcdc1ef9b10725ff193e08807f611b89d246bdb00a"
+      }
     }
   },
   "migration": {
@@ -94962,6 +95026,26 @@
         "sha256": "addd57e6ed410c6727333e4dafcc9ddc32b0ffb1738985dbd9064369e44684ee",
         "reviewed_at": "2026-12-11T15:38:51.392295+00:00",
         "operation_id": "muse-intake-20261211-ai-agents-earn-money-review-6772"
+      }
+    ],
+    "735:1": [
+      {
+        "reference": {
+          "id": 735,
+          "revision": 1,
+          "sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a Grok Bot product feature launch (desktop screen context), not an open model release, CS paper, API, or parameter story. Same kind as record 729 (Grok Bot on Apple Watch), general. muse-intake 2026-12-11: submitted by Diego via @bot X link. iPhone in Canada same-story article read in full (Dec 11, 2026). Image is the first Google Images result for 'Grok Bot' (logo graphic), WEBP 828x466, curl HTTP 200, sha256 7c03b7cc2659b3bc077729560452d687d47b75045cd08d4f6cdd8045aef68348. Ledger probe clean; next_id was 735 at probe.",
+            "evidence_sha256": "728977430a68eb93796fb45e17e47885c005b0deb61795059e30099cfb8527c2"
+          }
+        },
+        "sha256": "bf48c5114a103c63ccd448dcdc1ef9b10725ff193e08807f611b89d246bdb00a",
+        "reviewed_at": "2026-12-11T18:31:08.624926+00:00",
+        "operation_id": "muse-intake-20261211-grok-bot-screen-context-review-1265"
       }
     ]
   }
