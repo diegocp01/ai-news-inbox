@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2259,
-  "updated_at": "2026-12-10T21:08:01.710453+00:00",
-  "next_id": 730,
+  "generation": 2262,
+  "updated_at": "2026-12-11T00:02:50.550164+00:00",
+  "next_id": 731,
   "records": [
     {
       "id": 1,
@@ -9702,6 +9702,19 @@
           "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b",
           "source": "9to5Mac",
           "request_id": "muse-intake-20261210-grok-bot-apple-watch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 730,
+      "revisions": [
+        {
+          "created_at": "2026-12-11T00:02:50.171064+00:00",
+          "block": "Title: Anthropic researchers put AI past top humans by 2028\nURL: https://www.anthropic.com/research/acceleration-in-ai-capabilities\nImage URL: https://maghrebemergent.news/wp-content/uploads/2026/06/anthropic.jpg\nSummary: In most of 219 scenarios from Anthropic researchers, an index passes 300 by the end of 2028, more than 110 points above today's frontier. The authors call it their subjective guess that AI will be vastly more capable than the best humans at most cognitive tasks, absent efforts to pace progress. The views are the authors' own.",
+          "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261210-anthropic-2028-capabilities",
           "mode": "standard"
         }
       ]
@@ -21465,6 +21478,23 @@
           "id": 729,
           "revision": 1,
           "sha256": "4afc231a0ec57233a530c8d2b8fbdbf93938ab8f81fb84d2c61787e6145eea8b"
+        }
+      ]
+    },
+    "muse-intake-20261210-anthropic-2028-capabilities": {
+      "status": "finalized",
+      "received_at": "2026-12-11T00:02:49.807480+00:00",
+      "received_sequence": 666,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-11T00:02:50.171064+00:00",
+      "records": [
+        {
+          "id": 730,
+          "revision": 1,
+          "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
         }
       ]
     }
@@ -76510,6 +76540,40 @@
         },
         "editorial_sha256": "1cfaf6e99d7776e07840fc5ed2cd0db3835c88914c773a8186bb06e57d103066"
       }
+    },
+    "muse-intake-20261210-anthropic-2028-receive-7896": {
+      "sha256": "4d7a7cb1dcfdff7ef4deb4364adf1256d059d40707cdbd0601b3283d4d56dd27",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261210-anthropic-2028-capabilities"
+      }
+    },
+    "muse-intake-20261210-anthropic-2028-finalize-0280": {
+      "sha256": "8645dc6cd91d676ae18fbd3f13f086a877bc6f5bad91f687640e73d6a5b6e84d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261210-anthropic-2028-capabilities",
+        "records": [
+          {
+            "id": 730,
+            "revision": 1,
+            "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261210-anthropic-2028-review-8129": {
+      "sha256": "97aa80af6e6e098e1ec6fda6da1705eaf1a7fc4f9a23f0254a63d7980023985d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 730,
+          "revision": 1,
+          "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+        },
+        "editorial_sha256": "db24369c66a39348eaed0c3e9f5e39c648826e6b0616457e1162f6c3739dd512"
+      }
     }
   },
   "migration": {
@@ -94040,6 +94104,26 @@
         "sha256": "1cfaf6e99d7776e07840fc5ed2cd0db3835c88914c773a8186bb06e57d103066",
         "reviewed_at": "2026-12-10T21:08:01.710453+00:00",
         "operation_id": "muse-intake-20261210-grok-bot-apple-watch-review-2257"
+      }
+    ],
+    "730:1": [
+      {
+        "reference": {
+          "id": 730,
+          "revision": 1,
+          "sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Anthropic Institute working paper's research claim about AI capability timelines, not an open model release, CS paper, API, or parameter story. The forecast is an economics model, and the paper states the views are the authors' own. Same kind as record 397 (AI 2027 forecast) and record 570 (AI progress forecast). muse-intake 2026-12-10: submitted by Diego via @MTSlive X link. Anthropic research page read in full (Dec 10, 2026; working paper 2026-04). Image is the first Google Images result for 'Anthropic' (logo on a phone), WEBP 1500x1000, curl HTTP 200, sha256 71bf4b893ecead9b5de8274652f9ab0f290030cee1d7cd4a56f31a6c9d48fcc7. Ledger probe clean; next_id was 730 at probe.",
+            "evidence_sha256": "a65f05e4c0e874801dfe806f7e827671f64fca3648f637070ed6d1d0fb915de2"
+          }
+        },
+        "sha256": "db24369c66a39348eaed0c3e9f5e39c648826e6b0616457e1162f6c3739dd512",
+        "reviewed_at": "2026-12-11T00:02:50.550164+00:00",
+        "operation_id": "muse-intake-20261210-anthropic-2028-review-8129"
       }
     ]
   }
