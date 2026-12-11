@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2265,
-  "updated_at": "2026-12-11T00:46:45.918000+00:00",
+  "generation": 2267,
+  "updated_at": "2026-12-11T13:03:08.077534+00:00",
   "next_id": 732,
   "records": [
     {
@@ -76638,6 +76638,30 @@
         },
         "editorial_sha256": "53422f06874be110b5a02af90ed2c6b7afb007973275014f8e734a74863d9a73"
       }
+    },
+    "muse-backfill-20261211-726-0370": {
+      "sha256": "29474aaaf0bcac901fc99cbf37ac3328a8fff788f4b5605452eb4be030d3205a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 726,
+          "revision": 1,
+          "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+        },
+        "editorial_sha256": "bf90dcb423145321ad238e298d5d0f35fd94b217fae10541d633d282b60956e1"
+      }
+    },
+    "muse-backfill-20261211-727-8553": {
+      "sha256": "7ed5230d2b89b8393106d4a0cda90542bcc6dc3faeebaf1abc26c271c4e90def",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 727,
+          "revision": 1,
+          "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+        },
+        "editorial_sha256": "6bad4fb97dd1acb2348dd9afe2192a73b16cc3b56dd95c4c8c79fa42e6e2aeea"
+      }
     }
   },
   "migration": {
@@ -94208,6 +94232,46 @@
         "sha256": "53422f06874be110b5a02af90ed2c6b7afb007973275014f8e734a74863d9a73",
         "reviewed_at": "2026-12-11T00:46:45.918000+00:00",
         "operation_id": "330285d85610199383127a740a7947a27165fc40cdf098594e571016d04bdc59"
+      }
+    ],
+    "726:1": [
+      {
+        "reference": {
+          "id": 726,
+          "revision": 1,
+          "sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI published estimates of median ChatGPT and Codex request consumption, 0.33 watt-hours of electricity and 0.002 milliliters of onsite water per request, based on July 2026 data. This is a resource-consumption measurement study about AI systems, not an open model release, a computer science paper, or an API or parameters story, so it is general per Diego's Dec 2 DS rule. Note: record 708 covers the same study and carries ds:true from its intake-side review; the label differs across the two records. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5d434df2ff1ea5afb0cf4bdf2837a5610c329569c81b93b51727121efb06edcc"
+          }
+        },
+        "sha256": "bf90dcb423145321ad238e298d5d0f35fd94b217fae10541d633d282b60956e1",
+        "reviewed_at": "2026-12-11T13:03:07.686447+00:00",
+        "operation_id": "muse-backfill-20261211-726-0370"
+      }
+    ],
+    "727:1": [
+      {
+        "reference": {
+          "id": 727,
+          "revision": 1,
+          "sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google began a phased global rollout of its Gemini agent in Gmail and Docs for eligible Workspace plans and began previewing team minis, specialized agents with their own Workspace accounts and email addresses. This is a proprietary model product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-11: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "7f56b10ae1fb8f3952ce08dfa82ba8ae1ae7f25d3ca61629e878e6ef14a2217f"
+          }
+        },
+        "sha256": "6bad4fb97dd1acb2348dd9afe2192a73b16cc3b56dd95c4c8c79fa42e6e2aeea",
+        "reviewed_at": "2026-12-11T13:03:08.077534+00:00",
+        "operation_id": "muse-backfill-20261211-727-8553"
       }
     ]
   }
