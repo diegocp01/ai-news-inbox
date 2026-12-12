@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2298,
-  "updated_at": "2026-12-12T23:30:11.194883+00:00",
+  "generation": 2299,
+  "updated_at": "2026-12-12T23:31:02.350095+00:00",
   "next_id": 744,
   "records": [
     {
@@ -77843,6 +77843,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-6e96d58084efbd86fbf267f0-review": {
+      "sha256": "a55484b3246ddb89f34e3c90ba1c4b27eed4ada35d3d3d24940233af89409b75",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 743,
+          "revision": 1,
+          "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c"
+        },
+        "editorial_sha256": "ebb4e59abc0c713ad3522f496f99a90ab7563836c7aeda1bbab4842aaaddbcae"
+      }
     }
   },
   "migration": {
@@ -95593,6 +95605,26 @@
         "sha256": "973dc3f2a69db97ad307376f81802f1145c404dfbf45ddc6cea6664c7027efab",
         "reviewed_at": "2026-12-12T22:41:40.726453+00:00",
         "operation_id": "muse-intake-20261212-grok-bot-restaurants-review-4731"
+      }
+    ],
+    "743:1": [
+      {
+        "reference": {
+          "id": 743,
+          "revision": 1,
+          "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "This is a consumer messaging rollout and setup, not a developer integration.",
+            "evidence_sha256": "359a07dbea01221b97ef70daf32cd64ab22eadecc93fecd2dc6271cb669f84bd"
+          }
+        },
+        "sha256": "ebb4e59abc0c713ad3522f496f99a90ab7563836c7aeda1bbab4842aaaddbcae",
+        "reviewed_at": "2026-12-12T23:31:02.350095+00:00",
+        "operation_id": "dot-6e96d58084efbd86fbf267f0-review"
       }
     ]
   }
