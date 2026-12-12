@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2297,
-  "updated_at": "2026-12-12T23:28:37.021582+00:00",
-  "next_id": 743,
+  "generation": 2298,
+  "updated_at": "2026-12-12T23:30:11.194883+00:00",
+  "next_id": 744,
   "records": [
     {
       "id": 1,
@@ -9873,6 +9873,19 @@
           "sha256": "f3f50c67d701cd4e76e11693046ebdb5adba70f9b68890bbc6f548e92fe58abc",
           "source": "Tesla North",
           "request_id": "muse-intake-20261212-grok-bot-restaurants",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 743,
+      "revisions": [
+        {
+          "created_at": "2026-12-12T23:30:11.194883+00:00",
+          "block": "Title: Grok Bot starts rolling out direct iMessage chats\nURL: \nImage URL: https://conteudo.imguol.com.br/c/noticias/58/2026/08/12/grok-bot-1786541695082_v2_900x506.png\nSummary: Grok Bot is gradually rolling out direct iMessage chats. Eligible users can link their phone in the desktop app under Settings → Bot → Messaging, then save the bot as a contact. The connection uses their main bot, which can relay replies from other bots. It also works in group chats.",
+          "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c",
+          "source": "Matthieu on X",
+          "request_id": "dot-6e96d58084efbd86fbf267f0",
           "mode": "standard"
         }
       ]
@@ -21838,13 +21851,21 @@
       ]
     },
     "dot-6e96d58084efbd86fbf267f0": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-12T23:28:37.021582+00:00",
       "received_sequence": 677,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-12T23:30:11.194883+00:00",
+      "records": [
+        {
+          "id": 743,
+          "revision": 1,
+          "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c"
+        }
+      ]
     }
   },
   "batches": {
@@ -77806,6 +77827,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-6e96d58084efbd86fbf267f0"
+      }
+    },
+    "dot-6e96d58084efbd86fbf267f0-finalize": {
+      "sha256": "94c6d577a5f53120605a8d3b8203b3302df0d78b86fc38355ceb30be48ab23bd",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-6e96d58084efbd86fbf267f0",
+        "records": [
+          {
+            "id": 743,
+            "revision": 1,
+            "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
