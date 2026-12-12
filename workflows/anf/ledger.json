@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2287,
-  "updated_at": "2026-12-11T20:50:56+00:00",
-  "next_id": 740,
+  "generation": 2290,
+  "updated_at": "2026-12-12T05:26:31.037019+00:00",
+  "next_id": 741,
   "records": [
     {
       "id": 1,
@@ -9834,6 +9834,19 @@
           "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5",
           "source": "arXiv",
           "request_id": "59b353ec886138f37b89873dc5a43f8deadf70e1b5463a512c3cc91307520490",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 740,
+      "revisions": [
+        {
+          "created_at": "2026-12-12T05:26:30.686579+00:00",
+          "block": "Title: ChatGPT turns generated images into stickers, tees and mugs\nURL: https://searchengineland.com/chatgpt-now-lets-users-turn-ai-generated-images-into-custom-merchandise-504227\nImage URL: https://images.macrumors.com/article-new/2026/03/chatgpt-new-shopping-experience.jpeg\nSummary: OpenAI added a shopping option to ChatGPT Images that prints your designs on stickers, tees, hoodies, mugs, phone cases and posters. Tap the shopping bag on mobile or Shop on the web, then check out with partner Fourthwall, which prints and ships. Ordering is rolling out in the United States for new images only.",
+          "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147",
+          "source": "Search Engine Land",
+          "request_id": "muse-intake-20261212-chatgpt-images-merch",
           "mode": "standard"
         }
       ]
@@ -21744,6 +21757,23 @@
           "id": 739,
           "revision": 1,
           "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+        }
+      ]
+    },
+    "muse-intake-20261212-chatgpt-images-merch": {
+      "status": "finalized",
+      "received_at": "2026-12-12T05:26:30.314863+00:00",
+      "received_sequence": 674,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-12T05:26:30.686579+00:00",
+      "records": [
+        {
+          "id": 740,
+          "revision": 1,
+          "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
         }
       ]
     }
@@ -77599,6 +77629,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261212-chatgpt-images-merch-receive-7574": {
+      "sha256": "571e5a2f3d995994f1a255487242161063657f9c942bd2d97d1f1311b5f9453b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261212-chatgpt-images-merch"
+      }
+    },
+    "muse-intake-20261212-chatgpt-images-merch-finalize-9568": {
+      "sha256": "c74552bb2a80dd1499cd1cc110e9884d9ce70b56688ba5c22c5e7671fe4a5e3a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261212-chatgpt-images-merch",
+        "records": [
+          {
+            "id": 740,
+            "revision": 1,
+            "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261212-chatgpt-images-merch-review-7352": {
+      "sha256": "27b1c365c43479fd1502e2ff9c9489ae93991bdc5d8c3dda374046bd074461f1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 740,
+          "revision": 1,
+          "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
+        },
+        "editorial_sha256": "3834638d3b8f5e7b67197cd4e59a1a375fbc87dc6c7b03544e8d520eb3f651cf"
+      }
     }
   },
   "migration": {
@@ -95289,6 +95353,26 @@
         "sha256": "434ddde8fd169f8859242813c8eeba9b363cadf039c9898f34fea2521c10ac35",
         "reviewed_at": "2026-12-11T19:44:14.070889+00:00",
         "operation_id": "muse-intake-20261211-chatgpt-stroke-review-7948"
+      }
+    ],
+    "740:1": [
+      {
+        "reference": {
+          "id": 740,
+          "revision": 1,
+          "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a ChatGPT product feature launch, same kind as records 705, 719 and 725. Not an open model release, CS paper, API, or parameter story. muse-intake 2026-12-12: submitted by Diego via the @adele__li tweet. Verified against OpenAI's Dec 10 release notes via Search Engine Land (Dec 11). Image is the first Google Images result for 'ChatGPT Images shopping' (MacRumors shopping screens), JPEG 3840x2160. Ledger probe clean; next_id was 740 at probe.",
+            "evidence_sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
+          }
+        },
+        "sha256": "3834638d3b8f5e7b67197cd4e59a1a375fbc87dc6c7b03544e8d520eb3f651cf",
+        "reviewed_at": "2026-12-12T05:26:31.037019+00:00",
+        "operation_id": "muse-intake-20261212-chatgpt-images-merch-review-7352"
       }
     ]
   }
