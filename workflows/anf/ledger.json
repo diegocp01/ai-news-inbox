@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2290,
-  "updated_at": "2026-12-12T05:26:31.037019+00:00",
-  "next_id": 741,
+  "generation": 2293,
+  "updated_at": "2026-12-12T18:45:58.424741+00:00",
+  "next_id": 742,
   "records": [
     {
       "id": 1,
@@ -9847,6 +9847,19 @@
           "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147",
           "source": "Search Engine Land",
           "request_id": "muse-intake-20261212-chatgpt-images-merch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 741,
+      "revisions": [
+        {
+          "created_at": "2026-12-12T18:45:58.050056+00:00",
+          "block": "Title: OpenAI posts claimed proofs of Riemann, abc and Schanuel conjectures\nURL: https://aiparabellum.com/openai-math-preprints-riemann-abc-schanuel-claims/\nImage URL: https://assets.st-note.com/production/uploads/images/181327813/rectangle_large_type_2_37009408b7b5d5210738b41ffb410e3e.png?fit=bounds&quality=85&width=1280\nSummary: OpenAI added twelve manuscripts to its public math repository, claiming proofs of the extended Riemann hypothesis, an explicit bound for the abc conjecture, and Schanuel's conjecture on transcendental numbers. The work builds on November's tensor geometry results. Lean formalizations accompany the headline claims, but no outside mathematician has confirmed them yet.",
+          "sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af",
+          "source": "AI Parabellum",
+          "request_id": "muse-intake-20261212-openai-math-transcendence",
           "mode": "standard"
         }
       ]
@@ -21774,6 +21787,23 @@
           "id": 740,
           "revision": 1,
           "sha256": "34304ad32617d3429c16b2dfb3e42d4b79136c2e72fb25878a31ca623ad27147"
+        }
+      ]
+    },
+    "muse-intake-20261212-openai-math-transcendence": {
+      "status": "finalized",
+      "received_at": "2026-12-12T18:45:57.633393+00:00",
+      "received_sequence": 675,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-12T18:45:58.050056+00:00",
+      "records": [
+        {
+          "id": 741,
+          "revision": 1,
+          "sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af"
         }
       ]
     }
@@ -77663,6 +77693,40 @@
         },
         "editorial_sha256": "3834638d3b8f5e7b67197cd4e59a1a375fbc87dc6c7b03544e8d520eb3f651cf"
       }
+    },
+    "muse-intake-20261212-openai-math-transcendence-receive-8836": {
+      "sha256": "81becb88a5b773cd306a71330b768955329c74a9b5f887903327ca813f07ff15",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261212-openai-math-transcendence"
+      }
+    },
+    "muse-intake-20261212-openai-math-transcendence-finalize-7975": {
+      "sha256": "b9b87d8bf20f0b1ef16cda990a3c5e9b9ae121f6122824ff9ae214fb076c241b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261212-openai-math-transcendence",
+        "records": [
+          {
+            "id": 741,
+            "revision": 1,
+            "sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261212-openai-math-transcendence-review-2800": {
+      "sha256": "2d2cdedcd3e7d7ee35e5c22d996b110148498c6320062d3bdd16ec44fd5e878a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 741,
+          "revision": 1,
+          "sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af"
+        },
+        "editorial_sha256": "cbc3d8fe5704d255c382d5d1d3f91806e299956cc234bb7331aa68b1deaf5229"
+      }
     }
   },
   "migration": {
@@ -95373,6 +95437,26 @@
         "sha256": "3834638d3b8f5e7b67197cd4e59a1a375fbc87dc6c7b03544e8d520eb3f651cf",
         "reviewed_at": "2026-12-12T05:26:31.037019+00:00",
         "operation_id": "muse-intake-20261212-chatgpt-images-merch-review-7352"
+      }
+    ],
+    "741:1": [
+      {
+        "reference": {
+          "id": 741,
+          "revision": 1,
+          "sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a math-result story where AI is the instrument, general under Diego's Dec 2 rule. Records 666/677 shipped ds:true and were flagged as reading general; rules apply going forward. muse-intake 2026-12-12: submitted by Diego via the @danintheory tweet. Verified against the openai/math repo history (Dec 12 entry, read in full) and AI Parabellum coverage. Image is the first Google Images result for 'Riemann hypothesis', PNG 1280x670. Ledger probe clean; next_id was 741 at probe.",
+            "evidence_sha256": "d441234d5118b3f1c5b85594287a0852f311b015db7ad1e1c2186d25aa2a94af"
+          }
+        },
+        "sha256": "cbc3d8fe5704d255c382d5d1d3f91806e299956cc234bb7331aa68b1deaf5229",
+        "reviewed_at": "2026-12-12T18:45:58.424741+00:00",
+        "operation_id": "muse-intake-20261212-openai-math-transcendence-review-2800"
       }
     ]
   }
