@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2299,
-  "updated_at": "2026-12-12T23:31:02.350095+00:00",
-  "next_id": 744,
+  "generation": 2302,
+  "updated_at": "2026-12-13T06:52:19.690586+00:00",
+  "next_id": 745,
   "records": [
     {
       "id": 1,
@@ -9886,6 +9886,19 @@
           "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c",
           "source": "Matthieu on X",
           "request_id": "dot-6e96d58084efbd86fbf267f0",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 744,
+      "revisions": [
+        {
+          "created_at": "2026-12-13T06:52:19.312389+00:00",
+          "block": "Title: MIT check passes OpenAI's 199,784-line Riemann proof\nURL: https://thetesserapress.com/articles/openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks\nImage URL: https://www.storyofmathematics.com/wp-content/uploads/2022/12/Riemann-Hypothesis.jpg\nSummary: MIT mathematician Andrew Sutherland independently reran the checks on OpenAI's extended Riemann hypothesis proof, and all of them passed. The formal proof runs 199,784 lines of Lean across 1,081 modules, depending only on Lean's three standard axioms. Sutherland notes the checks do not settle whether OpenAI's statements match the papers' claims.",
+          "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56",
+          "source": "Tessera Press",
+          "request_id": "muse-intake-20261213-mit-riemann-check",
           "mode": "standard"
         }
       ]
@@ -21864,6 +21877,23 @@
           "id": 743,
           "revision": 1,
           "sha256": "90eaaf67392934367b45d3ba50af234b9e7ad7c513df0c4b1f1fe5c2a7c94e7c"
+        }
+      ]
+    },
+    "muse-intake-20261213-mit-riemann-check": {
+      "status": "finalized",
+      "received_at": "2026-12-13T06:52:18.914438+00:00",
+      "received_sequence": 678,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-13T06:52:19.312389+00:00",
+      "records": [
+        {
+          "id": 744,
+          "revision": 1,
+          "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
         }
       ]
     }
@@ -77855,6 +77885,40 @@
         },
         "editorial_sha256": "ebb4e59abc0c713ad3522f496f99a90ab7563836c7aeda1bbab4842aaaddbcae"
       }
+    },
+    "muse-intake-20261213-mit-riemann-check-receive-1848": {
+      "sha256": "814e9da15c6a2a576ba69e37ad4af1038c6277189c9684c9624827827ff63cd6",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-mit-riemann-check"
+      }
+    },
+    "muse-intake-20261213-mit-riemann-check-finalize-5670": {
+      "sha256": "90116fc7619c34459c93345f4c4ce7a8d1f5ad46ed861fd59b122b2612a87826",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-mit-riemann-check",
+        "records": [
+          {
+            "id": 744,
+            "revision": 1,
+            "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-mit-riemann-check-review-3203": {
+      "sha256": "2e9cbd0a4e22575c00404ac8e252125cde10c467f26c2accc544710843b69e99",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 744,
+          "revision": 1,
+          "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
+        },
+        "editorial_sha256": "faccda7e3991b2270ebc299bf51e3211bee8b45bf8ad62c6abdcb2f1e1d7fa0e"
+      }
     }
   },
   "migration": {
@@ -95625,6 +95689,26 @@
         "sha256": "ebb4e59abc0c713ad3522f496f99a90ab7563836c7aeda1bbab4842aaaddbcae",
         "reviewed_at": "2026-12-12T23:31:02.350095+00:00",
         "operation_id": "dot-6e96d58084efbd86fbf267f0-review"
+      }
+    ],
+    "744:1": [
+      {
+        "reference": {
+          "id": 744,
+          "revision": 1,
+          "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a math-result story where AI is the instrument, general under Diego's Dec 2 rule, same call as record 741. muse-intake 2026-12-13: submitted by Diego via the @MTSmkts tweet. Verified against Tessera Press and riemann.wiki coverage of Sutherland's MIT verification page. Image is a Google Images result for 'Riemann hypothesis', JPEG 1800x900. Ledger probe clean; next_id was 744 at probe.",
+            "evidence_sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
+          }
+        },
+        "sha256": "faccda7e3991b2270ebc299bf51e3211bee8b45bf8ad62c6abdcb2f1e1d7fa0e",
+        "reviewed_at": "2026-12-13T06:52:19.690586+00:00",
+        "operation_id": "muse-intake-20261213-mit-riemann-check-review-3203"
       }
     ]
   }
