@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2309,
-  "updated_at": "2026-12-13T21:08:22.196000+00:00",
-  "next_id": 747,
+  "generation": 2310,
+  "updated_at": "2026-12-13T21:08:52.778000+00:00",
+  "next_id": 748,
   "records": [
     {
       "id": 1,
@@ -9925,6 +9925,19 @@
           "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5",
           "source": "AI Frontier Post",
           "request_id": "muse-intake-20261213-tao-copernican",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 747,
+      "revisions": [
+        {
+          "created_at": "2026-12-13T21:08:52.778000+00:00",
+          "block": "Title: Anthropic researchers model 219 paths for accelerating AI progress\nURL: https://www.anthropic.com/research/acceleration-in-ai-capabilities\nImage URL: https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?fit=max&fm=webp&q=70&w=2560\nSummary: Anthropic researchers modeled 219 scenarios in which AI capabilities improve faster over the next two years than in 2026. Existing estimates suggest AI may already double Anthropic’s pace of capabilities progress. The authors’ better-than-even forecast that AI will vastly outperform top humans at most cognitive tasks by late 2028 is a subjective judgment, conditional on no further slowing efforts.",
+          "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6",
+          "source": "Anthropic",
+          "request_id": "dot-618f45d1d2294ca7b53a0b13",
           "mode": "standard"
         }
       ]
@@ -21958,13 +21971,21 @@
       ]
     },
     "dot-618f45d1d2294ca7b53a0b13": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-13T21:08:22.196000+00:00",
       "received_sequence": 681,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-13T21:08:52.778000+00:00",
+      "records": [
+        {
+          "id": 747,
+          "revision": 1,
+          "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6"
+        }
+      ]
     }
   },
   "batches": {
@@ -78062,6 +78083,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-618f45d1d2294ca7b53a0b13"
+      }
+    },
+    "dot-618f45d1d2294ca7b53a0b13-finalize": {
+      "sha256": "f4550f2f40a29750aad05cd9209bfa259295b6b5b0763d68bce4c98c289db9b0",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-618f45d1d2294ca7b53a0b13",
+        "records": [
+          {
+            "id": 747,
+            "revision": 1,
+            "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
