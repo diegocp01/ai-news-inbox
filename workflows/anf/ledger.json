@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2302,
-  "updated_at": "2026-12-13T06:52:19.690586+00:00",
-  "next_id": 745,
+  "generation": 2305,
+  "updated_at": "2026-12-13T06:55:27.044880+00:00",
+  "next_id": 746,
   "records": [
     {
       "id": 1,
@@ -9899,6 +9899,19 @@
           "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56",
           "source": "Tessera Press",
           "request_id": "muse-intake-20261213-mit-riemann-check",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 745,
+      "revisions": [
+        {
+          "created_at": "2026-12-13T06:55:26.670614+00:00",
+          "block": "Title: OpenAI makes GPT-6.3 Astra's 3x usage permanent\nURL: https://limitdigest.com/guides/gpt-6-3-astra-codex-limits/\nImage URL: https://images.yourstory.com/cs/286/07f6d7f0ed8e11ed819979969b4b51e2/Newss5-1779094708112.jpg?fm=auto&ar=2:1&mode=crop&crop=faces\nSummary: OpenAI's Tibo Sottiaux says the tripled usage allowance on GPT-6.3 Astra is permanent, not a launch promotion. Plus, Pro and Business plans get about three times the included usage of GPT-6.2 Astra at the same price. The increase covers included usage only, and purchased credits cost the same for both models.",
+          "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d",
+          "source": "Limit Digest",
+          "request_id": "muse-intake-20261213-astra-3x-permanent",
           "mode": "standard"
         }
       ]
@@ -21894,6 +21907,23 @@
           "id": 744,
           "revision": 1,
           "sha256": "9a88f9a17334bc9524087b77e6594cc7e8ff278db333933e3ae95f03ce339c56"
+        }
+      ]
+    },
+    "muse-intake-20261213-astra-3x-permanent": {
+      "status": "finalized",
+      "received_at": "2026-12-13T06:55:26.266743+00:00",
+      "received_sequence": 679,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-13T06:55:26.670614+00:00",
+      "records": [
+        {
+          "id": 745,
+          "revision": 1,
+          "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
         }
       ]
     }
@@ -77919,6 +77949,40 @@
         },
         "editorial_sha256": "faccda7e3991b2270ebc299bf51e3211bee8b45bf8ad62c6abdcb2f1e1d7fa0e"
       }
+    },
+    "muse-intake-20261213-astra-3x-permanent-receive-3653": {
+      "sha256": "36a1faea81c01ce3c00305ae40e42147baa002bf6431c5f48b060c133173b620",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-astra-3x-permanent"
+      }
+    },
+    "muse-intake-20261213-astra-3x-permanent-finalize-2358": {
+      "sha256": "2a8be5dc5abf480625022a9d0c33e64158637b7c793c397c9e2f3d42935c39af",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-astra-3x-permanent",
+        "records": [
+          {
+            "id": 745,
+            "revision": 1,
+            "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-astra-3x-permanent-review-5113": {
+      "sha256": "cabc801c95c8c8c6365394d231d6b088926914fbb3350f554ac687a4b821e43b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 745,
+          "revision": 1,
+          "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
+        },
+        "editorial_sha256": "eaf99fb09379933d3f230b25c316e56af1155dcc43730b17f022b40c0c692a70"
+      }
     }
   },
   "migration": {
@@ -95709,6 +95773,26 @@
         "sha256": "faccda7e3991b2270ebc299bf51e3211bee8b45bf8ad62c6abdcb2f1e1d7fa0e",
         "reviewed_at": "2026-12-13T06:52:19.690586+00:00",
         "operation_id": "muse-intake-20261213-mit-riemann-check-review-3203"
+      }
+    ],
+    "745:1": [
+      {
+        "reference": {
+          "id": 745,
+          "revision": 1,
+          "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: a Codex usage-limits story. Same logic as Diego's Claude Code rule (2026-12-07): normal people do not use it, you need to be at least a vibe coder, so ds:true. muse-intake 2026-12-13: submitted by Diego via the @thsottiaux tweet. Verified against Limit Digest and Help Center coverage of the 3x limits. Image is the first Google Images result for 'ChatGPT Codex', WEBP 2000x1000.",
+            "evidence_sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
+          }
+        },
+        "sha256": "eaf99fb09379933d3f230b25c316e56af1155dcc43730b17f022b40c0c692a70",
+        "reviewed_at": "2026-12-13T06:55:27.044880+00:00",
+        "operation_id": "muse-intake-20261213-astra-3x-permanent-review-5113"
       }
     ]
   }
