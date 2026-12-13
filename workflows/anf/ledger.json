@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2305,
-  "updated_at": "2026-12-13T06:55:27.044880+00:00",
-  "next_id": 746,
+  "generation": 2308,
+  "updated_at": "2026-12-13T06:58:26.042587+00:00",
+  "next_id": 747,
   "records": [
     {
       "id": 1,
@@ -9912,6 +9912,19 @@
           "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d",
           "source": "Limit Digest",
           "request_id": "muse-intake-20261213-astra-3x-permanent",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 746,
+      "revisions": [
+        {
+          "created_at": "2026-12-13T06:58:25.671609+00:00",
+          "block": "Title: Terence Tao calls AI a cognitive Copernican revolution\nURL: https://aifrontierpost.com/articles/terence-tao-cognitive-copernican-revolution-world-science-festival/\nImage URL: https://www.newscientist.com/wp-content/uploads/2026/09/SEI_311503987.jpg?w=840\nSummary: Mathematician Terence Tao told Brian Greene at the World Science Festival that humanity is at the beginning of a cognitive Copernican revolution. Human intellect is no longer the center of the intellectual universe, and we now share the stage with a planet of AIs. Tao questioned whether asking if AI is conscious is even meaningful.",
+          "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5",
+          "source": "AI Frontier Post",
+          "request_id": "muse-intake-20261213-tao-copernican",
           "mode": "standard"
         }
       ]
@@ -21924,6 +21937,23 @@
           "id": 745,
           "revision": 1,
           "sha256": "4bb16099901e266bcdc500983d8e82784ecd0b00af579ae067ddc12d77a42c5d"
+        }
+      ]
+    },
+    "muse-intake-20261213-tao-copernican": {
+      "status": "finalized",
+      "received_at": "2026-12-13T06:58:25.276555+00:00",
+      "received_sequence": 680,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-13T06:58:25.671609+00:00",
+      "records": [
+        {
+          "id": 746,
+          "revision": 1,
+          "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5"
         }
       ]
     }
@@ -77983,6 +78013,40 @@
         },
         "editorial_sha256": "eaf99fb09379933d3f230b25c316e56af1155dcc43730b17f022b40c0c692a70"
       }
+    },
+    "muse-intake-20261213-tao-copernican-receive-7147": {
+      "sha256": "b2585133e3eec7b0c7684f933c367b1f6d6a599c6627728c8f4592caf84deb0c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-tao-copernican"
+      }
+    },
+    "muse-intake-20261213-tao-copernican-finalize-6968": {
+      "sha256": "7fea694890ec76ee012110623550f17e05e0c8941bda8b069e0ef4e3b65ed678",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-tao-copernican",
+        "records": [
+          {
+            "id": 746,
+            "revision": 1,
+            "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-tao-copernican-review-5285": {
+      "sha256": "f5b4ebc84afe2f778cc6f4e0cf47a573df713babdea5d692ebd80678072e2051",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 746,
+          "revision": 1,
+          "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5"
+        },
+        "editorial_sha256": "60ff3b5a0f6e0be99e3a275972fe32a051391a7ff0e0b2d739272ba3bb3d981b"
+      }
     }
   },
   "migration": {
@@ -95793,6 +95857,26 @@
         "sha256": "eaf99fb09379933d3f230b25c316e56af1155dcc43730b17f022b40c0c692a70",
         "reviewed_at": "2026-12-13T06:55:27.044880+00:00",
         "operation_id": "muse-intake-20261213-astra-3x-permanent-review-5113"
+      }
+    ],
+    "746:1": [
+      {
+        "reference": {
+          "id": 746,
+          "revision": 1,
+          "sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a prominent mathematician's view on AI and human intellect, reported for a general audience. muse-intake 2026-12-13: submitted by Diego via the @vitrupo tweet. Verified against the World Science Festival page and AI Frontier Post. Image is a Google Images result for 'Terence Tao', JPEG 840x560.",
+            "evidence_sha256": "820fad8b23bd10aa0c6e5db12ec78c8eda7decea054396c5260429abeb5766f5"
+          }
+        },
+        "sha256": "60ff3b5a0f6e0be99e3a275972fe32a051391a7ff0e0b2d739272ba3bb3d981b",
+        "reviewed_at": "2026-12-13T06:58:26.042587+00:00",
+        "operation_id": "muse-intake-20261213-tao-copernican-review-5285"
       }
     ]
   }
