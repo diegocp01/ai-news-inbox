@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2310,
-  "updated_at": "2026-12-13T21:08:52.778000+00:00",
+  "generation": 2311,
+  "updated_at": "2026-12-13T21:09:12.668000+00:00",
   "next_id": 748,
   "records": [
     {
@@ -78099,6 +78099,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-618f45d1d2294ca7b53a0b13-review_record": {
+      "sha256": "11ec0dec983d65a98b8202f6afd72e00dac8fb4e34aecadc82210a85d4a62598",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 747,
+          "revision": 1,
+          "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6"
+        },
+        "editorial_sha256": "46bad452bc89057c68ee17bb2603b7e8557cd7aec8d9c799d6e8ef3c1c6755fd"
+      }
     }
   },
   "migration": {
@@ -95929,6 +95941,26 @@
         "sha256": "60ff3b5a0f6e0be99e3a275972fe32a051391a7ff0e0b2d739272ba3bb3d981b",
         "reviewed_at": "2026-12-13T06:58:26.042587+00:00",
         "operation_id": "muse-intake-20261213-tao-copernican-review-5285"
+      }
+    ],
+    "747:1": [
+      {
+        "reference": {
+          "id": 747,
+          "revision": 1,
+          "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The working paper models AI R&D feedback using a capabilities index and sensitivity to compute assumptions across 219 scenarios.",
+            "evidence_sha256": "992cb94c151d463f59f10443178c204ef785f6fc8c4a828fc4224d5471c6ed4e"
+          }
+        },
+        "sha256": "46bad452bc89057c68ee17bb2603b7e8557cd7aec8d9c799d6e8ef3c1c6755fd",
+        "reviewed_at": "2026-12-13T21:09:12.668000+00:00",
+        "operation_id": "dot-618f45d1d2294ca7b53a0b13-review_record"
       }
     ]
   }
