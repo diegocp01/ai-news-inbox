@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2317,
-  "updated_at": "2026-12-14T01:49:40.249001+00:00",
-  "next_id": 750,
+  "generation": 2320,
+  "updated_at": "2026-12-14T02:15:52.823392+00:00",
+  "next_id": 751,
   "records": [
     {
       "id": 1,
@@ -9964,6 +9964,19 @@
           "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091",
           "source": "Evolving AI Instagram post",
           "request_id": "muse-intake-20261213-astra-keystroke-typing",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 750,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T02:15:52.471700+00:00",
+          "block": "Title: AI biology releases pile up within a single week\nURL: https://dealroom.co/news/x-2132132819547865108-biology-is-moving-at-software-speed-a-week-of-ai-for-science-releases-fr/\nImage URL: https://www.orbion.life/blog/how-many-homologs-does-alphafold-need-msa-depth-orphan-proteins-and-single-sequence-prediction/cover.webp\nSummary: A widely shared roundup lists a week of AI biology releases, including OpenAI rebuilding 3D protein maps from microscope videos in hours, Apple predicting protein structures up to 10 times faster, DeepMind mapping over 150 million cellular switches, and Meta open-sourcing a brain-recording model trained on 113,000 hours of data.",
+          "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed",
+          "source": "Dealroom",
+          "request_id": "muse-intake-20261213-biology-week",
           "mode": "standard"
         }
       ]
@@ -22044,6 +22057,23 @@
           "id": 749,
           "revision": 1,
           "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
+        }
+      ]
+    },
+    "muse-intake-20261213-biology-week": {
+      "status": "finalized",
+      "received_at": "2026-12-14T02:15:52.068132+00:00",
+      "received_sequence": 684,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T02:15:52.471700+00:00",
+      "records": [
+        {
+          "id": 750,
+          "revision": 1,
+          "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
         }
       ]
     }
@@ -78239,6 +78269,40 @@
         },
         "editorial_sha256": "dfaadbc26506beef1c61074d0208481ade5c16130d2821b13a3611c1f604ce38"
       }
+    },
+    "muse-intake-20261213-biology-week-receive-7064": {
+      "sha256": "41068854dc9ba74eee2b85a897e4d38aea130e253bb7e67ef0bc8fa1bdb56460",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-biology-week"
+      }
+    },
+    "muse-intake-20261213-biology-week-finalize-7600": {
+      "sha256": "d8ecb5de09c5b8ba6ce9e8c2260b861e4321f014255241de6e43d7f96bd66fd8",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-biology-week",
+        "records": [
+          {
+            "id": 750,
+            "revision": 1,
+            "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-biology-week-review-1181": {
+      "sha256": "39167fcff54d0da788e7aabd8b438684d3d1c9b3e4c25f6e149a26f7619b19e0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 750,
+          "revision": 1,
+          "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
+        },
+        "editorial_sha256": "a90444131b4c48ca000749f587c38d2708837d933c46dfad6ef7e7b9f565bf11"
+      }
     }
   },
   "migration": {
@@ -96129,6 +96193,26 @@
         "sha256": "dfaadbc26506beef1c61074d0208481ade5c16130d2821b13a3611c1f604ce38",
         "reviewed_at": "2026-12-14T01:49:40.249001+00:00",
         "operation_id": "muse-intake-20261213-astra-keystroke-typing-review-9462"
+      }
+    ],
+    "750:1": [
+      {
+        "reference": {
+          "id": 750,
+          "revision": 1,
+          "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a roundup of AI biology releases for a general audience; AI as instrument in biology. muse-intake 2026-12-13: submitted by Diego via the @swerdlin tweet. Verified against Dealroom's same-story roundup. Image is the second Google Images result for 'AI biology protein structure', WEBP 1376x768.",
+            "evidence_sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
+          }
+        },
+        "sha256": "a90444131b4c48ca000749f587c38d2708837d933c46dfad6ef7e7b9f565bf11",
+        "reviewed_at": "2026-12-14T02:15:52.823392+00:00",
+        "operation_id": "muse-intake-20261213-biology-week-review-1181"
       }
     ]
   }
