@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2339,
-  "updated_at": "2026-12-14T13:10:09.008579+00:00",
-  "next_id": 756,
+  "generation": 2342,
+  "updated_at": "2026-12-14T13:33:04.897364+00:00",
+  "next_id": 757,
   "records": [
     {
       "id": 1,
@@ -10044,6 +10044,19 @@
           "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06",
           "source": "ChainCatcher",
           "request_id": "muse-intake-20261214-deepseek-flash-1214",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 756,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T13:33:04.525881+00:00",
+          "block": "Title: PhD student claims he has completely solved JEPA\nURL: https://www.ainvest.com/news/the-jepa-breakthrough-has-no-code-the-world-model-bet-has-an-8-point-2-billion-price-tag-2612/\nImage URL: https://assets.eweek.com/uploads/2026/03/Yann_Lecun_during_a_conference_at_EPFL_Lausanne_5_october_2018.jpg?w=1024\nSummary: Zhejiang University PhD student Sun Junhan posted that he has completely solved JEPA, Yann LeCun's world-model architecture, and plans to open-source the work, drawing an emoji reply from LeCun. Sun previously published JEPA papers on representation collapse. As of December 14, no new paper, code or demo had appeared to support the claim.",
+          "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882",
+          "source": "AInvest",
+          "request_id": "muse-intake-20261214-jepa-sun-junhan",
           "mode": "standard"
         }
       ]
@@ -22215,6 +22228,23 @@
           "id": 755,
           "revision": 1,
           "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
+        }
+      ]
+    },
+    "muse-intake-20261214-jepa-sun-junhan": {
+      "status": "finalized",
+      "received_at": "2026-12-14T13:33:04.111001+00:00",
+      "received_sequence": 689,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T13:33:04.525881+00:00",
+      "records": [
+        {
+          "id": 756,
+          "revision": 1,
+          "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
         }
       ]
     }
@@ -79347,6 +79377,40 @@
           "planned_from_head": "11852d4cc96a0b0865edb3105db11cf1f65d120f"
         }
       }
+    },
+    "muse-intake-20261214-jepa-sun-junhan-receive-8531": {
+      "sha256": "26c272ffd2e1645c91a479831d122f83a2e2a008cb472f00c89ccc9ec7ff4b96",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-jepa-sun-junhan"
+      }
+    },
+    "muse-intake-20261214-jepa-sun-junhan-finalize-5720": {
+      "sha256": "decba0055183b50f4b73526cae085cc2191fc5027c28e61db960bb6b35aaca33",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-jepa-sun-junhan",
+        "records": [
+          {
+            "id": 756,
+            "revision": 1,
+            "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-jepa-sun-junhan-review-2460": {
+      "sha256": "faae9bc1db5bbde505d1e710f4c67413ec8c0e38a03000b9c83b972d882949c3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 756,
+          "revision": 1,
+          "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+        },
+        "editorial_sha256": "e2c217d63ac95da8ee8562b6010162ea441f2418a4e476de5cd3b43c43d106c0"
+      }
     }
   },
   "migration": {
@@ -97437,6 +97501,26 @@
         "sha256": "c860fd30d85086f74ebb2efb322792e6c29bc5cfc52475558c2eee7a4f0b1d23",
         "reviewed_at": "2026-12-14T13:04:09.249212+00:00",
         "operation_id": "muse-backfill-20261214-754-7021"
+      }
+    ],
+    "756:1": [
+      {
+        "reference": {
+          "id": 756,
+          "revision": 1,
+          "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: JEPA architecture research claim, ds:true per CS research rule. muse-intake 2026-12-14: submitted by Diego via @MaxForAI tweet. Verified against AInvest and Lookonchain coverage; claim unaccompanied by code or paper. Image first Google Images Yann LeCun JEPA, JPEG 1024x682.",
+            "evidence_sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+          }
+        },
+        "sha256": "e2c217d63ac95da8ee8562b6010162ea441f2418a4e476de5cd3b43c43d106c0",
+        "reviewed_at": "2026-12-14T13:33:04.897364+00:00",
+        "operation_id": "muse-intake-20261214-jepa-sun-junhan-review-2460"
       }
     ]
   }
