@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2320,
-  "updated_at": "2026-12-14T02:15:52.823392+00:00",
-  "next_id": 751,
+  "generation": 2323,
+  "updated_at": "2026-12-14T02:23:24.868831+00:00",
+  "next_id": 752,
   "records": [
     {
       "id": 1,
@@ -9977,6 +9977,19 @@
           "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed",
           "source": "Dealroom",
           "request_id": "muse-intake-20261213-biology-week",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 751,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T02:23:24.507389+00:00",
+          "block": "Title: Tesla drivers can now text through Grok in car\nURL: https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video\nImage URL: https://teslamagz.com/wp-content/uploads/2025/11/NewModelY_52-scaled.webp\nSummary: Tesla's 2026 Holiday Update lets Grok read and send text messages for drivers when their phone is connected by Bluetooth with Sync Messages on. Grok shows a draft card for confirmation before sending, and owners can also talk to their Grok Bots from the touchscreen. The update began reaching cars December 12.",
+          "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6",
+          "source": "Not a Tesla App",
+          "request_id": "muse-intake-20261213-tesla-grok-texts",
           "mode": "standard"
         }
       ]
@@ -22074,6 +22087,23 @@
           "id": 750,
           "revision": 1,
           "sha256": "8f31a07976dd84a0d3cebd754ebbed462749fa8c7d69b49416cd1f40e7ee45ed"
+        }
+      ]
+    },
+    "muse-intake-20261213-tesla-grok-texts": {
+      "status": "finalized",
+      "received_at": "2026-12-14T02:23:24.099395+00:00",
+      "received_sequence": 685,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T02:23:24.507389+00:00",
+      "records": [
+        {
+          "id": 751,
+          "revision": 1,
+          "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6"
         }
       ]
     }
@@ -78303,6 +78333,40 @@
         },
         "editorial_sha256": "a90444131b4c48ca000749f587c38d2708837d933c46dfad6ef7e7b9f565bf11"
       }
+    },
+    "muse-intake-20261213-tesla-grok-texts-receive-4868": {
+      "sha256": "8d6478c3cf52aae22fd4d5aa57ebc4e2a27b0154bd2b089b759803cd93a1f191",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-tesla-grok-texts"
+      }
+    },
+    "muse-intake-20261213-tesla-grok-texts-finalize-1083": {
+      "sha256": "d285e2a4af81f3d3d3d07e3ad5a4dd28df316accad540e2c68a07e3761161f63",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-tesla-grok-texts",
+        "records": [
+          {
+            "id": 751,
+            "revision": 1,
+            "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-tesla-grok-texts-review-3077": {
+      "sha256": "c7b38fd036f13ecd8461bcb7dbfd96c967a73f5ed3132098deb4b521b8ac935f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 751,
+          "revision": 1,
+          "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6"
+        },
+        "editorial_sha256": "5dcc3b3c52be83875003333c335b0b8444deb0d49d175d5d0e47758749d1a64c"
+      }
     }
   },
   "migration": {
@@ -96213,6 +96277,26 @@
         "sha256": "a90444131b4c48ca000749f587c38d2708837d933c46dfad6ef7e7b9f565bf11",
         "reviewed_at": "2026-12-14T02:15:52.823392+00:00",
         "operation_id": "muse-intake-20261213-biology-week-review-1181"
+      }
+    ],
+    "751:1": [
+      {
+        "reference": {
+          "id": 751,
+          "revision": 1,
+          "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer car feature reported for a general audience. muse-intake 2026-12-13: submitted by Diego via the @Kalshi tweet. Verified against Not a Tesla App and Teslarati coverage of the Holiday Update. Image is the first Google Images result for 'Tesla Grok car screen', WEBP 2560x1440.",
+            "evidence_sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6"
+          }
+        },
+        "sha256": "5dcc3b3c52be83875003333c335b0b8444deb0d49d175d5d0e47758749d1a64c",
+        "reviewed_at": "2026-12-14T02:23:24.868831+00:00",
+        "operation_id": "muse-intake-20261213-tesla-grok-texts-review-3077"
       }
     ]
   }
