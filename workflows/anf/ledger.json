@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2331,
-  "updated_at": "2026-12-14T12:52:58.158649+00:00",
+  "generation": 2337,
+  "updated_at": "2026-12-14T13:04:09.249212+00:00",
   "next_id": 756,
   "records": [
     {
@@ -78573,6 +78573,78 @@
         },
         "editorial_sha256": "0c9c4b0e9173d14142a562792a33143d794cc38180fb569392ec0b2973e0f826"
       }
+    },
+    "muse-backfill-20261214-732-7106": {
+      "sha256": "22569f6fa1f03a56b856f120b98dc766c5cb1baa4034de929288ad6140a74cc6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 732,
+          "revision": 1,
+          "sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453"
+        },
+        "editorial_sha256": "b879b7d1ba1734aa4163b67286d2ab510181797bdeaa9b8f337e4b20f114cd9f"
+      }
+    },
+    "muse-backfill-20261214-733-5934": {
+      "sha256": "2d5053d56874193f2efd2b4ec2a20c45d661a5a4d70938880011cd2155d682df",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 733,
+          "revision": 1,
+          "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+        },
+        "editorial_sha256": "86f4a6bdfba6993f9da5e7d205187978232227811a012135aaa21d1f8a8e10ba"
+      }
+    },
+    "muse-backfill-20261214-738-2677": {
+      "sha256": "5816d13c7e47f3e2a831366b79b00e65b1b87b947ee981475c463c6e812e9362",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 738,
+          "revision": 1,
+          "sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6"
+        },
+        "editorial_sha256": "7753660ce6cfd5e3295d4e9e59bc7c7d8c0082e01a6bbea90e78bdd4335cc236"
+      }
+    },
+    "muse-backfill-20261214-739-8773": {
+      "sha256": "686d828cb047b03ca30a18a9f26d43c37dafff51507e7cd7f2bbcc0cdf524d7c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 739,
+          "revision": 1,
+          "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+        },
+        "editorial_sha256": "9e7afdc311588034c7f6519fb79dac50042310f1205dcc244af3cc6d4e79165d"
+      }
+    },
+    "muse-backfill-20261214-753-3656": {
+      "sha256": "b7d245ad5e335e4f327cf462ba5ceb04ab98b733a1fcf411cd763b40098a89eb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 753,
+          "revision": 1,
+          "sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1"
+        },
+        "editorial_sha256": "60f8f1f9d50b699369c122c7c7f7b3e1d31c0b562520b5171b2dbeca3056e9a7"
+      }
+    },
+    "muse-backfill-20261214-754-7021": {
+      "sha256": "a7f600603825255b14bd7c8cce5fcadcf6405800936caf02e004ce012be0bb75",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 754,
+          "revision": 1,
+          "sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae"
+        },
+        "editorial_sha256": "c860fd30d85086f74ebb2efb322792e6c29bc5cfc52475558c2eee7a4f0b1d23"
+      }
     }
   },
   "migration": {
@@ -96543,6 +96615,126 @@
         "sha256": "0c9c4b0e9173d14142a562792a33143d794cc38180fb569392ec0b2973e0f826",
         "reviewed_at": "2026-12-14T12:52:58.158649+00:00",
         "operation_id": "muse-intake-20261214-deepseek-flash-1214-review-0255"
+      }
+    ],
+    "732:1": [
+      {
+        "reference": {
+          "id": 732,
+          "revision": 1,
+          "sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, citing his role in AI development, with criticism from former employees and early investors over Anthropic's safety promises. This is a magazine profile and industry story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "41c6ef76059ff3516736657630cd6af0fb93c520c19d7cf07a6dc6b1a9806453"
+          }
+        },
+        "sha256": "b879b7d1ba1734aa4163b67286d2ab510181797bdeaa9b8f337e4b20f114cd9f",
+        "reviewed_at": "2026-12-14T13:04:07.350781+00:00",
+        "operation_id": "muse-backfill-20261214-732-7106"
+      }
+    ],
+    "733:1": [
+      {
+        "reference": {
+          "id": 733,
+          "revision": 1,
+          "sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic removed Claude Duet's waitlist in more than 150 countries for Pro, Max and Ultra subscribers, with team access scheduled for December 17. This is a proprietary assistant product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "b4eb51fb9f6162d94461fe79e147cde03a48efb163d31ebce056364b32e5b037"
+          }
+        },
+        "sha256": "86f4a6bdfba6993f9da5e7d205187978232227811a012135aaa21d1f8a8e10ba",
+        "reviewed_at": "2026-12-14T13:04:07.746681+00:00",
+        "operation_id": "muse-backfill-20261214-733-5934"
+      }
+    ],
+    "738:1": [
+      {
+        "reference": {
+          "id": 738,
+          "revision": 1,
+          "sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Xiaomi and Shanghai Jiao Tong University researchers report that an expert-sharing loop improves a 700B-parameter model's agent benchmark results while adding 0.74% parameters and generating 11-36% fewer tokens per rollout. This is an arXiv computer science paper about model architecture and parameters, so it is technical/research. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "428eb54084462b97f69f9a71826dbfb77e4fb5fb9983a6b86361c64dad3aeef6"
+          }
+        },
+        "sha256": "7753660ce6cfd5e3295d4e9e59bc7c7d8c0082e01a6bbea90e78bdd4335cc236",
+        "reviewed_at": "2026-12-14T13:04:08.129275+00:00",
+        "operation_id": "muse-backfill-20261214-738-2677"
+      }
+    ],
+    "739:1": [
+      {
+        "reference": {
+          "id": 739,
+          "revision": 1,
+          "sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The OpticsLab authors introduce 20 simulated optics laboratories and grade 18 evaluated models across 200 tasks, with the strongest passing 55% under strict calibration requirements. This is an arXiv agent benchmark and evaluation artifact, so it is technical/research. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "baf2b7b6513d6af14c1818dc601c38350623eb0710c1de9d211a010f7776f5f5"
+          }
+        },
+        "sha256": "9e7afdc311588034c7f6519fb79dac50042310f1205dcc244af3cc6d4e79165d",
+        "reviewed_at": "2026-12-14T13:04:08.499975+00:00",
+        "operation_id": "muse-backfill-20261214-739-8773"
+      }
+    ],
+    "753:1": [
+      {
+        "reference": {
+          "id": 753,
+          "revision": 1,
+          "sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI released GPT-6.3 Astra with direct audio and video understanding and a Persistent mode that can work independently for hours. This is a proprietary flagship model release for a general audience, matching record 736's general label for the same Astra launch, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1"
+          }
+        },
+        "sha256": "60f8f1f9d50b699369c122c7c7f7b3e1d31c0b562520b5171b2dbeca3056e9a7",
+        "reviewed_at": "2026-12-14T13:04:08.879197+00:00",
+        "operation_id": "muse-backfill-20261214-753-3656"
+      }
+    ],
+    "754:1": [
+      {
+        "reference": {
+          "id": 754,
+          "revision": 1,
+          "sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Meta researchers introduced Universal Brain Model, processing five types of brain recordings, with a Brain Perception Decoder reconstructing video, sound and language from functional MRI, published as an open GitHub repository. This is an open model and code release, so it is technical/research, consistent with shipped record 721 on the same model. muse-compile-backfill 2026-12-14: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae"
+          }
+        },
+        "sha256": "c860fd30d85086f74ebb2efb322792e6c29bc5cfc52475558c2eee7a4f0b1d23",
+        "reviewed_at": "2026-12-14T13:04:09.249212+00:00",
+        "operation_id": "muse-backfill-20261214-754-7021"
       }
     ]
   }
