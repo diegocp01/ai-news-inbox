@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2328,
-  "updated_at": "2026-12-14T12:44:22.993638+00:00",
-  "next_id": 755,
+  "generation": 2331,
+  "updated_at": "2026-12-14T12:52:58.158649+00:00",
+  "next_id": 756,
   "records": [
     {
       "id": 1,
@@ -10032,6 +10032,19 @@
           "request_id": "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 755,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T12:52:57.804711+00:00",
+          "block": "Title: DeepSeek updates V4.1 Flash with stronger agent skills\nURL: https://www.chaincatcher.com/en/article/2312805\nImage URL: https://hoanghamobile.com/tin-tuc/wp-content/uploads/2025/04/deepseek-la-gi-6.jpg\nSummary: DeepSeek released V4.1-Flash-1214 across web, app and API with unchanged calling method and pricing through deepseek-flash. The update targets autonomous computer use and long complex tasks, scoring 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1 in DeepSeek's table. Parallel tool calls cut waiting time at similar output length.",
+          "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06",
+          "source": "ChainCatcher",
+          "request_id": "muse-intake-20261214-deepseek-flash-1214",
+          "mode": "standard"
         }
       ]
     }
@@ -22185,6 +22198,23 @@
           "id": 752,
           "revision": 1,
           "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+        }
+      ]
+    },
+    "muse-intake-20261214-deepseek-flash-1214": {
+      "status": "finalized",
+      "received_at": "2026-12-14T12:52:57.412187+00:00",
+      "received_sequence": 688,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T12:52:57.804711+00:00",
+      "records": [
+        {
+          "id": 755,
+          "revision": 1,
+          "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
         }
       ]
     }
@@ -78509,6 +78539,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261214-deepseek-flash-1214-receive-8328": {
+      "sha256": "c76793b9b8578780e3a3ba696c986f76b436967dfa30dfbc4ab06555ba387449",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-deepseek-flash-1214"
+      }
+    },
+    "muse-intake-20261214-deepseek-flash-1214-finalize-9929": {
+      "sha256": "fe701ac6b186995013438dad2d8b1991b0ba7344eff090180c5ca7f6d8c3ac8e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-deepseek-flash-1214",
+        "records": [
+          {
+            "id": 755,
+            "revision": 1,
+            "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-deepseek-flash-1214-review-0255": {
+      "sha256": "dac89c2d7d0733c57d8d019e43117652844c42bcaa0d0dbc8f459a590c8717ca",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 755,
+          "revision": 1,
+          "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
+        },
+        "editorial_sha256": "0c9c4b0e9173d14142a562792a33143d794cc38180fb569392ec0b2973e0f826"
+      }
     }
   },
   "migration": {
@@ -96459,6 +96523,26 @@
         "sha256": "8b5e1f70f19ce3c73ec96380fd292904233a152ef6d6a4bab2a0406e6d95df01",
         "reviewed_at": "2026-12-14T12:41:59.297795+00:00",
         "operation_id": "muse-intake-20261214-ai-job-applications-review-6184"
+      }
+    ],
+    "755:1": [
+      {
+        "reference": {
+          "id": 755,
+          "revision": 1,
+          "sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: open model update with agent benchmarks, ds:true per open model rule. muse-intake 2026-12-14: submitted by Diego via @deepseek_ai tweet. Verified against ChainCatcher and model card benchmarks. Image first Google Images DeepSeek AI, JPEG 800x450.",
+            "evidence_sha256": "22d30bc3106c4711de035be5c22e36397b57ac38a1355a7a618425c4594cef06"
+          }
+        },
+        "sha256": "0c9c4b0e9173d14142a562792a33143d794cc38180fb569392ec0b2973e0f826",
+        "reviewed_at": "2026-12-14T12:52:58.158649+00:00",
+        "operation_id": "muse-intake-20261214-deepseek-flash-1214-review-0255"
       }
     ]
   }
