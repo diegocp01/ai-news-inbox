@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2353,
-  "updated_at": "2026-12-14T18:45:02.569676+00:00",
-  "next_id": 760,
+  "generation": 2356,
+  "updated_at": "2026-12-14T18:51:01.813391+00:00",
+  "next_id": 761,
   "records": [
     {
       "id": 1,
@@ -10096,6 +10096,19 @@
           "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21",
           "source": "Claude",
           "request_id": "muse-intake-20261214-claude-home-screen-widgets",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 760,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T18:51:01.458233+00:00",
+          "block": "Title: ChatGPT merges Chat and Work into one experience\nURL: https://nerds.xyz/2026/12/openai-chatgpt-work-codex-shared-usage-limits/\nImage URL: https://www.rse-magazine.com/wp-content/uploads/2025/04/chatgpt-openai-confidentialitC3A9-1536x901.jpeg\nSummary: OpenAI is merging ChatGPT's Chat and Work tabs into one conversation, so users can go from a quick question to building a site, creating slides or acting on the web without switching. On Instant, ChatGPT can apply higher reasoning automatically for complex tasks. ChatGPT and Codex now share one usage allowance, while Instant text chats stay unlimited.",
+          "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803",
+          "source": "Nerds.xyz",
+          "request_id": "muse-intake-20261214-chatgpt-chat-work-merge",
           "mode": "standard"
         }
       ]
@@ -22335,6 +22348,23 @@
           "id": 759,
           "revision": 1,
           "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+        }
+      ]
+    },
+    "muse-intake-20261214-chatgpt-chat-work-merge": {
+      "status": "finalized",
+      "received_at": "2026-12-14T18:51:01.087935+00:00",
+      "received_sequence": 693,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T18:51:01.458233+00:00",
+      "records": [
+        {
+          "id": 760,
+          "revision": 1,
+          "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
         }
       ]
     }
@@ -79663,6 +79693,40 @@
         },
         "editorial_sha256": "2862a39bda262d8aedb6a267f17979b452b334eeaa3ce503e037323223090ac0"
       }
+    },
+    "muse-intake-20261214-chatgpt-chat-work-merge-receive-1986": {
+      "sha256": "6e7c88e6f3e6a2c9131323f85ef278cc2a5fcfe8e6a8a335ab69ec06600aaf72",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-chatgpt-chat-work-merge"
+      }
+    },
+    "muse-intake-20261214-chatgpt-chat-work-merge-finalize-2327": {
+      "sha256": "792bf2cf2c8bf73f3659e909ff1ea0e16023934fb062df09e600346aef4aa776",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-chatgpt-chat-work-merge",
+        "records": [
+          {
+            "id": 760,
+            "revision": 1,
+            "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-chatgpt-chat-work-merge-review-6867": {
+      "sha256": "9591d3b58e6c8508555e261c49efe049f592b0ddf8150f1dbecf0e13cad8a64d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 760,
+          "revision": 1,
+          "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+        },
+        "editorial_sha256": "eb6f71fd1197bf47ac2115043435121d32ad91d0bb8a2b342e4d10c4d3c55f2b"
+      }
     }
   },
   "migration": {
@@ -97833,6 +97897,26 @@
         "sha256": "2862a39bda262d8aedb6a267f17979b452b334eeaa3ce503e037323223090ac0",
         "reviewed_at": "2026-12-14T18:45:02.569676+00:00",
         "operation_id": "muse-intake-20261214-claude-home-screen-widgets-review-6047"
+      }
+    ],
+    "760:1": [
+      {
+        "reference": {
+          "id": 760,
+          "revision": 1,
+          "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer ChatGPT product change. muse-intake 2026-12-14: submitted by Diego via @ChatGPT tweet. Verified against release notes coverage. Image ChatGPT phone JPEG 1536x901.",
+            "evidence_sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+          }
+        },
+        "sha256": "eb6f71fd1197bf47ac2115043435121d32ad91d0bb8a2b342e4d10c4d3c55f2b",
+        "reviewed_at": "2026-12-14T18:51:01.813391+00:00",
+        "operation_id": "muse-intake-20261214-chatgpt-chat-work-merge-review-6867"
       }
     ]
   }
