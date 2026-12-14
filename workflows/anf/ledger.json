@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2350,
-  "updated_at": "2026-12-14T14:38:58.169721+00:00",
-  "next_id": 759,
+  "generation": 2353,
+  "updated_at": "2026-12-14T18:45:02.569676+00:00",
+  "next_id": 760,
   "records": [
     {
       "id": 1,
@@ -10083,6 +10083,19 @@
           "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800",
           "source": "EVX News",
           "request_id": "muse-intake-20261214-grok-bots-tesla-30-plan",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 759,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T18:45:02.186104+00:00",
+          "block": "Title: Claude builds custom Home Screen widgets in beta\nURL: https://claude.com/resources/articles/make-widgets\nImage URL: https://www.engadget.com/img/gallery/anthropic-hit-with-lawsuit-over-its-claude-max-usage-limits/intro-1781707030.webp\nSummary: Anthropic's Claude can now build custom Home Screen widgets on iOS and Android from a plain description, like meeting notes or a pickleball scoreboard. Widgets can pull from one connected app or approved websites and refresh every 15 to 60 minutes. The beta is live for Pro, Max and Ultra plans.",
+          "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21",
+          "source": "Claude",
+          "request_id": "muse-intake-20261214-claude-home-screen-widgets",
           "mode": "standard"
         }
       ]
@@ -22305,6 +22318,23 @@
           "id": 758,
           "revision": 1,
           "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+        }
+      ]
+    },
+    "muse-intake-20261214-claude-home-screen-widgets": {
+      "status": "finalized",
+      "received_at": "2026-12-14T18:45:01.771763+00:00",
+      "received_sequence": 692,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T18:45:02.186104+00:00",
+      "records": [
+        {
+          "id": 759,
+          "revision": 1,
+          "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
         }
       ]
     }
@@ -79599,6 +79629,40 @@
           "planned_from_head": "11852d4cc96a0b0865edb3105db11cf1f65d120f"
         }
       }
+    },
+    "muse-intake-20261214-claude-home-screen-widgets-receive-5062": {
+      "sha256": "0afad0d9431eff836bea9ac0307a0265dda985dc9051422d059e126c1fc6a53f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-claude-home-screen-widgets"
+      }
+    },
+    "muse-intake-20261214-claude-home-screen-widgets-finalize-1057": {
+      "sha256": "0c003a0b3c955dca5ae96edfa587ce8968572ec6040008b5bb454f2a632a4f9c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-claude-home-screen-widgets",
+        "records": [
+          {
+            "id": 759,
+            "revision": 1,
+            "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-claude-home-screen-widgets-review-6047": {
+      "sha256": "a5e7c9fa40bb4d7c7efbb0091b1b2e5d968ba0e3f29df128940c2641f46292c3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 759,
+          "revision": 1,
+          "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+        },
+        "editorial_sha256": "2862a39bda262d8aedb6a267f17979b452b334eeaa3ce503e037323223090ac0"
+      }
     }
   },
   "migration": {
@@ -97749,6 +97813,26 @@
         "sha256": "96b3e18ad6e50af95a3d763fa47a0335f69a48fb112fafb928d5e4e94f027ffc",
         "reviewed_at": "2026-12-14T14:26:31.499341+00:00",
         "operation_id": "muse-intake-20261214-grok-bots-tesla-30-plan-review-8639"
+      }
+    ],
+    "759:1": [
+      {
+        "reference": {
+          "id": 759,
+          "revision": 1,
+          "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer Claude product feature. muse-intake 2026-12-14: submitted by Diego via @claudeai tweet. Verified against Anthropic announcement. Image Claude icon home screen WEBP.",
+            "evidence_sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+          }
+        },
+        "sha256": "2862a39bda262d8aedb6a267f17979b452b334eeaa3ce503e037323223090ac0",
+        "reviewed_at": "2026-12-14T18:45:02.569676+00:00",
+        "operation_id": "muse-intake-20261214-claude-home-screen-widgets-review-6047"
       }
     ]
   }
