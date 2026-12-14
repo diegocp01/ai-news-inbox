@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2356,
-  "updated_at": "2026-12-14T18:51:01.813391+00:00",
-  "next_id": 761,
+  "generation": 2359,
+  "updated_at": "2026-12-14T18:54:05.531405+00:00",
+  "next_id": 762,
   "records": [
     {
       "id": 1,
@@ -10109,6 +10109,19 @@
           "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803",
           "source": "Nerds.xyz",
           "request_id": "muse-intake-20261214-chatgpt-chat-work-merge",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 761,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T18:54:05.163826+00:00",
+          "block": "Title: Google launches proactive Gemini agent in one thread\nURL: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/\nImage URL: https://static.android.com.pl/uploads/2025/07/google_gemini_AdobeStock_1571480679_Editorial_Use_Only-2048x1365.jpeg\nSummary: Google is rolling out a new Gemini agent that lives in one continuous conversation across mobile, web, macOS and Windows, typing or talking. It sends a morning rundown of priorities and schedule clashes, nudges only when something counts, and runs background web work in isolated virtual machines. It starts free in the US, Canada, Australia and South Korea.",
+          "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5",
+          "source": "Google",
+          "request_id": "muse-intake-20261214-gemini-agent",
           "mode": "standard"
         }
       ]
@@ -22365,6 +22378,23 @@
           "id": 760,
           "revision": 1,
           "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+        }
+      ]
+    },
+    "muse-intake-20261214-gemini-agent": {
+      "status": "finalized",
+      "received_at": "2026-12-14T18:54:04.761843+00:00",
+      "received_sequence": 694,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T18:54:05.163826+00:00",
+      "records": [
+        {
+          "id": 761,
+          "revision": 1,
+          "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
         }
       ]
     }
@@ -79727,6 +79757,40 @@
         },
         "editorial_sha256": "eb6f71fd1197bf47ac2115043435121d32ad91d0bb8a2b342e4d10c4d3c55f2b"
       }
+    },
+    "muse-intake-20261214-gemini-agent-receive-3503": {
+      "sha256": "3fa01c93342c552930871c442d845725f9da93553ec28758fdb383aeafcb93e2",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-gemini-agent"
+      }
+    },
+    "muse-intake-20261214-gemini-agent-finalize-3768": {
+      "sha256": "6b609a757de0c6e2ec3e72200bae17cd9b092726eaf5bb8aea3155d3b76714ac",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-gemini-agent",
+        "records": [
+          {
+            "id": 761,
+            "revision": 1,
+            "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-gemini-agent-review-6091": {
+      "sha256": "9b86177cfa0017020eaab3703d98028dd651c848c81a4ec85606358c383addff",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 761,
+          "revision": 1,
+          "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+        },
+        "editorial_sha256": "f0e6b3fc8f9fb502f1536b88df30568c740ac223ba78cb8b482ed43d2020ccd9"
+      }
     }
   },
   "migration": {
@@ -97917,6 +97981,26 @@
         "sha256": "eb6f71fd1197bf47ac2115043435121d32ad91d0bb8a2b342e4d10c4d3c55f2b",
         "reviewed_at": "2026-12-14T18:51:01.813391+00:00",
         "operation_id": "muse-intake-20261214-chatgpt-chat-work-merge-review-6867"
+      }
+    ],
+    "761:1": [
+      {
+        "reference": {
+          "id": 761,
+          "revision": 1,
+          "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer Gemini product launch. muse-intake 2026-12-14: submitted by Diego via @GeminiApp tweet. Verified against Google announcement and 9to5Google.",
+            "evidence_sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+          }
+        },
+        "sha256": "f0e6b3fc8f9fb502f1536b88df30568c740ac223ba78cb8b482ed43d2020ccd9",
+        "reviewed_at": "2026-12-14T18:54:05.531405+00:00",
+        "operation_id": "muse-intake-20261214-gemini-agent-review-6091"
       }
     ]
   }
