@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2345,
-  "updated_at": "2026-12-14T13:38:37.307031+00:00",
-  "next_id": 758,
+  "generation": 2348,
+  "updated_at": "2026-12-14T14:26:31.499341+00:00",
+  "next_id": 759,
   "records": [
     {
       "id": 1,
@@ -10070,6 +10070,19 @@
           "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a",
           "source": "FindGoodAI",
           "request_id": "muse-intake-20261214-deepseek-rsi-benchmarks",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 758,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T14:26:31.134694+00:00",
+          "block": "Title: Grok Bots reach Tesla screens on $30 plan\nURL: https://evxnews.com/tesla-holiday-update-2026-44-25-rollout-fsd-v15-1-1-home-garage/\nImage URL: https://teslamagz.com/wp-content/uploads/2025/11/NewModelY_52-scaled.webp\nSummary: Tesla's Holiday Update puts Grok Bots on the car touchscreen, with the most recently used bot in the status bar for direct talk and status checks. Grok Bot access comes with the $30 monthly Premium tier, so drivers no longer need the $300 SuperGrok Heavy plan to use their bots in the car. The update began rolling out December 12.",
+          "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800",
+          "source": "EVX News",
+          "request_id": "muse-intake-20261214-grok-bots-tesla-30-plan",
           "mode": "standard"
         }
       ]
@@ -22275,6 +22288,23 @@
           "id": 757,
           "revision": 1,
           "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+        }
+      ]
+    },
+    "muse-intake-20261214-grok-bots-tesla-30-plan": {
+      "status": "finalized",
+      "received_at": "2026-12-14T14:26:30.757718+00:00",
+      "received_sequence": 691,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T14:26:31.134694+00:00",
+      "records": [
+        {
+          "id": 758,
+          "revision": 1,
+          "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
         }
       ]
     }
@@ -79475,6 +79505,40 @@
         },
         "editorial_sha256": "c0b362597345c5f39fa077b205d07dae0bef4cf4d0000526bf32ad63440d8062"
       }
+    },
+    "muse-intake-20261214-grok-bots-tesla-30-plan-receive-1822": {
+      "sha256": "08d674c40056872721114a2df31efcaea4dad1493043d6fd98143c717628b660",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-grok-bots-tesla-30-plan"
+      }
+    },
+    "muse-intake-20261214-grok-bots-tesla-30-plan-finalize-6764": {
+      "sha256": "5a5aaef9f51281c3b1d30a359c9cd30c6470fa6d9be7a3478f2e77842b767a0d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-grok-bots-tesla-30-plan",
+        "records": [
+          {
+            "id": 758,
+            "revision": 1,
+            "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-grok-bots-tesla-30-plan-review-8639": {
+      "sha256": "7fc0939f005ac1a5530a6c47e05a10c2773a9af63879286696d8188615939377",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 758,
+          "revision": 1,
+          "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+        },
+        "editorial_sha256": "96b3e18ad6e50af95a3d763fa47a0335f69a48fb112fafb928d5e4e94f027ffc"
+      }
     }
   },
   "migration": {
@@ -97605,6 +97669,26 @@
         "sha256": "c0b362597345c5f39fa077b205d07dae0bef4cf4d0000526bf32ad63440d8062",
         "reviewed_at": "2026-12-14T13:38:37.307031+00:00",
         "operation_id": "muse-intake-20261214-deepseek-rsi-benchmarks-review-5885"
+      }
+    ],
+    "758:1": [
+      {
+        "reference": {
+          "id": 758,
+          "revision": 1,
+          "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer car feature and subscription pricing. muse-intake 2026-12-14: submitted by Diego via @elonmusk and @SawyerMerritt tweets, angle $300 Heavy no longer needed, $30 plan suffices. Verified Premium $30 includes Grok Bot per Gate and Grok docs. Image Tesla Grok screen WEBP 2560x1440.",
+            "evidence_sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+          }
+        },
+        "sha256": "96b3e18ad6e50af95a3d763fa47a0335f69a48fb112fafb928d5e4e94f027ffc",
+        "reviewed_at": "2026-12-14T14:26:31.499341+00:00",
+        "operation_id": "muse-intake-20261214-grok-bots-tesla-30-plan-review-8639"
       }
     ]
   }
