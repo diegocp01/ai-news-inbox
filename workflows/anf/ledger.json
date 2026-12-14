@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2361,
-  "updated_at": "2026-12-14T21:19:35.781638+00:00",
+  "generation": 2362,
+  "updated_at": "2026-12-14T21:19:37.078210+00:00",
   "next_id": 763,
   "records": [
     {
@@ -79843,6 +79843,18 @@
         ],
         "duplicates": []
       }
+    },
+    "a441e84673c6a731929d76a0e62dc07b0087f9bee95bbe6d3fcd27d9248b94df": {
+      "sha256": "bce9c54a4f93766cc12ac37f6d026b72235b9d57a790f47ee47ab25149f1cbb7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 762,
+          "revision": 1,
+          "sha256": "7dfdc5a115bbeb04a6480528db7a7944d95aab9a63eb0980b67eb5e6e5890a2e"
+        },
+        "editorial_sha256": "599f178c8c99ec62664e3084adaf0101f9a8aa0a192f579325b4dc154451b1f1"
+      }
     }
   },
   "migration": {
@@ -98053,6 +98065,26 @@
         "sha256": "f0e6b3fc8f9fb502f1536b88df30568c740ac223ba78cb8b482ed43d2020ccd9",
         "reviewed_at": "2026-12-14T18:54:05.531405+00:00",
         "operation_id": "muse-intake-20261214-gemini-agent-review-6091"
+      }
+    ],
+    "762:1": [
+      {
+        "reference": {
+          "id": 762,
+          "revision": 1,
+          "sha256": "7dfdc5a115bbeb04a6480528db7a7944d95aab9a63eb0980b67eb5e6e5890a2e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A government-backed consumer launch of free public AI agent services in South Korea. It is general-audience public-service and business news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "06cf4063befe4e59ae5bc48509cb333aabe4bb76a2bc0b56634c2a6d8f1f3245"
+          }
+        },
+        "sha256": "599f178c8c99ec62664e3084adaf0101f9a8aa0a192f579325b4dc154451b1f1",
+        "reviewed_at": "2026-12-14T21:19:37.078210+00:00",
+        "operation_id": "a441e84673c6a731929d76a0e62dc07b0087f9bee95bbe6d3fcd27d9248b94df"
       }
     ]
   }
