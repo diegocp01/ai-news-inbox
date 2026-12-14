@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2342,
-  "updated_at": "2026-12-14T13:33:04.897364+00:00",
-  "next_id": 757,
+  "generation": 2345,
+  "updated_at": "2026-12-14T13:38:37.307031+00:00",
+  "next_id": 758,
   "records": [
     {
       "id": 1,
@@ -10057,6 +10057,19 @@
           "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882",
           "source": "AInvest",
           "request_id": "muse-intake-20261214-jepa-sun-junhan",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 757,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T13:38:36.928723+00:00",
+          "block": "Title: DeepSeek benchmarks model skills for recursive self-improvement\nURL: https://www.findgoodai.com/deepseek-v4-1-flash-1214-computer-use-update/\nImage URL: https://hoanghamobile.com/tin-tuc/wp-content/uploads/2025/04/deepseek-la-gi-6.jpg\nSummary: DeepSeek says V4.1-Flash-1214 strengthens capabilities needed for its own training, including kernel development and framework design. On two internal benchmarks, it scored 48.1 percent on Internal-RSI-Infra-Bench and 65.3 percent on Internal-Ascend-Kernel-Bench, up from 41.5 and 50.0 percent for the prior version. The benchmarks are internal, with no public task sets.",
+          "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a",
+          "source": "FindGoodAI",
+          "request_id": "muse-intake-20261214-deepseek-rsi-benchmarks",
           "mode": "standard"
         }
       ]
@@ -22245,6 +22258,23 @@
           "id": 756,
           "revision": 1,
           "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+        }
+      ]
+    },
+    "muse-intake-20261214-deepseek-rsi-benchmarks": {
+      "status": "finalized",
+      "received_at": "2026-12-14T13:38:36.518142+00:00",
+      "received_sequence": 690,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T13:38:36.928723+00:00",
+      "records": [
+        {
+          "id": 757,
+          "revision": 1,
+          "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
         }
       ]
     }
@@ -79411,6 +79441,40 @@
         },
         "editorial_sha256": "e2c217d63ac95da8ee8562b6010162ea441f2418a4e476de5cd3b43c43d106c0"
       }
+    },
+    "muse-intake-20261214-deepseek-rsi-benchmarks-receive-4501": {
+      "sha256": "10c46f4124a399fa49acf107b9c4dccc9cddc95c8ec9fd7d44e0fe8f5197700a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-deepseek-rsi-benchmarks"
+      }
+    },
+    "muse-intake-20261214-deepseek-rsi-benchmarks-finalize-8369": {
+      "sha256": "388f20f5472fc5a47162047ae0bd24e68a2447346a46e6ead55a775a942fa285",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-deepseek-rsi-benchmarks",
+        "records": [
+          {
+            "id": 757,
+            "revision": 1,
+            "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-deepseek-rsi-benchmarks-review-5885": {
+      "sha256": "e316de63bd46262830194889df5fe5bf1a807ee89add558c613def1fa2ede4da",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 757,
+          "revision": 1,
+          "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+        },
+        "editorial_sha256": "c0b362597345c5f39fa077b205d07dae0bef4cf4d0000526bf32ad63440d8062"
+      }
     }
   },
   "migration": {
@@ -97521,6 +97585,26 @@
         "sha256": "e2c217d63ac95da8ee8562b6010162ea441f2418a4e476de5cd3b43c43d106c0",
         "reviewed_at": "2026-12-14T13:33:04.897364+00:00",
         "operation_id": "muse-intake-20261214-jepa-sun-junhan-review-2460"
+      }
+    ],
+    "757:1": [
+      {
+        "reference": {
+          "id": 757,
+          "revision": 1,
+          "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: internal agent benchmarks for training infrastructure, ds:true per benchmark rule. muse-intake 2026-12-14: submitted by Diego via @deepseek_ai RSI tweet. Verified against AlphaSignal and chart coverage of internal benchmarks. Image DeepSeek phone JPEG 800x450.",
+            "evidence_sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+          }
+        },
+        "sha256": "c0b362597345c5f39fa077b205d07dae0bef4cf4d0000526bf32ad63440d8062",
+        "reviewed_at": "2026-12-14T13:38:37.307031+00:00",
+        "operation_id": "muse-intake-20261214-deepseek-rsi-benchmarks-review-5885"
       }
     ]
   }
