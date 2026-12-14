@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2324,
-  "updated_at": "2026-12-14T12:36:27.702318+00:00",
-  "next_id": 752,
+  "generation": 2327,
+  "updated_at": "2026-12-14T12:41:59.297795+00:00",
+  "next_id": 753,
   "records": [
     {
       "id": 1,
@@ -9990,6 +9990,19 @@
           "sha256": "51b65dffe3ccae9b23ade36cd1626b49dfd10250d3c6ceb919fbe5a9cbe725a6",
           "source": "Not a Tesla App",
           "request_id": "muse-intake-20261213-tesla-grok-texts",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 752,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T12:41:58.932516+00:00",
+          "block": "Title: AI-written job applications push employers toward referrals\nURL: https://reason.com/2026/12/09/ai-is-making-it-harder-to-get-a-job-but-not-for-the-reason-you-think/\nImage URL: https://farzanatraining.com/wp-content/uploads/2022/03/R-49-1024x561.jpg\nSummary: MIT economists Whitney Zhang and Arjun Ramani find AI-written applications have eroded the signal employers use to screen candidates, pushing firms toward referrals, recruiters and harder interviews. Hires from online applications fell from 72 percent in 2023 to 59 percent in 2026. The authors estimate signal erosion explains about one-fifth of the entry-level hiring slowdown.",
+          "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808",
+          "source": "Reason",
+          "request_id": "muse-intake-20261214-ai-job-applications",
           "mode": "standard"
         }
       ]
@@ -22116,6 +22129,23 @@
       "trusted_route_sha256": null,
       "corrects_record_id": null,
       "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+    },
+    "muse-intake-20261214-ai-job-applications": {
+      "status": "finalized",
+      "received_at": "2026-12-14T12:41:58.529695+00:00",
+      "received_sequence": 687,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T12:41:58.932516+00:00",
+      "records": [
+        {
+          "id": 752,
+          "revision": 1,
+          "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+        }
+      ]
     }
   },
   "batches": {
@@ -78384,6 +78414,40 @@
         "status": "received",
         "request_id": "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e"
       }
+    },
+    "muse-intake-20261214-ai-job-applications-receive-0435": {
+      "sha256": "cb99310f50fad0044e35d4cc1b1c002a56b76cbcda841290473eaecd494d2ab7",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261214-ai-job-applications"
+      }
+    },
+    "muse-intake-20261214-ai-job-applications-finalize-6331": {
+      "sha256": "161d2f543d53d7156b1c489bbe3849d4130c2d3f51d9b5b14a0ade4a82df400d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261214-ai-job-applications",
+        "records": [
+          {
+            "id": 752,
+            "revision": 1,
+            "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261214-ai-job-applications-review-6184": {
+      "sha256": "2f7f8dd84b3a99d09dfbbf78236fa7c584e8ed36cca5ce5954e792aa3e4e1c51",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 752,
+          "revision": 1,
+          "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+        },
+        "editorial_sha256": "8b5e1f70f19ce3c73ec96380fd292904233a152ef6d6a4bab2a0406e6d95df01"
+      }
     }
   },
   "migration": {
@@ -96314,6 +96378,26 @@
         "sha256": "5dcc3b3c52be83875003333c335b0b8444deb0d49d175d5d0e47758749d1a64c",
         "reviewed_at": "2026-12-14T02:23:24.868831+00:00",
         "operation_id": "muse-intake-20261213-tesla-grok-texts-review-3077"
+      }
+    ],
+    "752:1": [
+      {
+        "reference": {
+          "id": 752,
+          "revision": 1,
+          "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: labor economics finding for a general audience. muse-intake 2026-12-14: submitted by Diego via the @Polymarket tweet citing a16z. Verified against Reason coverage of the MIT Adversarial Hiring paper. Image is first Google Images result for job application hiring, JPEG 1024x561.",
+            "evidence_sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
+          }
+        },
+        "sha256": "8b5e1f70f19ce3c73ec96380fd292904233a152ef6d6a4bab2a0406e6d95df01",
+        "reviewed_at": "2026-12-14T12:41:59.297795+00:00",
+        "operation_id": "muse-intake-20261214-ai-job-applications-review-6184"
       }
     ]
   }
