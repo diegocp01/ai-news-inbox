@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2314,
-  "updated_at": "2026-12-14T00:05:43.533325+00:00",
-  "next_id": 749,
+  "generation": 2317,
+  "updated_at": "2026-12-14T01:49:40.249001+00:00",
+  "next_id": 750,
   "records": [
     {
       "id": 1,
@@ -9951,6 +9951,19 @@
           "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76",
           "source": "LifeArchitect Memo",
           "request_id": "muse-intake-20261213-thompson-agi",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 749,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T01:49:39.891411+00:00",
+          "block": "Title: GPT-6.3 Astra reconstructs typed words from a phone video\nURL: https://thebenchmarque.com/articles/2026-12-13-gpt-6-3-astra-keystrokes-from-video-audio-side-channel-audit\nImage URL: https://thebenchmarque.com/covers/2026-12-13/gpt-6-3-astra-keystroke-video-audit.jpg\nSummary: A Reddit user says GPT-6.3 Astra reconstructed seven words he typed in a phone video with the keyboard out of frame, and redacted a fake password. The model credited keystroke sounds far more than finger movements, and it failed on a random letter string. Nobody has repeated the test with the audio removed.",
+          "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091",
+          "source": "Evolving AI Instagram post",
+          "request_id": "muse-intake-20261213-astra-keystroke-typing",
           "mode": "standard"
         }
       ]
@@ -22014,6 +22027,23 @@
           "id": 748,
           "revision": 1,
           "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
+        }
+      ]
+    },
+    "muse-intake-20261213-astra-keystroke-typing": {
+      "status": "finalized",
+      "received_at": "2026-12-14T01:49:39.499564+00:00",
+      "received_sequence": 683,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T01:49:39.891411+00:00",
+      "records": [
+        {
+          "id": 749,
+          "revision": 1,
+          "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
         }
       ]
     }
@@ -78175,6 +78205,40 @@
         },
         "editorial_sha256": "5065773c259316e1aac7decdec3b0b19852540dedf3c751160de9664e3a71eef"
       }
+    },
+    "muse-intake-20261213-astra-keystroke-typing-receive-2079": {
+      "sha256": "9675130c06f00f2d544973ee589d155e7b66bb74806f2e6e5e4d5475693c7d0b",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-astra-keystroke-typing"
+      }
+    },
+    "muse-intake-20261213-astra-keystroke-typing-finalize-8014": {
+      "sha256": "8f2068f3b911677676cd6240370beb55a08af8b309364c12e1d8543d64d0e735",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-astra-keystroke-typing",
+        "records": [
+          {
+            "id": 749,
+            "revision": 1,
+            "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-astra-keystroke-typing-review-9462": {
+      "sha256": "65fe079c047dc618f8fbced5eb4e43ad42dc26ff0e7fa9bfdd4f6be20c2bd9e8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 749,
+          "revision": 1,
+          "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
+        },
+        "editorial_sha256": "dfaadbc26506beef1c61074d0208481ade5c16130d2821b13a3611c1f604ce38"
+      }
     }
   },
   "migration": {
@@ -96045,6 +96109,26 @@
         "sha256": "5065773c259316e1aac7decdec3b0b19852540dedf3c751160de9664e3a71eef",
         "reviewed_at": "2026-12-14T00:05:43.533325+00:00",
         "operation_id": "muse-intake-20261213-thompson-agi-review-0455"
+      }
+    ],
+    "749:1": [
+      {
+        "reference": {
+          "id": 749,
+          "revision": 1,
+          "sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a viral user demo and privacy story about a flagship model, not an open model, CS paper, API, parameter release, STT/TTS launch, Claude Code story, or agent benchmark. Per Diego's DS rules this is a general news story, like the BBC jailbreak record 696. muse-intake 2026-12-13: submitted by Diego via Instagram link (@evolving.ai p/Dg5EXcBgNPY, Dec 13 06:14 ET, read via instagram-cli). URL is the first same-story article (The Benchmarque, Dec 13, read in full; corroborated by French Breaches and WhatTheFact). Image is the article's own cover, JPEG 1600x900, curl HTTP 200, sha256 ba33a81b. Ledger probe clean; no keystroke / typing-video matches in 748 records.",
+            "evidence_sha256": "3edba17a3f8f0e55e9fc63ee80a3e06d3b7883ad3e2fcb9ab00d5bb54aad0091"
+          }
+        },
+        "sha256": "dfaadbc26506beef1c61074d0208481ade5c16130d2821b13a3611c1f604ce38",
+        "reviewed_at": "2026-12-14T01:49:40.249001+00:00",
+        "operation_id": "muse-intake-20261213-astra-keystroke-typing-review-9462"
       }
     ]
   }
