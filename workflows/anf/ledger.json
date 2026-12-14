@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2327,
-  "updated_at": "2026-12-14T12:41:59.297795+00:00",
-  "next_id": 753,
+  "generation": 2328,
+  "updated_at": "2026-12-14T12:44:22.993638+00:00",
+  "next_id": 755,
   "records": [
     {
       "id": 1,
@@ -10004,6 +10004,34 @@
           "source": "Reason",
           "request_id": "muse-intake-20261214-ai-job-applications",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 753,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T12:44:22.993638+00:00",
+          "block": "Title: OpenAI Releases GPT-6.3 Astra with Audio and Video Understanding\nURL: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode\nImage URL: https://us1.discourse-cdn.com/openai1/original/4X/a/a/5/aa5fbfa4eaa8e416949718b8d0c331fb4e90fc78.png\nSummary: OpenAI released GPT-6.3 Astra with direct audio and video understanding. The company says its new Persistent mode can work independently for hours, sometimes longer than a day. In OpenAI’s internal test of difficult mathematical research problems, allowing up to 24 hours per problem raised the model’s score from 67.3% at maximum effort to 78.5%.",
+          "sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1",
+          "source": "venturebeat.com",
+          "request_id": "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 754,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T12:44:22.993638+00:00",
+          "block": "Title: Meta Researchers Reconstruct Movie Scenes From Brain Scans\nURL: https://github.com/facebookresearch/brain-perception-decoder\nImage URL: https://raw.githubusercontent.com/facebookresearch/brain-perception-decoder/main/assets/hero.webp\nSummary: Meta researchers introduced Universal Brain Model, which processes five types of brain recordings. Their Brain Perception Decoder builds on it to reconstruct video, sound and language from up to 30 seconds of functional MRI recorded while people watched movies. The researchers report that reconstructions often capture a scene’s gist but remain imperfect in images, audio and words.",
+          "sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae",
+          "source": "github.com",
+          "request_id": "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -22121,14 +22149,27 @@
       ]
     },
     "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-14T12:36:27.702318+00:00",
       "received_sequence": 686,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-14T12:44:22.993638+00:00",
+      "records": [
+        {
+          "id": 753,
+          "revision": 1,
+          "sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1"
+        },
+        {
+          "id": 754,
+          "revision": 1,
+          "sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae"
+        }
+      ]
     },
     "muse-intake-20261214-ai-job-applications": {
       "status": "finalized",
@@ -78447,6 +78488,26 @@
           "sha256": "5cf7e9475b458d1c800ea8cb0f68b86c391601775c550972008af1ecd08c9808"
         },
         "editorial_sha256": "8b5e1f70f19ce3c73ec96380fd292904233a152ef6d6a4bab2a0406e6d95df01"
+      }
+    },
+    "be4ee2ce1d314e9bad91fdc3d0941cc43b359714fe03c7b6ec6375cce6309e56": {
+      "sha256": "9376d803fa0f59d146ee447f8d5a19a44a76b8381d8e7ba3e341ab390b816058",
+      "result": {
+        "status": "finalized",
+        "request_id": "aa72a1aba6ca8caa753770c430c026d7e0f2056e3e1709f21c5ef1cbaeb0183e",
+        "records": [
+          {
+            "id": 753,
+            "revision": 1,
+            "sha256": "3f389d06369cbb6e0c29308da5cee8bfffb2179b52fd435b4e3d4f3c361f8dc1"
+          },
+          {
+            "id": 754,
+            "revision": 1,
+            "sha256": "b25e3df48b95ac51afc1c2d9578d1a50abcb724caf88fc00380376bd9fafb0ae"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
