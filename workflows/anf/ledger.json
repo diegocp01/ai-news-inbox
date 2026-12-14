@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2311,
-  "updated_at": "2026-12-13T21:09:12.668000+00:00",
-  "next_id": 748,
+  "generation": 2314,
+  "updated_at": "2026-12-14T00:05:43.533325+00:00",
+  "next_id": 749,
   "records": [
     {
       "id": 1,
@@ -9938,6 +9938,19 @@
           "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6",
           "source": "Anthropic",
           "request_id": "dot-618f45d1d2294ca7b53a0b13",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 748,
+      "revisions": [
+        {
+          "created_at": "2026-12-14T00:05:43.174619+00:00",
+          "block": "Title: Alan Thompson declares AGI reached in December 2026\nURL: https://lifearchitect.substack.com/p/agi-100\nImage URL: https://s10251.pcdn.co/wp-content/uploads/2023/10/20231020-secretman-agi-prediction-graph.png\nSummary: AI researcher Alan Thompson says his conservative countdown to AGI reached 100% in December 2026, defining AGI as a machine performing at the level of an average human. On Dan Hendrycks' stricter framework he scored GPT-6.2 at 97% and Claude Opus 5.5 at 94%. The framework's authors have not published scores for newer models.",
+          "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76",
+          "source": "LifeArchitect Memo",
+          "request_id": "muse-intake-20261213-thompson-agi",
           "mode": "standard"
         }
       ]
@@ -21984,6 +21997,23 @@
           "id": 747,
           "revision": 1,
           "sha256": "e5b0899ee28285672538969150292e2776834b82cdb338e49ad143a7f83dc7d6"
+        }
+      ]
+    },
+    "muse-intake-20261213-thompson-agi": {
+      "status": "finalized",
+      "received_at": "2026-12-14T00:05:42.789126+00:00",
+      "received_sequence": 682,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-14T00:05:43.174619+00:00",
+      "records": [
+        {
+          "id": 748,
+          "revision": 1,
+          "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
         }
       ]
     }
@@ -78111,6 +78141,40 @@
         },
         "editorial_sha256": "46bad452bc89057c68ee17bb2603b7e8557cd7aec8d9c799d6e8ef3c1c6755fd"
       }
+    },
+    "muse-intake-20261213-thompson-agi-receive-9443": {
+      "sha256": "137695904599f0ee5f0a4cd9d8cc50ad8ef74996555874d17df9b822d67c7797",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261213-thompson-agi"
+      }
+    },
+    "muse-intake-20261213-thompson-agi-finalize-0478": {
+      "sha256": "d595f4022ca848dea46f15bfe5b821717f292815ed1343033b2b02b43b16a32a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261213-thompson-agi",
+        "records": [
+          {
+            "id": 748,
+            "revision": 1,
+            "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261213-thompson-agi-review-0455": {
+      "sha256": "577e04205bbc88b8e31f53ab582f3dec441eade6a972651ddfbf75784dec039b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 748,
+          "revision": 1,
+          "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
+        },
+        "editorial_sha256": "5065773c259316e1aac7decdec3b0b19852540dedf3c751160de9664e3a71eef"
+      }
     }
   },
   "migration": {
@@ -95961,6 +96025,26 @@
         "sha256": "46bad452bc89057c68ee17bb2603b7e8557cd7aec8d9c799d6e8ef3c1c6755fd",
         "reviewed_at": "2026-12-13T21:09:12.668000+00:00",
         "operation_id": "dot-618f45d1d2294ca7b53a0b13-review_record"
+      }
+    ],
+    "748:1": [
+      {
+        "reference": {
+          "id": 748,
+          "revision": 1,
+          "sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a prominent researcher's AGI claim reported for a general audience, headline attributes the claim to Thompson. muse-intake 2026-12-13: submitted by Diego via the @kimmonismus tweet. Verified against Thompson's Memo on Substack. Image is the first Google Images result for 'Alan Thompson LifeArchitect AGI', PNG 1415x817.",
+            "evidence_sha256": "efa56143bc89520178dc5e2c506cf6b4550eb04717338142c222f81653314d76"
+          }
+        },
+        "sha256": "5065773c259316e1aac7decdec3b0b19852540dedf3c751160de9664e3a71eef",
+        "reviewed_at": "2026-12-14T00:05:43.533325+00:00",
+        "operation_id": "muse-intake-20261213-thompson-agi-review-0455"
       }
     ]
   }
