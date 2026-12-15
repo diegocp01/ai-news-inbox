@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2369,
-  "updated_at": "2026-12-15T03:57:12.180725+00:00",
-  "next_id": 765,
+  "generation": 2370,
+  "updated_at": "2026-12-15T03:57:35.247183+00:00",
+  "next_id": 766,
   "records": [
     {
       "id": 1,
@@ -10161,6 +10161,19 @@
           "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad",
           "source": "MacRumors",
           "request_id": "eac709e393487254999f9892e56a19d7c573ad1dd85de86d25e0285a155371fb",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 765,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T03:57:35.247183+00:00",
+          "block": "Title: ChatGPT Dots Can Now Email Other People\nURL: \nImage URL: https://news.sulat.com/wp-content/uploads/2026/12/openai-dotmail-dot-address-format.png\nSummary: OpenAI is rolling out two-way Dotmail on ChatGPT Pro and Business. Dots can start email conversations and receive messages directly from other people. By default, the dot introduces itself and copies its owner on outgoing messages. Only the owner can assign new work or authorize a reply.",
+          "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa",
+          "source": "OpenAI",
+          "request_id": "2303551df26d3a0ea87afd53f3cca015923e13ba6612ec6cb6ecfc6329c6642e",
           "mode": "standard"
         }
       ]
@@ -22489,13 +22502,21 @@
       ]
     },
     "2303551df26d3a0ea87afd53f3cca015923e13ba6612ec6cb6ecfc6329c6642e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T03:57:12.180725+00:00",
       "received_sequence": 698,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T03:57:35.247183+00:00",
+      "records": [
+        {
+          "id": 765,
+          "revision": 1,
+          "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+        }
+      ]
     }
   },
   "batches": {
@@ -79998,6 +80019,21 @@
       "result": {
         "status": "received",
         "request_id": "2303551df26d3a0ea87afd53f3cca015923e13ba6612ec6cb6ecfc6329c6642e"
+      }
+    },
+    "11643f5e0b736ac1623c1bb4802e3f2d83e7ea885dbfc08188993312e8e933a7": {
+      "sha256": "b478d39ee0636b0ddf22f692a0e080aafa860cb4d09f223462e8a20e22797c2e",
+      "result": {
+        "status": "finalized",
+        "request_id": "2303551df26d3a0ea87afd53f3cca015923e13ba6612ec6cb6ecfc6329c6642e",
+        "records": [
+          {
+            "id": 765,
+            "revision": 1,
+            "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
