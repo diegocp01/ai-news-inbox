@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2379,
-  "updated_at": "2026-12-15T12:47:04.476611+00:00",
+  "generation": 2382,
+  "updated_at": "2026-12-15T13:03:10.807484+00:00",
   "next_id": 771,
   "records": [
     {
@@ -80277,6 +80277,42 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261215-768-3651": {
+      "sha256": "257378d65fbaa149e372a7afcd72cd063052987361b9c9edeaf55a91a410c21e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 768,
+          "revision": 1,
+          "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+        },
+        "editorial_sha256": "48768c4d8143872215befa8afd0102f13175f8ae6ee0e17aa17543a9cb50e822"
+      }
+    },
+    "muse-backfill-20261215-769-0752": {
+      "sha256": "e4a72d33632b68b7c7c787e57df4c878f04742dcc569f3d8b99c9fae2ae38f10",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 769,
+          "revision": 1,
+          "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+        },
+        "editorial_sha256": "3f36e44d8bb76b972372ba011a73f4d91cb163834d11d2dc387ecf784893c92b"
+      }
+    },
+    "muse-backfill-20261215-770-6745": {
+      "sha256": "320040beba3d74bbb24e9893560014422e228452dbe374600860b34a96f130f1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 770,
+          "revision": 1,
+          "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+        },
+        "editorial_sha256": "26ed004334441c75c95a4f78601c32fc97ab89a13f4fbc19e718caee6097f3f7"
+      }
     }
   },
   "migration": {
@@ -98607,6 +98643,66 @@
         "sha256": "31381e240029d4615b0ce89ad5c8019e0280a045af2bbd6f9ac5746d6c6c4eae",
         "reviewed_at": "2026-12-15T04:03:27.462299+00:00",
         "operation_id": "f06d52d6edee971cde169ecc317a302fcd925e873b1b01d3cd47cb943c2bdbdb"
+      }
+    ],
+    "768:1": [
+      {
+        "reference": {
+          "id": 768,
+          "revision": 1,
+          "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI launched Skydive, letting ChatGPT's Mac app control software through voice or text, clicking, typing and drawing guidance, rolling out to Business Premium users globally and Pro users outside the EEA, UK and Switzerland. This is a proprietary computer-use product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+          }
+        },
+        "sha256": "48768c4d8143872215befa8afd0102f13175f8ae6ee0e17aa17543a9cb50e822",
+        "reviewed_at": "2026-12-15T13:03:10.063597+00:00",
+        "operation_id": "muse-backfill-20261215-768-3651"
+      }
+    ],
+    "769:1": [
+      {
+        "reference": {
+          "id": 769,
+          "revision": 1,
+          "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic launched a beta letting Pro, Max and Ultra subscribers ask Claude to create custom home screen widgets for iPhone and Android, each using one connected app or approved websites. This is a proprietary assistant product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+          }
+        },
+        "sha256": "3f36e44d8bb76b972372ba011a73f4d91cb163834d11d2dc387ecf784893c92b",
+        "reviewed_at": "2026-12-15T13:03:10.440915+00:00",
+        "operation_id": "muse-backfill-20261215-769-0752"
+      }
+    ],
+    "770:1": [
+      {
+        "reference": {
+          "id": 770,
+          "revision": 1,
+          "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "DeepSeek released V4.1-Flash-1214, available to download and modify under the MIT license, with DeepSeek's own tests putting it ahead of Claude Opus 5.5 on one coding benchmark but behind on terminal, computer-use, math and science tasks. This is an open model release, so it is technical/research. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+          }
+        },
+        "sha256": "26ed004334441c75c95a4f78601c32fc97ab89a13f4fbc19e718caee6097f3f7",
+        "reviewed_at": "2026-12-15T13:03:10.807484+00:00",
+        "operation_id": "muse-backfill-20261215-770-6745"
       }
     ]
   }
