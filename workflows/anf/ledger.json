@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2435,
-  "updated_at": "2026-12-15T21:48:24.497173+00:00",
-  "next_id": 786,
+  "generation": 2436,
+  "updated_at": "2026-12-15T21:48:32.731401+00:00",
+  "next_id": 787,
   "records": [
     {
       "id": 1,
@@ -10445,6 +10445,19 @@
           "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce",
           "source": "Thijs",
           "request_id": "dot-thijs-astra-2132926162313920640",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 786,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T21:48:32.731401+00:00",
+          "block": "Title: Dotmail rolls out to ChatGPT Plus and can email other people\nURL: https://digialps.com/chatgpt-dotmail-what-a-dot-can-email-what-to-check/\nImage URL: https://digialps.com/wp-content/uploads/2026/12/chatgpt-dotmail-cover.jpg\nSummary: ChatGPT Plus users can now claim a Dotmail address as the rollout reaches them. On Plus, Pro, and Business, Dots can send email to other people and read replies. The owner stays copied by default; the Dot acts or replies only with the owner’s permission or prior instructions.",
+          "sha256": "3b1a270c12f62f64db2627adf178c28fadeb177e66209112d6b5eb46d25287e5",
+          "source": "ChatGPT",
+          "request_id": "dot-chatgpt-plus-dotmail-2132955232338424057",
           "mode": "standard"
         }
       ]
@@ -23124,13 +23137,21 @@
       ]
     },
     "dot-chatgpt-plus-dotmail-2132955232338424057": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T21:48:24.497173+00:00",
       "received_sequence": 718,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T21:48:32.731401+00:00",
+      "records": [
+        {
+          "id": 786,
+          "revision": 1,
+          "sha256": "3b1a270c12f62f64db2627adf178c28fadeb177e66209112d6b5eb46d25287e5"
+        }
+      ]
     }
   },
   "batches": {
@@ -81871,6 +81892,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-chatgpt-plus-dotmail-2132955232338424057"
+      }
+    },
+    "dot-chatgpt-plus-dotmail-2132955232338424057-finalize": {
+      "sha256": "95784edfa977d0e848384887f34972ef99a56d98b269313284250f2cda1fc6de",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-chatgpt-plus-dotmail-2132955232338424057",
+        "records": [
+          {
+            "id": 786,
+            "revision": 1,
+            "sha256": "3b1a270c12f62f64db2627adf178c28fadeb177e66209112d6b5eb46d25287e5"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
