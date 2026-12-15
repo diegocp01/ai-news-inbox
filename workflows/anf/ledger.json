@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2408,
-  "updated_at": "2026-12-15T19:21:56.221605+00:00",
-  "next_id": 778,
+  "generation": 2409,
+  "updated_at": "2026-12-15T19:22:52.111604+00:00",
+  "next_id": 779,
   "records": [
     {
       "id": 1,
@@ -10333,6 +10333,19 @@
           "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292",
           "source": "Google",
           "request_id": "eec8fa3dea0d36a94609bcf647d3f470be4335a6d34d826cba0fd8d287b383a4",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 778,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:22:52.111604+00:00",
+          "block": "Title: OpenAI showcases 21 builds made with GPT-6.3 Astra\nURL: https://www.techtwitter.com/articles/gpt-6-3-astra-community-builds-2132644775132020982\nImage URL: https://pasqualepillitteri.it/uploads/img/news/gpt-6-3-astra-giochi-codice-video-demo-cover-22.webp\nSummary: OpenAI highlighted 21 community projects built with GPT-6.3 Astra, including a Three.js flight simulator, a Blender ocean simulation and a 3D timelapse of the Sagrada Família. The gallery shows how builders used different tools and how long some projects took, but does not establish how reliably the model can reproduce those results.",
+          "sha256": "ec9c5d342dde439c8ebbabcaa9827e6fb6274821474d3090d7b8bb710255c8e8",
+          "source": "OpenAI Developers",
+          "request_id": "dot-astra-community-2132644775132020982",
           "mode": "standard"
         }
       ]
@@ -22859,13 +22872,21 @@
       ]
     },
     "dot-astra-community-2132644775132020982": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T19:21:56.221605+00:00",
       "received_sequence": 709,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:22:52.111604+00:00",
+      "records": [
+        {
+          "id": 778,
+          "revision": 1,
+          "sha256": "ec9c5d342dde439c8ebbabcaa9827e6fb6274821474d3090d7b8bb710255c8e8"
+        }
+      ]
     }
   },
   "batches": {
@@ -81304,6 +81325,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-astra-community-2132644775132020982"
+      }
+    },
+    "dot-astra-community-2132644775132020982-finalize": {
+      "sha256": "f22e59f62b305972e1f89004fe26b2e16d957e03ccd8a4f9395c3fc21c4a39fa",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-astra-community-2132644775132020982",
+        "records": [
+          {
+            "id": 778,
+            "revision": 1,
+            "sha256": "ec9c5d342dde439c8ebbabcaa9827e6fb6274821474d3090d7b8bb710255c8e8"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
