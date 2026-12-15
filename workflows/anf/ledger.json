@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2433,
-  "updated_at": "2026-12-15T21:46:39.604147+00:00",
+  "generation": 2434,
+  "updated_at": "2026-12-15T21:46:47.902464+00:00",
   "next_id": 786,
   "records": [
     {
@@ -81844,6 +81844,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-thijs-astra-2132926162313920640-review_record": {
+      "sha256": "c2b3d3fbba48a622c78d9689829571e93d6265602f9291f403e32acc17b8dbe1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 785,
+          "revision": 1,
+          "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce"
+        },
+        "editorial_sha256": "f4d94cc4768afd7cf6a9c549eb46ea38d6378d6c2e494188527afb98a0838793"
+      }
     }
   },
   "migration": {
@@ -100534,6 +100546,26 @@
         "sha256": "4a6196e8cdb30f39b6fa735715dcbb56ca8d5a87cb9a7840178fbeb9b33b2ce0",
         "reviewed_at": "2026-12-15T21:43:49.662706+00:00",
         "operation_id": "dot-grokbot-code-2132945446033133958-review_record"
+      }
+    ],
+    "785:1": [
+      {
+        "reference": {
+          "id": 785,
+          "revision": 1,
+          "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "A concrete multimodal document reconstruction test with specified input, sample count and reported runtime, presented as an anecdotal demonstration.",
+            "evidence_sha256": "23476c2dbacdba3fc044da01e393ce9bf80498a7fa13042027f74eaff5c90c11"
+          }
+        },
+        "sha256": "f4d94cc4768afd7cf6a9c549eb46ea38d6378d6c2e494188527afb98a0838793",
+        "reviewed_at": "2026-12-15T21:46:47.902464+00:00",
+        "operation_id": "dot-thijs-astra-2132926162313920640-review_record"
       }
     ]
   }
