@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2376,
-  "updated_at": "2026-12-15T04:03:26.281214+00:00",
+  "generation": 2377,
+  "updated_at": "2026-12-15T04:03:27.462299+00:00",
   "next_id": 768,
   "records": [
     {
@@ -80163,6 +80163,18 @@
         ],
         "duplicates": []
       }
+    },
+    "f06d52d6edee971cde169ecc317a302fcd925e873b1b01d3cd47cb943c2bdbdb": {
+      "sha256": "55ef903d6d30d209cc8c2165d486af5722c53f37ca16deeaa252b7062e1e6c9b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 767,
+          "revision": 1,
+          "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+        },
+        "editorial_sha256": "31381e240029d4615b0ce89ad5c8019e0280a045af2bbd6f9ac5746d6c6c4eae"
+      }
     }
   },
   "migration": {
@@ -98473,6 +98485,26 @@
         "sha256": "f93320ce05fd928808e8e43de88a55a4169726dd0314c7fb2a6dca010820131d",
         "reviewed_at": "2026-12-15T03:58:13.206359+00:00",
         "operation_id": "fb58a79e9a31eabd2d4de1781c2999515f3615257dd9b9dd52dfecd3f7a8914b"
+      }
+    ],
+    "767:1": [
+      {
+        "reference": {
+          "id": 767,
+          "revision": 1,
+          "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "An education and academic-integrity story about an AI agent completing a college degree. It is general news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "2a051fb56727fa15f6de4c4cec4d040dd0d6e80f6ada3c09ae4df3f03f791d10"
+          }
+        },
+        "sha256": "31381e240029d4615b0ce89ad5c8019e0280a045af2bbd6f9ac5746d6c6c4eae",
+        "reviewed_at": "2026-12-15T04:03:27.462299+00:00",
+        "operation_id": "f06d52d6edee971cde169ecc317a302fcd925e873b1b01d3cd47cb943c2bdbdb"
       }
     ]
   }
