@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2372,
-  "updated_at": "2026-12-15T03:58:10.891331+00:00",
-  "next_id": 766,
+  "generation": 2373,
+  "updated_at": "2026-12-15T03:58:12.030628+00:00",
+  "next_id": 767,
   "records": [
     {
       "id": 1,
@@ -10174,6 +10174,19 @@
           "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa",
           "source": "OpenAI",
           "request_id": "2303551df26d3a0ea87afd53f3cca015923e13ba6612ec6cb6ecfc6329c6642e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 766,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T03:58:12.030628+00:00",
+          "block": "Title: OpenAI says human understanding should guide AI development\nURL: https://blockchain.news/news/openai-human-understanding-superintelligence\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill\nSummary: OpenAI says preserving human understanding is a goal in its own right and essential to keeping people in control of AI. It says it is investing in research to make models' work easier to understand and is not pursuing full recursive self-improvement. How to measure understanding gaps, or when to slow development, remains unsettled.",
+          "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea",
+          "source": "Blockchain.News",
+          "request_id": "9657d91be1bc79e4204c973467f2d92f80cd29cffec530226b76fd760acb3dda",
           "mode": "standard"
         }
       ]
@@ -22519,13 +22532,21 @@
       ]
     },
     "9657d91be1bc79e4204c973467f2d92f80cd29cffec530226b76fd760acb3dda": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T03:58:10.891331+00:00",
       "received_sequence": 699,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T03:58:12.030628+00:00",
+      "records": [
+        {
+          "id": 766,
+          "revision": 1,
+          "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+        }
+      ]
     }
   },
   "batches": {
@@ -80062,6 +80083,21 @@
       "result": {
         "status": "received",
         "request_id": "9657d91be1bc79e4204c973467f2d92f80cd29cffec530226b76fd760acb3dda"
+      }
+    },
+    "91a249a55c6ac9b5bfe582b5e71152bbd5bde25b3bb4a4837d0c886f9c986d27": {
+      "sha256": "a14d770994372b9eeec84846fab7ea16f45c3969d8365c20f161d416f75ffa6d",
+      "result": {
+        "status": "finalized",
+        "request_id": "9657d91be1bc79e4204c973467f2d92f80cd29cffec530226b76fd760acb3dda",
+        "records": [
+          {
+            "id": 766,
+            "revision": 1,
+            "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
