@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2432,
-  "updated_at": "2026-12-15T21:46:32.874390+00:00",
-  "next_id": 785,
+  "generation": 2433,
+  "updated_at": "2026-12-15T21:46:39.604147+00:00",
+  "next_id": 786,
   "records": [
     {
       "id": 1,
@@ -10432,6 +10432,19 @@
           "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28",
           "source": "Grok Bot",
           "request_id": "dot-grokbot-code-2132945446033133958",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 785,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T21:46:39.604147+00:00",
+          "block": "Title: GPT-6.3 Astra reassembles four shredded documents in a demo\nURL: https://agihunt.info/en/p/1a27b4d5e4dee1f25919ee75326\nImage URL: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shredded_Paper_%2849818912403%29.jpg/960px-Shredded_Paper_%2849818912403%29.jpg\nSummary: Developer Thijs reports that GPT-6.3 Astra reconstructed four cross-cut documents from an overhead scan in about 20 minutes, without knowing how many documents there were. This was a single demonstration, not an independent benchmark. Illustrative photo: Ajay Suresh, CC BY 2.0.",
+          "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce",
+          "source": "Thijs",
+          "request_id": "dot-thijs-astra-2132926162313920640",
           "mode": "standard"
         }
       ]
@@ -23094,13 +23107,21 @@
       ]
     },
     "dot-thijs-astra-2132926162313920640": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T21:46:32.874390+00:00",
       "received_sequence": 717,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T21:46:39.604147+00:00",
+      "records": [
+        {
+          "id": 785,
+          "revision": 1,
+          "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce"
+        }
+      ]
     }
   },
   "batches": {
@@ -81807,6 +81828,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-thijs-astra-2132926162313920640"
+      }
+    },
+    "dot-thijs-astra-2132926162313920640-finalize": {
+      "sha256": "f7e3fea2dc4327c9a02174dd69a098afa3e13ab6b5f6e43f89291a9b398e528f",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-thijs-astra-2132926162313920640",
+        "records": [
+          {
+            "id": 785,
+            "revision": 1,
+            "sha256": "d9d22e97d948eb52cc5dd972e1f7cec2b422453c7b0acf876fb57c744e9039ce"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
