@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2443,
-  "updated_at": "2026-12-15T21:57:24.207246+00:00",
-  "next_id": 789,
+  "generation": 2446,
+  "updated_at": "2026-12-15T23:13:34.325669+00:00",
+  "next_id": 790,
   "records": [
     {
       "id": 1,
@@ -10484,6 +10484,19 @@
           "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a",
           "source": "Anthropic",
           "request_id": "muse-intake-20261215-anthropic-embedded-evaluators",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 789,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T23:13:33.942608+00:00",
+          "block": "Title: GPT-6.3 Astra Max tops Text Arena leaderboard\nURL: \nImage URL: https://eccommonstorage.blob.core.windows.net/codered/uploads/8a12fe38-2a88-4082-bf4c-433612756143.webp\nSummary: OpenAI's GPT-6.3 Astra (Max) took first place on the Text Arena leaderboard with 1,549 points, Arena announced. It finished 21 points ahead of Gemini 4 Carbon (High), 26 ahead of Gemini 4 Argon (High), 36 ahead of Muse Wonder (Max), and 38 ahead of Gemini 4 Neon (xHigh).",
+          "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6",
+          "source": "Arena",
+          "request_id": "muse-intake-20261215-gpt63-astra-text-arena",
           "mode": "standard"
         }
       ]
@@ -23210,6 +23223,23 @@
           "id": 788,
           "revision": 1,
           "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
+        }
+      ]
+    },
+    "muse-intake-20261215-gpt63-astra-text-arena": {
+      "status": "finalized",
+      "received_at": "2026-12-15T23:13:33.515387+00:00",
+      "received_sequence": 721,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T23:13:33.942608+00:00",
+      "records": [
+        {
+          "id": 789,
+          "revision": 1,
+          "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
         }
       ]
     }
@@ -82048,6 +82078,40 @@
         },
         "editorial_sha256": "085bf4afa25a4d3084e13c5625e56a0958dc77d69742846dc93ab50039bfa78f"
       }
+    },
+    "muse-intake-20261215-gpt63-astra-text-arenareceive-0434": {
+      "sha256": "a61a4ce2db309da9bede50434df3da3fbaf2edbe97e366f209defce933a46280",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-gpt63-astra-text-arena"
+      }
+    },
+    "muse-intake-20261215-gpt63-astra-text-arenafinalize-0557": {
+      "sha256": "8fb0a3e5c34698412b1067648a1f7897ce9a3ff42abe6261bbd5cc0b57585c20",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-gpt63-astra-text-arena",
+        "records": [
+          {
+            "id": 789,
+            "revision": 1,
+            "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-gpt63-astra-text-arenareview-1668": {
+      "sha256": "4d475618f1868732098cd44b620c4effc813e4bbb1246df516acb3a861826895",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 789,
+          "revision": 1,
+          "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
+        },
+        "editorial_sha256": "ae8481de174f3fbb544c09fb77c641aa25e924724a497e80f324b40dc6f705ff"
+      }
     }
   },
   "migration": {
@@ -100818,6 +100882,26 @@
         "sha256": "085bf4afa25a4d3084e13c5625e56a0958dc77d69742846dc93ab50039bfa78f",
         "reviewed_at": "2026-12-15T21:57:24.207246+00:00",
         "operation_id": "muse-intake-20261215-anthropic-embedded-evaluators-review-6067"
+      }
+    ],
+    "789:1": [
+      {
+        "reference": {
+          "id": 789,
+          "revision": 1,
+          "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: model leaderboard benchmark ranking with scores. muse-intake 2026-12-15: submitted by Diego via @arena tweet. Leaderboard itself on arena.ai, forbidden .ai suffix, no same-story article found, URL empty last resort. Image Google Images OpenAI GPT, second result passing size.",
+            "evidence_sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
+          }
+        },
+        "sha256": "ae8481de174f3fbb544c09fb77c641aa25e924724a497e80f324b40dc6f705ff",
+        "reviewed_at": "2026-12-15T23:13:34.325669+00:00",
+        "operation_id": "muse-intake-20261215-gpt63-astra-text-arenareview-1668"
       }
     ]
   }
