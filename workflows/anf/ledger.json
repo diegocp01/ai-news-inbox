@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2416,
-  "updated_at": "2026-12-15T19:27:55.183774+00:00",
-  "next_id": 781,
+  "generation": 2419,
+  "updated_at": "2026-12-15T19:31:37.911701+00:00",
+  "next_id": 782,
   "records": [
     {
       "id": 1,
@@ -10372,6 +10372,19 @@
           "sha256": "94c836bc2b5c0824cf472cedf29d5780f5c4f140a9b15349c01789bc7062338e",
           "source": "TAO Media",
           "request_id": "muse-intake-20261215-openai-enterprise-signals",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 781,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:31:37.512421+00:00",
+          "block": "Title: Oracle finishes OpenAI Abilene campus ahead of schedule\nURL: https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/\nImage URL: https://fox49.tv/resources/media/8f56f1a9-5d28-43f4-b810-5b4f568ab650-GettyImages2292234918.jpg\nSummary: Oracle says it completed its Abilene, Texas data center campus for OpenAI's Stargate program ahead of schedule, with 455,000 Nvidia GB200 GPUs across 832 megawatts of IT load. The eight building site offers 1.2 gigawatts of total capacity across about four million square feet, executives said on the earnings call.",
+          "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d",
+          "source": "Data Center Dynamics",
+          "request_id": "muse-intake-20261215-oracle-abilene",
           "mode": "standard"
         }
       ]
@@ -22945,6 +22958,23 @@
           "id": 780,
           "revision": 1,
           "sha256": "94c836bc2b5c0824cf472cedf29d5780f5c4f140a9b15349c01789bc7062338e"
+        }
+      ]
+    },
+    "muse-intake-20261215-oracle-abilene": {
+      "status": "finalized",
+      "received_at": "2026-12-15T19:31:37.112310+00:00",
+      "received_sequence": 712,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:31:37.512421+00:00",
+      "records": [
+        {
+          "id": 781,
+          "revision": 1,
+          "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d"
         }
       ]
     }
@@ -81481,6 +81511,40 @@
         },
         "editorial_sha256": "158ceb9fe7951ee0c503457f47bb90a8bf19fd6d880c6b8138127841eb8ce629"
       }
+    },
+    "muse-intake-20261215-oracle-abilene-receive-0786": {
+      "sha256": "dbe58d0eb93da5dd71890b748def4cae25bc354f2782f17f66e0b4d890a4a877",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-oracle-abilene"
+      }
+    },
+    "muse-intake-20261215-oracle-abilene-finalize-7275": {
+      "sha256": "ca6bf68d3367103baf7bc7dfc1e4d2a65a605136e23bee964cbec3d2611bcefe",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-oracle-abilene",
+        "records": [
+          {
+            "id": 781,
+            "revision": 1,
+            "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-oracle-abilene-review-4075": {
+      "sha256": "210cb17e1763b4e53e67b7843947fd11e3e05d4199fded8b5e0bff66bac79162",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 781,
+          "revision": 1,
+          "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d"
+        },
+        "editorial_sha256": "671128357039e4a1c67753cab0f2840e9e339b6bd8cbbb63ad2058a3b17384ea"
+      }
     }
   },
   "migration": {
@@ -100071,6 +100135,26 @@
         "sha256": "158ceb9fe7951ee0c503457f47bb90a8bf19fd6d880c6b8138127841eb8ce629",
         "reviewed_at": "2026-12-15T19:27:55.183774+00:00",
         "operation_id": "muse-intake-20261215-openai-enterprise-signals-review-0590"
+      }
+    ],
+    "781:1": [
+      {
+        "reference": {
+          "id": 781,
+          "revision": 1,
+          "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: gigawatt-scale training compute infrastructure, ds:true per training-compute rule. muse-intake 2026-12-15: submitted by Diego via @Kalshi tweet. Verified against Data Center Dynamics and TechTimes earnings coverage. Image first Google Images Oracle Abilene data center Stargate.",
+            "evidence_sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d"
+          }
+        },
+        "sha256": "671128357039e4a1c67753cab0f2840e9e339b6bd8cbbb63ad2058a3b17384ea",
+        "reviewed_at": "2026-12-15T19:31:37.911701+00:00",
+        "operation_id": "muse-intake-20261215-oracle-abilene-review-4075"
       }
     ]
   }
