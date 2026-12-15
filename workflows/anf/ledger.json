@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2400,
-  "updated_at": "2026-12-15T19:15:05.153056+00:00",
+  "generation": 2401,
+  "updated_at": "2026-12-15T19:15:06.463575+00:00",
   "next_id": 776,
   "records": [
     {
@@ -81149,6 +81149,18 @@
         ],
         "duplicates": []
       }
+    },
+    "1554fbe3b5026c86da72b9217934beeeaca79776570dd74f9f2ee0643f1ca1e8": {
+      "sha256": "7c403818a724d9d4cc7920b09bdfcffe131ca0d62aaed6d6b24478b5504fad24",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 775,
+          "revision": 1,
+          "sha256": "6e05548244a74e40bbc0cf576ded8ce50dda1ca067e6d6a0fb15ed45a438ad7e"
+        },
+        "editorial_sha256": "adf11d0d74d7a1fd0324a45f719df66bb0cecad5e7c423a51998da6f23a78acc"
+      }
     }
   },
   "migration": {
@@ -99619,6 +99631,26 @@
         "sha256": "1ff6e8ef8775d4c18512a2d0580a533ce480666572f005070c3a784b36a2eb74",
         "reviewed_at": "2026-12-15T19:12:57.903813+00:00",
         "operation_id": "dot-lyria4-2132914804335772129-review_record"
+      }
+    ],
+    "775:1": [
+      {
+        "reference": {
+          "id": 775,
+          "revision": 1,
+          "sha256": "6e05548244a74e40bbc0cf576ded8ce50dda1ca067e6d6a0fb15ed45a438ad7e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A product change moving the Claude Science research tool from a standalone app into Claude. The summary has no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "e643c944c9cdccb2ac88c6f7da7e988ca71b2f7f4c2d0a284610bea36b811ec9"
+          }
+        },
+        "sha256": "adf11d0d74d7a1fd0324a45f719df66bb0cecad5e7c423a51998da6f23a78acc",
+        "reviewed_at": "2026-12-15T19:15:06.463575+00:00",
+        "operation_id": "1554fbe3b5026c86da72b9217934beeeaca79776570dd74f9f2ee0643f1ca1e8"
       }
     ]
   }
