@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2425,
-  "updated_at": "2026-12-15T20:50:01.332708+00:00",
+  "generation": 2428,
+  "updated_at": "2026-12-15T21:06:31.776405+00:00",
   "next_id": 784,
   "records": [
     {
@@ -10411,6 +10411,14 @@
           "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958",
           "source": "X essay",
           "request_id": "muse-intake-20261215-fei-fei-li-open-science",
+          "mode": "standard"
+        },
+        {
+          "created_at": "2026-12-15T21:06:31.389707+00:00",
+          "block": "Title: Fei-Fei Li argues AI must remain open science\nURL: https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must\nImage URL: https://buzzfeedup.com/wp-content/uploads/2024/07/fei-fei-lis.png\nSummary: Fei-Fei Li argued in an essay on X that AI is too important to science to be controlled by a handful of companies and must remain an open science. Closed models remain an option, she wrote, but frontier AI needs tiered access and a strong public lane for outside researchers, like the public Human Genome Project.",
+          "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30",
+          "source": "Fei-Fei Li Substack essay",
+          "request_id": "muse-correct-20261215-783-url",
           "mode": "standard"
         }
       ]
@@ -23035,6 +23043,23 @@
           "id": 783,
           "revision": 1,
           "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
+        }
+      ]
+    },
+    "muse-correct-20261215-783-url": {
+      "status": "finalized",
+      "received_at": "2026-12-15T21:06:30.991065+00:00",
+      "received_sequence": 715,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": 783,
+      "finalized_at": "2026-12-15T21:06:31.389707+00:00",
+      "records": [
+        {
+          "id": 783,
+          "revision": 2,
+          "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30"
         }
       ]
     }
@@ -81673,6 +81698,36 @@
         },
         "editorial_sha256": "5210bb59826b579607ba99b7e28f84fdf376dce35c2f63d756328493a23051a5"
       }
+    },
+    "muse-correct-20261215-783-url-receive-0225": {
+      "sha256": "ea5d514724ae499fcca3e6280201e38314b3221b67331f99781e986e51b6c910",
+      "result": {
+        "status": "received",
+        "request_id": "muse-correct-20261215-783-url"
+      }
+    },
+    "muse-correct-20261215-783-url-correct-4142": {
+      "sha256": "ae3182ebe69e8cfbdc68f8c4e8ac77fbbe6f99b459670d58da2fa690b48c4d90",
+      "result": {
+        "status": "corrected",
+        "record": {
+          "id": 783,
+          "revision": 2,
+          "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30"
+        }
+      }
+    },
+    "muse-correct-20261215-783-url-review-2407": {
+      "sha256": "4a59a70827ca997af9fa9e03323565a2ffe2c1aecd259d1ec94dd46b45e7f8b9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 783,
+          "revision": 2,
+          "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30"
+        },
+        "editorial_sha256": "a28b3507bcc4911f0e3afba660852930a5ae6dabb319284d9bbeb66f260efc92"
+      }
     }
   },
   "migration": {
@@ -100323,6 +100378,26 @@
         "sha256": "5210bb59826b579607ba99b7e28f84fdf376dce35c2f63d756328493a23051a5",
         "reviewed_at": "2026-12-15T20:50:01.332708+00:00",
         "operation_id": "muse-intake-20261215-fei-fei-li-open-science-review-8793"
+      }
+    ],
+    "783:2": [
+      {
+        "reference": {
+          "id": 783,
+          "revision": 2,
+          "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: policy essay for general audience, no open model, paper, API or parameters. muse-correct 2026-12-15: primary essay found on drfeifei.substack.com after filing with empty URL; same story verified via full read. Title, summary, image and audience unchanged from revision 1.",
+            "evidence_sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30"
+          }
+        },
+        "sha256": "a28b3507bcc4911f0e3afba660852930a5ae6dabb319284d9bbeb66f260efc92",
+        "reviewed_at": "2026-12-15T21:06:31.776405+00:00",
+        "operation_id": "muse-correct-20261215-783-url-review-2407"
       }
     ]
   }
