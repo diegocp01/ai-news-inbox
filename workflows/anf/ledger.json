@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2396,
-  "updated_at": "2026-12-15T19:12:38.444041+00:00",
-  "next_id": 774,
+  "generation": 2397,
+  "updated_at": "2026-12-15T19:12:47.457158+00:00",
+  "next_id": 775,
   "records": [
     {
       "id": 1,
@@ -10281,6 +10281,19 @@
           "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52",
           "source": "Anthropic",
           "request_id": "muse-intake-20261215-anthropic-scaling-agents",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 774,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:12:47.457158+00:00",
+          "block": "Title: Google’s Lyria 4 lets creators edit songs without starting over\nURL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nImage URL: https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg\nSummary: Google’s Lyria 4 turns a hummed melody or recording into a song up to five minutes long at 48 kHz. It plans the song before generating it, so creators can replace a drum track, revise a chorus, or translate lyrics without rebuilding the whole arrangement. It’s available in Google Flow Music and Google AI Studio.",
+          "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5",
+          "source": "Google",
+          "request_id": "dot-lyria4-2132914804335772129",
           "mode": "standard"
         }
       ]
@@ -22739,13 +22752,21 @@
       ]
     },
     "dot-lyria4-2132914804335772129": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T19:12:38.444041+00:00",
       "received_sequence": 705,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:12:47.457158+00:00",
+      "records": [
+        {
+          "id": 774,
+          "revision": 1,
+          "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5"
+        }
+      ]
     }
   },
   "batches": {
@@ -81048,6 +81069,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-lyria4-2132914804335772129"
+      }
+    },
+    "dot-lyria4-2132914804335772129-finalize": {
+      "sha256": "0efee9f3e549991a7cbaef402060e6c1cd2825321b1f82378c789cb3de98867d",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-lyria4-2132914804335772129",
+        "records": [
+          {
+            "id": 774,
+            "revision": 1,
+            "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
