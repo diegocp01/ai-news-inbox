@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2387,
-  "updated_at": "2026-12-15T16:43:00.297518+00:00",
-  "next_id": 771,
+  "generation": 2388,
+  "updated_at": "2026-12-15T16:43:01.961622+00:00",
+  "next_id": 772,
   "records": [
     {
       "id": 1,
@@ -10243,6 +10243,19 @@
           "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 771,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T16:43:01.961622+00:00",
+          "block": "Title: OpenAI claims a proof of Beal's conjecture\nURL: https://launchkudos.com/news/openai-beal-conjecture-proof-lean-verified-explained\nImage URL: https://launchkudos.com/media/c716e7b65ade02d0f44c.webp\nSummary: OpenAI posted manuscripts saying an unnamed internal model proved Beal's conjecture, a $1 million problem open since 1993, and gave a new proof of Fermat's Last Theorem. LaunchKudos says it built the accompanying Lean proof and it passed. The written paper uses a different argument, and no outside mathematician has publicly confirmed it.",
+          "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610",
+          "source": "LaunchKudos",
+          "request_id": "63632aefeaf6067ede9389d7b3789cf9bbc1910912d9ebf554725a71ed4aed7e",
+          "mode": "standard"
         }
       ]
     }
@@ -22649,13 +22662,21 @@
       ]
     },
     "63632aefeaf6067ede9389d7b3789cf9bbc1910912d9ebf554725a71ed4aed7e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T16:43:00.297518+00:00",
       "received_sequence": 702,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T16:43:01.961622+00:00",
+      "records": [
+        {
+          "id": 771,
+          "revision": 1,
+          "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610"
+        }
+      ]
     }
   },
   "batches": {
@@ -80856,6 +80877,21 @@
       "result": {
         "status": "received",
         "request_id": "63632aefeaf6067ede9389d7b3789cf9bbc1910912d9ebf554725a71ed4aed7e"
+      }
+    },
+    "a98a50c64c9b9b0016d92f4dbad0a080024ae1df3e39b11fc2e8edb64ca97d89": {
+      "sha256": "4372ebbed672ce1d63ef319b8f591d7d687be9800a5cd5c3465c580cf9c8d46d",
+      "result": {
+        "status": "finalized",
+        "request_id": "63632aefeaf6067ede9389d7b3789cf9bbc1910912d9ebf554725a71ed4aed7e",
+        "records": [
+          {
+            "id": 771,
+            "revision": 1,
+            "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
