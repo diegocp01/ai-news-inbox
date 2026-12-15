@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2392,
-  "updated_at": "2026-12-15T16:48:06.055654+00:00",
-  "next_id": 773,
+  "generation": 2395,
+  "updated_at": "2026-12-15T19:11:28.912662+00:00",
+  "next_id": 774,
   "records": [
     {
       "id": 1,
@@ -10268,6 +10268,19 @@
           "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee",
           "source": "Newsmax",
           "request_id": "muse-intake-20261215-jack-clark-2027",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 773,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:11:28.532592+00:00",
+          "block": "Title: Anthropic finds agent teams scale research speed predictably\nURL: https://www.anthropic.com/institute/scaling-agents\nImage URL: https://thedailyflare.com/file_00000000c98881f5a69523b7fccbf19c/\nSummary: Anthropic says about 43,000 Claude agents were running at once in October against about 5,300 employees, with roughly three quarters working in teams of ten or more. Larger teams reached the same performance many times faster for slightly more compute, a predictable team scaling factor, though smaller teams eventually matched them given enough time.",
+          "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261215-anthropic-scaling-agents",
           "mode": "standard"
         }
       ]
@@ -22705,6 +22718,23 @@
           "id": 772,
           "revision": 1,
           "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
+        }
+      ]
+    },
+    "muse-intake-20261215-anthropic-scaling-agents": {
+      "status": "finalized",
+      "received_at": "2026-12-15T19:11:28.129571+00:00",
+      "received_sequence": 704,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:11:28.532592+00:00",
+      "records": [
+        {
+          "id": 773,
+          "revision": 1,
+          "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52"
         }
       ]
     }
@@ -80969,6 +80999,40 @@
         },
         "editorial_sha256": "cbc922633881feb88bf5f7d376ae81d8f04ea0954174cb5f336e833dea1f8dbe"
       }
+    },
+    "muse-intake-20261215-anthropic-scaling-agents-receive-1971": {
+      "sha256": "245335b73fd176407fd8a3ffb973b886d575bfe01294a7b241cc4acb367dc5db",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-anthropic-scaling-agents"
+      }
+    },
+    "muse-intake-20261215-anthropic-scaling-agents-finalize-3442": {
+      "sha256": "fb0186edd130bb9c9634982e9753357d33f0d74921028b73437e5f96bb5d2162",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-anthropic-scaling-agents",
+        "records": [
+          {
+            "id": 773,
+            "revision": 1,
+            "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-anthropic-scaling-agents-review-0860": {
+      "sha256": "9a58005309c7fec7e00c243d2f3f62ca97e4addcfee569b78c20d05e04ef3666",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 773,
+          "revision": 1,
+          "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52"
+        },
+        "editorial_sha256": "161feccf0084eef292c2c607764c6870f203663b6eee859bfdf24c372a31adfe"
+      }
     }
   },
   "migration": {
@@ -99399,6 +99463,26 @@
         "sha256": "cbc922633881feb88bf5f7d376ae81d8f04ea0954174cb5f336e833dea1f8dbe",
         "reviewed_at": "2026-12-15T16:48:06.055654+00:00",
         "operation_id": "muse-intake-20261215-jack-clark-2027-review-8311"
+      }
+    ],
+    "773:1": [
+      {
+        "reference": {
+          "id": 773,
+          "revision": 1,
+          "sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: agent team scaling research and evaluation results, ds:true per agent evaluation rule. muse-intake 2026-12-15: submitted by Diego via anthropic.com institute post. Verified against the post itself. Image first Google Images Anthropic Claude AI agents, WEBP 1536x1024.",
+            "evidence_sha256": "c39ceffe6f4fb6c984cbdb5863d8235add04050835dec95082b3ff6a355c4d52"
+          }
+        },
+        "sha256": "161feccf0084eef292c2c607764c6870f203663b6eee859bfdf24c372a31adfe",
+        "reviewed_at": "2026-12-15T19:11:28.912662+00:00",
+        "operation_id": "muse-intake-20261215-anthropic-scaling-agents-review-0860"
       }
     ]
   }
