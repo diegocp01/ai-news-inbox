@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2440,
-  "updated_at": "2026-12-15T21:50:18.270669+00:00",
-  "next_id": 788,
+  "generation": 2443,
+  "updated_at": "2026-12-15T21:57:24.207246+00:00",
+  "next_id": 789,
   "records": [
     {
       "id": 1,
@@ -10471,6 +10471,19 @@
           "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e",
           "source": "Google Research",
           "request_id": "53ca6a7f3f2938972f4bd80c5db336f4f9da764682e16e1160c24ffd8f584b32",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 788,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T21:57:23.829798+00:00",
+          "block": "Title: Anthropic proposes principles for embedded frontier evaluators\nURL: https://www.anthropic.com/news/policy-principles-embedded-evaluators\nImage URL: https://www.ncronline.org/files/2026-03/Anthropic_26057633689950%20RESIZE.jpg\nSummary: Anthropic published seven principles for laws requiring independent evaluators embedded inside frontier AI companies, urging policymakers to pass them in 2027. Evaluators would assess catastrophic risks and safety practices with access similar to internal safety staff, governments could act on strong evidence of catastrophic risk, and coverage would target models trained above set compute thresholds.",
+          "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a",
+          "source": "Anthropic",
+          "request_id": "muse-intake-20261215-anthropic-embedded-evaluators",
           "mode": "standard"
         }
       ]
@@ -23180,6 +23193,23 @@
           "id": 787,
           "revision": 1,
           "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e"
+        }
+      ]
+    },
+    "muse-intake-20261215-anthropic-embedded-evaluators": {
+      "status": "finalized",
+      "received_at": "2026-12-15T21:57:23.379404+00:00",
+      "received_sequence": 720,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T21:57:23.829798+00:00",
+      "records": [
+        {
+          "id": 788,
+          "revision": 1,
+          "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
         }
       ]
     }
@@ -81984,6 +82014,40 @@
         },
         "editorial_sha256": "f3ad6108ebe5d059fa4beeda9da5f0fb4330e705d4b6e30e86802120fe09ac35"
       }
+    },
+    "muse-intake-20261215-anthropic-embedded-evaluators-receive-5124": {
+      "sha256": "549b3c45188c3edfd6593c67c4337e768314d8fa8d5da861301232cbd8c1bef3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-anthropic-embedded-evaluators"
+      }
+    },
+    "muse-intake-20261215-anthropic-embedded-evaluators-finalize-6779": {
+      "sha256": "a51035c0c88b5862a7613638834bde5020f2a5066454c51007623982734c2f91",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-anthropic-embedded-evaluators",
+        "records": [
+          {
+            "id": 788,
+            "revision": 1,
+            "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-anthropic-embedded-evaluators-review-6067": {
+      "sha256": "57191588174755cd9ee0eea5c5c5a098dfc751069fe79733f5663d8f5058a421",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 788,
+          "revision": 1,
+          "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
+        },
+        "editorial_sha256": "085bf4afa25a4d3084e13c5625e56a0958dc77d69742846dc93ab50039bfa78f"
+      }
     }
   },
   "migration": {
@@ -100734,6 +100798,26 @@
         "sha256": "f3ad6108ebe5d059fa4beeda9da5f0fb4330e705d4b6e30e86802120fe09ac35",
         "reviewed_at": "2026-12-15T21:50:18.270669+00:00",
         "operation_id": "3c6329041eed3395e73911d15afcb85034c7c9384324ca431103c092fb18d7b9"
+      }
+    ],
+    "788:1": [
+      {
+        "reference": {
+          "id": 788,
+          "revision": 1,
+          "sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI policy proposal for general audience. muse-intake 2026-12-15: submitted by Diego via @AnthropicAI tweet. Verified against Anthropic policy post. Image first Google Images Anthropic Claude AI safety.",
+            "evidence_sha256": "f71efbb3b0d7b5b3f99d81baebd8a45d65e4eadce0797990cd131f4dfcf1305a"
+          }
+        },
+        "sha256": "085bf4afa25a4d3084e13c5625e56a0958dc77d69742846dc93ab50039bfa78f",
+        "reviewed_at": "2026-12-15T21:57:24.207246+00:00",
+        "operation_id": "muse-intake-20261215-anthropic-embedded-evaluators-review-6067"
       }
     ]
   }
