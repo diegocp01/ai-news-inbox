@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2389,
-  "updated_at": "2026-12-15T16:43:03.536084+00:00",
-  "next_id": 772,
+  "generation": 2392,
+  "updated_at": "2026-12-15T16:48:06.055654+00:00",
+  "next_id": 773,
   "records": [
     {
       "id": 1,
@@ -10255,6 +10255,19 @@
           "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610",
           "source": "LaunchKudos",
           "request_id": "63632aefeaf6067ede9389d7b3789cf9bbc1910912d9ebf554725a71ed4aed7e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 772,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T16:48:05.675124+00:00",
+          "block": "Title: Jack Clark says 2027 will feel ten times faster\nURL: https://www.newsmax.com/newsfront/jack-clark-anthropic-artificial-intelligence/2026/12/15/id/1279599\nImage URL: https://synapsenegar.ir/images/13821/52393df681fff1ae364f5e9b6e19a2fb80a4371153da0f0d3b0c7fea0e7d5cc8\nSummary: Anthropic co-founder Jack Clark told Sky News that AI development in 2027 will feel like ten times this year, urging people to get some sleep over Christmas. He said AI shows signs of doing to robotics and science what it did to coding, creating new capabilities and risks, including biological weapons misuse.",
+          "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee",
+          "source": "Newsmax",
+          "request_id": "muse-intake-20261215-jack-clark-2027",
           "mode": "standard"
         }
       ]
@@ -22675,6 +22688,23 @@
           "id": 771,
           "revision": 1,
           "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610"
+        }
+      ]
+    },
+    "muse-intake-20261215-jack-clark-2027": {
+      "status": "finalized",
+      "received_at": "2026-12-15T16:48:05.240024+00:00",
+      "received_sequence": 703,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T16:48:05.675124+00:00",
+      "records": [
+        {
+          "id": 772,
+          "revision": 1,
+          "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
         }
       ]
     }
@@ -80905,6 +80935,40 @@
         },
         "editorial_sha256": "61f9cfa3db1e7a5cdcc71bcaa4169f46a10335fc8302eb77bc178ddb04b139ac"
       }
+    },
+    "muse-intake-20261215-jack-clark-2027-receive-2792": {
+      "sha256": "c474f4f3b1bf9bd23d299d6a997dafbf4ea5c779b1169e69b9e6178dd2ae57de",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-jack-clark-2027"
+      }
+    },
+    "muse-intake-20261215-jack-clark-2027-finalize-6677": {
+      "sha256": "585918bee42273dc9d24f1427d195a6134ec561acfbb5a0360f2e04306736a48",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-jack-clark-2027",
+        "records": [
+          {
+            "id": 772,
+            "revision": 1,
+            "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-jack-clark-2027-review-8311": {
+      "sha256": "59ea06ab77dcc75a23452b041cd407938461316b3f3f1c4109cfe02f5cc172be",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 772,
+          "revision": 1,
+          "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
+        },
+        "editorial_sha256": "cbc922633881feb88bf5f7d376ae81d8f04ea0954174cb5f336e833dea1f8dbe"
+      }
     }
   },
   "migration": {
@@ -99315,6 +99379,26 @@
         "sha256": "61f9cfa3db1e7a5cdcc71bcaa4169f46a10335fc8302eb77bc178ddb04b139ac",
         "reviewed_at": "2026-12-15T16:43:03.536084+00:00",
         "operation_id": "77346031f9eefa5bdca90a32de18bb0c6580b123ee85fa1062e7a65d4b9d08d1"
+      }
+    ],
+    "772:1": [
+      {
+        "reference": {
+          "id": 772,
+          "revision": 1,
+          "sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: executive forecast and risk remarks, no open model, paper, API or parameters. muse-intake 2026-12-15: submitted by Diego via @MTSmkts tweet of Sky News interview. Verified against Newsmax and Internewscast coverage. Image first Google Images Jack Clark Anthropic, JPEG 1200x675.",
+            "evidence_sha256": "8e2947bccb099277cfc7bec9eff40e41ab8f34ee4854bfb5fb9d8c47c5106eee"
+          }
+        },
+        "sha256": "cbc922633881feb88bf5f7d376ae81d8f04ea0954174cb5f336e833dea1f8dbe",
+        "reviewed_at": "2026-12-15T16:48:06.055654+00:00",
+        "operation_id": "muse-intake-20261215-jack-clark-2027-review-8311"
       }
     ]
   }
