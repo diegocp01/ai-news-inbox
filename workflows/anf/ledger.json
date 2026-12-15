@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2363,
-  "updated_at": "2026-12-15T03:11:02.045969+00:00",
-  "next_id": 763,
+  "generation": 2364,
+  "updated_at": "2026-12-15T03:11:03.520569+00:00",
+  "next_id": 764,
   "records": [
     {
       "id": 1,
@@ -10135,6 +10135,19 @@
           "sha256": "7dfdc5a115bbeb04a6480528db7a7944d95aab9a63eb0980b67eb5e6e5890a2e",
           "source": "The Korea Times",
           "request_id": "0e099fbb8731ebb8c68cb0381f476b5c4d203ea5b15e0c1a086d5a8db664e62c",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 763,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T03:11:03.520569+00:00",
+          "block": "Title: Grok Bot can now build and deploy hosted apps\nURL: https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/\nImage URL: https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/HZh7AJ3boAAwVrW.jpeg\nSummary: Grok Bot says it can now build and deploy apps, with hosting, a database and user sign-in built in. TestingCatalog reports each app runs in an isolated hosting account, with a Postgres database if needed. Owners can share an app privately, with a team or publicly. It is available on paid plans with cloud agents.",
+          "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685",
+          "source": "TestingCatalog",
+          "request_id": "042e54fe5cf40ecb585dd4c601bfc184d3f04227c6d5f2b0cd56175fb689b390",
           "mode": "standard"
         }
       ]
@@ -22429,13 +22442,21 @@
       ]
     },
     "042e54fe5cf40ecb585dd4c601bfc184d3f04227c6d5f2b0cd56175fb689b390": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T03:11:02.045969+00:00",
       "received_sequence": 696,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T03:11:03.520569+00:00",
+      "records": [
+        {
+          "id": 763,
+          "revision": 1,
+          "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+        }
+      ]
     }
   },
   "batches": {
@@ -79870,6 +79891,21 @@
       "result": {
         "status": "received",
         "request_id": "042e54fe5cf40ecb585dd4c601bfc184d3f04227c6d5f2b0cd56175fb689b390"
+      }
+    },
+    "e76e3ddf6ae29145bacb21e3334f39975dbc24c4fc55b7a5d07f438cd3e9d4d8": {
+      "sha256": "74c1a318e0bb1ee4a6e32c69946dba0f2c9332d7dbf58dad11270d8604ecda87",
+      "result": {
+        "status": "finalized",
+        "request_id": "042e54fe5cf40ecb585dd4c601bfc184d3f04227c6d5f2b0cd56175fb689b390",
+        "records": [
+          {
+            "id": 763,
+            "revision": 1,
+            "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
