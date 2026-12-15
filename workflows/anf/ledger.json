@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2446,
-  "updated_at": "2026-12-15T23:13:34.325669+00:00",
-  "next_id": 790,
+  "generation": 2449,
+  "updated_at": "2026-12-15T23:18:43.623015+00:00",
+  "next_id": 791,
   "records": [
     {
       "id": 1,
@@ -10497,6 +10497,19 @@
           "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6",
           "source": "Arena",
           "request_id": "muse-intake-20261215-gpt63-astra-text-arena",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 790,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T23:18:43.235967+00:00",
+          "block": "Title: Meta releases Muse personal agent for Windows\nURL: https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/\nImage URL: https://llm.ge/wp-content/uploads/2026/09/metamuse-768x432.webp\nSummary: Meta released its Muse personal agent app for Windows through the Microsoft Store, for Windows 10 version 19041.0 and higher including Windows 11, on x64 and Arm64 PCs. The Store downloads a small installer users launch manually, and Muse runs tasks in its cloud Secure VM rather than taking control of the PC.",
+          "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01",
+          "source": "Neowin",
+          "request_id": "muse-intake-20261215-muse-windows",
           "mode": "standard"
         }
       ]
@@ -23240,6 +23253,23 @@
           "id": 789,
           "revision": 1,
           "sha256": "4368241b832955a44ee0cd44c65eccb1879990614c8cf4e416783276c38d93a6"
+        }
+      ]
+    },
+    "muse-intake-20261215-muse-windows": {
+      "status": "finalized",
+      "received_at": "2026-12-15T23:18:42.860079+00:00",
+      "received_sequence": 722,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T23:18:43.235967+00:00",
+      "records": [
+        {
+          "id": 790,
+          "revision": 1,
+          "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01"
         }
       ]
     }
@@ -82112,6 +82142,40 @@
         },
         "editorial_sha256": "ae8481de174f3fbb544c09fb77c641aa25e924724a497e80f324b40dc6f705ff"
       }
+    },
+    "muse-intake-20261215-muse-windowsreceive-7986": {
+      "sha256": "018a1a6160a21a0f5863251083f121983001fdaa393bd61e970a09489f5c7d76",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-muse-windows"
+      }
+    },
+    "muse-intake-20261215-muse-windowsfinalize-5233": {
+      "sha256": "7857e6308b2b18fded71309aac20a99f0dca7e16db536520a03fffa71d9b55b9",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-muse-windows",
+        "records": [
+          {
+            "id": 790,
+            "revision": 1,
+            "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-muse-windowsreview-9777": {
+      "sha256": "6ce75ac9793d40968cfefa9a10c2fe49d4455989bee5bf09c559981c052b7940",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 790,
+          "revision": 1,
+          "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01"
+        },
+        "editorial_sha256": "0fded01d3f127cf7aa6191f1a4ac8522d5e38ac7629eb475bc48e7c29243dafc"
+      }
     }
   },
   "migration": {
@@ -100902,6 +100966,26 @@
         "sha256": "ae8481de174f3fbb544c09fb77c641aa25e924724a497e80f324b40dc6f705ff",
         "reviewed_at": "2026-12-15T23:13:34.325669+00:00",
         "operation_id": "muse-intake-20261215-gpt63-astra-text-arenareview-1668"
+      }
+    ],
+    "790:1": [
+      {
+        "reference": {
+          "id": 790,
+          "revision": 1,
+          "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer app launch for general audience. muse-intake 2026-12-15: submitted by Diego via @muse tweet. Verified Neowin and All Things Muse. Image first Google Images Meta Muse AI agent.",
+            "evidence_sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01"
+          }
+        },
+        "sha256": "0fded01d3f127cf7aa6191f1a4ac8522d5e38ac7629eb475bc48e7c29243dafc",
+        "reviewed_at": "2026-12-15T23:18:43.623015+00:00",
+        "operation_id": "muse-intake-20261215-muse-windowsreview-9777"
       }
     ]
   }
