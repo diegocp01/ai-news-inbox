@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2439,
-  "updated_at": "2026-12-15T21:50:17.118166+00:00",
+  "generation": 2440,
+  "updated_at": "2026-12-15T21:50:18.270669+00:00",
   "next_id": 788,
   "records": [
     {
@@ -81972,6 +81972,18 @@
         ],
         "duplicates": []
       }
+    },
+    "3c6329041eed3395e73911d15afcb85034c7c9384324ca431103c092fb18d7b9": {
+      "sha256": "c9d3e952e8e3e46536e5377726e30f0d25a8f030da5ad3becc2ad86dc5c6b398",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 787,
+          "revision": 1,
+          "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e"
+        },
+        "editorial_sha256": "f3ad6108ebe5d059fa4beeda9da5f0fb4330e705d4b6e30e86802120fe09ac35"
+      }
     }
   },
   "migration": {
@@ -100702,6 +100714,26 @@
         "sha256": "2ea51632ca35a6b43b84ebba58ae482bb1cc90b8759d5d4aa5b7a5e42816f6de",
         "reviewed_at": "2026-12-15T21:48:39.660523+00:00",
         "operation_id": "dot-chatgpt-plus-dotmail-2132955232338424057-review_record"
+      }
+    ],
+    "787:1": [
+      {
+        "reference": {
+          "id": 787,
+          "revision": 1,
+          "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Diego's Oct 26 computer-internals rule: an ANF that relies on hardware or computer-internals terms a regular person doesn't know is DS. The summary relies on hash tables, deterministic data structures, linear memory, constant-time and amortized, which are computer-internals and algorithms terms. This is a computer science data-structures result, so the Dec 2 math-result boundary does not apply. Records 357 and 537 are precedents for theoretical CS results tagged technical. DS true.",
+            "evidence_sha256": "1a96d2679c4a2d43dc8668b1d2ff40625df8dbd44855b39e03b301cb552b508f"
+          }
+        },
+        "sha256": "f3ad6108ebe5d059fa4beeda9da5f0fb4330e705d4b6e30e86802120fe09ac35",
+        "reviewed_at": "2026-12-15T21:50:18.270669+00:00",
+        "operation_id": "3c6329041eed3395e73911d15afcb85034c7c9384324ca431103c092fb18d7b9"
       }
     ]
   }
