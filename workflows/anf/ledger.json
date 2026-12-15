@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2405,
-  "updated_at": "2026-12-15T19:19:40.257482+00:00",
-  "next_id": 777,
+  "generation": 2406,
+  "updated_at": "2026-12-15T19:19:41.604185+00:00",
+  "next_id": 778,
   "records": [
     {
       "id": 1,
@@ -10320,6 +10320,19 @@
           "sha256": "9c6e6a9fbe7e605f505bf792c9c13d08226ca9e34c792f275a1bf1befaad70d8",
           "source": "MIT News",
           "request_id": "dot-hassabis-mit-2132801752210554891",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 777,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:19:41.604185+00:00",
+          "block": "Title: Google study finds AI helps scientists pursue harder questions\nURL: https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.width-1300.png\nSummary: Google, Google DeepMind and MIT FutureTech studied how scientists use AI, using over 1 million Gemini science interactions and surveys of over 1,600 scientists. Google says two-thirds of scientists using AI can now pursue questions they previously considered impractical or impossible. About half said they spent over a quarter of AI-saved time checking its outputs.",
+          "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292",
+          "source": "Google",
+          "request_id": "eec8fa3dea0d36a94609bcf647d3f470be4335a6d34d826cba0fd8d287b383a4",
           "mode": "standard"
         }
       ]
@@ -22829,13 +22842,21 @@
       ]
     },
     "eec8fa3dea0d36a94609bcf647d3f470be4335a6d34d826cba0fd8d287b383a4": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T19:19:40.257482+00:00",
       "received_sequence": 708,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:19:41.604185+00:00",
+      "records": [
+        {
+          "id": 777,
+          "revision": 1,
+          "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292"
+        }
+      ]
     }
   },
   "batches": {
@@ -81240,6 +81261,21 @@
       "result": {
         "status": "received",
         "request_id": "eec8fa3dea0d36a94609bcf647d3f470be4335a6d34d826cba0fd8d287b383a4"
+      }
+    },
+    "3fcdabe6daf1f284c99c66b2fe668578b2d663f626663df3988a2c72ffc9725e": {
+      "sha256": "aeeedcb49b37342b3aeab236f794725d07027f6cf378411e1d5aa6555c93b3d5",
+      "result": {
+        "status": "finalized",
+        "request_id": "eec8fa3dea0d36a94609bcf647d3f470be4335a6d34d826cba0fd8d287b383a4",
+        "records": [
+          {
+            "id": 777,
+            "revision": 1,
+            "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
