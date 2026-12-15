@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2397,
-  "updated_at": "2026-12-15T19:12:47.457158+00:00",
+  "generation": 2398,
+  "updated_at": "2026-12-15T19:12:57.903813+00:00",
   "next_id": 775,
   "records": [
     {
@@ -81085,6 +81085,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-lyria4-2132914804335772129-review_record": {
+      "sha256": "9e1f33d4baa099ae0e205b876e5d626151ccefe5413267fe6c073f8e4579be1b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 774,
+          "revision": 1,
+          "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5"
+        },
+        "editorial_sha256": "1ff6e8ef8775d4c18512a2d0580a533ce480666572f005070c3a784b36a2eb74"
+      }
     }
   },
   "migration": {
@@ -99535,6 +99547,26 @@
         "sha256": "161feccf0084eef292c2c607764c6870f203663b6eee859bfdf24c372a31adfe",
         "reviewed_at": "2026-12-15T19:11:28.912662+00:00",
         "operation_id": "muse-intake-20261215-anthropic-scaling-agents-review-0860"
+      }
+    ],
+    "774:1": [
+      {
+        "reference": {
+          "id": 774,
+          "revision": 1,
+          "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The launch centers on music creation and editing for creators, not developer implementation.",
+            "evidence_sha256": "69fc8b1e3a57a14146508b1161cd495c1baf19f05fca61d14869eed4c32d9132"
+          }
+        },
+        "sha256": "1ff6e8ef8775d4c18512a2d0580a533ce480666572f005070c3a784b36a2eb74",
+        "reviewed_at": "2026-12-15T19:12:57.903813+00:00",
+        "operation_id": "dot-lyria4-2132914804335772129-review_record"
       }
     ]
   }
