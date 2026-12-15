@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2382,
-  "updated_at": "2026-12-15T13:03:10.807484+00:00",
+  "generation": 2383,
+  "updated_at": "2026-12-15T13:03:31.211500+00:00",
   "next_id": 771,
   "records": [
     {
@@ -38097,9 +38097,230 @@
       },
       "acknowledged_at": "2026-12-14T14:38:58.169721+00:00",
       "checkpoint_after": 755
+    },
+    "1e70e74b5ac208ed070f78a1": {
+      "batch_id": "1e70e74b5ac208ed070f78a1",
+      "status": "prepared",
+      "checkpoint_before": 755,
+      "prepared_at": "2026-12-15T13:03:31.211500+00:00",
+      "intake_cutoff": 701,
+      "records": [
+        {
+          "id": 756,
+          "revision": 1,
+          "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+        },
+        {
+          "id": 757,
+          "revision": 1,
+          "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+        },
+        {
+          "id": 758,
+          "revision": 1,
+          "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+        },
+        {
+          "id": 759,
+          "revision": 1,
+          "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+        },
+        {
+          "id": 760,
+          "revision": 1,
+          "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+        },
+        {
+          "id": 761,
+          "revision": 1,
+          "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+        },
+        {
+          "id": 762,
+          "revision": 1,
+          "sha256": "7dfdc5a115bbeb04a6480528db7a7944d95aab9a63eb0980b67eb5e6e5890a2e"
+        },
+        {
+          "id": 763,
+          "revision": 1,
+          "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+        },
+        {
+          "id": 764,
+          "revision": 1,
+          "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+        },
+        {
+          "id": 765,
+          "revision": 1,
+          "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+        },
+        {
+          "id": 766,
+          "revision": 1,
+          "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+        },
+        {
+          "id": 767,
+          "revision": 1,
+          "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+        },
+        {
+          "id": 768,
+          "revision": 1,
+          "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+        },
+        {
+          "id": 769,
+          "revision": 1,
+          "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+        },
+        {
+          "id": 770,
+          "revision": 1,
+          "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+        }
+      ],
+      "first_id": 756,
+      "last_id": 770,
+      "count": 15,
+      "txt_path": "workflows/anf/batches/1e70e74b5ac208ed070f78a1.txt",
+      "json_path": "workflows/anf/batches/1e70e74b5ac208ed070f78a1.json",
+      "txt_sha256": "ec68e1d0be05daface0830a37ebb20f870bc8a7a5772fed0edae2e1b1a206940",
+      "json_sha256": "83a5b8566f8143a3eafce1160b0008d242210d977b0128ee0c833e73b2d7357e",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: JEPA architecture research claim, ds:true per CS research rule. muse-intake 2026-12-14: submitted by Diego via @MaxForAI tweet. Verified against AInvest and Lookonchain coverage; claim unaccompanied by code or paper. Image first Google Images Yann LeCun JEPA, JPEG 1024x682.",
+            "evidence_sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: internal agent benchmarks for training infrastructure, ds:true per benchmark rule. muse-intake 2026-12-14: submitted by Diego via @deepseek_ai RSI tweet. Verified against AlphaSignal and chart coverage of internal benchmarks. Image DeepSeek phone JPEG 800x450.",
+            "evidence_sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer car feature and subscription pricing. muse-intake 2026-12-14: submitted by Diego via @elonmusk and @SawyerMerritt tweets, angle $300 Heavy no longer needed, $30 plan suffices. Verified Premium $30 includes Grok Bot per Gate and Grok docs. Image Tesla Grok screen WEBP 2560x1440.",
+            "evidence_sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer Claude product feature. muse-intake 2026-12-14: submitted by Diego via @claudeai tweet. Verified against Anthropic announcement. Image Claude icon home screen WEBP.",
+            "evidence_sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer ChatGPT product change. muse-intake 2026-12-14: submitted by Diego via @ChatGPT tweet. Verified against release notes coverage. Image ChatGPT phone JPEG 1536x901.",
+            "evidence_sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer Gemini product launch. muse-intake 2026-12-14: submitted by Diego via @GeminiApp tweet. Verified against Google announcement and 9to5Google.",
+            "evidence_sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A government-backed consumer launch of free public AI agent services in South Korea. It is general-audience public-service and business news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "06cf4063befe4e59ae5bc48509cb333aabe4bb76a2bc0b56634c2a6d8f1f3245"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer product feature: Grok Bot can build and publish hosted apps. The summary uses no ML-technical, developer/API, security, or hardware-internals terms, and the story is general product news.",
+            "evidence_sha256": "edb768497df427482e9e11764c4f970e1813f53ed5f191d348d92be86faacd2c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer ChatGPT feature launch: Skydive operates a Mac from voice or text. The summary uses no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "c9904548730a38f0e98554777b767495e4a6136e4b530fd8c63f9eaab8b70d3f"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The update is about a consumer assistant email feature with no developer implementation.",
+            "evidence_sha256": "96259f67eaea189888ac498198dd0c34384884cffe0934bc2560926852192c42"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "An OpenAI essay on preserving human understanding and oversight of AI. It is general safety and policy news, with no ML-technical, developer/API, security, or hardware-internals terms in the summary.",
+            "evidence_sha256": "cade743e8ef20708e823f04384b3924a8f710791ac1ef0ec5f0412e7b52d0b67"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "An education and academic-integrity story about an AI agent completing a college degree. It is general news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "2a051fb56727fa15f6de4c4cec4d040dd0d6e80f6ada3c09ae4df3f03f791d10"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI launched Skydive, letting ChatGPT's Mac app control software through voice or text, clicking, typing and drawing guidance, rolling out to Business Premium users globally and Pro users outside the EEA, UK and Switzerland. This is a proprietary computer-use product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic launched a beta letting Pro, Max and Ultra subscribers ask Claude to create custom home screen widgets for iPhone and Android, each using one connected app or approved websites. This is a proprietary assistant product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "DeepSeek released V4.1-Flash-1214, available to download and modify under the MIT license, with DeepSeek's own tests putting it ahead of Claude Opus 5.5 on one coding benchmark but behind on terminal, computer-use, math and science tasks. This is an open model release, so it is technical/research. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-15T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "1e70e74b5ac208ed070f78a1",
   "replacement_batch": null,
   "checkpoint": 755,
   "checkpoint_history": [
@@ -80312,6 +80533,234 @@
           "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
         },
         "editorial_sha256": "26ed004334441c75c95a4f78601c32fc97ab89a13f4fbc19e718caee6097f3f7"
+      }
+    },
+    "muse-compile-20261215-1303-5916": {
+      "sha256": "5c43b239feb513e4f2a0c21ebc0c87b1f5922f3dcc824bf7ef201aabe45d0b4a",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "1e70e74b5ac208ed070f78a1",
+          "status": "prepared",
+          "checkpoint_before": 755,
+          "prepared_at": "2026-12-15T13:03:31.211500+00:00",
+          "intake_cutoff": 701,
+          "records": [
+            {
+              "id": 756,
+              "revision": 1,
+              "sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+            },
+            {
+              "id": 757,
+              "revision": 1,
+              "sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+            },
+            {
+              "id": 758,
+              "revision": 1,
+              "sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+            },
+            {
+              "id": 759,
+              "revision": 1,
+              "sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+            },
+            {
+              "id": 760,
+              "revision": 1,
+              "sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+            },
+            {
+              "id": 761,
+              "revision": 1,
+              "sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+            },
+            {
+              "id": 762,
+              "revision": 1,
+              "sha256": "7dfdc5a115bbeb04a6480528db7a7944d95aab9a63eb0980b67eb5e6e5890a2e"
+            },
+            {
+              "id": 763,
+              "revision": 1,
+              "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+            },
+            {
+              "id": 764,
+              "revision": 1,
+              "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+            },
+            {
+              "id": 765,
+              "revision": 1,
+              "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+            },
+            {
+              "id": 766,
+              "revision": 1,
+              "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+            },
+            {
+              "id": 767,
+              "revision": 1,
+              "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+            },
+            {
+              "id": 768,
+              "revision": 1,
+              "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+            },
+            {
+              "id": 769,
+              "revision": 1,
+              "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+            },
+            {
+              "id": 770,
+              "revision": 1,
+              "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+            }
+          ],
+          "first_id": 756,
+          "last_id": 770,
+          "count": 15,
+          "txt_path": "workflows/anf/batches/1e70e74b5ac208ed070f78a1.txt",
+          "json_path": "workflows/anf/batches/1e70e74b5ac208ed070f78a1.json",
+          "txt_sha256": "ec68e1d0be05daface0830a37ebb20f870bc8a7a5772fed0edae2e1b1a206940",
+          "json_sha256": "83a5b8566f8143a3eafce1160b0008d242210d977b0128ee0c833e73b2d7357e",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical: JEPA architecture research claim, ds:true per CS research rule. muse-intake 2026-12-14: submitted by Diego via @MaxForAI tweet. Verified against AInvest and Lookonchain coverage; claim unaccompanied by code or paper. Image first Google Images Yann LeCun JEPA, JPEG 1024x682.",
+                "evidence_sha256": "e2593ddb709db5123105d6a13e82e660d06711473fe9085334e7902473b9e882"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical: internal agent benchmarks for training infrastructure, ds:true per benchmark rule. muse-intake 2026-12-14: submitted by Diego via @deepseek_ai RSI tweet. Verified against AlphaSignal and chart coverage of internal benchmarks. Image DeepSeek phone JPEG 800x450.",
+                "evidence_sha256": "ea69db2ddc25360027bd15cfe3e3de329806f72b45856a3297c4893785f6557a"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer car feature and subscription pricing. muse-intake 2026-12-14: submitted by Diego via @elonmusk and @SawyerMerritt tweets, angle $300 Heavy no longer needed, $30 plan suffices. Verified Premium $30 includes Grok Bot per Gate and Grok docs. Image Tesla Grok screen WEBP 2560x1440.",
+                "evidence_sha256": "97f02d080f8895613d83bdaad39e0a5a0531b8a654294da95baabeb425fda800"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer Claude product feature. muse-intake 2026-12-14: submitted by Diego via @claudeai tweet. Verified against Anthropic announcement. Image Claude icon home screen WEBP.",
+                "evidence_sha256": "a4277cef1d5ed86b695569a47fe81e0405ee698d7f2e79eac8f92fa880fead21"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer ChatGPT product change. muse-intake 2026-12-14: submitted by Diego via @ChatGPT tweet. Verified against release notes coverage. Image ChatGPT phone JPEG 1536x901.",
+                "evidence_sha256": "e15ef431767e818703a01f7499b53d40a7cf6bb0b7238b976b594111cbb81803"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer Gemini product launch. muse-intake 2026-12-14: submitted by Diego via @GeminiApp tweet. Verified against Google announcement and 9to5Google.",
+                "evidence_sha256": "8b5edaff522dfbc7b4be04adcb98df55edc334f490a24938fbaa199bfe0ea5e5"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A government-backed consumer launch of free public AI agent services in South Korea. It is general-audience public-service and business news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+                "evidence_sha256": "06cf4063befe4e59ae5bc48509cb333aabe4bb76a2bc0b56634c2a6d8f1f3245"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A consumer product feature: Grok Bot can build and publish hosted apps. The summary uses no ML-technical, developer/API, security, or hardware-internals terms, and the story is general product news.",
+                "evidence_sha256": "edb768497df427482e9e11764c4f970e1813f53ed5f191d348d92be86faacd2c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A consumer ChatGPT feature launch: Skydive operates a Mac from voice or text. The summary uses no ML-technical, developer/API, security, or hardware-internals terms.",
+                "evidence_sha256": "c9904548730a38f0e98554777b767495e4a6136e4b530fd8c63f9eaab8b70d3f"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "The update is about a consumer assistant email feature with no developer implementation.",
+                "evidence_sha256": "96259f67eaea189888ac498198dd0c34384884cffe0934bc2560926852192c42"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "An OpenAI essay on preserving human understanding and oversight of AI. It is general safety and policy news, with no ML-technical, developer/API, security, or hardware-internals terms in the summary.",
+                "evidence_sha256": "cade743e8ef20708e823f04384b3924a8f710791ac1ef0ec5f0412e7b52d0b67"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "An education and academic-integrity story about an AI agent completing a college degree. It is general news, with no ML-technical, developer/API, security, or hardware-internals terms.",
+                "evidence_sha256": "2a051fb56727fa15f6de4c4cec4d040dd0d6e80f6ada3c09ae4df3f03f791d10"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "OpenAI launched Skydive, letting ChatGPT's Mac app control software through voice or text, clicking, typing and drawing guidance, rolling out to Business Premium users globally and Pro users outside the EEA, UK and Switzerland. This is a proprietary computer-use product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Anthropic launched a beta letting Pro, Max and Ultra subscribers ask Claude to create custom home screen widgets for iPhone and Android, each using one connected app or approved websites. This is a proprietary assistant product rollout for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "DeepSeek released V4.1-Flash-1214, available to download and modify under the MIT license, with DeepSeek's own tests putting it ahead of Claude Opus 5.5 on one coding benchmark but behind on terminal, computer-use, math and science tasks. This is an open model release, so it is technical/research. muse-compile-backfill 2026-12-15: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-15T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
