@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2406,
-  "updated_at": "2026-12-15T19:19:41.604185+00:00",
+  "generation": 2407,
+  "updated_at": "2026-12-15T19:19:42.906561+00:00",
   "next_id": 778,
   "records": [
     {
@@ -81277,6 +81277,18 @@
         ],
         "duplicates": []
       }
+    },
+    "43143630e4b9251a59e0e5da746dd06dc2b1db9b3daf01078548d581200a4492": {
+      "sha256": "a03208ac6c427b7795a685e0cf82948e36031957d182cc20174be6e555b2c346",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 777,
+          "revision": 1,
+          "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292"
+        },
+        "editorial_sha256": "70675966134f764537b83179246486f3581a1849c56973131ae824263fa2969f"
+      }
     }
   },
   "migration": {
@@ -99787,6 +99799,26 @@
         "sha256": "c03c43b13761fcce6a0e727dce041d4ced30ab80aa06a5bd40dfe15130fbf6b4",
         "reviewed_at": "2026-12-15T19:19:03.478011+00:00",
         "operation_id": "dot-hassabis-mit-2132801752210554891-review_record"
+      }
+    ],
+    "777:1": [
+      {
+        "reference": {
+          "id": 777,
+          "revision": 1,
+          "sha256": "705727b5a4d9732698ce1d2beeb62935ad03a10275a781a58b71a0c77b7bb292"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A research study on how scientists use AI across fields. It is general science and economics news, and the summary has no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "fb4d7a11ab0cd2a2db6a0e619d465f5397481fdcc308affa942638d3a3e2db8e"
+          }
+        },
+        "sha256": "70675966134f764537b83179246486f3581a1849c56973131ae824263fa2969f",
+        "reviewed_at": "2026-12-15T19:19:42.906561+00:00",
+        "operation_id": "43143630e4b9251a59e0e5da746dd06dc2b1db9b3daf01078548d581200a4492"
       }
     ]
   }
