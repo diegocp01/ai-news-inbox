@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2429,
-  "updated_at": "2026-12-15T21:43:35.128190+00:00",
-  "next_id": 784,
+  "generation": 2430,
+  "updated_at": "2026-12-15T21:43:42.056511+00:00",
+  "next_id": 785,
   "records": [
     {
       "id": 1,
@@ -10419,6 +10419,19 @@
           "sha256": "654ac6e35a24da38dfad7984e8289870bbcddeffce20651d9cfd6be84821ba30",
           "source": "Fei-Fei Li Substack essay",
           "request_id": "muse-correct-20261215-783-url",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 784,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T21:43:42.056511+00:00",
+          "block": "Title: Grok Bot turns routines into repeatable scripts with code mode\nURL: \nImage URL: https://grok.com/product/bot/opengraph-image.png\nSummary: Grok Bot says its new code mode turns routines into repeatable scripts. The team reports that routines now run twice as fast and complex tasks use 30% fewer tokens. The announcement did not include benchmark details.",
+          "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28",
+          "source": "Grok Bot",
+          "request_id": "dot-grokbot-code-2132945446033133958",
           "mode": "standard"
         }
       ]
@@ -23064,13 +23077,21 @@
       ]
     },
     "dot-grokbot-code-2132945446033133958": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T21:43:35.128190+00:00",
       "received_sequence": 716,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T21:43:42.056511+00:00",
+      "records": [
+        {
+          "id": 784,
+          "revision": 1,
+          "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28"
+        }
+      ]
     }
   },
   "batches": {
@@ -81743,6 +81764,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-grokbot-code-2132945446033133958"
+      }
+    },
+    "dot-grokbot-code-2132945446033133958-finalize": {
+      "sha256": "dd39ba09e89b96c738c5947540c2f55c186c529c8a7af730c41294229e9b5558",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-grokbot-code-2132945446033133958",
+        "records": [
+          {
+            "id": 784,
+            "revision": 1,
+            "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
