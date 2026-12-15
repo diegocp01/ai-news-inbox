@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2378,
-  "updated_at": "2026-12-15T12:39:25.376825+00:00",
-  "next_id": 768,
+  "generation": 2379,
+  "updated_at": "2026-12-15T12:47:04.476611+00:00",
+  "next_id": 771,
   "records": [
     {
       "id": 1,
@@ -10201,6 +10201,48 @@
           "source": "Law Commentary",
           "request_id": "6b82d456b1795dc20aaed04a7371b346ef4674b135532570e975f8deeef98496",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 768,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T12:47:04.476611+00:00",
+          "block": "Title: OpenAI Launches Skydive to Control Mac Apps\nURL: https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill\nSummary: OpenAI launched Skydive, letting ChatGPT’s Mac app control software through voice or text. It can click, type and draw guidance. OpenAI says Default mode reacts 17 times faster in tests than its existing computer-use setup using the same model. It is rolling out to Business Premium users globally and Pro users outside the European Economic Area, United Kingdom and Switzerland.",
+          "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5",
+          "source": "siliconangle.com",
+          "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 769,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T12:47:04.476611+00:00",
+          "block": "Title: Claude Adds Custom Home Screen Widgets\nURL: https://claude.com/resources/articles/make-widgets\nImage URL: https://assets.claude.com/93434662a47d12f8b6b07c07d7fc98f1f927b103.png\nSummary: Anthropic has launched a beta that lets Pro, Max, and Ultra subscribers ask Claude to create custom home screen widgets for iPhone and Android. Each widget can use one connected app or approved websites. Anthropic says widgets usually refresh every 15 to 60 minutes; Android also supports scrolling and typing directly inside widgets.",
+          "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d",
+          "source": "claude.com",
+          "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 770,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T12:47:04.476611+00:00",
+          "block": "Title: DeepSeek Releases V4.1 Flash Model Update\nURL: https://api-docs.deepseek.com/news/news261214/\nImage URL: https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png\nSummary: DeepSeek released V4.1-Flash-1214, available to download and modify under the MIT license. DeepSeek’s own tests put it ahead of Claude Opus 5.5 on one coding benchmark, but behind on terminal tasks, computer use, math and science. The company says V4.1 Flash was jointly trained on Nvidia and Ascend 950DT chips.",
+          "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd",
+          "source": "api-docs.deepseek.com",
+          "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -22579,14 +22621,32 @@
       ]
     },
     "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T12:39:25.376825+00:00",
       "received_sequence": 701,
       "expected_items": 3,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-15T12:47:04.476611+00:00",
+      "records": [
+        {
+          "id": 768,
+          "revision": 1,
+          "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+        },
+        {
+          "id": 769,
+          "revision": 1,
+          "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+        },
+        {
+          "id": 770,
+          "revision": 1,
+          "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+        }
+      ]
     }
   },
   "batches": {
@@ -80191,6 +80251,31 @@
       "result": {
         "status": "received",
         "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5"
+      }
+    },
+    "23d5545b041b4567611e181540255a29ee1c342135d0000cdce28941a50b68fc": {
+      "sha256": "a9b9fe107d24a0bda552e01ee3d7139da3764ddb54e7d3be52e5b46d329f6126",
+      "result": {
+        "status": "finalized",
+        "request_id": "4dd17b0e2f367ef475e76d1bba788a58881a3a2f6120f0931ab9980d6d9637c5",
+        "records": [
+          {
+            "id": 768,
+            "revision": 1,
+            "sha256": "1c9b92e04e05962b16660d0be56ed9bdd7aeb9a3d9ee9315849ddbce9095a7d5"
+          },
+          {
+            "id": 769,
+            "revision": 1,
+            "sha256": "8500715538c817179d440cf95240f1260af75d2614175d4fb934b8fbeea4127d"
+          },
+          {
+            "id": 770,
+            "revision": 1,
+            "sha256": "cccf6fc50ebc884bbc6cbc5176eb76d2b699624de8179e506a8d621e95466bdd"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
