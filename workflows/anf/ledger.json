@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2373,
-  "updated_at": "2026-12-15T03:58:12.030628+00:00",
+  "generation": 2374,
+  "updated_at": "2026-12-15T03:58:13.206359+00:00",
   "next_id": 767,
   "records": [
     {
@@ -80099,6 +80099,18 @@
         ],
         "duplicates": []
       }
+    },
+    "fb58a79e9a31eabd2d4de1781c2999515f3615257dd9b9dd52dfecd3f7a8914b": {
+      "sha256": "57b04955623e1df23bf905864ceca29fb0dded401247f78346feaffb9f3f2dc7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 766,
+          "revision": 1,
+          "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+        },
+        "editorial_sha256": "f93320ce05fd928808e8e43de88a55a4169726dd0314c7fb2a6dca010820131d"
+      }
     }
   },
   "migration": {
@@ -98389,6 +98401,26 @@
         "sha256": "5ffd16f4bee59d90785c6494512e9034c592b4e36f47f6521a27e833479ec644",
         "reviewed_at": "2026-12-15T03:57:42.001378+00:00",
         "operation_id": "e091f57d55f51650f62252acb8ca382e28e35a7424b58b844c8eab895ba90f56"
+      }
+    ],
+    "766:1": [
+      {
+        "reference": {
+          "id": 766,
+          "revision": 1,
+          "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "An OpenAI essay on preserving human understanding and oversight of AI. It is general safety and policy news, with no ML-technical, developer/API, security, or hardware-internals terms in the summary.",
+            "evidence_sha256": "cade743e8ef20708e823f04384b3924a8f710791ac1ef0ec5f0412e7b52d0b67"
+          }
+        },
+        "sha256": "f93320ce05fd928808e8e43de88a55a4169726dd0314c7fb2a6dca010820131d",
+        "reviewed_at": "2026-12-15T03:58:13.206359+00:00",
+        "operation_id": "fb58a79e9a31eabd2d4de1781c2999515f3615257dd9b9dd52dfecd3f7a8914b"
       }
     ]
   }
