@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2438,
-  "updated_at": "2026-12-15T21:50:15.950861+00:00",
-  "next_id": 787,
+  "generation": 2439,
+  "updated_at": "2026-12-15T21:50:17.118166+00:00",
+  "next_id": 788,
   "records": [
     {
       "id": 1,
@@ -10458,6 +10458,19 @@
           "sha256": "3b1a270c12f62f64db2627adf178c28fadeb177e66209112d6b5eb46d25287e5",
           "source": "ChatGPT",
           "request_id": "dot-chatgpt-plus-dotmail-2132955232338424057",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 787,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T21:50:17.118166+00:00",
+          "block": "Title: Researchers prove hash tables need randomness for constant-time speed\nURL: https://arxiv.org/abs/2612.15100\nImage URL: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Hash_table_3_1_1_0_1_0_0_SP.svg/1280px-Hash_table_3_1_1_0_1_0_0_SP.svg.png\nSummary: Researchers from ETH Zurich and Google Research proved that hash tables need randomness, settling a 35-year-old problem. Their paper shows no deterministic data structure with linear memory gets constant-time inserts and lookups, not even amortized. The authors say an automated proof-search system generated the proofs under light human steering. Main results were verified in Lean.",
+          "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e",
+          "source": "Google Research",
+          "request_id": "53ca6a7f3f2938972f4bd80c5db336f4f9da764682e16e1160c24ffd8f584b32",
           "mode": "standard"
         }
       ]
@@ -23154,13 +23167,21 @@
       ]
     },
     "53ca6a7f3f2938972f4bd80c5db336f4f9da764682e16e1160c24ffd8f584b32": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T21:50:15.950861+00:00",
       "received_sequence": 719,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T21:50:17.118166+00:00",
+      "records": [
+        {
+          "id": 787,
+          "revision": 1,
+          "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e"
+        }
+      ]
     }
   },
   "batches": {
@@ -81935,6 +81956,21 @@
       "result": {
         "status": "received",
         "request_id": "53ca6a7f3f2938972f4bd80c5db336f4f9da764682e16e1160c24ffd8f584b32"
+      }
+    },
+    "c0fccc2d6ac3485e09875c4cd718876594ac340579dea7db25152021b4aea259": {
+      "sha256": "24e49516cabfdcbc5bd3b3dd8d38563e8513f8abfa85a27869b052577bcb144a",
+      "result": {
+        "status": "finalized",
+        "request_id": "53ca6a7f3f2938972f4bd80c5db336f4f9da764682e16e1160c24ffd8f584b32",
+        "records": [
+          {
+            "id": 787,
+            "revision": 1,
+            "sha256": "d24fa862078ed697c9e041a4a0bb82047a119db582875ee284a2a2fbbce2361e"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
