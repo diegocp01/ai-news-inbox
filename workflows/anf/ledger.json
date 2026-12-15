@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2420,
-  "updated_at": "2026-12-15T20:44:49.247266+00:00",
-  "next_id": 782,
+  "generation": 2421,
+  "updated_at": "2026-12-15T20:44:58.429609+00:00",
+  "next_id": 783,
   "records": [
     {
       "id": 1,
@@ -10385,6 +10385,19 @@
           "sha256": "efca4afd91d2a8cad35724fbc1a48a38957d450ec53b636bda8d1f67ba1c481d",
           "source": "Data Center Dynamics",
           "request_id": "muse-intake-20261215-oracle-abilene",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 782,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T20:44:58.429609+00:00",
+          "block": "Title: Anthropic, OpenAI and Meta disrupt deceptive recruitment for Russia’s war\nURL: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia\nImage URL: https://assets.claude.com/a8a4a9c0f511950f85d7929afb4687c35a04555b.webp?fit=max&fm=webp&q=70&w=2560\nSummary: Anthropic, OpenAI and Meta banned or suspended accounts linked to an operation that used AI and social media to lure foreign job seekers with false promises of noncombat work. Anthropic named Ecuador among the countries targeted and found evidence that at least 15 people reached Russia, where they may have been enlisted.",
+          "sha256": "100aab2f2594bc53ddf86fdf6b6c23fd24ac86ed4a577d9a3d900b47143de333",
+          "source": "Anthropic",
+          "request_id": "dot-anthropic-recruitment-2132933588140392879",
           "mode": "standard"
         }
       ]
@@ -22979,13 +22992,21 @@
       ]
     },
     "dot-anthropic-recruitment-2132933588140392879": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T20:44:49.247266+00:00",
       "received_sequence": 713,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T20:44:58.429609+00:00",
+      "records": [
+        {
+          "id": 782,
+          "revision": 1,
+          "sha256": "100aab2f2594bc53ddf86fdf6b6c23fd24ac86ed4a577d9a3d900b47143de333"
+        }
+      ]
     }
   },
   "batches": {
@@ -81560,6 +81581,21 @@
       "result": {
         "status": "received",
         "request_id": "dot-anthropic-recruitment-2132933588140392879"
+      }
+    },
+    "dot-anthropic-recruitment-2132933588140392879-finalize": {
+      "sha256": "0ff61399e4fdf8cd69edb79d73008ae7de0617b55ffcb15428867bf83e6b1423",
+      "result": {
+        "status": "finalized",
+        "request_id": "dot-anthropic-recruitment-2132933588140392879",
+        "records": [
+          {
+            "id": 782,
+            "revision": 1,
+            "sha256": "100aab2f2594bc53ddf86fdf6b6c23fd24ac86ed4a577d9a3d900b47143de333"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
