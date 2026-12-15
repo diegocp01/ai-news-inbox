@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2367,
-  "updated_at": "2026-12-15T03:51:16.898261+00:00",
+  "generation": 2368,
+  "updated_at": "2026-12-15T03:51:17.987077+00:00",
   "next_id": 765,
   "records": [
     {
@@ -79971,6 +79971,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e188040c28b311bf117ceb207039bf57871b7bdc89c87ef6b8f7b7048f689c8c": {
+      "sha256": "d12528cda9fd9a5095bd3c212d2bce2147fae3d13506268107e3ddcecfdd28dd",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 764,
+          "revision": 1,
+          "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+        },
+        "editorial_sha256": "18616a088ee7310a167d6c2e9fb6ac5529b95a32d96d7c5620b5fb9758d8c01c"
+      }
     }
   },
   "migration": {
@@ -98221,6 +98233,26 @@
         "sha256": "1ba83ab1c2a7ee8483d973bf12632cbfe59f9637cef1a54ef29bb34a1d8dfe98",
         "reviewed_at": "2026-12-15T03:11:04.838569+00:00",
         "operation_id": "5fef8b288c70a066abcfd1faae5173bafdcfaa3df01c5eb5557e3842f9be6321"
+      }
+    ],
+    "764:1": [
+      {
+        "reference": {
+          "id": 764,
+          "revision": 1,
+          "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer ChatGPT feature launch: Skydive operates a Mac from voice or text. The summary uses no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "c9904548730a38f0e98554777b767495e4a6136e4b530fd8c63f9eaab8b70d3f"
+          }
+        },
+        "sha256": "18616a088ee7310a167d6c2e9fb6ac5529b95a32d96d7c5620b5fb9758d8c01c",
+        "reviewed_at": "2026-12-15T03:51:17.987077+00:00",
+        "operation_id": "e188040c28b311bf117ceb207039bf57871b7bdc89c87ef6b8f7b7048f689c8c"
       }
     ]
   }
