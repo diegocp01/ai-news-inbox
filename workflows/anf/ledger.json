@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2399,
-  "updated_at": "2026-12-15T19:15:03.774860+00:00",
-  "next_id": 775,
+  "generation": 2400,
+  "updated_at": "2026-12-15T19:15:05.153056+00:00",
+  "next_id": 776,
   "records": [
     {
       "id": 1,
@@ -10294,6 +10294,19 @@
           "sha256": "b8d410ee6ae52321a9fe4114f8456b10482fef6e7279ccc049148a2e726b7af5",
           "source": "Google",
           "request_id": "dot-lyria4-2132914804335772129",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 775,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T19:15:05.153056+00:00",
+          "block": "Title: Claude Science moves from standalone app into Claude\nURL: https://claude.com/resources/articles/claude-science-easier-to-use-and-share\nImage URL: https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og\nSummary: Anthropic says Claude Science is moving from a standalone app into Claude on web and desktop, keeping features such as jobs on researchers' own clusters. Access to the standalone app ends December 16, 2026, for Pro, Max, Ultra and Team plans, and January 8, 2027, for Enterprise. Claude Science is in beta on paid plans.",
+          "sha256": "6e05548244a74e40bbc0cf576ded8ce50dda1ca067e6d6a0fb15ed45a438ad7e",
+          "source": "Anthropic",
+          "request_id": "e4acdfeb2a1927b039d0ae5b8b262c834b6878e95e96248c6e1e6c2ea58aebad",
           "mode": "standard"
         }
       ]
@@ -22769,13 +22782,21 @@
       ]
     },
     "e4acdfeb2a1927b039d0ae5b8b262c834b6878e95e96248c6e1e6c2ea58aebad": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T19:15:03.774860+00:00",
       "received_sequence": 706,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T19:15:05.153056+00:00",
+      "records": [
+        {
+          "id": 775,
+          "revision": 1,
+          "sha256": "6e05548244a74e40bbc0cf576ded8ce50dda1ca067e6d6a0fb15ed45a438ad7e"
+        }
+      ]
     }
   },
   "batches": {
@@ -81112,6 +81133,21 @@
       "result": {
         "status": "received",
         "request_id": "e4acdfeb2a1927b039d0ae5b8b262c834b6878e95e96248c6e1e6c2ea58aebad"
+      }
+    },
+    "81199be6a0f165605c30902c3d42477e0927dbdce1bff782324579a31446e62e": {
+      "sha256": "a10897e22af83a64195890e47fdb6536c1aa85a1cc688b1a7e9c96147a39ec30",
+      "result": {
+        "status": "finalized",
+        "request_id": "e4acdfeb2a1927b039d0ae5b8b262c834b6878e95e96248c6e1e6c2ea58aebad",
+        "records": [
+          {
+            "id": 775,
+            "revision": 1,
+            "sha256": "6e05548244a74e40bbc0cf576ded8ce50dda1ca067e6d6a0fb15ed45a438ad7e"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
