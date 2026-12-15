@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2370,
-  "updated_at": "2026-12-15T03:57:35.247183+00:00",
+  "generation": 2371,
+  "updated_at": "2026-12-15T03:57:42.001378+00:00",
   "next_id": 766,
   "records": [
     {
@@ -80035,6 +80035,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e091f57d55f51650f62252acb8ca382e28e35a7424b58b844c8eab895ba90f56": {
+      "sha256": "60204041446bf899d566532f936159e29bdd03db01dca2adef5526a7e21c98d5",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 765,
+          "revision": 1,
+          "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+        },
+        "editorial_sha256": "5ffd16f4bee59d90785c6494512e9034c592b4e36f47f6521a27e833479ec644"
+      }
     }
   },
   "migration": {
@@ -98305,6 +98317,26 @@
         "sha256": "18616a088ee7310a167d6c2e9fb6ac5529b95a32d96d7c5620b5fb9758d8c01c",
         "reviewed_at": "2026-12-15T03:51:17.987077+00:00",
         "operation_id": "e188040c28b311bf117ceb207039bf57871b7bdc89c87ef6b8f7b7048f689c8c"
+      }
+    ],
+    "765:1": [
+      {
+        "reference": {
+          "id": 765,
+          "revision": 1,
+          "sha256": "ddd1aa9f07b16a9e7c31138b7761df174ea9811a3b43df29f636535ed09959aa"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The update is about a consumer assistant email feature with no developer implementation.",
+            "evidence_sha256": "96259f67eaea189888ac498198dd0c34384884cffe0934bc2560926852192c42"
+          }
+        },
+        "sha256": "5ffd16f4bee59d90785c6494512e9034c592b4e36f47f6521a27e833479ec644",
+        "reviewed_at": "2026-12-15T03:57:42.001378+00:00",
+        "operation_id": "e091f57d55f51650f62252acb8ca382e28e35a7424b58b844c8eab895ba90f56"
       }
     ]
   }
