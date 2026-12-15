@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2375,
-  "updated_at": "2026-12-15T04:03:25.154569+00:00",
-  "next_id": 767,
+  "generation": 2376,
+  "updated_at": "2026-12-15T04:03:26.281214+00:00",
+  "next_id": 768,
   "records": [
     {
       "id": 1,
@@ -10187,6 +10187,19 @@
           "sha256": "528d84403847264d202a3a57f96005bdb7dd2e0c3efd3e6cd67f6f9b83d23aea",
           "source": "Blockchain.News",
           "request_id": "9657d91be1bc79e4204c973467f2d92f80cd29cffec530226b76fd760acb3dda",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 767,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T04:03:26.281214+00:00",
+          "block": "Title: Engineer says his AI agent earned a college degree\nURL: https://www.lawcommentary.com/articles/ai-agent-earns-college-degree-undetected\nImage URL: https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/01M9VKMRWG43DCBVJ90FTCZF0D.jpeg/78ab5bae41a0cace\nSummary: Engineer Riley Walz says in a New York Times essay that an AI agent completed all 22 courses for his associate degree at Newlane University, an accredited college in Utah. He says he was never flagged for cheating. Newlane's president says Walz broke school rules, and its Academic Council is expected to review the case.",
+          "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d",
+          "source": "Law Commentary",
+          "request_id": "6b82d456b1795dc20aaed04a7371b346ef4674b135532570e975f8deeef98496",
           "mode": "standard"
         }
       ]
@@ -22549,13 +22562,21 @@
       ]
     },
     "6b82d456b1795dc20aaed04a7371b346ef4674b135532570e975f8deeef98496": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T04:03:25.154569+00:00",
       "received_sequence": 700,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T04:03:26.281214+00:00",
+      "records": [
+        {
+          "id": 767,
+          "revision": 1,
+          "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+        }
+      ]
     }
   },
   "batches": {
@@ -80126,6 +80147,21 @@
       "result": {
         "status": "received",
         "request_id": "6b82d456b1795dc20aaed04a7371b346ef4674b135532570e975f8deeef98496"
+      }
+    },
+    "a2139806b1f8f34cfb121e0e36a3cd9ee758ba967989ee4c9ee6f18de1d636c9": {
+      "sha256": "3193607700c10b596d5f94061c4ab2f6ffb7133274ccb5f485f924c760cd75df",
+      "result": {
+        "status": "finalized",
+        "request_id": "6b82d456b1795dc20aaed04a7371b346ef4674b135532570e975f8deeef98496",
+        "records": [
+          {
+            "id": 767,
+            "revision": 1,
+            "sha256": "5d9b278b3d02064b9157bc848824d5b0dc1e0a716480eb87c4443a486bc60e5d"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
