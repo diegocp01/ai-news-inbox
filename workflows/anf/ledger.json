@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2364,
-  "updated_at": "2026-12-15T03:11:03.520569+00:00",
+  "generation": 2365,
+  "updated_at": "2026-12-15T03:11:04.838569+00:00",
   "next_id": 764,
   "records": [
     {
@@ -79907,6 +79907,18 @@
         ],
         "duplicates": []
       }
+    },
+    "5fef8b288c70a066abcfd1faae5173bafdcfaa3df01c5eb5557e3842f9be6321": {
+      "sha256": "57e3ac890f902dc192770f268c14c06343f752eba06ea5698d3208472a5e71a7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 763,
+          "revision": 1,
+          "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+        },
+        "editorial_sha256": "1ba83ab1c2a7ee8483d973bf12632cbfe59f9637cef1a54ef29bb34a1d8dfe98"
+      }
     }
   },
   "migration": {
@@ -98137,6 +98149,26 @@
         "sha256": "599f178c8c99ec62664e3084adaf0101f9a8aa0a192f579325b4dc154451b1f1",
         "reviewed_at": "2026-12-14T21:19:37.078210+00:00",
         "operation_id": "a441e84673c6a731929d76a0e62dc07b0087f9bee95bbe6d3fcd27d9248b94df"
+      }
+    ],
+    "763:1": [
+      {
+        "reference": {
+          "id": 763,
+          "revision": 1,
+          "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer product feature: Grok Bot can build and publish hosted apps. The summary uses no ML-technical, developer/API, security, or hardware-internals terms, and the story is general product news.",
+            "evidence_sha256": "edb768497df427482e9e11764c4f970e1813f53ed5f191d348d92be86faacd2c"
+          }
+        },
+        "sha256": "1ba83ab1c2a7ee8483d973bf12632cbfe59f9637cef1a54ef29bb34a1d8dfe98",
+        "reviewed_at": "2026-12-15T03:11:04.838569+00:00",
+        "operation_id": "5fef8b288c70a066abcfd1faae5173bafdcfaa3df01c5eb5557e3842f9be6321"
       }
     ]
   }
