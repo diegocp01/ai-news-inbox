@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2403,
-  "updated_at": "2026-12-15T19:18:56.461300+00:00",
+  "generation": 2404,
+  "updated_at": "2026-12-15T19:19:03.478011+00:00",
   "next_id": 777,
   "records": [
     {
@@ -81213,6 +81213,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-hassabis-mit-2132801752210554891-review_record": {
+      "sha256": "13d3a9f82a9ce4aa25626f6a2c915b4a9e32000f99ea37a3c401a27bca857ddb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 776,
+          "revision": 1,
+          "sha256": "9c6e6a9fbe7e605f505bf792c9c13d08226ca9e34c792f275a1bf1befaad70d8"
+        },
+        "editorial_sha256": "c03c43b13761fcce6a0e727dce041d4ced30ab80aa06a5bd40dfe15130fbf6b4"
+      }
     }
   },
   "migration": {
@@ -99703,6 +99715,26 @@
         "sha256": "adf11d0d74d7a1fd0324a45f719df66bb0cecad5e7c423a51998da6f23a78acc",
         "reviewed_at": "2026-12-15T19:15:06.463575+00:00",
         "operation_id": "1554fbe3b5026c86da72b9217934beeeaca79776570dd74f9f2ee0643f1ca1e8"
+      }
+    ],
+    "776:1": [
+      {
+        "reference": {
+          "id": 776,
+          "revision": 1,
+          "sha256": "9c6e6a9fbe7e605f505bf792c9c13d08226ca9e34c792f275a1bf1befaad70d8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The item covers an executive forecast about the societal impact and pace of AI, not a technical result.",
+            "evidence_sha256": "29c9689b0d8ae865e386f9863a69bbf94160c763618b40ff8430998ebd2e7f4d"
+          }
+        },
+        "sha256": "c03c43b13761fcce6a0e727dce041d4ced30ab80aa06a5bd40dfe15130fbf6b4",
+        "reviewed_at": "2026-12-15T19:19:03.478011+00:00",
+        "operation_id": "dot-hassabis-mit-2132801752210554891-review_record"
       }
     ]
   }
