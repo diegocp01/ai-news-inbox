@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2422,
-  "updated_at": "2026-12-15T20:45:05.693914+00:00",
-  "next_id": 783,
+  "generation": 2425,
+  "updated_at": "2026-12-15T20:50:01.332708+00:00",
+  "next_id": 784,
   "records": [
     {
       "id": 1,
@@ -10398,6 +10398,19 @@
           "sha256": "100aab2f2594bc53ddf86fdf6b6c23fd24ac86ed4a577d9a3d900b47143de333",
           "source": "Anthropic",
           "request_id": "dot-anthropic-recruitment-2132933588140392879",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 783,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T20:50:00.959498+00:00",
+          "block": "Title: Fei-Fei Li argues AI must remain open science\nURL: \nImage URL: https://buzzfeedup.com/wp-content/uploads/2024/07/fei-fei-lis.png\nSummary: Fei-Fei Li argued in an essay on X that AI is too important to science to be controlled by a handful of companies and must remain an open science. Closed models remain an option, she wrote, but frontier AI needs tiered access and a strong public lane for outside researchers, like the public Human Genome Project.",
+          "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958",
+          "source": "X essay",
+          "request_id": "muse-intake-20261215-fei-fei-li-open-science",
           "mode": "standard"
         }
       ]
@@ -23005,6 +23018,23 @@
           "id": 782,
           "revision": 1,
           "sha256": "100aab2f2594bc53ddf86fdf6b6c23fd24ac86ed4a577d9a3d900b47143de333"
+        }
+      ]
+    },
+    "muse-intake-20261215-fei-fei-li-open-science": {
+      "status": "finalized",
+      "received_at": "2026-12-15T20:50:00.557460+00:00",
+      "received_sequence": 714,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T20:50:00.959498+00:00",
+      "records": [
+        {
+          "id": 783,
+          "revision": 1,
+          "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
         }
       ]
     }
@@ -81609,6 +81639,40 @@
         },
         "editorial_sha256": "8335a9221c4dc2890c2cbfbfea22b00a0bf6b74a97f5eedc7f9cb58698c2e54b"
       }
+    },
+    "muse-intake-20261215-fei-fei-li-open-science-receive-4722": {
+      "sha256": "518a808b772214c9ff6534ae20e2a7b1a92fdb4c79841af143cc13f2960d7512",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-fei-fei-li-open-science"
+      }
+    },
+    "muse-intake-20261215-fei-fei-li-open-science-finalize-0497": {
+      "sha256": "3d23ab2f2b014ccd115bfaf063d32349f7becbf3c0a6b0e29a3c3f40ba313895",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-fei-fei-li-open-science",
+        "records": [
+          {
+            "id": 783,
+            "revision": 1,
+            "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-fei-fei-li-open-science-review-8793": {
+      "sha256": "bcab66261dd37c7515dd1f543de611f5a08ce3848b532af1f5aad47e1311ce70",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 783,
+          "revision": 1,
+          "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
+        },
+        "editorial_sha256": "5210bb59826b579607ba99b7e28f84fdf376dce35c2f63d756328493a23051a5"
+      }
     }
   },
   "migration": {
@@ -100239,6 +100303,26 @@
         "sha256": "8335a9221c4dc2890c2cbfbfea22b00a0bf6b74a97f5eedc7f9cb58698c2e54b",
         "reviewed_at": "2026-12-15T20:45:05.693914+00:00",
         "operation_id": "dot-anthropic-recruitment-2132933588140392879-review_record"
+      }
+    ],
+    "783:1": [
+      {
+        "reference": {
+          "id": 783,
+          "revision": 1,
+          "sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: policy essay for general audience. muse-intake 2026-12-15: submitted by Diego via @drfeifei X article. Only same-story coverage found on e-acc.ai, forbidden .ai suffix, so URL left empty as last resort. Image first Google Images Fei-Fei Li.",
+            "evidence_sha256": "dff25429e2c7f50d1c2dc69c39fd28a3af9a31c5b81c61c025e30848d3052958"
+          }
+        },
+        "sha256": "5210bb59826b579607ba99b7e28f84fdf376dce35c2f63d756328493a23051a5",
+        "reviewed_at": "2026-12-15T20:50:01.332708+00:00",
+        "operation_id": "muse-intake-20261215-fei-fei-li-open-science-review-8793"
       }
     ]
   }
