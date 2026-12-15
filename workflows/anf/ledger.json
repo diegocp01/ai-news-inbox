@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2412,
-  "updated_at": "2026-12-15T19:23:36.033578+00:00",
+  "generation": 2413,
+  "updated_at": "2026-12-15T19:23:44.295094+00:00",
   "next_id": 780,
   "records": [
     {
@@ -81405,6 +81405,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-arena-deepseek-2132634259651498300-review_record": {
+      "sha256": "3bc28d1ae7662bfa8f76464bcef5f67ea3cbeb5fe5015f9d7c96df82f1eacddf",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 779,
+          "revision": 1,
+          "sha256": "d88bb356768f533766b2d420b4e7055ea2daaf4bfa7eae750f03f17846a84c3c"
+        },
+        "editorial_sha256": "878da6fc726802521deb43039886ba543a1b99fa61189fe7d310b9c940ab26b4"
+      }
     }
   },
   "migration": {
@@ -99955,6 +99967,26 @@
         "sha256": "53ca4acc485c9e654e03382a90b254352f0c677e4e894a678254f9ac8745f023",
         "reviewed_at": "2026-12-15T19:23:02.759270+00:00",
         "operation_id": "dot-astra-community-2132644775132020982-review_record"
+      }
+    ],
+    "779:1": [
+      {
+        "reference": {
+          "id": 779,
+          "revision": 1,
+          "sha256": "d88bb356768f533766b2d420b4e7055ea2daaf4bfa7eae750f03f17846a84c3c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The story reports a concrete comparative web-development benchmark, model settings, scores, and an identified checkpoint.",
+            "evidence_sha256": "6e3034eb986180a3cf9bcc8d19d1ddc715bb17b675fca8bb87d569fca9ebfc11"
+          }
+        },
+        "sha256": "878da6fc726802521deb43039886ba543a1b99fa61189fe7d310b9c940ab26b4",
+        "reviewed_at": "2026-12-15T19:23:44.295094+00:00",
+        "operation_id": "dot-arena-deepseek-2132634259651498300-review_record"
       }
     ]
   }
