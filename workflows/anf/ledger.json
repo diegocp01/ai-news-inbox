@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2366,
-  "updated_at": "2026-12-15T03:51:15.633839+00:00",
-  "next_id": 764,
+  "generation": 2367,
+  "updated_at": "2026-12-15T03:51:16.898261+00:00",
+  "next_id": 765,
   "records": [
     {
       "id": 1,
@@ -10148,6 +10148,19 @@
           "sha256": "5c409ed1fbd295e2bb501776e3cde8893e66a8b44c05e0f560e1b2e34ee7a685",
           "source": "TestingCatalog",
           "request_id": "042e54fe5cf40ecb585dd4c601bfc184d3f04227c6d5f2b0cd56175fb689b390",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 764,
+      "revisions": [
+        {
+          "created_at": "2026-12-15T03:51:16.898261+00:00",
+          "block": "Title: OpenAI launches Skydive to control Macs by voice\nURL: https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\nImage URL: https://images.macrumors.com/t/83VH04lCXBccFe8nSwqNseUkOBo=/1600x/article-new/2026/12/openai-skydive.jpg\nSummary: OpenAI introduced Skydive, which operates a Mac from spoken or typed ChatGPT requests. OpenAI says it is more than 10 times faster than ChatGPT's existing computer use, using a live desktop view. It is rolling out in the ChatGPT macOS app to Pro users outside the EEA, UK and Switzerland, and Business Premium users globally.",
+          "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad",
+          "source": "MacRumors",
+          "request_id": "eac709e393487254999f9892e56a19d7c573ad1dd85de86d25e0285a155371fb",
           "mode": "standard"
         }
       ]
@@ -22459,13 +22472,21 @@
       ]
     },
     "eac709e393487254999f9892e56a19d7c573ad1dd85de86d25e0285a155371fb": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-15T03:51:15.633839+00:00",
       "received_sequence": 697,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-15T03:51:16.898261+00:00",
+      "records": [
+        {
+          "id": 764,
+          "revision": 1,
+          "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+        }
+      ]
     }
   },
   "batches": {
@@ -79934,6 +79955,21 @@
       "result": {
         "status": "received",
         "request_id": "eac709e393487254999f9892e56a19d7c573ad1dd85de86d25e0285a155371fb"
+      }
+    },
+    "03b11a5bd08e71b07f978be7b08e366f9f59ed1b0deb57352f9f598f28eceb57": {
+      "sha256": "2d512bda3636babc7c07ba8d3e8b546a7d03a7b474861b74f4264ef2bab9a242",
+      "result": {
+        "status": "finalized",
+        "request_id": "eac709e393487254999f9892e56a19d7c573ad1dd85de86d25e0285a155371fb",
+        "records": [
+          {
+            "id": 764,
+            "revision": 1,
+            "sha256": "3d60c62837075ed1c321c5e46def779876076d115447dec2a680f060335e3aad"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
