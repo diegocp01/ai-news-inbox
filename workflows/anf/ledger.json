@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2388,
-  "updated_at": "2026-12-15T16:43:01.961622+00:00",
+  "generation": 2389,
+  "updated_at": "2026-12-15T16:43:03.536084+00:00",
   "next_id": 772,
   "records": [
     {
@@ -80893,6 +80893,18 @@
         ],
         "duplicates": []
       }
+    },
+    "77346031f9eefa5bdca90a32de18bb0c6580b123ee85fa1062e7a65d4b9d08d1": {
+      "sha256": "2322626d474e70ec9c005b6fdaa2eacb34b6e7b634f73fcc9c016ea9a004a435",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 771,
+          "revision": 1,
+          "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610"
+        },
+        "editorial_sha256": "61f9cfa3db1e7a5cdcc71bcaa4169f46a10335fc8302eb77bc178ddb04b139ac"
+      }
     }
   },
   "migration": {
@@ -99283,6 +99295,26 @@
         "sha256": "26ed004334441c75c95a4f78601c32fc97ab89a13f4fbc19e718caee6097f3f7",
         "reviewed_at": "2026-12-15T13:03:10.807484+00:00",
         "operation_id": "muse-backfill-20261215-770-6745"
+      }
+    ],
+    "771:1": [
+      {
+        "reference": {
+          "id": 771,
+          "revision": 1,
+          "sha256": "a31b5c2ed7b8636a7ab5d7d7cd33d7606d4a5820fe2994830e50982b4c48a610"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "AI is the instrument producing a mathematics result, so under the Dec 2 DS boundary the story is general. The summary has no ML-technical, developer/API, security, or hardware-internals terms.",
+            "evidence_sha256": "51c90a73c4f35f873d7d27082a4168ee1fed0058e13bb6357068be327c5b1a77"
+          }
+        },
+        "sha256": "61f9cfa3db1e7a5cdcc71bcaa4169f46a10335fc8302eb77bc178ddb04b139ac",
+        "reviewed_at": "2026-12-15T16:43:03.536084+00:00",
+        "operation_id": "77346031f9eefa5bdca90a32de18bb0c6580b123ee85fa1062e7a65d4b9d08d1"
       }
     ]
   }
