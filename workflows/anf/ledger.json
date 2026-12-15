@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2430,
-  "updated_at": "2026-12-15T21:43:42.056511+00:00",
+  "generation": 2431,
+  "updated_at": "2026-12-15T21:43:49.662706+00:00",
   "next_id": 785,
   "records": [
     {
@@ -81780,6 +81780,18 @@
         ],
         "duplicates": []
       }
+    },
+    "dot-grokbot-code-2132945446033133958-review_record": {
+      "sha256": "2de9f99ebc567eb643f81bdecc80693c452a48587262e935903917f1413a5c07",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 784,
+          "revision": 1,
+          "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28"
+        },
+        "editorial_sha256": "4a6196e8cdb30f39b6fa735715dcbb56ca8d5a87cb9a7840178fbeb9b33b2ce0"
+      }
     }
   },
   "migration": {
@@ -100450,6 +100462,26 @@
         "sha256": "a28b3507bcc4911f0e3afba660852930a5ae6dabb319284d9bbeb66f260efc92",
         "reviewed_at": "2026-12-15T21:06:31.776405+00:00",
         "operation_id": "muse-correct-20261215-783-url-review-2407"
+      }
+    ],
+    "784:1": [
+      {
+        "reference": {
+          "id": 784,
+          "revision": 1,
+          "sha256": "ac1b7ba7d13cddf027b099a1771c27d86c67ecfc758f8c382dd08abd1a230b28"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "The core change is a specific execution technique for recurring agent workflows with reported latency and token-use gains.",
+            "evidence_sha256": "1a72c2824c56e6cccdbb346efbe9726ba708bd72bb75a65d79fe3ed6b7040772"
+          }
+        },
+        "sha256": "4a6196e8cdb30f39b6fa735715dcbb56ca8d5a87cb9a7840178fbeb9b33b2ce0",
+        "reviewed_at": "2026-12-15T21:43:49.662706+00:00",
+        "operation_id": "dot-grokbot-code-2132945446033133958-review_record"
       }
     ]
   }
