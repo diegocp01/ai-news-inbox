@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2481,
-  "updated_at": "2026-12-16T20:28:05.522188+00:00",
+  "generation": 2482,
+  "updated_at": "2026-12-16T20:28:06.901639+00:00",
   "next_id": 802,
   "records": [
     {
@@ -83602,6 +83602,18 @@
         ],
         "duplicates": []
       }
+    },
+    "efeadb76b73a9ec4c9aacdfc93f4b63e78c767f0db97ab76da624cf31055b868": {
+      "sha256": "bb5fde505040b68acb61009e3e55fd5cd77f912def02d5b9b4dd68f8129fbeca",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 801,
+          "revision": 1,
+          "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+        },
+        "editorial_sha256": "a3779855f23ea2a548d38a1d8a848c7e1b2f2b3d57bbce3a1a9f5ed6265035fd"
+      }
     }
   },
   "migration": {
@@ -102612,6 +102624,26 @@
         "sha256": "de4da750e95177b6ea21784075386b4b330876cfb782ca09ac69dbdb676639c1",
         "reviewed_at": "2026-12-16T20:24:11.727836+00:00",
         "operation_id": "muse-intake-20261216-arena-apireview-7337"
+      }
+    ],
+    "801:1": [
+      {
+        "reference": {
+          "id": 801,
+          "revision": 1,
+          "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product feature roundup from Grok Bot's Matt Palmer (Apple Watch app, reservations, finance tools, shopping cart, calls in Canada and UK); plain language, no ML-technical, developer/API, security or hardware terms. Precedents 181 and 236 (earlier Palmer what's-new videos, general). Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "77e37b567fb3d521d79267a1e29cbbfd56f69547e332f8bdf02298924f75a87c"
+          }
+        },
+        "sha256": "a3779855f23ea2a548d38a1d8a848c7e1b2f2b3d57bbce3a1a9f5ed6265035fd",
+        "reviewed_at": "2026-12-16T20:28:06.901639+00:00",
+        "operation_id": "efeadb76b73a9ec4c9aacdfc93f4b63e78c767f0db97ab76da624cf31055b868"
       }
     ]
   }
