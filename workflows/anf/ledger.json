@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2484,
-  "updated_at": "2026-12-16T20:30:37.754043+00:00",
+  "generation": 2485,
+  "updated_at": "2026-12-16T20:30:39.130638+00:00",
   "next_id": 803,
   "records": [
     {
@@ -83666,6 +83666,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ce4efaeec0b29409275471810c374ea447b8780cd599af8d5cc207241eeef91a": {
+      "sha256": "a4fed618894ce92346a4e84d3341f2b5345293be88e80349e4369b96d6236257",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 802,
+          "revision": 1,
+          "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+        },
+        "editorial_sha256": "c229a762db938d76d4ec72a2a559c5ef9d717f0c974d42ed1a9763660df56bff"
+      }
     }
   },
   "migration": {
@@ -102696,6 +102708,26 @@
         "sha256": "a3779855f23ea2a548d38a1d8a848c7e1b2f2b3d57bbce3a1a9f5ed6265035fd",
         "reviewed_at": "2026-12-16T20:28:06.901639+00:00",
         "operation_id": "efeadb76b73a9ec4c9aacdfc93f4b63e78c767f0db97ab76da624cf31055b868"
+      }
+    ],
+    "802:1": [
+      {
+        "reference": {
+          "id": 802,
+          "revision": 1,
+          "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product rollout: Meta's Muse agent arrives in beta on Meta AI glasses in the US; plain language, no ML-technical, developer/API, security or hardware-internals terms (record 790 Muse Windows app precedent, general). @muse is Meta's account, but this is a feature/device rollout, not a new model tier, so no New AI Model prefix.",
+            "evidence_sha256": "f3f3c70f8aa79450ff32b33df2025b251d4bbb049f1639320640c47836356599"
+          }
+        },
+        "sha256": "c229a762db938d76d4ec72a2a559c5ef9d717f0c974d42ed1a9763660df56bff",
+        "reviewed_at": "2026-12-16T20:30:39.130638+00:00",
+        "operation_id": "ce4efaeec0b29409275471810c374ea447b8780cd599af8d5cc207241eeef91a"
       }
     ]
   }
