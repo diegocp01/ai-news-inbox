@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2468,
-  "updated_at": "2026-12-16T15:33:23.877729+00:00",
-  "next_id": 797,
+  "generation": 2469,
+  "updated_at": "2026-12-16T15:33:25.188647+00:00",
+  "next_id": 798,
   "records": [
     {
       "id": 1,
@@ -10591,6 +10591,19 @@
           "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c",
           "source": "Shopify",
           "request_id": "0d3d85ebc92c0fc3de81a32043ce154656cddc70d7b73491f562929abcf15c28",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 797,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T15:33:25.188647+00:00",
+          "block": "Title: Anthropic podcast recounts Claude discovery of novel enzyme system\nURL: https://www.anthropic.com/podcast/what-could-ai-help-us-discover\nImage URL: https://assets.claude.com/07053403910b254b0b595cd7c472568310539e6e.jpg\nSummary: Anthropic's podcast episode \"What could AI help us discover?\" tells how Claude agents searching genetic databases found a previously uncharacterized enzyme system with CRISPR-like repeats, called array-associated reverse transcriptases. Anthropic says one agent spotted the pattern after about 21 hours of searching by roughly 950 agents. Anthropic says the system's function is not yet known.",
+          "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9",
+          "source": "Anthropic",
+          "request_id": "de2cfa38e09e96d613f775cf4d05bc931a03941f7c1da45216504ce7fb4306cb",
           "mode": "standard"
         }
       ]
@@ -23434,13 +23447,21 @@
       ]
     },
     "de2cfa38e09e96d613f775cf4d05bc931a03941f7c1da45216504ce7fb4306cb": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T15:33:23.877729+00:00",
       "received_sequence": 727,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T15:33:25.188647+00:00",
+      "records": [
+        {
+          "id": 797,
+          "revision": 1,
+          "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+        }
+      ]
     }
   },
   "batches": {
@@ -83309,6 +83330,21 @@
       "result": {
         "status": "received",
         "request_id": "de2cfa38e09e96d613f775cf4d05bc931a03941f7c1da45216504ce7fb4306cb"
+      }
+    },
+    "6f555cc194c539f7b3c57df9c86e6912c625b1da29d5de7732a098cb9b0b3542": {
+      "sha256": "5cd4d6943609ceb9e9ef5ec7c764ea4f7b78788eb4993ee9068d48ac36bcf36e",
+      "result": {
+        "status": "finalized",
+        "request_id": "de2cfa38e09e96d613f775cf4d05bc931a03941f7c1da45216504ce7fb4306cb",
+        "records": [
+          {
+            "id": 797,
+            "revision": 1,
+            "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
