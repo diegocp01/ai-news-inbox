@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2457,
-  "updated_at": "2026-12-16T12:46:07.876470+00:00",
+  "generation": 2460,
+  "updated_at": "2026-12-16T13:17:03.365781+00:00",
   "next_id": 796,
   "records": [
     {
@@ -82406,6 +82406,42 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261216-793-5222": {
+      "sha256": "9bf908b43264841bd4feac8e4569713b2b983311a6df94d4d6c8e4a7ada2c74f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 793,
+          "revision": 1,
+          "sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc"
+        },
+        "editorial_sha256": "6cc403fa866ac3f4abac0854da7d30cbb6a5b4399720e004ed9188e594c73265"
+      }
+    },
+    "muse-backfill-20261216-794-4327": {
+      "sha256": "ad5f59f7ad87015b54456cfe8a10115cd08603ba39fc0e56fc32352c6d0b02a9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 794,
+          "revision": 1,
+          "sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62"
+        },
+        "editorial_sha256": "521d167469af954e5437c51ce62b8c157205fdbf2be20590d9c23b58cfbd6cc3"
+      }
+    },
+    "muse-backfill-20261216-795-2351": {
+      "sha256": "c23a57f66247d7901f403a1e3feacae108f1b6dda06fe588ac0edf254cd1e048",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 795,
+          "revision": 1,
+          "sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605"
+        },
+        "editorial_sha256": "cc12ac7b65543e0983bebd662c326c643e9bd69c5d8abd939de98c8e055900ec"
+      }
     }
   },
   "migration": {
@@ -101256,6 +101292,66 @@
         "sha256": "0c652d506b70af82371f06a849b8dbc24a194d2325332720aa9a587cee8769cd",
         "reviewed_at": "2026-12-16T02:04:18.058786+00:00",
         "operation_id": "muse-intake-20261215-anthropic-economic-indexreview-0558"
+      }
+    ],
+    "793:1": [
+      {
+        "reference": {
+          "id": 793,
+          "revision": 1,
+          "sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google released Lyria 4, a music generation model, rolling out through Google Flow Music, the Gemini API, Google AI Studio and YouTube Shorts, with lyric rewriting, instrument replacement and tracks up to five minutes. This duplicates record 774 in this batch, which carries a general audience review, and it is a proprietary model product rollout, not an open model release or a computer science paper. muse-compile-backfill 2026-12-16: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc"
+          }
+        },
+        "sha256": "6cc403fa866ac3f4abac0854da7d30cbb6a5b4399720e004ed9188e594c73265",
+        "reviewed_at": "2026-12-16T13:17:02.544826+00:00",
+        "operation_id": "muse-backfill-20261216-793-5222"
+      }
+    ],
+    "794:1": [
+      {
+        "reference": {
+          "id": 794,
+          "revision": 1,
+          "sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "OpenAI reports that the top 10 percent of companies in its enterprise sample generated 8.1 times as many output tokens per active user as the middle 10 percent in November, up from 4.9 times in May. This duplicates record 780 in this batch, which carries a general audience review, and it is an enterprise usage report for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-16: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62"
+          }
+        },
+        "sha256": "521d167469af954e5437c51ce62b8c157205fdbf2be20590d9c23b58cfbd6cc3",
+        "reviewed_at": "2026-12-16T13:17:02.981104+00:00",
+        "operation_id": "muse-backfill-20261216-794-4327"
+      }
+    ],
+    "795:1": [
+      {
+        "reference": {
+          "id": 795,
+          "revision": 1,
+          "sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Anthropic reports about 43,000 AI agents running simultaneously on its most-used internal platform in October 2026, agent working hours up 500-fold from fall 2025, and controlled tests showing larger agent teams reaching performance targets faster. This duplicates record 773 in this batch, which carries a technical/research audience review for the same Anthropic scaling-agents research, so it is technical/research. muse-compile-backfill 2026-12-16: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605"
+          }
+        },
+        "sha256": "cc12ac7b65543e0983bebd662c326c643e9bd69c5d8abd939de98c8e055900ec",
+        "reviewed_at": "2026-12-16T13:17:03.365781+00:00",
+        "operation_id": "muse-backfill-20261216-795-2351"
       }
     ]
   }
