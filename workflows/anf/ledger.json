@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2483,
-  "updated_at": "2026-12-16T20:30:36.253889+00:00",
-  "next_id": 802,
+  "generation": 2484,
+  "updated_at": "2026-12-16T20:30:37.754043+00:00",
+  "next_id": 803,
   "records": [
     {
       "id": 1,
@@ -10656,6 +10656,19 @@
           "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19",
           "source": "Matt Palmer (YouTube)",
           "request_id": "ffdc3ee7184aef08443dcc20b3b968770d4f8faf2d5e0f5255343a52876a2212",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 802,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T20:30:37.754043+00:00",
+          "block": "Title: Meta begins Muse beta rollout on AI glasses in US\nURL: https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/\nImage URL: https://9to5google.com/wp-content/uploads/sites/4/2026/12/Muse-standing-behind-Ray-Ban-audio-glasses.jpg?quality=82&strip=all&resize=1200,628\nSummary: Meta says its Muse personal AI agent is starting to roll out in beta on its AI glasses in the US. Users can wake the glasses with their Muse's name and continue tasks across devices. Owners can opt in by asking Muse. Live AI, navigation, autocapture and some music features are not supported yet.",
+          "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc",
+          "source": "9to5Google",
+          "request_id": "d5907df73569c04a661a67e1d5185bb88f7fe1a8c615d56df3b762bbc30d3cd4",
           "mode": "standard"
         }
       ]
@@ -23584,13 +23597,21 @@
       ]
     },
     "d5907df73569c04a661a67e1d5185bb88f7fe1a8c615d56df3b762bbc30d3cd4": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T20:30:36.253889+00:00",
       "received_sequence": 732,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T20:30:37.754043+00:00",
+      "records": [
+        {
+          "id": 802,
+          "revision": 1,
+          "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+        }
+      ]
     }
   },
   "batches": {
@@ -83629,6 +83650,21 @@
       "result": {
         "status": "received",
         "request_id": "d5907df73569c04a661a67e1d5185bb88f7fe1a8c615d56df3b762bbc30d3cd4"
+      }
+    },
+    "1448b093469bbf4e657bfc015ef2ca07c17c341a709f9a286e515366db508761": {
+      "sha256": "3f3e50ca84023cdee018400c1bcea19cb51f103e4af0559cde0652efca06051f",
+      "result": {
+        "status": "finalized",
+        "request_id": "d5907df73569c04a661a67e1d5185bb88f7fe1a8c615d56df3b762bbc30d3cd4",
+        "records": [
+          {
+            "id": 802,
+            "revision": 1,
+            "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
