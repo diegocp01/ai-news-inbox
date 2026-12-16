@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2469,
-  "updated_at": "2026-12-16T15:33:25.188647+00:00",
+  "generation": 2470,
+  "updated_at": "2026-12-16T15:33:26.635034+00:00",
   "next_id": 798,
   "records": [
     {
@@ -83346,6 +83346,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ae7ccff6a271612d2e3cfdc6210f7ca5edf2279c2d60b733f21a044b5f5978e5": {
+      "sha256": "c7aecff55db87f3160ab7c91b71d333c76748c4c5117bf56ce11eb4e063af557",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 797,
+          "revision": 1,
+          "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+        },
+        "editorial_sha256": "5b8d2373ce3c1057b9b2899491a57fc3c80337330df6887dd3dbd3b975bb69da"
+      }
     }
   },
   "migration": {
@@ -102276,6 +102288,26 @@
         "sha256": "fab3c1673258ec04ba2d88b758cf0c973d4569b566bac48e15075ec0be88025e",
         "reviewed_at": "2026-12-16T14:53:36.817403+00:00",
         "operation_id": "96e0f874eb58516980b523d440e4293915e6d682e4548f87d227f6ed20d432c1"
+      }
+    ],
+    "797:1": [
+      {
+        "reference": {
+          "id": 797,
+          "revision": 1,
+          "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A podcast episode about an AI-assisted biology discovery. Under the Dec 2 DS boundary, AI is the instrument producing a result in another field (biology), so the story is general. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Record 332, an AI-assisted Anthropic biology discovery, was also general.",
+            "evidence_sha256": "810f01e3debe2ddd9a3c14d0177fb326490cc7ec109f066034d33942adafd6af"
+          }
+        },
+        "sha256": "5b8d2373ce3c1057b9b2899491a57fc3c80337330df6887dd3dbd3b975bb69da",
+        "reviewed_at": "2026-12-16T15:33:26.635034+00:00",
+        "operation_id": "ae7ccff6a271612d2e3cfdc6210f7ca5edf2279c2d60b733f21a044b5f5978e5"
       }
     ]
   }
