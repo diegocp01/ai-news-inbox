@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2480,
-  "updated_at": "2026-12-16T20:28:04.006378+00:00",
-  "next_id": 801,
+  "generation": 2481,
+  "updated_at": "2026-12-16T20:28:05.522188+00:00",
+  "next_id": 802,
   "records": [
     {
       "id": 1,
@@ -10643,6 +10643,19 @@
           "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7",
           "source": "AlphaSignal",
           "request_id": "muse-intake-20261216-arena-api",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 801,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T20:28:05.522188+00:00",
+          "block": "Title: Grok Bot adds Apple Watch app among 14 updates\nURL: https://www.youtube.com/watch?v=0N6SpnVPwqI\nImage URL: https://i.ytimg.com/vi/0N6SpnVPwqI/maxresdefault.jpg\nSummary: Grok Bot's Matt Palmer walked through 14 updates in an eight-minute what's-new video. He showed an Apple Watch app, restaurant reservations, personal finance tools and an in-chat shopping cart. Palmer says phone calls now work in Canada and the UK and respect the US Do Not Call registry.",
+          "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19",
+          "source": "Matt Palmer (YouTube)",
+          "request_id": "ffdc3ee7184aef08443dcc20b3b968770d4f8faf2d5e0f5255343a52876a2212",
           "mode": "standard"
         }
       ]
@@ -23554,13 +23567,21 @@
       ]
     },
     "ffdc3ee7184aef08443dcc20b3b968770d4f8faf2d5e0f5255343a52876a2212": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T20:28:04.006378+00:00",
       "received_sequence": 731,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T20:28:05.522188+00:00",
+      "records": [
+        {
+          "id": 801,
+          "revision": 1,
+          "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+        }
+      ]
     }
   },
   "batches": {
@@ -83565,6 +83586,21 @@
       "result": {
         "status": "received",
         "request_id": "ffdc3ee7184aef08443dcc20b3b968770d4f8faf2d5e0f5255343a52876a2212"
+      }
+    },
+    "90cafd1187ddeb0fb1d0af901a6d7284e15dce84806b75958813a8c3a5a26c07": {
+      "sha256": "bd3f6f9bd0e021fc4e612f0e43e6e6215c0c9b5aa70c870201b7b1f14fea84a8",
+      "result": {
+        "status": "finalized",
+        "request_id": "ffdc3ee7184aef08443dcc20b3b968770d4f8faf2d5e0f5255343a52876a2212",
+        "records": [
+          {
+            "id": 801,
+            "revision": 1,
+            "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
