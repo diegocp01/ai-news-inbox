@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2456,
-  "updated_at": "2026-12-16T12:37:17.997762+00:00",
-  "next_id": 793,
+  "generation": 2457,
+  "updated_at": "2026-12-16T12:46:07.876470+00:00",
+  "next_id": 796,
   "records": [
     {
       "id": 1,
@@ -10537,6 +10537,48 @@
           "source": "Fast Company",
           "request_id": "muse-intake-20261215-anthropic-economic-index",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 793,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T12:46:07.876470+00:00",
+          "block": "Title: Google Releases Lyria 4 Music Generation Model\nURL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png\nSummary: Google released Lyria 4, a music generation model, on December 15. The company says users can rewrite lyrics in selected sections, replace instruments and build tracks up to five minutes long from audio recordings or hummed melodies. It is rolling out through Google Flow Music, the Gemini API, Google AI Studio and YouTube Shorts.",
+          "sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc",
+          "source": "blog.google",
+          "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 794,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T12:46:07.876470+00:00",
+          "block": "Title: OpenAI Reports Widening Gap in Enterprise AI Use\nURL: https://cryptobriefing.com/openai-ai-usage-gap-frontier-firms/\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill\nSummary: OpenAI says the top 10% of companies in its enterprise sample generated 8.1 times as many output tokens per active user as the middle 10% in November, up from 4.9 times in May. Tokens measure the amount of AI output; the company cautions that this does not directly measure business value or cost.",
+          "sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62",
+          "source": "cryptobriefing.com",
+          "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 795,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T12:46:07.876470+00:00",
+          "block": "Title: Anthropic Reports Growth in Internal AI Agent Use\nURL: https://www.anthropic.com/institute/scaling-agents\nImage URL: https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg\nSummary: Anthropic reports that about 43,000 AI agents were running simultaneously on its most-used internal platform in October 2026, compared with roughly 5,300 employees. The company says agent working hours rose 500-fold from fall 2025. In its controlled tests, larger agent teams reached performance targets faster, while smaller teams could match them with more time.",
+          "sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605",
+          "source": "anthropic.com",
+          "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -23334,14 +23376,32 @@
       ]
     },
     "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T12:37:17.997762+00:00",
       "received_sequence": 725,
       "expected_items": 3,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-16T12:46:07.876470+00:00",
+      "records": [
+        {
+          "id": 793,
+          "revision": 1,
+          "sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc"
+        },
+        {
+          "id": 794,
+          "revision": 1,
+          "sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62"
+        },
+        {
+          "id": 795,
+          "revision": 1,
+          "sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605"
+        }
+      ]
     }
   },
   "batches": {
@@ -82320,6 +82380,31 @@
       "result": {
         "status": "received",
         "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a"
+      }
+    },
+    "483747348231d6df6972f262ddc38a04d0682a63962b3d92ae3469ad0a81f7cc": {
+      "sha256": "42734db372f3210b863d627f9cda65713bdf85151159b4ecdaa72b16d75eddcb",
+      "result": {
+        "status": "finalized",
+        "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a",
+        "records": [
+          {
+            "id": 793,
+            "revision": 1,
+            "sha256": "3b5460a27745fb644a9bfd185c9faa14092c4bcbfdae250f359d9bd43b951cbc"
+          },
+          {
+            "id": 794,
+            "revision": 1,
+            "sha256": "59797e2bb979d33ba6bca119c391b0838948255337f83981fcd5b66a138c0b62"
+          },
+          {
+            "id": 795,
+            "revision": 1,
+            "sha256": "37334d4a171061d16317765a10d7ad80cb5d3041bba69c4651f8bfa0788ad605"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
