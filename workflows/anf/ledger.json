@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2476,
-  "updated_at": "2026-12-16T19:40:11.739197+00:00",
-  "next_id": 800,
+  "generation": 2479,
+  "updated_at": "2026-12-16T20:24:11.727836+00:00",
+  "next_id": 801,
   "records": [
     {
       "id": 1,
@@ -10630,6 +10630,19 @@
           "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b",
           "source": "Grok Bot",
           "request_id": "c497ba96e3a803add98b954cb28cd3d9d5b2db45528dba4dc4f02f0f011bf295",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 800,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T20:24:11.342796+00:00",
+          "block": "Title: Arena launches API for 40 frontier models\nURL: \nImage URL: https://assets.magica.com/blog/ai-news/2026-07-15/46-arena-blends-factuality-score-into-ai-rankings-drops-meta-from/28185b36a3df434795d9d26dcb357bd4bf317269b8afe4239ce5eaf329859a40.png\nSummary: Arena launched an API routing requests to more than 40 proprietary and open-weight models, including Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon and DeepSeek, through one account, API key and balance. Arena says requests carry no token markup and are billed at the responding model's rate, for use in developers' existing harnesses.",
+          "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7",
+          "source": "AlphaSignal",
+          "request_id": "muse-intake-20261216-arena-api",
           "mode": "standard"
         }
       ]
@@ -23520,6 +23533,23 @@
           "id": 799,
           "revision": 1,
           "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b"
+        }
+      ]
+    },
+    "muse-intake-20261216-arena-api": {
+      "status": "finalized",
+      "received_at": "2026-12-16T20:24:10.932228+00:00",
+      "received_sequence": 730,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T20:24:11.342796+00:00",
+      "records": [
+        {
+          "id": 800,
+          "revision": 1,
+          "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
         }
       ]
     }
@@ -83486,6 +83516,40 @@
         },
         "editorial_sha256": "bed9285b7727bb4db0183ea4ff33a9b72c50dd3d9369335b4d753035daf5168d"
       }
+    },
+    "muse-intake-20261216-arena-apireceive-7007": {
+      "sha256": "0986aa3e1bfbdc70be705020b10dcde89385bd7c86ef54422dd0f9b1c9dac7b0",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261216-arena-api"
+      }
+    },
+    "muse-intake-20261216-arena-apifinalize-3196": {
+      "sha256": "da11431bbb04ab00b6a50319c64f6aa3c50db9b42f3fc12db27bad7e29dcb834",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261216-arena-api",
+        "records": [
+          {
+            "id": 800,
+            "revision": 1,
+            "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261216-arena-apireview-7337": {
+      "sha256": "1f459d5e34769575147464adc7afe8e34032c1d64a7c7ce594c3519c7523e797",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 800,
+          "revision": 1,
+          "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+        },
+        "editorial_sha256": "de4da750e95177b6ea21784075386b4b330876cfb782ca09ac69dbdb676639c1"
+      }
     }
   },
   "migration": {
@@ -102476,6 +102540,26 @@
         "sha256": "bed9285b7727bb4db0183ea4ff33a9b72c50dd3d9369335b4d753035daf5168d",
         "reviewed_at": "2026-12-16T19:40:11.739197+00:00",
         "operation_id": "708aba839083dd828a615276088df29218aca29c849622829a5bb5a66dfe797d"
+      }
+    ],
+    "800:1": [
+      {
+        "reference": {
+          "id": 800,
+          "revision": 1,
+          "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: API launch for developers. muse-intake 2026-12-16: submitted by Diego via @arena tweet. Only same-story coverage alphasignal.ai forbidden .ai, URL empty last resort. Image first Google Images Arena AI leaderboard.",
+            "evidence_sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+          }
+        },
+        "sha256": "de4da750e95177b6ea21784075386b4b330876cfb782ca09ac69dbdb676639c1",
+        "reviewed_at": "2026-12-16T20:24:11.727836+00:00",
+        "operation_id": "muse-intake-20261216-arena-apireview-7337"
       }
     ]
   }
