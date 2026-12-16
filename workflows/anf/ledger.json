@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2475,
-  "updated_at": "2026-12-16T19:40:10.508010+00:00",
+  "generation": 2476,
+  "updated_at": "2026-12-16T19:40:11.739197+00:00",
   "next_id": 800,
   "records": [
     {
@@ -83474,6 +83474,18 @@
         ],
         "duplicates": []
       }
+    },
+    "708aba839083dd828a615276088df29218aca29c849622829a5bb5a66dfe797d": {
+      "sha256": "a184c37544fe63a5af0e2f9b7709c8562771e8e9989e7369aa95af512adeccff",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 799,
+          "revision": 1,
+          "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b"
+        },
+        "editorial_sha256": "bed9285b7727bb4db0183ea4ff33a9b72c50dd3d9369335b4d753035daf5168d"
+      }
     }
   },
   "migration": {
@@ -102444,6 +102456,26 @@
         "sha256": "bf07ad98a4a80e2c500d20811f36027073a89012c9c57654cf98e3915886b32c",
         "reviewed_at": "2026-12-16T16:06:21.211367+00:00",
         "operation_id": "8420f526cee88375bac2b17594bb7ec109152049fbeb4a164f2e80c218ef87ad"
+      }
+    ],
+    "799:1": [
+      {
+        "reference": {
+          "id": 799,
+          "revision": 1,
+          "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer shopping feature: Grok Bot buys event tickets for movies, concerts, games and shows; plain language with no ML-technical, developer/API, security or hardware terms (consumer-feature precedents 763 and 796). Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "68e1fe59ceca1a64359b32e8520b02536c7809e96183cb5fd4b380e04cd63e1a"
+          }
+        },
+        "sha256": "bed9285b7727bb4db0183ea4ff33a9b72c50dd3d9369335b4d753035daf5168d",
+        "reviewed_at": "2026-12-16T19:40:11.739197+00:00",
+        "operation_id": "708aba839083dd828a615276088df29218aca29c849622829a5bb5a66dfe797d"
       }
     ]
   }
