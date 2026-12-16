@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2487,
-  "updated_at": "2026-12-16T20:34:21.084733+00:00",
+  "generation": 2488,
+  "updated_at": "2026-12-16T20:34:22.447637+00:00",
   "next_id": 804,
   "records": [
     {
@@ -83730,6 +83730,18 @@
         ],
         "duplicates": []
       }
+    },
+    "04c66a17724e465476728120a45b937f329a34c736c28dfc198a9a76bd05050d": {
+      "sha256": "3340c1e08d76724c98dc805104a33de4d4a36e03193f05c1cf32b37b06318201",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 803,
+          "revision": 1,
+          "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+        },
+        "editorial_sha256": "2b1fe3281325d58f6e44ee2cd4a977a86c323c2ddaee932b754117e86bbcdce6"
+      }
     }
   },
   "migration": {
@@ -102780,6 +102792,26 @@
         "sha256": "c229a762db938d76d4ec72a2a559c5ef9d717f0c974d42ed1a9763660df56bff",
         "reviewed_at": "2026-12-16T20:30:39.130638+00:00",
         "operation_id": "ce4efaeec0b29409275471810c374ea447b8780cd599af8d5cc207241eeef91a"
+      }
+    ],
+    "803:1": [
+      {
+        "reference": {
+          "id": 803,
+          "revision": 1,
+          "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Plain-language description of a standard for agents to operate devices; no technical terms; unsure DS saved as general.",
+            "evidence_sha256": "ac75a5bcf454a4af84c77a5cc35689bf824bd949200777f6f6a21b55eff96094"
+          }
+        },
+        "sha256": "2b1fe3281325d58f6e44ee2cd4a977a86c323c2ddaee932b754117e86bbcdce6",
+        "reviewed_at": "2026-12-16T20:34:22.447637+00:00",
+        "operation_id": "04c66a17724e465476728120a45b937f329a34c736c28dfc198a9a76bd05050d"
       }
     ]
   }
