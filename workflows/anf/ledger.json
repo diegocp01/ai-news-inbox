@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2451,
-  "updated_at": "2026-12-16T01:59:45.494013+00:00",
+  "generation": 2452,
+  "updated_at": "2026-12-16T01:59:46.927335+00:00",
   "next_id": 792,
   "records": [
     {
@@ -82228,6 +82228,18 @@
         ],
         "duplicates": []
       }
+    },
+    "cc82a683ad689f615a52d13e09e94772dcf35046fc18193c51c910b6f5b2be9c": {
+      "sha256": "e2ed3025753611231c3136decd2c78a46b6a83818aaab90d8c19f57517a0759a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 791,
+          "revision": 1,
+          "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89"
+        },
+        "editorial_sha256": "ce976113520f97669b086ee2b7fa3b6860a78d7e08743dd1dff97a8ef659b1c3"
+      }
     }
   },
   "migration": {
@@ -101038,6 +101050,26 @@
         "sha256": "0fded01d3f127cf7aa6191f1a4ac8522d5e38ac7629eb475bc48e7c29243dafc",
         "reviewed_at": "2026-12-15T23:18:43.623015+00:00",
         "operation_id": "muse-intake-20261215-muse-windowsreview-9777"
+      }
+    ],
+    "791:1": [
+      {
+        "reference": {
+          "id": 791,
+          "revision": 1,
+          "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Developer/API model release: Gemini Decision 2 is a specialized decision model delivered through the Gemini Decisions API, and the story centers on API availability, token pricing context and a benchmark index for developers. Record 410 (Gemini Decision 1 / Gemini Decisions API) was tagged technical on the same basis. DS true; specialized model and DS, so no New AI Model prefix.",
+            "evidence_sha256": "2046fb31ee876b67125d51fe42a5ae6dd6a516305ccc2c589a6ac0b95b6b655b"
+          }
+        },
+        "sha256": "ce976113520f97669b086ee2b7fa3b6860a78d7e08743dd1dff97a8ef659b1c3",
+        "reviewed_at": "2026-12-16T01:59:46.927335+00:00",
+        "operation_id": "cc82a683ad689f615a52d13e09e94772dcf35046fc18193c51c910b6f5b2be9c"
       }
     ]
   }
