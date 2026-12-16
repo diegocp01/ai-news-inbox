@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2466,
-  "updated_at": "2026-12-16T14:53:35.445586+00:00",
+  "generation": 2467,
+  "updated_at": "2026-12-16T14:53:36.817403+00:00",
   "next_id": 797,
   "records": [
     {
@@ -83282,6 +83282,18 @@
         ],
         "duplicates": []
       }
+    },
+    "96e0f874eb58516980b523d440e4293915e6d682e4548f87d227f6ed20d432c1": {
+      "sha256": "e458fee6891ffb5699e9ae45f5830e6dadc6353dfc8dd02c85634a4c524bfe56",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 796,
+          "revision": 1,
+          "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+        },
+        "editorial_sha256": "fab3c1673258ec04ba2d88b758cf0c973d4569b566bac48e15075ec0be88025e"
+      }
     }
   },
   "migration": {
@@ -102192,6 +102204,26 @@
         "sha256": "cc12ac7b65543e0983bebd662c326c643e9bd69c5d8abd939de98c8e055900ec",
         "reviewed_at": "2026-12-16T13:17:03.365781+00:00",
         "operation_id": "muse-backfill-20261216-795-2351"
+      }
+    ],
+    "796:1": [
+      {
+        "reference": {
+          "id": 796,
+          "revision": 1,
+          "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer shopping feature: shoppers set spending limits so an AI agent in ChatGPT dots can complete Shopify checkouts. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Similar consumer agent-shopping items, records 313 and 522, were tagged general.",
+            "evidence_sha256": "e248482e42e1f205c0ab749b7dcc6275c067dd1da2a75d3968adc7c8582613d8"
+          }
+        },
+        "sha256": "fab3c1673258ec04ba2d88b758cf0c973d4569b566bac48e15075ec0be88025e",
+        "reviewed_at": "2026-12-16T14:53:36.817403+00:00",
+        "operation_id": "96e0f874eb58516980b523d440e4293915e6d682e4548f87d227f6ed20d432c1"
       }
     ]
   }
