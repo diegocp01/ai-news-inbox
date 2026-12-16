@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2465,
-  "updated_at": "2026-12-16T14:53:34.153310+00:00",
-  "next_id": 796,
+  "generation": 2466,
+  "updated_at": "2026-12-16T14:53:35.445586+00:00",
+  "next_id": 797,
   "records": [
     {
       "id": 1,
@@ -10579,6 +10579,19 @@
           "request_id": "394b2251488d9c9f1867a5f9d34ee22878049a7916506460ded41dc291e3355a",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 796,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T14:53:35.445586+00:00",
+          "block": "Title: Shopify adds spend permissions for agent purchases in dots\nURL: https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt\nImage URL: https://cdn.launchvideos.gallery/thumbnails/8024e331-b591-430d-843e-1d1831702acd.jpg\nSummary: Shopify says shoppers can let an AI agent approve future purchases with spend permissions, available for the first time in dots, OpenAI's agent in ChatGPT. The shopper sets a weekly, monthly or total spending limit, and the agent can complete Shopify checkouts within it without asking each time. Purchases over the limit still need approval.",
+          "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c",
+          "source": "Shopify",
+          "request_id": "0d3d85ebc92c0fc3de81a32043ce154656cddc70d7b73491f562929abcf15c28",
+          "mode": "standard"
         }
       ]
     }
@@ -23404,13 +23417,21 @@
       ]
     },
     "0d3d85ebc92c0fc3de81a32043ce154656cddc70d7b73491f562929abcf15c28": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T14:53:34.153310+00:00",
       "received_sequence": 726,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T14:53:35.445586+00:00",
+      "records": [
+        {
+          "id": 796,
+          "revision": 1,
+          "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+        }
+      ]
     }
   },
   "batches": {
@@ -83245,6 +83266,21 @@
       "result": {
         "status": "received",
         "request_id": "0d3d85ebc92c0fc3de81a32043ce154656cddc70d7b73491f562929abcf15c28"
+      }
+    },
+    "ad4ef30021e8991fc57b5b2f969a25a6f1f735de8c9be7b886f5d2fde9e8b1a7": {
+      "sha256": "7054849a72421886c6631dd83626ee10d49c361047e2154239c14f452e2ad138",
+      "result": {
+        "status": "finalized",
+        "request_id": "0d3d85ebc92c0fc3de81a32043ce154656cddc70d7b73491f562929abcf15c28",
+        "records": [
+          {
+            "id": 796,
+            "revision": 1,
+            "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
