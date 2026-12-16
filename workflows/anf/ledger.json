@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2472,
-  "updated_at": "2026-12-16T16:06:19.859607+00:00",
+  "generation": 2473,
+  "updated_at": "2026-12-16T16:06:21.211367+00:00",
   "next_id": 799,
   "records": [
     {
@@ -83410,6 +83410,18 @@
         ],
         "duplicates": []
       }
+    },
+    "8420f526cee88375bac2b17594bb7ec109152049fbeb4a164f2e80c218ef87ad": {
+      "sha256": "489cb6a8709f0a9420ef9be5fd6ace1cf88cc7239f9ffd4c9f86ee9f4b9246f3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 798,
+          "revision": 1,
+          "sha256": "b618de43fce96a00a2d13d54d5bb409fe2229557ebdc08ba51aff35c64717b9a"
+        },
+        "editorial_sha256": "bf07ad98a4a80e2c500d20811f36027073a89012c9c57654cf98e3915886b32c"
+      }
     }
   },
   "migration": {
@@ -102360,6 +102372,26 @@
         "sha256": "5b8d2373ce3c1057b9b2899491a57fc3c80337330df6887dd3dbd3b975bb69da",
         "reviewed_at": "2026-12-16T15:33:26.635034+00:00",
         "operation_id": "ae7ccff6a271612d2e3cfdc6210f7ca5edf2279c2d60b733f21a044b5f5978e5"
+      }
+    ],
+    "798:1": [
+      {
+        "reference": {
+          "id": 798,
+          "revision": 1,
+          "sha256": "b618de43fce96a00a2d13d54d5bb409fe2229557ebdc08ba51aff35c64717b9a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Specialized cybersecurity model announcement with vulnerability patching, penetration testing and exploit benchmarks; security terms -> DS (record 341 GPT-6 Cyber precedent). Specialized model, not a general Gemini tier, so no New AI Model prefix.",
+            "evidence_sha256": "eb066e248fe75932f089a5a2d496e5c6f610e0f6f31096bfcc206079f453713b"
+          }
+        },
+        "sha256": "bf07ad98a4a80e2c500d20811f36027073a89012c9c57654cf98e3915886b32c",
+        "reviewed_at": "2026-12-16T16:06:21.211367+00:00",
+        "operation_id": "8420f526cee88375bac2b17594bb7ec109152049fbeb4a164f2e80c218ef87ad"
       }
     ]
   }
