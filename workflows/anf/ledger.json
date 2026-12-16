@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2452,
-  "updated_at": "2026-12-16T01:59:46.927335+00:00",
-  "next_id": 792,
+  "generation": 2455,
+  "updated_at": "2026-12-16T02:04:18.058786+00:00",
+  "next_id": 793,
   "records": [
     {
       "id": 1,
@@ -10523,6 +10523,19 @@
           "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89",
           "source": "Google",
           "request_id": "01a40c3b6acd5a81d077cd0a6f53fe97e05da437515084ad577ace7f738d25ed",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 792,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T02:04:17.664754+00:00",
+          "block": "Title: Anthropic finds AI-exposed industries 20 percent more productive\nURL: https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay\nImage URL: https://technoid.gr/wp-content/uploads/2026/03/anthropic-claude-696x459.jpg\nSummary: Labor productivity in US industries with above-average AI exposure rose more than 20 percent since ChatGPT launched in November 2022, against 3 percent in less exposed industries, Anthropic's Economic Index found. Anthropic cautiously estimates AI added 0.3 to 1 percentage point a year to US productivity growth since 2025, with no clear effect yet on unemployment or pay.",
+          "sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b",
+          "source": "Fast Company",
+          "request_id": "muse-intake-20261215-anthropic-economic-index",
           "mode": "standard"
         }
       ]
@@ -23300,6 +23313,23 @@
           "id": 791,
           "revision": 1,
           "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89"
+        }
+      ]
+    },
+    "muse-intake-20261215-anthropic-economic-index": {
+      "status": "finalized",
+      "received_at": "2026-12-16T02:04:17.222938+00:00",
+      "received_sequence": 724,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T02:04:17.664754+00:00",
+      "records": [
+        {
+          "id": 792,
+          "revision": 1,
+          "sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b"
         }
       ]
     }
@@ -82240,6 +82270,40 @@
         },
         "editorial_sha256": "ce976113520f97669b086ee2b7fa3b6860a78d7e08743dd1dff97a8ef659b1c3"
       }
+    },
+    "muse-intake-20261215-anthropic-economic-indexreceive-8199": {
+      "sha256": "36d13d2a396ceeb0959dc227653d4297f21fada28a66318505d0d4a06520db73",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261215-anthropic-economic-index"
+      }
+    },
+    "muse-intake-20261215-anthropic-economic-indexfinalize-0568": {
+      "sha256": "c8456b1b739ab4ae60590ccd4f7e154740c3a749f4fc197ebfec2818ee3d9520",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261215-anthropic-economic-index",
+        "records": [
+          {
+            "id": 792,
+            "revision": 1,
+            "sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261215-anthropic-economic-indexreview-0558": {
+      "sha256": "e842c09568126b205f60c8bb7e89f96f2b9d71eb231d5f4d7dc9c454ed698dfb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 792,
+          "revision": 1,
+          "sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b"
+        },
+        "editorial_sha256": "0c652d506b70af82371f06a849b8dbc24a194d2325332720aa9a587cee8769cd"
+      }
     }
   },
   "migration": {
@@ -101070,6 +101134,26 @@
         "sha256": "ce976113520f97669b086ee2b7fa3b6860a78d7e08743dd1dff97a8ef659b1c3",
         "reviewed_at": "2026-12-16T01:59:46.927335+00:00",
         "operation_id": "cc82a683ad689f615a52d13e09e94772dcf35046fc18193c51c910b6f5b2be9c"
+      }
+    ],
+    "792:1": [
+      {
+        "reference": {
+          "id": 792,
+          "revision": 1,
+          "sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: economics report for general audience. muse-intake 2026-12-15: submitted by Diego via @AnthropicAI tweet. Verified Fast Company. Image first Google Images Anthropic Claude.",
+            "evidence_sha256": "cae8eb6599958cd2653d2c1045952da6fe78eee3ab1b3637f8f8502bae91854b"
+          }
+        },
+        "sha256": "0c652d506b70af82371f06a849b8dbc24a194d2325332720aa9a587cee8769cd",
+        "reviewed_at": "2026-12-16T02:04:18.058786+00:00",
+        "operation_id": "muse-intake-20261215-anthropic-economic-indexreview-0558"
       }
     ]
   }
