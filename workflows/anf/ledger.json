@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2450,
-  "updated_at": "2026-12-16T01:59:44.151609+00:00",
-  "next_id": 791,
+  "generation": 2451,
+  "updated_at": "2026-12-16T01:59:45.494013+00:00",
+  "next_id": 792,
   "records": [
     {
       "id": 1,
@@ -10510,6 +10510,19 @@
           "sha256": "160def1198e8b9d2cb81a04c885bc63ea3c5b07dabbefc34d973b8f45936dd01",
           "source": "Neowin",
           "request_id": "muse-intake-20261215-muse-windows",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 791,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T01:59:45.494013+00:00",
+          "block": "Title: Google releases Gemini Decision 2 decision model\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png\nSummary: Google released Gemini Decision 2, a decision model that returns probability scores for fixed questions rather than generating text. Google says it ties for first on the Artificial Analysis Decision Index at 79, up 13 points from Gemini Decision 1. It is available in Google AI Studio and in public preview in Gemini for business.",
+          "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89",
+          "source": "Google",
+          "request_id": "01a40c3b6acd5a81d077cd0a6f53fe97e05da437515084ad577ace7f738d25ed",
           "mode": "standard"
         }
       ]
@@ -23274,13 +23287,21 @@
       ]
     },
     "01a40c3b6acd5a81d077cd0a6f53fe97e05da437515084ad577ace7f738d25ed": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T01:59:44.151609+00:00",
       "received_sequence": 723,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T01:59:45.494013+00:00",
+      "records": [
+        {
+          "id": 791,
+          "revision": 1,
+          "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89"
+        }
+      ]
     }
   },
   "batches": {
@@ -82191,6 +82212,21 @@
       "result": {
         "status": "received",
         "request_id": "01a40c3b6acd5a81d077cd0a6f53fe97e05da437515084ad577ace7f738d25ed"
+      }
+    },
+    "9863fcfc239a052d3b733ca2d7b39fd5ea4a460f97e1a2a7a2daa69768ab9c94": {
+      "sha256": "58af7b65a320eda859165dd47fd22f2e6d3c09c66c2eaa9d98f51b4a3deba4fa",
+      "result": {
+        "status": "finalized",
+        "request_id": "01a40c3b6acd5a81d077cd0a6f53fe97e05da437515084ad577ace7f738d25ed",
+        "records": [
+          {
+            "id": 791,
+            "revision": 1,
+            "sha256": "fce9fd3a78755ceba36baabc147ce679f835d529130deb47b5fd2034fb8ceb89"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
