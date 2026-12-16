@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2486,
-  "updated_at": "2026-12-16T20:34:19.773127+00:00",
-  "next_id": 803,
+  "generation": 2487,
+  "updated_at": "2026-12-16T20:34:21.084733+00:00",
+  "next_id": 804,
   "records": [
     {
       "id": 1,
@@ -10669,6 +10669,19 @@
           "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc",
           "source": "9to5Google",
           "request_id": "d5907df73569c04a661a67e1d5185bb88f7fe1a8c615d56df3b762bbc30d3cd4",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 803,
+      "revisions": [
+        {
+          "created_at": "2026-12-16T20:34:21.084733+00:00",
+          "block": "Title: Arm and Anthropic extend standard linking AI agents to devices\nURL: https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard\nImage URL: https://newsroom.arm.com/wp-content/uploads/2026/12/MHS_1600X900_Newsroom-2-1.png\nSummary: Arm says it is working with Anthropic and HHMI Janelia to extend the Model Hardware Standard, a specification that lets AI agents operate physical devices like lab instruments and factory robots. Equipment owners choose which agents connect, and each device enforces its safety limits. It remains in research preview ahead of an open-source release.",
+          "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361",
+          "source": "Arm",
+          "request_id": "d74a235c966d6d1516ea04d88d67be2e4505f8ee0528976283e47423aad6d5d5",
           "mode": "standard"
         }
       ]
@@ -23614,13 +23627,21 @@
       ]
     },
     "d74a235c966d6d1516ea04d88d67be2e4505f8ee0528976283e47423aad6d5d5": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-16T20:34:19.773127+00:00",
       "received_sequence": 733,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-16T20:34:21.084733+00:00",
+      "records": [
+        {
+          "id": 803,
+          "revision": 1,
+          "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+        }
+      ]
     }
   },
   "batches": {
@@ -83693,6 +83714,21 @@
       "result": {
         "status": "received",
         "request_id": "d74a235c966d6d1516ea04d88d67be2e4505f8ee0528976283e47423aad6d5d5"
+      }
+    },
+    "84d0e4861d3957c7270917768fad82dde84ca36dfda0587e8eeea15df4097c02": {
+      "sha256": "49f8ce0aa735b5acf95e618920eee21c8684375287a7661d32389547a17a2d8e",
+      "result": {
+        "status": "finalized",
+        "request_id": "d74a235c966d6d1516ea04d88d67be2e4505f8ee0528976283e47423aad6d5d5",
+        "records": [
+          {
+            "id": 803,
+            "revision": 1,
+            "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
