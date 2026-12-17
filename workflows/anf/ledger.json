@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2526,
-  "updated_at": "2026-12-17T15:38:13.757418+00:00",
+  "generation": 2527,
+  "updated_at": "2026-12-17T15:38:15.076402+00:00",
   "next_id": 817,
   "records": [
     {
@@ -85113,6 +85113,18 @@
         ],
         "duplicates": []
       }
+    },
+    "078da67a2ac2f62983a78dc2d06d57ad5d8d678ed565ea2b48e8a69e16b527a4": {
+      "sha256": "636652c4d8aeb196c1d95fae052684ead2c17a07915c53e6ffa7d02bd4482a24",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 816,
+          "revision": 1,
+          "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8"
+        },
+        "editorial_sha256": "7eaf44d86c2b971372a5722d4fc17c11331e5ee09e83d1f2e77b77c0db2b2735"
+      }
     }
   },
   "migration": {
@@ -104423,6 +104435,26 @@
         "sha256": "483772b74d6d9bd800220bd17b1ae2defca67c8f43199157991abe13f08dccb0",
         "reviewed_at": "2026-12-17T15:29:54.373007+00:00",
         "operation_id": "06b18a52b679101e5f78b6249b1e310dad88055f1a127e1752b7c81abe584fc4"
+      }
+    ],
+    "816:1": [
+      {
+        "reference": {
+          "id": 816,
+          "revision": 1,
+          "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer hardware report: a reported delay for OpenAI's unannounced first device, a donut-shaped AI speaker; plain language, no ML-technical, developer/API, security or hardware-internals terms. Hardware device, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "c627eb2287bf986fbb504b8bac148a864c17f15302cc46fc9a0924f492314dc6"
+          }
+        },
+        "sha256": "7eaf44d86c2b971372a5722d4fc17c11331e5ee09e83d1f2e77b77c0db2b2735",
+        "reviewed_at": "2026-12-17T15:38:15.076402+00:00",
+        "operation_id": "078da67a2ac2f62983a78dc2d06d57ad5d8d678ed565ea2b48e8a69e16b527a4"
       }
     ]
   }
