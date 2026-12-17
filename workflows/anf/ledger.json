@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2528,
-  "updated_at": "2026-12-17T15:42:17.253646+00:00",
-  "next_id": 817,
+  "generation": 2529,
+  "updated_at": "2026-12-17T15:42:18.560442+00:00",
+  "next_id": 818,
   "records": [
     {
       "id": 1,
@@ -10853,6 +10853,19 @@
           "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8",
           "source": "The Information (via Benzinga)",
           "request_id": "1ed5dee6ae62b960bb77d645a3f91efe3e9c6990faf9ed9cd22bb31f5c3c9e24",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 817,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T15:42:18.560442+00:00",
+          "block": "Title: comma releases openpilot 1.0 out of beta\nURL: https://github.com/commaai/openpilot/releases/tag/v1.0\nImage URL: https://i.ytimg.com/vi/nO-Zst9sWQY/maxresdefault.jpg\nSummary: comma released openpilot 1.0, taking its driver assistance software out of beta ten years after the first release. comma says one driving model now controls steering, gas and brakes, and can stop for red lights and stop signs. It supports 335 cars, and comma says drivers must keep their eyes on the road.",
+          "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40",
+          "source": "comma",
+          "request_id": "aa2edd592c13a611d9f90d338c9e5a928fcebca7240636fa4ba7e2110dbe9af9",
           "mode": "standard"
         }
       ]
@@ -24013,13 +24026,21 @@
       ]
     },
     "aa2edd592c13a611d9f90d338c9e5a928fcebca7240636fa4ba7e2110dbe9af9": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T15:42:17.253646+00:00",
       "received_sequence": 745,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T15:42:18.560442+00:00",
+      "records": [
+        {
+          "id": 817,
+          "revision": 1,
+          "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40"
+        }
+      ]
     }
   },
   "batches": {
@@ -85140,6 +85161,21 @@
       "result": {
         "status": "received",
         "request_id": "aa2edd592c13a611d9f90d338c9e5a928fcebca7240636fa4ba7e2110dbe9af9"
+      }
+    },
+    "304a54121430f756736ab3c61b1227b9ed5aa365511f92e1b4204fef79679bd2": {
+      "sha256": "0adf8c76b2d2f18f6a84ea856a0f5577a65199bd529f47910e7e8cbe23e28060",
+      "result": {
+        "status": "finalized",
+        "request_id": "aa2edd592c13a611d9f90d338c9e5a928fcebca7240636fa4ba7e2110dbe9af9",
+        "records": [
+          {
+            "id": 817,
+            "revision": 1,
+            "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
