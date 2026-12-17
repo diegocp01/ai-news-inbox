@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2536,
-  "updated_at": "2026-12-17T17:51:47.172879+00:00",
-  "next_id": 820,
+  "generation": 2539,
+  "updated_at": "2026-12-17T17:58:00.901105+00:00",
+  "next_id": 821,
   "records": [
     {
       "id": 1,
@@ -10892,6 +10892,19 @@
           "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d",
           "source": "Google DeepMind",
           "request_id": "ea59f48ba5859fab9b7e6459f8404da19c9c3267c8219fd7f9426c262cf7d01a",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 820,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T17:58:00.490804+00:00",
+          "block": "Title: Uber Eats arrives on Muse for food ordering\nURL: https://rss.bz/post/muse-uber-eats-food-ordering\nImage URL: https://cdn.musebyclios.com/wp-content/uploads/2025/12/10055334/uber-ban.jpg\nSummary: Uber Eats is now available on Muse, Meta announced. Users can ask Muse to help find what they are craving and place the order, without leaving the conversation to browse restaurants themselves. The launch adds food delivery to the personal agent, following DoorDash and Grubhub connectors that arrived earlier in December.",
+          "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a",
+          "source": "RSS.bz",
+          "request_id": "muse-intake-20261217-uber-eats-muse",
           "mode": "standard"
         }
       ]
@@ -24099,6 +24112,23 @@
           "id": 819,
           "revision": 1,
           "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d"
+        }
+      ]
+    },
+    "muse-intake-20261217-uber-eats-muse": {
+      "status": "finalized",
+      "received_at": "2026-12-17T17:58:00.046498+00:00",
+      "received_sequence": 748,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T17:58:00.490804+00:00",
+      "records": [
+        {
+          "id": 820,
+          "revision": 1,
+          "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
         }
       ]
     }
@@ -85317,6 +85347,40 @@
         },
         "editorial_sha256": "39178b9a1dc9cd867ef75e840f3813e4f6dc481dafe4be8a901a74eebc1bf8fa"
       }
+    },
+    "muse-intake-20261217-uber-eats-musereceive-4800": {
+      "sha256": "751b52ed5eba9eedf79dc693d4b06a62a7d45f92484fa2451c4258e0c5cfacc2",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-uber-eats-muse"
+      }
+    },
+    "muse-intake-20261217-uber-eats-musefinalize-0622": {
+      "sha256": "a47cf6204dd8b4de3195f2ac27c6658a2a01b57df48511ec94de9e49a4d69d76",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-uber-eats-muse",
+        "records": [
+          {
+            "id": 820,
+            "revision": 1,
+            "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-uber-eats-musereview-0816": {
+      "sha256": "a7c8341928b8107d6819aca96c649aedd9698f227d88058ddfec8f9d29b36119",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 820,
+          "revision": 1,
+          "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
+        },
+        "editorial_sha256": "5d0055f1b2f45e3a4c584d5e12c754474074d83e426af46d7042ec2a7a1f15b6"
+      }
     }
   },
   "migration": {
@@ -104707,6 +104771,26 @@
         "sha256": "39178b9a1dc9cd867ef75e840f3813e4f6dc481dafe4be8a901a74eebc1bf8fa",
         "reviewed_at": "2026-12-17T17:51:47.172879+00:00",
         "operation_id": "da381d46972c240e08ef1d92b13f75ea47e935a4e3ba9d154527540b8d3cd5c0"
+      }
+    ],
+    "820:1": [
+      {
+        "reference": {
+          "id": 820,
+          "revision": 1,
+          "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product integration for general audience. muse-intake 2026-12-17: submitted by Diego via @muse tweet. Verified RSS.bz. Image Google Images Uber Eats Muse Meta.",
+            "evidence_sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
+          }
+        },
+        "sha256": "5d0055f1b2f45e3a4c584d5e12c754474074d83e426af46d7042ec2a7a1f15b6",
+        "reviewed_at": "2026-12-17T17:58:00.901105+00:00",
+        "operation_id": "muse-intake-20261217-uber-eats-musereview-0816"
       }
     ]
   }
