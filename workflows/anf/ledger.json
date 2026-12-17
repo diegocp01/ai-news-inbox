@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2547,
-  "updated_at": "2026-12-17T20:00:02.859118+00:00",
+  "generation": 2548,
+  "updated_at": "2026-12-17T20:00:04.170773+00:00",
   "next_id": 824,
   "records": [
     {
@@ -85561,6 +85561,18 @@
         ],
         "duplicates": []
       }
+    },
+    "54ef731d9cc1995ff1613624a754f9585d93a6c4f19a06a18017b6ca894980de": {
+      "sha256": "8b0df891bf3cb449a608fe816c180e615c466c883c4025bb42cb32af48a4bc5e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 823,
+          "revision": 1,
+          "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051"
+        },
+        "editorial_sha256": "bc55439f954f1526ba988555a9aea7db424a57dc75352732a1073e30e397b088"
+      }
     }
   },
   "migration": {
@@ -105011,6 +105023,26 @@
         "sha256": "7496211ea8c4504821c866ca5cdfafa4b31832e85d2f27143d367c53b18fb407",
         "reviewed_at": "2026-12-17T19:41:15.084119+00:00",
         "operation_id": "5c564f2d4265c7ce7dd6993299458979c1df0ba240e088ab82077135635ae90d"
+      }
+    ],
+    "823:1": [
+      {
+        "reference": {
+          "id": 823,
+          "revision": 1,
+          "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer hardware launch: a behind-the-ear patch for quiet voice input to AI, described in plain language (price, deposit, supported devices, ship date). No ML-technical, developer/API, security or hardware-internals terms; precheck flagged no DS terms. Consumer AI hardware precedents 608, 802 and 816 are general. A hardware device from a startup, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "7086428e0b8f7e286422cc3eecfafb0f3001e953bb5ad1cdcf5d53698f458bf3"
+          }
+        },
+        "sha256": "bc55439f954f1526ba988555a9aea7db424a57dc75352732a1073e30e397b088",
+        "reviewed_at": "2026-12-17T20:00:04.170773+00:00",
+        "operation_id": "54ef731d9cc1995ff1613624a754f9585d93a6c4f19a06a18017b6ca894980de"
       }
     ]
   }
