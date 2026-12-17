@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2503,
-  "updated_at": "2026-12-17T04:00:31.148606+00:00",
-  "next_id": 809,
+  "generation": 2506,
+  "updated_at": "2026-12-17T04:04:00.674588+00:00",
+  "next_id": 810,
   "records": [
     {
       "id": 1,
@@ -10747,6 +10747,19 @@
           "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d",
           "source": "ARC Prize",
           "request_id": "muse-intake-20261216-gpt63-arc-agi-3",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 809,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T04:04:00.260865+00:00",
+          "block": "Title: Gemini Notebook adds Immersive Audio Overviews in beta\nURL: https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/\nImage URL: https://codpes.com/wp-content/uploads/2025/07/notebookLM.png\nSummary: Google is rolling out Immersive Audio Overviews in beta for Gemini Notebook, adding music, sound effects and up to 10 speakers with customizable roles such as co-anchors or host and guest. Users can pick a suggested show format or customize their own, across more than 80 languages. It reaches eligible consumer, Workspace and Education accounts in the coming weeks.",
+          "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc",
+          "source": "9to5Google",
+          "request_id": "muse-intake-20261216-immersive-audio-overviews",
           "mode": "standard"
         }
       ]
@@ -23790,6 +23803,23 @@
           "id": 808,
           "revision": 1,
           "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+        }
+      ]
+    },
+    "muse-intake-20261216-immersive-audio-overviews": {
+      "status": "finalized",
+      "received_at": "2026-12-17T04:03:59.796135+00:00",
+      "received_sequence": 739,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T04:04:00.260865+00:00",
+      "records": [
+        {
+          "id": 809,
+          "revision": 1,
+          "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
         }
       ]
     }
@@ -84062,6 +84092,40 @@
         },
         "editorial_sha256": "e26aac52bee595b48b36b181e83a6662f606902ca9135c2546bbb5d6202c4c6a"
       }
+    },
+    "muse-intake-20261216-immersive-audio-overviewsreceive-9559": {
+      "sha256": "995755e11e7c8d85995272968fe72f3864f8b1306a367ef67ca06435e80b8926",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261216-immersive-audio-overviews"
+      }
+    },
+    "muse-intake-20261216-immersive-audio-overviewsfinalize-5040": {
+      "sha256": "01de24a90e5967a413a8d0ee184f149eedbdb4eae0f6a513aac44927847fe030",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261216-immersive-audio-overviews",
+        "records": [
+          {
+            "id": 809,
+            "revision": 1,
+            "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261216-immersive-audio-overviewsreview-2990": {
+      "sha256": "a85611a60bec324c3347237db9565070cb5d96caec871beded56a10da2497546",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 809,
+          "revision": 1,
+          "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+        },
+        "editorial_sha256": "6100470ea7aef6a7c8ea4f8602b1beef792476c038afa8684e426d8077b6a505"
+      }
     }
   },
   "migration": {
@@ -103232,6 +103296,26 @@
         "sha256": "e26aac52bee595b48b36b181e83a6662f606902ca9135c2546bbb5d6202c4c6a",
         "reviewed_at": "2026-12-17T04:00:31.148606+00:00",
         "operation_id": "muse-intake-20261216-gpt63-arc-agi-3review-5103"
+      }
+    ],
+    "809:1": [
+      {
+        "reference": {
+          "id": 809,
+          "revision": 1,
+          "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-16: submitted by Diego via @Gemini_Notebook tweet. Verified 9to5Google. Image first Google Images Google NotebookLM.",
+            "evidence_sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+          }
+        },
+        "sha256": "6100470ea7aef6a7c8ea4f8602b1beef792476c038afa8684e426d8077b6a505",
+        "reviewed_at": "2026-12-17T04:04:00.674588+00:00",
+        "operation_id": "muse-intake-20261216-immersive-audio-overviewsreview-2990"
       }
     ]
   }
