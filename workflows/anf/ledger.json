@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2522,
-  "updated_at": "2026-12-17T15:29:51.624958+00:00",
-  "next_id": 815,
+  "generation": 2523,
+  "updated_at": "2026-12-17T15:29:53.023055+00:00",
+  "next_id": 816,
   "records": [
     {
       "id": 1,
@@ -10827,6 +10827,19 @@
           "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e",
           "source": "RuntimeWire",
           "request_id": "muse-intake-20261217-astra-bare-desk-typing",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 815,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T15:29:53.023055+00:00",
+          "block": "Title: TestingCatalog spots Claude Duet CarPlay note in app changelog\nURL: https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/\nImage URL: https://assets.claude.com/3e2ab500047a16a403df5bcb5300fc09d77a36e7.jpg?w=2400&h=1260&fit=crop\nSummary: TestingCatalog shared a Claude Duet \"What's new\" screen saying the app is now in CarPlay, letting drivers ask a question or draft a note by voice. It lists Claude Duet for Mac and Calendar and Reminders. 9to5Mac reported Duet in CarPlay on December 12. Duet is not available yet in the EU, UK or Switzerland.",
+          "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd",
+          "source": "TestingCatalog",
+          "request_id": "f6909f86b91e777722d393c8816547a3219beb97c904d6a500a67f9f22d231be",
           "mode": "standard"
         }
       ]
@@ -23953,13 +23966,21 @@
       ]
     },
     "f6909f86b91e777722d393c8816547a3219beb97c904d6a500a67f9f22d231be": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T15:29:51.624958+00:00",
       "received_sequence": 743,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T15:29:53.023055+00:00",
+      "records": [
+        {
+          "id": 815,
+          "revision": 1,
+          "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd"
+        }
+      ]
     }
   },
   "batches": {
@@ -85012,6 +85033,21 @@
       "result": {
         "status": "received",
         "request_id": "f6909f86b91e777722d393c8816547a3219beb97c904d6a500a67f9f22d231be"
+      }
+    },
+    "264798138ea70a73714177c86434708c1b65797c20fb307072c9a2a657e57c54": {
+      "sha256": "838311f78a9f181228745bf6486334b48df2e5ffa6588513153817861ebedf4c",
+      "result": {
+        "status": "finalized",
+        "request_id": "f6909f86b91e777722d393c8816547a3219beb97c904d6a500a67f9f22d231be",
+        "records": [
+          {
+            "id": 815,
+            "revision": 1,
+            "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
