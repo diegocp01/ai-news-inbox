@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2490,
-  "updated_at": "2026-12-17T01:18:29.568401+00:00",
+  "generation": 2491,
+  "updated_at": "2026-12-17T01:18:30.877698+00:00",
   "next_id": 805,
   "records": [
     {
@@ -83794,6 +83794,18 @@
         ],
         "duplicates": []
       }
+    },
+    "5f64e20f058450701720c8f0db44a08e00b469e71207b7667cfb5b07f5dcdd85": {
+      "sha256": "a712890fd245d013d401447076319339e567391fabbbc6fa9fef78e83b6004d7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 804,
+          "revision": 1,
+          "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+        },
+        "editorial_sha256": "32ec7530a51d0c79cc3edec857a13f7f1a8f111b81c40a63e2f2fd4714a6efee"
+      }
     }
   },
   "migration": {
@@ -102864,6 +102876,26 @@
         "sha256": "2b1fe3281325d58f6e44ee2cd4a977a86c323c2ddaee932b754117e86bbcdce6",
         "reviewed_at": "2026-12-16T20:34:22.447637+00:00",
         "operation_id": "04c66a17724e465476728120a45b937f329a34c736c28dfc198a9a76bd05050d"
+      }
+    ],
+    "804:1": [
+      {
+        "reference": {
+          "id": 804,
+          "revision": 1,
+          "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Developer product update: Grok Build cloud agents on Windows VMs for .NET Framework and desktop apps, plus HTTP secrets, RBAC roles and a Project API; developer/API terms (precheck flagged dev:API). Grok Build precedents 577 and 628 technical. Product feature, not a model tier, so no New AI Model prefix.",
+            "evidence_sha256": "5875df2784c55cc3fb1b5d04c58546bf0553d584206dca7cc6e691895c28ba29"
+          }
+        },
+        "sha256": "32ec7530a51d0c79cc3edec857a13f7f1a8f111b81c40a63e2f2fd4714a6efee",
+        "reviewed_at": "2026-12-17T01:18:30.877698+00:00",
+        "operation_id": "5f64e20f058450701720c8f0db44a08e00b469e71207b7667cfb5b07f5dcdd85"
       }
     ]
   }
