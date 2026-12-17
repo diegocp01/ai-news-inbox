@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2562,
-  "updated_at": "2026-12-17T21:59:58.870498+00:00",
+  "generation": 2563,
+  "updated_at": "2026-12-17T22:00:00.054521+00:00",
   "next_id": 829,
   "records": [
     {
@@ -85881,6 +85881,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d230a8bf532b0788d422d535f0677473606c1a764cd8413fc8b21f95da60bf2d": {
+      "sha256": "14e910855e0149a61d55b9e893f12dbf2c5d259f544403bc2e0473c21109c83f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 828,
+          "revision": 1,
+          "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7"
+        },
+        "editorial_sha256": "b4d1bbd4a8bde0741f0c3a58204fa02f906d9a6bb32ec725a530b92d7417ca1a"
+      }
     }
   },
   "migration": {
@@ -105431,6 +105443,26 @@
         "sha256": "aa7327c1bb0e4dac412c1c543ae9e20127840fe72b9f05f45e253ec467f34f4d",
         "reviewed_at": "2026-12-17T21:59:20.972466+00:00",
         "operation_id": "muse-intake-20261217-claude-code-mid-taskreview-0151"
+      }
+    ],
+    "828:1": [
+      {
+        "reference": {
+          "id": 828,
+          "revision": 1,
+          "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Developer tool launch: Voyager Cloud gives AI agents cloud GPU machines to run Blender and Unreal Engine, connected through an MCP server or the Voyager CLI, with scene version control and per-second GPU billing. It is aimed at agent and developer workflows (Codex, Claude Code, Cursor), a developer/API product even though the summary keeps the wording plain. Developer-tool precedents 804 (Grok Build cloud agents) and 169 are technical. Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "c489541c9462f08e5be5128e6227d4910de998307f36b61d49f88eaf8b4752aa"
+          }
+        },
+        "sha256": "b4d1bbd4a8bde0741f0c3a58204fa02f906d9a6bb32ec725a530b92d7417ca1a",
+        "reviewed_at": "2026-12-17T22:00:00.054521+00:00",
+        "operation_id": "d230a8bf532b0788d422d535f0677473606c1a764cd8413fc8b21f95da60bf2d"
       }
     ]
   }
