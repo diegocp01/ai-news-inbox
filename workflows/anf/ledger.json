@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2497,
-  "updated_at": "2026-12-17T01:56:26.504338+00:00",
-  "next_id": 807,
+  "generation": 2500,
+  "updated_at": "2026-12-17T01:59:17.889709+00:00",
+  "next_id": 808,
   "records": [
     {
       "id": 1,
@@ -10721,6 +10721,19 @@
           "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1",
           "source": "U.S. Department of Commerce",
           "request_id": "muse-intake-20261216-samsung-texas-fabs",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 807,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T01:59:17.488350+00:00",
+          "block": "Title: Labor Department launches hub tracking AI workforce impact\nURL: https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/\nImage URL: https://www.enr.com/ext/resources/2023/08/08/DeptofLaborFront.jpg?height=635&t=1691582868&width=1200\nSummary: The Labor Department and the White House Super Intelligence Force launched the SI Workforce Hub, combining federal data with information from more than 40 private-sector partners including Anthropic, Google and Microsoft. Its initial analysis counted about 3.7 million job openings since 2023 tied to AI infrastructure and found AI transforming jobs rather than replacing workers so far.",
+          "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a",
+          "source": "Nextgov",
+          "request_id": "muse-intake-20261216-si-workforce-hub",
           "mode": "standard"
         }
       ]
@@ -23730,6 +23743,23 @@
           "id": 806,
           "revision": 1,
           "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+        }
+      ]
+    },
+    "muse-intake-20261216-si-workforce-hub": {
+      "status": "finalized",
+      "received_at": "2026-12-17T01:59:17.078260+00:00",
+      "received_sequence": 737,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T01:59:17.488350+00:00",
+      "records": [
+        {
+          "id": 807,
+          "revision": 1,
+          "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
         }
       ]
     }
@@ -83934,6 +83964,40 @@
         },
         "editorial_sha256": "c1b4e6858622b0f58fef2b7e8ed957bedc8a28d350575be0e995b694b67dd26a"
       }
+    },
+    "muse-intake-20261216-si-workforce-hubreceive-9447": {
+      "sha256": "b518e1883325806bbacf2e55452e36fdd35fc4589263f28dc4147a1b9b991f19",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261216-si-workforce-hub"
+      }
+    },
+    "muse-intake-20261216-si-workforce-hubfinalize-6701": {
+      "sha256": "9877a7d676dfd7b60f3de75b500f4a3e09bf6b2d4f13fda917f9d31e4bb4c28e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261216-si-workforce-hub",
+        "records": [
+          {
+            "id": 807,
+            "revision": 1,
+            "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261216-si-workforce-hubreview-6809": {
+      "sha256": "8b0f4c594548abe58d3fccc878f5082c9483021d74317e3b7bce4305635fb65d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 807,
+          "revision": 1,
+          "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+        },
+        "editorial_sha256": "fe2e9c899f62ad066d0f5f77902ac51b68fb3379d8a9d2d1ee1c7cc8bd42147d"
+      }
     }
   },
   "migration": {
@@ -103064,6 +103128,26 @@
         "sha256": "c1b4e6858622b0f58fef2b7e8ed957bedc8a28d350575be0e995b694b67dd26a",
         "reviewed_at": "2026-12-17T01:56:26.504338+00:00",
         "operation_id": "muse-intake-20261216-samsung-texas-fabsreview-7817"
+      }
+    ],
+    "807:1": [
+      {
+        "reference": {
+          "id": 807,
+          "revision": 1,
+          "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: government workforce initiative for general audience. muse-intake 2026-12-16: submitted by Diego via @USDOL tweet. Verified Nextgov. Image first Google Images Department of Labor building.",
+            "evidence_sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+          }
+        },
+        "sha256": "fe2e9c899f62ad066d0f5f77902ac51b68fb3379d8a9d2d1ee1c7cc8bd42147d",
+        "reviewed_at": "2026-12-17T01:59:17.889709+00:00",
+        "operation_id": "muse-intake-20261216-si-workforce-hubreview-6809"
       }
     ]
   }
