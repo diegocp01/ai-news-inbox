@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2507,
-  "updated_at": "2026-12-17T12:01:59+00:00",
-  "next_id": 810,
+  "generation": 2508,
+  "updated_at": "2026-12-17T12:04:08+00:00",
+  "next_id": 812,
   "records": [
     {
       "id": 1,
@@ -10760,6 +10760,32 @@
           "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc",
           "source": "9to5Google",
           "request_id": "muse-intake-20261216-immersive-audio-overviews",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 810,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T12:04:08+00:00",
+          "block": "Title: π₁: Action-native pre-training for long-horizon reasoning and dexterous control\nURL: https://www.pi.website/blog/pi1\nImage URL: https://paper-assets.alphaxiv.org/paper-figures/01a281fb-b0b2-7a8c-b104-6154b970a86d/01a281fd-a1b3-7d07-a144-a475415a12f8.jpg\nSummary: Physical Intelligence’s π₁ starts from a text-only language model and trains vision and robot actions together. The authors estimate a 50% task-progress horizon of 6 minutes 53 seconds, versus 39 seconds for π₀.₇ on their benchmark. Those durations reflect expert human completion times for the tasks, not how long the robots can operate autonomously.",
+          "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64",
+          "source": "Physical Intelligence",
+          "request_id": "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 811,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T12:04:08+00:00",
+          "block": "Title: Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation\nURL: https://arxiv.org/abs/2612.26075\nImage URL: https://polyu-vclab.github.io/StreamDuo-page/assets/Fig2-ab.png\nSummary: Chen and colleagues train StreamDuo with separate teachers for captions of past clips and recent frames. They report 74.51% average accuracy across two OVO-Bench tracks for their 8B model, versus 67.12% for a recent-frames baseline. Once past frames are discarded, details omitted from their captions cannot be recovered.",
+          "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee",
+          "source": "arXiv",
+          "request_id": "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf",
           "mode": "standard"
         }
       ]
@@ -23824,13 +23850,26 @@
       ]
     },
     "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T12:01:59+00:00",
       "received_sequence": 740,
       "expected_items": 2,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T12:04:08+00:00",
+      "records": [
+        {
+          "id": 810,
+          "revision": 1,
+          "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+        },
+        {
+          "id": 811,
+          "revision": 1,
+          "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+        }
+      ]
     }
   },
   "batches": {
@@ -84141,6 +84180,26 @@
       "result": {
         "status": "received",
         "request_id": "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf"
+      }
+    },
+    "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf-finalize": {
+      "sha256": "c1333c0a94439814f404641a3f49c718eb5b1361be836eadce9af53b3789f1bb",
+      "result": {
+        "status": "finalized",
+        "request_id": "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf",
+        "records": [
+          {
+            "id": 810,
+            "revision": 1,
+            "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+          },
+          {
+            "id": 811,
+            "revision": 1,
+            "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
