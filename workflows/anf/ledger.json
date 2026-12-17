@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2555,
-  "updated_at": "2026-12-17T21:53:03.384521+00:00",
-  "next_id": 826,
+  "generation": 2556,
+  "updated_at": "2026-12-17T21:53:45.188160+00:00",
+  "next_id": 827,
   "records": [
     {
       "id": 1,
@@ -10970,6 +10970,19 @@
           "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765",
           "source": "Thinking Machines Lab (via Neural Daily News)",
           "request_id": "e33c6d277617683c45ec245ffeb42fb85a8a40ddb78151db4903d5ec7659e8da",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 826,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T21:53:45.188160+00:00",
+          "block": "Title: OpenAI Publishes Its First Public Benefit Impact Report\nURL: \nImage URL: https://images.ctfassets.net/kftzwdyauwt9/7lILyf1rzpfkb6RJ0TqCmL/dfcf98462be122a81f37da12d6cbebb0/14e5a18eeb06a10c8a547ebf5b6434e42c66692c__1_.png?w=3840&q=90&fm=webp\nSummary: OpenAI says more than 1.2 billion people use its products each week across 180 countries and territories, and more than 90% use them for free. Its first public benefit report covers research progress, wider access, safety measures that preserve human control, and efforts to measure its environmental footprint. OpenAI plans to report annually.",
+          "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f",
+          "source": "OpenAI",
+          "request_id": "187af2796144640e6dad9d0f2018e764fdc3f104801a1d1e0f184307531a56cc",
           "mode": "standard"
         }
       ]
@@ -24283,13 +24296,21 @@
       ]
     },
     "187af2796144640e6dad9d0f2018e764fdc3f104801a1d1e0f184307531a56cc": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T21:53:03.384521+00:00",
       "received_sequence": 754,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T21:53:45.188160+00:00",
+      "records": [
+        {
+          "id": 826,
+          "revision": 1,
+          "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f"
+        }
+      ]
     }
   },
   "batches": {
@@ -85716,6 +85737,21 @@
       "result": {
         "status": "received",
         "request_id": "187af2796144640e6dad9d0f2018e764fdc3f104801a1d1e0f184307531a56cc"
+      }
+    },
+    "7a06d87ea153cc645bbca01277c70deb0b861312fb6c7a55ee98963e9471ffb9": {
+      "sha256": "371710d308df654c901ac8ac3a431a1a9c5207299ae506c4e3d20e906eaf6c0b",
+      "result": {
+        "status": "finalized",
+        "request_id": "187af2796144640e6dad9d0f2018e764fdc3f104801a1d1e0f184307531a56cc",
+        "records": [
+          {
+            "id": 826,
+            "revision": 1,
+            "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
