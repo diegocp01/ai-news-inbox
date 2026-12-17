@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2552,
-  "updated_at": "2026-12-17T20:59:02.624669+00:00",
-  "next_id": 825,
+  "generation": 2553,
+  "updated_at": "2026-12-17T20:59:34.918080+00:00",
+  "next_id": 826,
   "records": [
     {
       "id": 1,
@@ -10957,6 +10957,19 @@
           "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753",
           "source": "TestingCatalog",
           "request_id": "muse-intake-20261217-muse-realtime-voice",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 825,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T20:59:34.918080+00:00",
+          "block": "Title: Thinking Machines opens Inkling Interaction for real-time collaboration\nURL: https://neuraldailynews.com/thinking-machines-inkling-interaction-launch-mira-murati-playground-api.html\nImage URL: https://neuraldailynews.com/assets/img/news/thinking-machines-inkling-interaction-launch-mira-murati-playground-api.jpg\nSummary: Thinking Machines Lab introduced Inkling Interaction, a real-time model that follows speech and video. The company says it can decide when to speak or stay quiet, and can search and build while a conversation continues. A free playground is available to people 18 and older in the United States, while developers can join a waitlist.",
+          "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765",
+          "source": "Thinking Machines Lab (via Neural Daily News)",
+          "request_id": "e33c6d277617683c45ec245ffeb42fb85a8a40ddb78151db4903d5ec7659e8da",
           "mode": "standard"
         }
       ]
@@ -24253,13 +24266,21 @@
       ]
     },
     "e33c6d277617683c45ec245ffeb42fb85a8a40ddb78151db4903d5ec7659e8da": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T20:59:02.624669+00:00",
       "received_sequence": 753,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T20:59:34.918080+00:00",
+      "records": [
+        {
+          "id": 825,
+          "revision": 1,
+          "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765"
+        }
+      ]
     }
   },
   "batches": {
@@ -85652,6 +85673,21 @@
       "result": {
         "status": "received",
         "request_id": "e33c6d277617683c45ec245ffeb42fb85a8a40ddb78151db4903d5ec7659e8da"
+      }
+    },
+    "39876026ed14a42a18fa1d3df2758a0dfdee01067f765457a533420b7c2f3d51": {
+      "sha256": "35f2880ca73d6cb395175bd95fb4b126d156626ada319677ed367986ebc8a3ca",
+      "result": {
+        "status": "finalized",
+        "request_id": "e33c6d277617683c45ec245ffeb42fb85a8a40ddb78151db4903d5ec7659e8da",
+        "records": [
+          {
+            "id": 825,
+            "revision": 1,
+            "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
