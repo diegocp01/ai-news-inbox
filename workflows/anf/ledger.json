@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2544,
-  "updated_at": "2026-12-17T19:41:13.895339+00:00",
+  "generation": 2545,
+  "updated_at": "2026-12-17T19:41:15.084119+00:00",
   "next_id": 823,
   "records": [
     {
@@ -85497,6 +85497,18 @@
         ],
         "duplicates": []
       }
+    },
+    "5c564f2d4265c7ce7dd6993299458979c1df0ba240e088ab82077135635ae90d": {
+      "sha256": "e3b1d4f700a29a0489c6a9a6a3cd264ec03b7cd3642e9b7e1240ef4bc900eb04",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 822,
+          "revision": 1,
+          "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365"
+        },
+        "editorial_sha256": "7496211ea8c4504821c866ca5cdfafa4b31832e85d2f27143d367c53b18fb407"
+      }
     }
   },
   "migration": {
@@ -104927,6 +104939,26 @@
         "sha256": "a2563fb515e9fda23ab928e1750254c7b8cfa786c5fbd5b6a95af9729fdd13b7",
         "reviewed_at": "2026-12-17T19:39:12.738738+00:00",
         "operation_id": "muse-intake-20261217-claude-quick-writereview-0615"
+      }
+    ],
+    "822:1": [
+      {
+        "reference": {
+          "id": 822,
+          "revision": 1,
+          "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Science-discovery paper where AI is the instrument: Claude agents surfaced biology conjectures, four with reported experimental support. Under the Dec 2 DS boundary this stays general; precedents 797 and 818. Summary is plain language and the precheck flagged no DS terms. A paper, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "67ddf9d88dcc1f22f741cbd24cd78595225125551721a7529be339ed750ea424"
+          }
+        },
+        "sha256": "7496211ea8c4504821c866ca5cdfafa4b31832e85d2f27143d367c53b18fb407",
+        "reviewed_at": "2026-12-17T19:41:15.084119+00:00",
+        "operation_id": "5c564f2d4265c7ce7dd6993299458979c1df0ba240e088ab82077135635ae90d"
       }
     ]
   }
