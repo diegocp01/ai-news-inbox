@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2539,
-  "updated_at": "2026-12-17T17:58:00.901105+00:00",
-  "next_id": 821,
+  "generation": 2542,
+  "updated_at": "2026-12-17T19:39:12.738738+00:00",
+  "next_id": 822,
   "records": [
     {
       "id": 1,
@@ -10905,6 +10905,19 @@
           "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a",
           "source": "RSS.bz",
           "request_id": "muse-intake-20261217-uber-eats-muse",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 821,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T19:39:12.344807+00:00",
+          "block": "Title: Claude quick write lets users dictate in almost any app\nURL: https://claude.com/resources/articles/talk-instead-of-type\nImage URL: https://bitbetnews.com/wp-content/uploads/2026/08/images-9-3.jpg\nSummary: Anthropic launched quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app or website on Mac, Windows or Linux. Holding a shortcut dictates or asks Claude to draft and edit text in place. It is available on Free, Pro, Max and Ultra plans, not Team or Enterprise yet.",
+          "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d",
+          "source": "Claude",
+          "request_id": "muse-intake-20261217-claude-quick-write",
           "mode": "standard"
         }
       ]
@@ -24129,6 +24142,23 @@
           "id": 820,
           "revision": 1,
           "sha256": "7badf888d908c5d131cbc119f8ed5c60233ac8e7f7f86db47df793f1b882e35a"
+        }
+      ]
+    },
+    "muse-intake-20261217-claude-quick-write": {
+      "status": "finalized",
+      "received_at": "2026-12-17T19:39:11.933829+00:00",
+      "received_sequence": 749,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T19:39:12.344807+00:00",
+      "records": [
+        {
+          "id": 821,
+          "revision": 1,
+          "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d"
         }
       ]
     }
@@ -85381,6 +85411,40 @@
         },
         "editorial_sha256": "5d0055f1b2f45e3a4c584d5e12c754474074d83e426af46d7042ec2a7a1f15b6"
       }
+    },
+    "muse-intake-20261217-claude-quick-writereceive-0439": {
+      "sha256": "e9a0cb6d2bcd20f139650c3a45fa96b0c97c5675c15c74190883cbd78bd2cb6e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-claude-quick-write"
+      }
+    },
+    "muse-intake-20261217-claude-quick-writefinalize-2743": {
+      "sha256": "1ae6b1ed2183e967c7232909d151fcd73cc37ab8136e089adcfc3928814cd05f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-claude-quick-write",
+        "records": [
+          {
+            "id": 821,
+            "revision": 1,
+            "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-claude-quick-writereview-0615": {
+      "sha256": "71573cb5d5b917d78e07a027e445ba47611d76fea6c30d47df909b5099b2c4be",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 821,
+          "revision": 1,
+          "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d"
+        },
+        "editorial_sha256": "a2563fb515e9fda23ab928e1750254c7b8cfa786c5fbd5b6a95af9729fdd13b7"
+      }
     }
   },
   "migration": {
@@ -104791,6 +104855,26 @@
         "sha256": "5d0055f1b2f45e3a4c584d5e12c754474074d83e426af46d7042ec2a7a1f15b6",
         "reviewed_at": "2026-12-17T17:58:00.901105+00:00",
         "operation_id": "muse-intake-20261217-uber-eats-musereview-0816"
+      }
+    ],
+    "821:1": [
+      {
+        "reference": {
+          "id": 821,
+          "revision": 1,
+          "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: Claude product feature for general audience. muse-intake 2026-12-17: submitted by Diego via @claudeai tweet. Verified claude.com article. Image first Google Images Claude AI Anthropic.",
+            "evidence_sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d"
+          }
+        },
+        "sha256": "a2563fb515e9fda23ab928e1750254c7b8cfa786c5fbd5b6a95af9729fdd13b7",
+        "reviewed_at": "2026-12-17T19:39:12.738738+00:00",
+        "operation_id": "muse-intake-20261217-claude-quick-writereview-0615"
       }
     ]
   }
