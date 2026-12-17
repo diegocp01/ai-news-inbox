@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2514,
-  "updated_at": "2026-12-17T13:05:31.785900+00:00",
+  "generation": 2515,
+  "updated_at": "2026-12-17T13:05:53.663034+00:00",
   "next_id": 814,
   "records": [
     {
@@ -39995,9 +39995,269 @@
       },
       "acknowledged_at": "2026-12-16T14:35:36.873832+00:00",
       "checkpoint_after": 795
+    },
+    "67e8b196db6d1b3f9e3e26f3": {
+      "batch_id": "67e8b196db6d1b3f9e3e26f3",
+      "status": "prepared",
+      "checkpoint_before": 795,
+      "prepared_at": "2026-12-17T13:05:53.663034+00:00",
+      "intake_cutoff": 741,
+      "records": [
+        {
+          "id": 796,
+          "revision": 1,
+          "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+        },
+        {
+          "id": 797,
+          "revision": 1,
+          "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+        },
+        {
+          "id": 798,
+          "revision": 1,
+          "sha256": "b618de43fce96a00a2d13d54d5bb409fe2229557ebdc08ba51aff35c64717b9a"
+        },
+        {
+          "id": 799,
+          "revision": 1,
+          "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b"
+        },
+        {
+          "id": 800,
+          "revision": 1,
+          "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+        },
+        {
+          "id": 801,
+          "revision": 1,
+          "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+        },
+        {
+          "id": 802,
+          "revision": 1,
+          "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+        },
+        {
+          "id": 803,
+          "revision": 1,
+          "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+        },
+        {
+          "id": 804,
+          "revision": 1,
+          "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+        },
+        {
+          "id": 805,
+          "revision": 1,
+          "sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d"
+        },
+        {
+          "id": 806,
+          "revision": 1,
+          "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+        },
+        {
+          "id": 807,
+          "revision": 1,
+          "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+        },
+        {
+          "id": 808,
+          "revision": 1,
+          "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+        },
+        {
+          "id": 809,
+          "revision": 1,
+          "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+        },
+        {
+          "id": 810,
+          "revision": 1,
+          "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+        },
+        {
+          "id": 811,
+          "revision": 1,
+          "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+        },
+        {
+          "id": 812,
+          "revision": 1,
+          "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+        },
+        {
+          "id": 813,
+          "revision": 1,
+          "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+        }
+      ],
+      "first_id": 796,
+      "last_id": 813,
+      "count": 18,
+      "txt_path": "workflows/anf/batches/67e8b196db6d1b3f9e3e26f3.txt",
+      "json_path": "workflows/anf/batches/67e8b196db6d1b3f9e3e26f3.json",
+      "txt_sha256": "e3665a3d5ebbce693ee0989bdc45c92d8c0debd0fc1cc5413230bc5073073f7b",
+      "json_sha256": "aae3e2a7fcca8b50bb669cde3e662a81d57b01c445db275693cfa72a9bac500d",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A consumer shopping feature: shoppers set spending limits so an AI agent in ChatGPT dots can complete Shopify checkouts. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Similar consumer agent-shopping items, records 313 and 522, were tagged general.",
+            "evidence_sha256": "e248482e42e1f205c0ab749b7dcc6275c067dd1da2a75d3968adc7c8582613d8"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "A podcast episode about an AI-assisted biology discovery. Under the Dec 2 DS boundary, AI is the instrument producing a result in another field (biology), so the story is general. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Record 332, an AI-assisted Anthropic biology discovery, was also general.",
+            "evidence_sha256": "810f01e3debe2ddd9a3c14d0177fb326490cc7ec109f066034d33942adafd6af"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Specialized cybersecurity model announcement with vulnerability patching, penetration testing and exploit benchmarks; security terms -> DS (record 341 GPT-6 Cyber precedent). Specialized model, not a general Gemini tier, so no New AI Model prefix.",
+            "evidence_sha256": "eb066e248fe75932f089a5a2d496e5c6f610e0f6f31096bfcc206079f453713b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer shopping feature: Grok Bot buys event tickets for movies, concerts, games and shows; plain language with no ML-technical, developer/API, security or hardware terms (consumer-feature precedents 763 and 796). Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "68e1fe59ceca1a64359b32e8520b02536c7809e96183cb5fd4b380e04cd63e1a"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: API launch for developers. muse-intake 2026-12-16: submitted by Diego via @arena tweet. Only same-story coverage alphasignal.ai forbidden .ai, URL empty last resort. Image first Google Images Arena AI leaderboard.",
+            "evidence_sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product feature roundup from Grok Bot's Matt Palmer (Apple Watch app, reservations, finance tools, shopping cart, calls in Canada and UK); plain language, no ML-technical, developer/API, security or hardware terms. Precedents 181 and 236 (earlier Palmer what's-new videos, general). Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "77e37b567fb3d521d79267a1e29cbbfd56f69547e332f8bdf02298924f75a87c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product rollout: Meta's Muse agent arrives in beta on Meta AI glasses in the US; plain language, no ML-technical, developer/API, security or hardware-internals terms (record 790 Muse Windows app precedent, general). @muse is Meta's account, but this is a feature/device rollout, not a new model tier, so no New AI Model prefix.",
+            "evidence_sha256": "f3f3c70f8aa79450ff32b33df2025b251d4bbb049f1639320640c47836356599"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Plain-language description of a standard for agents to operate devices; no technical terms; unsure DS saved as general.",
+            "evidence_sha256": "ac75a5bcf454a4af84c77a5cc35689bf824bd949200777f6f6a21b55eff96094"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Developer product update: Grok Build cloud agents on Windows VMs for .NET Framework and desktop apps, plus HTTP secrets, RBAC roles and a Project API; developer/API terms (precheck flagged dev:API). Grok Build precedents 577 and 628 technical. Product feature, not a model tier, so no New AI Model prefix.",
+            "evidence_sha256": "5875df2784c55cc3fb1b5d04c58546bf0553d584206dca7cc6e691895c28ba29"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: proprietary consumer model launch for general audience. muse-intake 2026-12-16: submitted by Diego via @finkd tweet. Verified Meta newsroom and Engadget. Image first Google Images Meta Muse AI.",
+            "evidence_sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: semiconductor investment announcement for general audience. muse-intake 2026-12-16: submitted by Diego via @CommerceGov tweet. Verified Commerce press release. Image first Google Images Samsung Texas chip fab.",
+            "evidence_sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: government workforce initiative for general audience. muse-intake 2026-12-16: submitted by Diego via @USDOL tweet. Verified Nextgov. Image first Google Images Department of Labor building.",
+            "evidence_sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: benchmark evaluation results. muse-intake 2026-12-16: submitted by Diego via @arcprize tweet. Verified coverage. Image first Google Images ARC Prize AGI.",
+            "evidence_sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-16: submitted by Diego via @Gemini_Notebook tweet. Verified 9to5Google. Image first Google Images Google NotebookLM.",
+            "evidence_sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Physical Intelligence's pi-1 starts from a text-only language model and trains vision and robot actions together, with an estimated 50 percent task-progress horizon of 6 minutes 53 seconds versus 39 seconds for pi-0.7 on their benchmark. This is a model pretraining and robotics control research result, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Chen and colleagues train StreamDuo with separate teachers for captions of past clips and recent frames, reporting 74.51 percent average accuracy across two OVO-Bench tracks for their 8B model versus 67.12 percent for a recent-frames baseline. This is an arXiv computer science paper on streaming video understanding, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Rhode Island, Kentucky, New Mexico and New Hampshire sued major U.S. and Chinese AI companies in federal court, seeking independent monitors and a pause on new high-risk AI training and releases until safety is established. This is a lawsuit and AI safety oversight story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google agreed to pay $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without proper parental consent, and says K-12 schools and parents will get controls to disable AI Overviews, AI Mode and Lens in children's Search. This is a regulatory settlement and product controls story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-17T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "67e8b196db6d1b3f9e3e26f3",
   "replacement_batch": null,
   "checkpoint": 795,
   "checkpoint_history": [
@@ -84326,6 +84586,273 @@
           "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
         },
         "editorial_sha256": "7d40bd2dfe9cdfc76b2310235fac256d83fbcc6e6f6ee1d0a25b5ba9c70c1598"
+      }
+    },
+    "muse-compile-20261217-1305-9233": {
+      "sha256": "1635f6d2914608b5d8316c0e1dcdeedacf8c2ac0f6d30148e719655a289ddc68",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "67e8b196db6d1b3f9e3e26f3",
+          "status": "prepared",
+          "checkpoint_before": 795,
+          "prepared_at": "2026-12-17T13:05:53.663034+00:00",
+          "intake_cutoff": 741,
+          "records": [
+            {
+              "id": 796,
+              "revision": 1,
+              "sha256": "ee4860561af43fb93aa41d73e6cba0c9a8a6f9380f10e65a6fa8a6e0198c114c"
+            },
+            {
+              "id": 797,
+              "revision": 1,
+              "sha256": "ffac0aae77865189d9fd2441673f8d06543c0da445320e5dfdaf7a4e163d1db9"
+            },
+            {
+              "id": 798,
+              "revision": 1,
+              "sha256": "b618de43fce96a00a2d13d54d5bb409fe2229557ebdc08ba51aff35c64717b9a"
+            },
+            {
+              "id": 799,
+              "revision": 1,
+              "sha256": "4424f498120fd1c092e3f6c01d7e8163f63611082a6cc7472fae0e4d8b436a0b"
+            },
+            {
+              "id": 800,
+              "revision": 1,
+              "sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+            },
+            {
+              "id": 801,
+              "revision": 1,
+              "sha256": "6e1af22db360dad8c6e418cf91a25211f6c2251bc178129b77414f8793d55a19"
+            },
+            {
+              "id": 802,
+              "revision": 1,
+              "sha256": "698451538674960da75fd2b0cc1005621cc568ed7aa60af6458bc923a526e2dc"
+            },
+            {
+              "id": 803,
+              "revision": 1,
+              "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361"
+            },
+            {
+              "id": 804,
+              "revision": 1,
+              "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+            },
+            {
+              "id": 805,
+              "revision": 1,
+              "sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d"
+            },
+            {
+              "id": 806,
+              "revision": 1,
+              "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+            },
+            {
+              "id": 807,
+              "revision": 1,
+              "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+            },
+            {
+              "id": 808,
+              "revision": 1,
+              "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+            },
+            {
+              "id": 809,
+              "revision": 1,
+              "sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+            },
+            {
+              "id": 810,
+              "revision": 1,
+              "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+            },
+            {
+              "id": 811,
+              "revision": 1,
+              "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+            },
+            {
+              "id": 812,
+              "revision": 1,
+              "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+            },
+            {
+              "id": 813,
+              "revision": 1,
+              "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+            }
+          ],
+          "first_id": 796,
+          "last_id": 813,
+          "count": 18,
+          "txt_path": "workflows/anf/batches/67e8b196db6d1b3f9e3e26f3.txt",
+          "json_path": "workflows/anf/batches/67e8b196db6d1b3f9e3e26f3.json",
+          "txt_sha256": "e3665a3d5ebbce693ee0989bdc45c92d8c0debd0fc1cc5413230bc5073073f7b",
+          "json_sha256": "aae3e2a7fcca8b50bb669cde3e662a81d57b01c445db275693cfa72a9bac500d",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A consumer shopping feature: shoppers set spending limits so an AI agent in ChatGPT dots can complete Shopify checkouts. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Similar consumer agent-shopping items, records 313 and 522, were tagged general.",
+                "evidence_sha256": "e248482e42e1f205c0ab749b7dcc6275c067dd1da2a75d3968adc7c8582613d8"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "A podcast episode about an AI-assisted biology discovery. Under the Dec 2 DS boundary, AI is the instrument producing a result in another field (biology), so the story is general. The summary uses no ML-technical, developer/API, security, or hardware/computer-internals terms. Record 332, an AI-assisted Anthropic biology discovery, was also general.",
+                "evidence_sha256": "810f01e3debe2ddd9a3c14d0177fb326490cc7ec109f066034d33942adafd6af"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Specialized cybersecurity model announcement with vulnerability patching, penetration testing and exploit benchmarks; security terms -> DS (record 341 GPT-6 Cyber precedent). Specialized model, not a general Gemini tier, so no New AI Model prefix.",
+                "evidence_sha256": "eb066e248fe75932f089a5a2d496e5c6f610e0f6f31096bfcc206079f453713b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer shopping feature: Grok Bot buys event tickets for movies, concerts, games and shows; plain language with no ML-technical, developer/API, security or hardware terms (consumer-feature precedents 763 and 796). Not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "68e1fe59ceca1a64359b32e8520b02536c7809e96183cb5fd4b380e04cd63e1a"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: API launch for developers. muse-intake 2026-12-16: submitted by Diego via @arena tweet. Only same-story coverage alphasignal.ai forbidden .ai, URL empty last resort. Image first Google Images Arena AI leaderboard.",
+                "evidence_sha256": "92dde37d73f5a065a2e2c7a4fbcd23db7adf23c19b7d1c67b15a7d873df21ec7"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer product feature roundup from Grok Bot's Matt Palmer (Apple Watch app, reservations, finance tools, shopping cart, calls in Canada and UK); plain language, no ML-technical, developer/API, security or hardware terms. Precedents 181 and 236 (earlier Palmer what's-new videos, general). Not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "77e37b567fb3d521d79267a1e29cbbfd56f69547e332f8bdf02298924f75a87c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer product rollout: Meta's Muse agent arrives in beta on Meta AI glasses in the US; plain language, no ML-technical, developer/API, security or hardware-internals terms (record 790 Muse Windows app precedent, general). @muse is Meta's account, but this is a feature/device rollout, not a new model tier, so no New AI Model prefix.",
+                "evidence_sha256": "f3f3c70f8aa79450ff32b33df2025b251d4bbb049f1639320640c47836356599"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Plain-language description of a standard for agents to operate devices; no technical terms; unsure DS saved as general.",
+                "evidence_sha256": "ac75a5bcf454a4af84c77a5cc35689bf824bd949200777f6f6a21b55eff96094"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "developer_tool",
+                "rationale": "Developer product update: Grok Build cloud agents on Windows VMs for .NET Framework and desktop apps, plus HTTP secrets, RBAC roles and a Project API; developer/API terms (precheck flagged dev:API). Grok Build precedents 577 and 628 technical. Product feature, not a model tier, so no New AI Model prefix.",
+                "evidence_sha256": "5875df2784c55cc3fb1b5d04c58546bf0553d584206dca7cc6e691895c28ba29"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: proprietary consumer model launch for general audience. muse-intake 2026-12-16: submitted by Diego via @finkd tweet. Verified Meta newsroom and Engadget. Image first Google Images Meta Muse AI.",
+                "evidence_sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: semiconductor investment announcement for general audience. muse-intake 2026-12-16: submitted by Diego via @CommerceGov tweet. Verified Commerce press release. Image first Google Images Samsung Texas chip fab.",
+                "evidence_sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: government workforce initiative for general audience. muse-intake 2026-12-16: submitted by Diego via @USDOL tweet. Verified Nextgov. Image first Google Images Department of Labor building.",
+                "evidence_sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: benchmark evaluation results. muse-intake 2026-12-16: submitted by Diego via @arcprize tweet. Verified coverage. Image first Google Images ARC Prize AGI.",
+                "evidence_sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-16: submitted by Diego via @Gemini_Notebook tweet. Verified 9to5Google. Image first Google Images Google NotebookLM.",
+                "evidence_sha256": "3c9d20ec0a1c2949d2424480d0ae714524829f0a18d1a46c90e7495b43bbf7dc"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Physical Intelligence's pi-1 starts from a text-only language model and trains vision and robot actions together, with an estimated 50 percent task-progress horizon of 6 minutes 53 seconds versus 39 seconds for pi-0.7 on their benchmark. This is a model pretraining and robotics control research result, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Chen and colleagues train StreamDuo with separate teachers for captions of past clips and recent frames, reporting 74.51 percent average accuracy across two OVO-Bench tracks for their 8B model versus 67.12 percent for a recent-frames baseline. This is an arXiv computer science paper on streaming video understanding, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Rhode Island, Kentucky, New Mexico and New Hampshire sued major U.S. and Chinese AI companies in federal court, seeking independent monitors and a pause on new high-risk AI training and releases until safety is established. This is a lawsuit and AI safety oversight story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Google agreed to pay $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without proper parental consent, and says K-12 schools and parents will get controls to disable AI Overviews, AI Mode and Lens in children's Search. This is a regulatory settlement and product controls story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-17T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
