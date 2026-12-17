@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2534,
-  "updated_at": "2026-12-17T17:50:25.661139+00:00",
-  "next_id": 819,
+  "generation": 2535,
+  "updated_at": "2026-12-17T17:51:09.044238+00:00",
+  "next_id": 820,
   "records": [
     {
       "id": 1,
@@ -10879,6 +10879,19 @@
           "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690",
           "source": "Anthropic",
           "request_id": "4a31905eeb52567f2b1566486a6cf3094d9e984a94f70d3ec024d7a9d33ba7f4",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 819,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T17:51:09.044238+00:00",
+          "block": "Title: Google Releases an Open Model for Searching Medical Records and Images\nURL: https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embeddi.width-2200.format-webp.webp\nSummary: Google DeepMind released EmbeddingGemma for Biomedicine, an open-weight model that lets developers search medical images and clinical notes together on local infrastructure. Google reports it beat baselines on 32 of 33 biomedical benchmarks. Paired with MedGemma 2, it answered 95% of questions on a synthetic health-record test using only the five top retrieved records.",
+          "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d",
+          "source": "Google DeepMind",
+          "request_id": "ea59f48ba5859fab9b7e6459f8404da19c9c3267c8219fd7f9426c262cf7d01a",
           "mode": "standard"
         }
       ]
@@ -24073,13 +24086,21 @@
       ]
     },
     "ea59f48ba5859fab9b7e6459f8404da19c9c3267c8219fd7f9426c262cf7d01a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T17:50:25.661139+00:00",
       "received_sequence": 747,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T17:51:09.044238+00:00",
+      "records": [
+        {
+          "id": 819,
+          "revision": 1,
+          "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d"
+        }
+      ]
     }
   },
   "batches": {
@@ -85268,6 +85289,21 @@
       "result": {
         "status": "received",
         "request_id": "ea59f48ba5859fab9b7e6459f8404da19c9c3267c8219fd7f9426c262cf7d01a"
+      }
+    },
+    "713dfabec91faec22c7833092efe71701803a88cd78992c66037c3d824f22211": {
+      "sha256": "3fef3c838c6e18c0e5950970a1e5fced3976b0cc7c6bcdef172cd542c2f900c9",
+      "result": {
+        "status": "finalized",
+        "request_id": "ea59f48ba5859fab9b7e6459f8404da19c9c3267c8219fd7f9426c262cf7d01a",
+        "records": [
+          {
+            "id": 819,
+            "revision": 1,
+            "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
