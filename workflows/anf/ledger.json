@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2548,
-  "updated_at": "2026-12-17T20:00:04.170773+00:00",
-  "next_id": 824,
+  "generation": 2551,
+  "updated_at": "2026-12-17T20:05:18.179015+00:00",
+  "next_id": 825,
   "records": [
     {
       "id": 1,
@@ -10944,6 +10944,19 @@
           "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051",
           "source": "MOA Interfaces",
           "request_id": "3be0ada5062f2499291b9ee46f058cc48367ec4b35d9a9a363465e02185a2f9d",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 824,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T20:05:17.785930+00:00",
+          "block": "Title: Meta opens Muse Realtime Voice to developers\nURL: https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/\nImage URL: https://llm.ge/wp-content/uploads/2026/09/metamuse-768x432.webp\nSummary: Meta made Muse Realtime Voice available to developers on the Meta Model API, a speech-to-speech model that handles conversation while an agent works. Developers can pick from more than 200 voices in 11 languages and set its persona with instructions. Sessions cost $0.02 per minute, metered per second, and can last up to 60 minutes.",
+          "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753",
+          "source": "TestingCatalog",
+          "request_id": "muse-intake-20261217-muse-realtime-voice",
           "mode": "standard"
         }
       ]
@@ -24219,6 +24232,23 @@
           "id": 823,
           "revision": 1,
           "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051"
+        }
+      ]
+    },
+    "muse-intake-20261217-muse-realtime-voice": {
+      "status": "finalized",
+      "received_at": "2026-12-17T20:05:17.385478+00:00",
+      "received_sequence": 752,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T20:05:17.785930+00:00",
+      "records": [
+        {
+          "id": 824,
+          "revision": 1,
+          "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753"
         }
       ]
     }
@@ -85573,6 +85603,40 @@
         },
         "editorial_sha256": "bc55439f954f1526ba988555a9aea7db424a57dc75352732a1073e30e397b088"
       }
+    },
+    "muse-intake-20261217-muse-realtime-voicereceive-5148": {
+      "sha256": "d869d3f15e53626d584716c2000a7b6024afc6db2c1fa507998bac9aa6b995fc",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-muse-realtime-voice"
+      }
+    },
+    "muse-intake-20261217-muse-realtime-voicefinalize-4300": {
+      "sha256": "e621cc6a2d0b43642d58f9a511b222d0e2bbae472812b0ae8ceb3cd0289467e2",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-muse-realtime-voice",
+        "records": [
+          {
+            "id": 824,
+            "revision": 1,
+            "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-muse-realtime-voicereview-9250": {
+      "sha256": "d9927705fd6d1f9cffc914bcf9ef84c09f3887e4b5484a2058e1026046f897d1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 824,
+          "revision": 1,
+          "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753"
+        },
+        "editorial_sha256": "3c5b8a9753a2dc926306704e360133c273a1e54b21048995a4964aa8ac93d47b"
+      }
     }
   },
   "migration": {
@@ -105043,6 +105107,26 @@
         "sha256": "bc55439f954f1526ba988555a9aea7db424a57dc75352732a1073e30e397b088",
         "reviewed_at": "2026-12-17T20:00:04.170773+00:00",
         "operation_id": "54ef731d9cc1995ff1613624a754f9585d93a6c4f19a06a18017b6ca894980de"
+      }
+    ],
+    "824:1": [
+      {
+        "reference": {
+          "id": 824,
+          "revision": 1,
+          "sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: speech-to-speech model API for developers. muse-intake 2026-12-17: submitted by Diego via @MetaforDevs tweet. Verified TestingCatalog, dev.meta.ai blocked .ai. Image first Google Images Meta Muse AI.",
+            "evidence_sha256": "9a9a6606d8a61bd8049888e5352dc9430ce42b38c4c82ef0e92edafe5d06b753"
+          }
+        },
+        "sha256": "3c5b8a9753a2dc926306704e360133c273a1e54b21048995a4964aa8ac93d47b",
+        "reviewed_at": "2026-12-17T20:05:18.179015+00:00",
+        "operation_id": "muse-intake-20261217-muse-realtime-voicereview-9250"
       }
     ]
   }
