@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2509,
-  "updated_at": "2026-12-17T12:42:16.314164+00:00",
-  "next_id": 812,
+  "generation": 2510,
+  "updated_at": "2026-12-17T12:49:36.739967+00:00",
+  "next_id": 814,
   "records": [
     {
       "id": 1,
@@ -10787,6 +10787,34 @@
           "source": "arXiv",
           "request_id": "cb85b6f7979a35ba8d60e8ca3cec1da84dab9de89f33e0b33c63fab06885dbbf",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 812,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T12:49:36.739967+00:00",
+          "block": "Title: Four States Sue AI Companies Over Safety Oversight\nURL: https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/\nImage URL: https://ca-times.brightspotcdn.com/dims4/default/e9b94ee/2147483647/strip/true/crop/3000x2000%2B0%2B0/resize/1200x800%21/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3a%2Fe1%2F29f258cd45d7826bd87424d34007%2Fepstein-new-mexico-99719.jpg\nSummary: Rhode Island, Kentucky, New Mexico and New Hampshire sued major U.S. and Chinese AI companies in federal court. The states seek independent monitors, a pause on new high-risk AI training and releases until safety is established, and computing resources for safety research. Anthropic disputed the lawsuit’s claims while supporting government oversight and independent evaluation of advanced models.",
+          "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247",
+          "source": "nmdoj.gov",
+          "request_id": "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 813,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T12:49:36.739967+00:00",
+          "block": "Title: Google Agrees to $1 Billion FTC Settlement, Plans Search Controls\nURL: https://blog.google/products-and-platforms/products/education/ai-products-controls/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Experience_Keyword_Hero.width-1300.png\nSummary: Google agreed to pay $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without proper parental consent. Google disputes the agency’s account and did not admit the allegations. It says K-12 schools and parents will get controls in coming months to disable AI Overviews, AI Mode and Lens in children’s Search.",
+          "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681",
+          "source": "blog.google",
+          "request_id": "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -23872,14 +23900,27 @@
       ]
     },
     "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T12:42:16.314164+00:00",
       "received_sequence": 741,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-17T12:49:36.739967+00:00",
+      "records": [
+        {
+          "id": 812,
+          "revision": 1,
+          "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+        },
+        {
+          "id": 813,
+          "revision": 1,
+          "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+        }
+      ]
     }
   },
   "batches": {
@@ -84217,6 +84258,26 @@
       "result": {
         "status": "received",
         "request_id": "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253"
+      }
+    },
+    "54b63e460b60610dcf3da69ab7faa931c3472b04b963dcb23561083a3df8bdbb": {
+      "sha256": "1595b0e13001071d5ce7d7549281d3437858dfe50c6b7e6b7f4ad42169d1cb28",
+      "result": {
+        "status": "finalized",
+        "request_id": "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253",
+        "records": [
+          {
+            "id": 812,
+            "revision": 1,
+            "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+          },
+          {
+            "id": 813,
+            "revision": 1,
+            "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
