@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2561,
-  "updated_at": "2026-12-17T21:59:57.677798+00:00",
-  "next_id": 828,
+  "generation": 2562,
+  "updated_at": "2026-12-17T21:59:58.870498+00:00",
+  "next_id": 829,
   "records": [
     {
       "id": 1,
@@ -10996,6 +10996,19 @@
           "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00",
           "source": "AI Letter",
           "request_id": "muse-intake-20261217-claude-code-mid-task",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 828,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T21:59:58.870498+00:00",
+          "block": "Title: Voyager launches cloud GPUs for agents running Blender and Unreal\nURL: https://voyager.so/cloud\nImage URL: https://voyager.so/cloud/opengraph-image.jpg\nSummary: Voyager introduced Voyager Cloud, which gives AI agents cloud GPUs to run Blender and Unreal Engine. Voyager says agents can render scenes up to 20 times faster. It includes more than 20,000 3D assets and version control for scenes. It requires a Starter plan at $19 a month, with GPUs from about $0.76 an hour.",
+          "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7",
+          "source": "Voyager",
+          "request_id": "f355c6c50920814f8de9f4fc44addcf0e6804d93faa69e9bdfc24935d6af2496",
           "mode": "standard"
         }
       ]
@@ -24343,13 +24356,21 @@
       ]
     },
     "f355c6c50920814f8de9f4fc44addcf0e6804d93faa69e9bdfc24935d6af2496": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T21:59:57.677798+00:00",
       "received_sequence": 756,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T21:59:58.870498+00:00",
+      "records": [
+        {
+          "id": 828,
+          "revision": 1,
+          "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7"
+        }
+      ]
     }
   },
   "batches": {
@@ -85844,6 +85865,21 @@
       "result": {
         "status": "received",
         "request_id": "f355c6c50920814f8de9f4fc44addcf0e6804d93faa69e9bdfc24935d6af2496"
+      }
+    },
+    "e555bbadb5436ce6ded69357d095cc474090e1640a81d37dc165a1824e2e77dd": {
+      "sha256": "01033e6ba67435923889cca62d272530c55867096c535b99bc582a8f3ca9655b",
+      "result": {
+        "status": "finalized",
+        "request_id": "f355c6c50920814f8de9f4fc44addcf0e6804d93faa69e9bdfc24935d6af2496",
+        "records": [
+          {
+            "id": 828,
+            "revision": 1,
+            "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
