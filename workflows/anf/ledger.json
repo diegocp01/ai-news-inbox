@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2518,
-  "updated_at": "2026-12-17T13:18:35.788295+00:00",
-  "next_id": 814,
+  "generation": 2521,
+  "updated_at": "2026-12-17T15:12:52.941694+00:00",
+  "next_id": 815,
   "records": [
     {
       "id": 1,
@@ -10815,6 +10815,19 @@
           "request_id": "61a84cd630ede49fabe8bb1bb4f47ee11136a7e1fa37edf7bf55cba156e13253",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 814,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T15:12:52.547763+00:00",
+          "block": "Title: GPT-6.3 Astra reads typing on bare desk in demo\nURL: https://runtimewire.com/article/he-typed-on-an-imaginary-keyboard-openai-s-gpt-6-3-decoded-the-message\nImage URL: https://srpske.rs/uploads/articles/openai-releases-gpt-6-astra-first-critical-rated-model-16x9.webp\nSummary: Aaron Ng showed GPT-6.3 Astra reading what he meant to type as he tapped on a bare desk with no keyboard, even with his fingers in the wrong place and hitting wrong keys. The decoded sentence asked whether it could read typing when key presses are kind of wrong. Ng asked whether new computer input methods are coming soon.",
+          "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e",
+          "source": "RuntimeWire",
+          "request_id": "muse-intake-20261217-astra-bare-desk-typing",
+          "mode": "standard"
         }
       ]
     }
@@ -23919,6 +23932,23 @@
           "id": 813,
           "revision": 1,
           "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+        }
+      ]
+    },
+    "muse-intake-20261217-astra-bare-desk-typing": {
+      "status": "finalized",
+      "received_at": "2026-12-17T15:12:52.093380+00:00",
+      "received_sequence": 742,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T15:12:52.547763+00:00",
+      "records": [
+        {
+          "id": 814,
+          "revision": 1,
+          "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e"
         }
       ]
     }
@@ -84933,6 +84963,40 @@
           "planned_from_head": "9ff1dbb942f4332f2789cdbe87e6a06cbd71c44a"
         }
       }
+    },
+    "muse-intake-20261217-astra-bare-desk-typingreceive-8661": {
+      "sha256": "a572df0c19d4cd59db2b3815dd45b52bafd67dcfdc9dc967fcea95cd4f215168",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-astra-bare-desk-typing"
+      }
+    },
+    "muse-intake-20261217-astra-bare-desk-typingfinalize-8503": {
+      "sha256": "07ab335cc9db930bc60f3e4a6e80fc9b3ed0b82fe4bec2b750d20af7f4ea4541",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-astra-bare-desk-typing",
+        "records": [
+          {
+            "id": 814,
+            "revision": 1,
+            "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-astra-bare-desk-typingreview-5899": {
+      "sha256": "e5d0b32c3550320838d358de0bde75fb06cfc58a61bf3d5754ac1ff5e8278857",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 814,
+          "revision": 1,
+          "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e"
+        },
+        "editorial_sha256": "8fd67c78125ada97fe0c6cc35c7d45d63604e147731c310e1eba6396b9374052"
+      }
     }
   },
   "migration": {
@@ -104203,6 +104267,26 @@
         "sha256": "7d40bd2dfe9cdfc76b2310235fac256d83fbcc6e6f6ee1d0a25b5ba9c70c1598",
         "reviewed_at": "2026-12-17T13:05:31.785900+00:00",
         "operation_id": "muse-backfill-20261217-813-7423"
+      }
+    ],
+    "814:1": [
+      {
+        "reference": {
+          "id": 814,
+          "revision": 1,
+          "sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer model capability demo for general audience. muse-intake 2026-12-17: submitted by Diego via @localghost tweet. Verified RuntimeWire. Image Google Images GPT-6.3 Astra typing keyboard, first passing size.",
+            "evidence_sha256": "f6ebe025547cbbcadfd76c1433e5166944b028599373316b04a7f6a5acbffd0e"
+          }
+        },
+        "sha256": "8fd67c78125ada97fe0c6cc35c7d45d63604e147731c310e1eba6396b9374052",
+        "reviewed_at": "2026-12-17T15:12:52.941694+00:00",
+        "operation_id": "muse-intake-20261217-astra-bare-desk-typingreview-5899"
       }
     ]
   }
