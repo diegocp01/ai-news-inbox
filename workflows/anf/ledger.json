@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2535,
-  "updated_at": "2026-12-17T17:51:09.044238+00:00",
+  "generation": 2536,
+  "updated_at": "2026-12-17T17:51:47.172879+00:00",
   "next_id": 820,
   "records": [
     {
@@ -85305,6 +85305,18 @@
         ],
         "duplicates": []
       }
+    },
+    "da381d46972c240e08ef1d92b13f75ea47e935a4e3ba9d154527540b8d3cd5c0": {
+      "sha256": "5bb445a1bfb5bd8bc579884780922083f3976c49478e388ac59fed4f890977e1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 819,
+          "revision": 1,
+          "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d"
+        },
+        "editorial_sha256": "39178b9a1dc9cd867ef75e840f3813e4f6dc481dafe4be8a901a74eebc1bf8fa"
+      }
     }
   },
   "migration": {
@@ -104675,6 +104687,26 @@
         "sha256": "3667ba8e47cfe9a91516129c5037de90fa554796853805367913da62319d5a62",
         "reviewed_at": "2026-12-17T17:47:45.323975+00:00",
         "operation_id": "a4d10a66732c5ac0c8576a6a2f57b26402daaf66245a3a4082f23f94c56c0b4c"
+      }
+    ],
+    "819:1": [
+      {
+        "reference": {
+          "id": 819,
+          "revision": 1,
+          "sha256": "ee8f610b59e2c2cbaa61344d6e25d8096e8bc6358d1f4fdd58872ab900c8fe6d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "An open-weight embedding model for local multimodal medical search, with reported retrieval benchmark results.",
+            "evidence_sha256": "83929bf108064c985a4d765bf2d410d518916909b9d4c75c0fe8df059e5755d2"
+          }
+        },
+        "sha256": "39178b9a1dc9cd867ef75e840f3813e4f6dc481dafe4be8a901a74eebc1bf8fa",
+        "reviewed_at": "2026-12-17T17:51:47.172879+00:00",
+        "operation_id": "da381d46972c240e08ef1d92b13f75ea47e935a4e3ba9d154527540b8d3cd5c0"
       }
     ]
   }
