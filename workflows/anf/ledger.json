@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2510,
-  "updated_at": "2026-12-17T12:49:36.739967+00:00",
+  "generation": 2514,
+  "updated_at": "2026-12-17T13:05:31.785900+00:00",
   "next_id": 814,
   "records": [
     {
@@ -84279,6 +84279,54 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261217-810-4888": {
+      "sha256": "3bc48e3a438adbba5fdc5629b7b540aa6119e07021fbfde4dd6240604c1f8af4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 810,
+          "revision": 1,
+          "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+        },
+        "editorial_sha256": "158de1c2ad149f6cb0fb20c45c6fef4bbfeb230821489b00a9d8e0fc91dbe02b"
+      }
+    },
+    "muse-backfill-20261217-811-7265": {
+      "sha256": "e69bd4ea497cc7bf12a317abc71d5f9cb63a02e8fb1b1e428c18b6209be5df91",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 811,
+          "revision": 1,
+          "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+        },
+        "editorial_sha256": "48938146a547f374901690bff2a1666afb4da6270060bc71c117a6fe67dae47a"
+      }
+    },
+    "muse-backfill-20261217-812-7810": {
+      "sha256": "6403366f03184141cb72ba36b5a61becf6784985a1ecc9fcf7ae353cec002606",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 812,
+          "revision": 1,
+          "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+        },
+        "editorial_sha256": "6d6173214cdf398bafffdfc72e2ddcadfdfde9a1c91993d529fcc5ee430821da"
+      }
+    },
+    "muse-backfill-20261217-813-7423": {
+      "sha256": "9b2179cc0f80da79624f844a245da4de6d0970db7ef8031fa19773a7bd195221",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 813,
+          "revision": 1,
+          "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+        },
+        "editorial_sha256": "7d40bd2dfe9cdfc76b2310235fac256d83fbcc6e6f6ee1d0a25b5ba9c70c1598"
+      }
     }
   },
   "migration": {
@@ -103469,6 +103517,86 @@
         "sha256": "6100470ea7aef6a7c8ea4f8602b1beef792476c038afa8684e426d8077b6a505",
         "reviewed_at": "2026-12-17T04:04:00.674588+00:00",
         "operation_id": "muse-intake-20261216-immersive-audio-overviewsreview-2990"
+      }
+    ],
+    "810:1": [
+      {
+        "reference": {
+          "id": 810,
+          "revision": 1,
+          "sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Physical Intelligence's pi-1 starts from a text-only language model and trains vision and robot actions together, with an estimated 50 percent task-progress horizon of 6 minutes 53 seconds versus 39 seconds for pi-0.7 on their benchmark. This is a model pretraining and robotics control research result, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "0616bfee87301b0d4024a6d199a3f9319a0930956b0a47c022b7647ff5a1db64"
+          }
+        },
+        "sha256": "158de1c2ad149f6cb0fb20c45c6fef4bbfeb230821489b00a9d8e0fc91dbe02b",
+        "reviewed_at": "2026-12-17T13:05:30.534027+00:00",
+        "operation_id": "muse-backfill-20261217-810-4888"
+      }
+    ],
+    "811:1": [
+      {
+        "reference": {
+          "id": 811,
+          "revision": 1,
+          "sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Chen and colleagues train StreamDuo with separate teachers for captions of past clips and recent frames, reporting 74.51 percent average accuracy across two OVO-Bench tracks for their 8B model versus 67.12 percent for a recent-frames baseline. This is an arXiv computer science paper on streaming video understanding, so it is technical/research. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f4ba2a27baa2b1ba0491b84392049583ea4d67e091b9bc338650306f1fdf9eee"
+          }
+        },
+        "sha256": "48938146a547f374901690bff2a1666afb4da6270060bc71c117a6fe67dae47a",
+        "reviewed_at": "2026-12-17T13:05:30.964055+00:00",
+        "operation_id": "muse-backfill-20261217-811-7265"
+      }
+    ],
+    "812:1": [
+      {
+        "reference": {
+          "id": 812,
+          "revision": 1,
+          "sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Rhode Island, Kentucky, New Mexico and New Hampshire sued major U.S. and Chinese AI companies in federal court, seeking independent monitors and a pause on new high-risk AI training and releases until safety is established. This is a lawsuit and AI safety oversight story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f43a730b581847f347cc02ca1a0b070dec84f52dc52f4e5d5673e2200e5ba247"
+          }
+        },
+        "sha256": "6d6173214cdf398bafffdfc72e2ddcadfdfde9a1c91993d529fcc5ee430821da",
+        "reviewed_at": "2026-12-17T13:05:31.367875+00:00",
+        "operation_id": "muse-backfill-20261217-812-7810"
+      }
+    ],
+    "813:1": [
+      {
+        "reference": {
+          "id": 813,
+          "revision": 1,
+          "sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Google agreed to pay $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without proper parental consent, and says K-12 schools and parents will get controls to disable AI Overviews, AI Mode and Lens in children's Search. This is a regulatory settlement and product controls story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-17: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "c6462ed57f6cba245053b15dd090460bf6e2db414d708f8c6b55f54c2e9f9681"
+          }
+        },
+        "sha256": "7d40bd2dfe9cdfc76b2310235fac256d83fbcc6e6f6ee1d0a25b5ba9c70c1598",
+        "reviewed_at": "2026-12-17T13:05:31.785900+00:00",
+        "operation_id": "muse-backfill-20261217-813-7423"
       }
     ]
   }
