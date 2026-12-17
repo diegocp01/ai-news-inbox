@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2500,
-  "updated_at": "2026-12-17T01:59:17.889709+00:00",
-  "next_id": 808,
+  "generation": 2503,
+  "updated_at": "2026-12-17T04:00:31.148606+00:00",
+  "next_id": 809,
   "records": [
     {
       "id": 1,
@@ -10734,6 +10734,19 @@
           "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a",
           "source": "Nextgov",
           "request_id": "muse-intake-20261216-si-workforce-hub",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 808,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T04:00:30.761212+00:00",
+          "block": "Title: GPT-6.3 Astra scores 83 percent on ARC-AGI-3\nURL: https://newruntime.com/posts/openai-s-gpt-6-3-astra-hits-83-b258bf/\nImage URL: https://iili.io/fJQ0XMg.jpg\nSummary: OpenAI's GPT-6.3 Astra scored a state-of-the-art 83.0 percent on ARC-AGI-3 in ARC Prize's standard testing harness, at a cost of $22,100. With a provider adapter preserving reasoning state, it scored 100.0 percent at $12,900. ARC Prize also verified 95.8 percent on ARC-AGI-2 and 98.5 percent on ARC-AGI-1.",
+          "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d",
+          "source": "ARC Prize",
+          "request_id": "muse-intake-20261216-gpt63-arc-agi-3",
           "mode": "standard"
         }
       ]
@@ -23760,6 +23773,23 @@
           "id": 807,
           "revision": 1,
           "sha256": "620a71639cdb0f5cad60630d1049ec05b25461b4b0cba28f3fe0dc10b203812a"
+        }
+      ]
+    },
+    "muse-intake-20261216-gpt63-arc-agi-3": {
+      "status": "finalized",
+      "received_at": "2026-12-17T04:00:30.326376+00:00",
+      "received_sequence": 738,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T04:00:30.761212+00:00",
+      "records": [
+        {
+          "id": 808,
+          "revision": 1,
+          "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
         }
       ]
     }
@@ -83998,6 +84028,40 @@
         },
         "editorial_sha256": "fe2e9c899f62ad066d0f5f77902ac51b68fb3379d8a9d2d1ee1c7cc8bd42147d"
       }
+    },
+    "muse-intake-20261216-gpt63-arc-agi-3receive-3511": {
+      "sha256": "e57c2b7c66b550a882d27e784e8a769a3f4f4999ce9424939421624db4202485",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261216-gpt63-arc-agi-3"
+      }
+    },
+    "muse-intake-20261216-gpt63-arc-agi-3finalize-8834": {
+      "sha256": "178bfe028e55122d91e9ac8b864d63892da12d023f0d84a0c8f8ca3d4a916e8c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261216-gpt63-arc-agi-3",
+        "records": [
+          {
+            "id": 808,
+            "revision": 1,
+            "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261216-gpt63-arc-agi-3review-5103": {
+      "sha256": "03701be66be9df9f73145ace9336e1118d6c7a558322dca3c2d82288a90863b7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 808,
+          "revision": 1,
+          "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+        },
+        "editorial_sha256": "e26aac52bee595b48b36b181e83a6662f606902ca9135c2546bbb5d6202c4c6a"
+      }
     }
   },
   "migration": {
@@ -103148,6 +103212,26 @@
         "sha256": "fe2e9c899f62ad066d0f5f77902ac51b68fb3379d8a9d2d1ee1c7cc8bd42147d",
         "reviewed_at": "2026-12-17T01:59:17.889709+00:00",
         "operation_id": "muse-intake-20261216-si-workforce-hubreview-6809"
+      }
+    ],
+    "808:1": [
+      {
+        "reference": {
+          "id": 808,
+          "revision": 1,
+          "sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: benchmark evaluation results. muse-intake 2026-12-16: submitted by Diego via @arcprize tweet. Verified coverage. Image first Google Images ARC Prize AGI.",
+            "evidence_sha256": "b75cd847138b6a989aeb01fff3b4e8c14c1b589b509e087fbdb636aff8ae291d"
+          }
+        },
+        "sha256": "e26aac52bee595b48b36b181e83a6662f606902ca9135c2546bbb5d6202c4c6a",
+        "reviewed_at": "2026-12-17T04:00:31.148606+00:00",
+        "operation_id": "muse-intake-20261216-gpt63-arc-agi-3review-5103"
       }
     ]
   }
