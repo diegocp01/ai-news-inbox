@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2532,
-  "updated_at": "2026-12-17T17:47:44.028803+00:00",
+  "generation": 2533,
+  "updated_at": "2026-12-17T17:47:45.323975+00:00",
   "next_id": 819,
   "records": [
     {
@@ -85241,6 +85241,18 @@
         ],
         "duplicates": []
       }
+    },
+    "a4d10a66732c5ac0c8576a6a2f57b26402daaf66245a3a4082f23f94c56c0b4c": {
+      "sha256": "475ee3df69fbceb9ef5155bcfcfb346198cb682b03db34b1dccd192b9596d906",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 818,
+          "revision": 1,
+          "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690"
+        },
+        "editorial_sha256": "3667ba8e47cfe9a91516129c5037de90fa554796853805367913da62319d5a62"
+      }
     }
   },
   "migration": {
@@ -104591,6 +104603,26 @@
         "sha256": "3031ed8d4ec4ff5b48d1183365e33ef350e3c9d385e065d52947a2db24b7ab86",
         "reviewed_at": "2026-12-17T15:42:19.865630+00:00",
         "operation_id": "142fc262dd22888434b6b305ce17c98ae1551c68379551d3c64190383e522a8c"
+      }
+    ],
+    "818:1": [
+      {
+        "reference": {
+          "id": 818,
+          "revision": 1,
+          "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Science-discovery story where AI is the instrument: Claude agents produced candidate molecular biology discoveries, shared as a catalog with grants. Under the Dec 2 DS boundary this stays general; precedent record 797. Summary is plain language and the precheck flagged no DS terms. A catalog and grant program, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "b14976edea332741b3597c014dbb1e9400f0789269a51f1472f780a7bb8faab1"
+          }
+        },
+        "sha256": "3667ba8e47cfe9a91516129c5037de90fa554796853805367913da62319d5a62",
+        "reviewed_at": "2026-12-17T17:47:45.323975+00:00",
+        "operation_id": "a4d10a66732c5ac0c8576a6a2f57b26402daaf66245a3a4082f23f94c56c0b4c"
       }
     ]
   }
