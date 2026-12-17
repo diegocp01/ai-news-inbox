@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2546,
-  "updated_at": "2026-12-17T20:00:01.558721+00:00",
-  "next_id": 823,
+  "generation": 2547,
+  "updated_at": "2026-12-17T20:00:02.859118+00:00",
+  "next_id": 824,
   "records": [
     {
       "id": 1,
@@ -10931,6 +10931,19 @@
           "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365",
           "source": "Anthropic (via alphaXiv)",
           "request_id": "f2b2eebd07bf7497f4b8065aafe78a4ffed62037059cb504609184e2d56951d8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 823,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T20:00:02.859118+00:00",
+          "block": "Title: MOA unveils behind-the-ear patch for quiet AI conversations\nURL: https://moainterfaces.com/\nImage URL: https://moainterfaces.com/assets/moa-patch-social-v5.jpg\nSummary: MOA Interfaces introduced MOA, a patch worn behind the ear that picks up vibrations in the wearer's skin. It lets people talk to AI quietly, with hands free and ears open. MOA costs $260, with a $40 refundable deposit, and works with Mac and iPhone for now. Devices are expected to ship in March 2027.",
+          "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051",
+          "source": "MOA Interfaces",
+          "request_id": "3be0ada5062f2499291b9ee46f058cc48367ec4b35d9a9a363465e02185a2f9d",
           "mode": "standard"
         }
       ]
@@ -24193,13 +24206,21 @@
       ]
     },
     "3be0ada5062f2499291b9ee46f058cc48367ec4b35d9a9a363465e02185a2f9d": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T20:00:01.558721+00:00",
       "received_sequence": 751,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T20:00:02.859118+00:00",
+      "records": [
+        {
+          "id": 823,
+          "revision": 1,
+          "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051"
+        }
+      ]
     }
   },
   "batches": {
@@ -85524,6 +85545,21 @@
       "result": {
         "status": "received",
         "request_id": "3be0ada5062f2499291b9ee46f058cc48367ec4b35d9a9a363465e02185a2f9d"
+      }
+    },
+    "dd8bd8f1c332f26f2c5ec7651938ea28fedc51c5657657399fae7f0279d7a631": {
+      "sha256": "33a9148617eee63cec703736d4f1e9228c33fb36058e3f53ef3b00caa4e87e95",
+      "result": {
+        "status": "finalized",
+        "request_id": "3be0ada5062f2499291b9ee46f058cc48367ec4b35d9a9a363465e02185a2f9d",
+        "records": [
+          {
+            "id": 823,
+            "revision": 1,
+            "sha256": "753f06452ea75e8248a9d62f5fd4aa8499e8f5bd2774622eeb88232a1086a051"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
