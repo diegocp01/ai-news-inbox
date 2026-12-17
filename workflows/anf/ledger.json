@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2531,
-  "updated_at": "2026-12-17T17:47:42.706649+00:00",
-  "next_id": 818,
+  "generation": 2532,
+  "updated_at": "2026-12-17T17:47:44.028803+00:00",
+  "next_id": 819,
   "records": [
     {
       "id": 1,
@@ -10866,6 +10866,19 @@
           "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40",
           "source": "comma",
           "request_id": "aa2edd592c13a611d9f90d338c9e5a928fcebca7240636fa4ba7e2110dbe9af9",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 818,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T17:47:44.028803+00:00",
+          "block": "Title: Anthropic shares Claude biology conjectures with grant funding\nURL: https://www.anthropic.com/conjectures\nImage URL: https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg\nSummary: Anthropic says Claude agents searching public genomics data produced tens of thousands of candidate discoveries in molecular biology. It is sharing several hundred of them in an open catalog called Claude Conjectures. Anthropic is offering up to $100 million in grants for scientists to test them. The conjectures have not yet been confirmed by experiment.",
+          "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690",
+          "source": "Anthropic",
+          "request_id": "4a31905eeb52567f2b1566486a6cf3094d9e984a94f70d3ec024d7a9d33ba7f4",
           "mode": "standard"
         }
       ]
@@ -24043,13 +24056,21 @@
       ]
     },
     "4a31905eeb52567f2b1566486a6cf3094d9e984a94f70d3ec024d7a9d33ba7f4": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T17:47:42.706649+00:00",
       "received_sequence": 746,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T17:47:44.028803+00:00",
+      "records": [
+        {
+          "id": 818,
+          "revision": 1,
+          "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690"
+        }
+      ]
     }
   },
   "batches": {
@@ -85204,6 +85225,21 @@
       "result": {
         "status": "received",
         "request_id": "4a31905eeb52567f2b1566486a6cf3094d9e984a94f70d3ec024d7a9d33ba7f4"
+      }
+    },
+    "491a17513d94cfa3f5be6d1116d700a599df6c23495d0a31b2c65e775b371ab8": {
+      "sha256": "cb1c05c6643f57e79f5580e2437d1eb20b666fa300eebd0d5d141b2b9999d7d0",
+      "result": {
+        "status": "finalized",
+        "request_id": "4a31905eeb52567f2b1566486a6cf3094d9e984a94f70d3ec024d7a9d33ba7f4",
+        "records": [
+          {
+            "id": 818,
+            "revision": 1,
+            "sha256": "242c2a1473967e9578ea34e24a3e9d702ea0e7090e1dd314952cf7b61aca9690"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
