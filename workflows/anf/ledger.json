@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2553,
-  "updated_at": "2026-12-17T20:59:34.918080+00:00",
+  "generation": 2554,
+  "updated_at": "2026-12-17T20:59:36.275613+00:00",
   "next_id": 826,
   "records": [
     {
@@ -85689,6 +85689,18 @@
         ],
         "duplicates": []
       }
+    },
+    "bf7b5cc160e4abf1aa9ba80cea87bffb8ae5775c4852204cd15a6cf074b3277d": {
+      "sha256": "220484a21af1d0e851f7dbea83c1cc2cea24f7a1e5a83687ec70ae65265e03fe",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 825,
+          "revision": 1,
+          "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765"
+        },
+        "editorial_sha256": "e7a65ba9d10700c24fa8af5e99d25962ad7b4767275f6d9af272ab10e59d48f9"
+      }
     }
   },
   "migration": {
@@ -105179,6 +105191,26 @@
         "sha256": "3c5b8a9753a2dc926306704e360133c273a1e54b21048995a4964aa8ac93d47b",
         "reviewed_at": "2026-12-17T20:05:18.179015+00:00",
         "operation_id": "muse-intake-20261217-muse-realtime-voicereview-9250"
+      }
+    ],
+    "825:1": [
+      {
+        "reference": {
+          "id": 825,
+          "revision": 1,
+          "sha256": "6ac71519302580dcd57f9b978417f61631a3de1437afdf859a888a4edf8be765"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "New real-time voice and video model from Thinking Machines Lab, described here in plain language: follows speech and video, decides when to speak or stay quiet, works while a conversation continues, free US playground, developer waitlist. The summary avoids ML-technical and developer terms (no API, parameters, benchmarks or architecture), and the precheck flagged no DS terms. Earlier Thinking Machines releases 352 and 507 were technical because their summaries relied on MoE, parameter counts and benchmark scores, which this summary does not. If unsure, general. No prefix: Thinking Machines Lab is not one of the five flagship labs.",
+            "evidence_sha256": "ef0c297e68761e4959a5f6bdb99c203dba00fa1c14f5a0b5fd124c6152115ad9"
+          }
+        },
+        "sha256": "e7a65ba9d10700c24fa8af5e99d25962ad7b4767275f6d9af272ab10e59d48f9",
+        "reviewed_at": "2026-12-17T20:59:36.275613+00:00",
+        "operation_id": "bf7b5cc160e4abf1aa9ba80cea87bffb8ae5775c4852204cd15a6cf074b3277d"
       }
     ]
   }
