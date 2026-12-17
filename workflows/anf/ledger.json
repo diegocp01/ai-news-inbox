@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2489,
-  "updated_at": "2026-12-17T01:18:28.298800+00:00",
-  "next_id": 804,
+  "generation": 2490,
+  "updated_at": "2026-12-17T01:18:29.568401+00:00",
+  "next_id": 805,
   "records": [
     {
       "id": 1,
@@ -10682,6 +10682,19 @@
           "sha256": "929a562832c03bb603f07e5b54f6ea94a80bd528bac2630af2d3fb393cd10361",
           "source": "Arm",
           "request_id": "d74a235c966d6d1516ea04d88d67be2e4505f8ee0528976283e47423aad6d5d5",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 804,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T01:18:29.568401+00:00",
+          "block": "Title: Grok Build adds Windows cloud agents and enterprise updates\nURL: https://grok.com/news/grok-build-enterprise-updates\nImage URL: https://grok.com/grok-marketing-site/images/news-covers/grok/grok-build-enterprise-updates-f68f7169.png\nSummary: Grok Build says its cloud agents can now run on Windows virtual machines to compile, test and verify .NET Framework and desktop apps. The release adds HTTP secrets that keep credentials off agent machines, custom access roles and a Project API. They are available on all paid plans, with cloud agents on Windows in beta.",
+          "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0",
+          "source": "Grok Build",
+          "request_id": "712b2992d62eefaada30a154910b6518d1eb14019d71332da2af5dc914b54871",
           "mode": "standard"
         }
       ]
@@ -23644,13 +23657,21 @@
       ]
     },
     "712b2992d62eefaada30a154910b6518d1eb14019d71332da2af5dc914b54871": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T01:18:28.298800+00:00",
       "received_sequence": 734,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T01:18:29.568401+00:00",
+      "records": [
+        {
+          "id": 804,
+          "revision": 1,
+          "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+        }
+      ]
     }
   },
   "batches": {
@@ -83757,6 +83778,21 @@
       "result": {
         "status": "received",
         "request_id": "712b2992d62eefaada30a154910b6518d1eb14019d71332da2af5dc914b54871"
+      }
+    },
+    "8466af2d068ffe2b8eeba42a21d3e9f79bdd8a5f9f55d7e14566c1b238a3ed28": {
+      "sha256": "549f1d07179265281a354925b3a06a6bd73528585b518ba2a412276bf49c78a7",
+      "result": {
+        "status": "finalized",
+        "request_id": "712b2992d62eefaada30a154910b6518d1eb14019d71332da2af5dc914b54871",
+        "records": [
+          {
+            "id": 804,
+            "revision": 1,
+            "sha256": "a25b74f750b59ffa588d47631e73767409c6d358210d0db78e86d9fc7b3a63d0"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
