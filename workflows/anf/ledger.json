@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2557,
-  "updated_at": "2026-12-17T21:54:09.585947+00:00",
-  "next_id": 827,
+  "generation": 2560,
+  "updated_at": "2026-12-17T21:59:20.972466+00:00",
+  "next_id": 828,
   "records": [
     {
       "id": 1,
@@ -10983,6 +10983,19 @@
           "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f",
           "source": "OpenAI",
           "request_id": "187af2796144640e6dad9d0f2018e764fdc3f104801a1d1e0f184307531a56cc",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 827,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T21:59:20.571123+00:00",
+          "block": "Title: Claude Code desktop now answers messages mid-task\nURL: https://ailetter.ai.kr/en/d/2026-12-17/20\nImage URL: https://framerusercontent.com/images/QwXCUlDarPkdYrsXrE74gvzVps.webp\nSummary: Claude Code on desktop can now answer messages while it is still working, Anthropic announced. Users can ask how a task is going or add a request, and Claude replies quickly without interrupting the work, instead of queueing messages until the job finishes. The update is rolling out now in the Claude desktop app.",
+          "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00",
+          "source": "AI Letter",
+          "request_id": "muse-intake-20261217-claude-code-mid-task",
           "mode": "standard"
         }
       ]
@@ -24309,6 +24322,23 @@
           "id": 826,
           "revision": 1,
           "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f"
+        }
+      ]
+    },
+    "muse-intake-20261217-claude-code-mid-task": {
+      "status": "finalized",
+      "received_at": "2026-12-17T21:59:20.114186+00:00",
+      "received_sequence": 755,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T21:59:20.571123+00:00",
+      "records": [
+        {
+          "id": 827,
+          "revision": 1,
+          "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00"
         }
       ]
     }
@@ -85765,6 +85795,40 @@
         },
         "editorial_sha256": "e56537ad8efc26242777e412bc676524e7d2ad9431cea947b5062ab2144bd6d8"
       }
+    },
+    "muse-intake-20261217-claude-code-mid-taskreceive-5247": {
+      "sha256": "e20745554d6b50b8e7f39dcfe2bd92e015475e65d6cc1134c19f2f5088865ef3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-claude-code-mid-task"
+      }
+    },
+    "muse-intake-20261217-claude-code-mid-taskfinalize-7677": {
+      "sha256": "f7fb614e978a8881cc2dcda523818a0b4c129003c4d7c66f36bd165abf444264",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-claude-code-mid-task",
+        "records": [
+          {
+            "id": 827,
+            "revision": 1,
+            "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-claude-code-mid-taskreview-0151": {
+      "sha256": "2f0b041f4b4407ff961bba85e8358c955f22a1be4c507c7150c5f496e7256b99",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 827,
+          "revision": 1,
+          "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00"
+        },
+        "editorial_sha256": "aa7327c1bb0e4dac412c1c543ae9e20127840fe72b9f05f45e253ec467f34f4d"
+      }
     }
   },
   "migration": {
@@ -105295,6 +105359,26 @@
         "sha256": "e56537ad8efc26242777e412bc676524e7d2ad9431cea947b5062ab2144bd6d8",
         "reviewed_at": "2026-12-17T21:54:09.585947+00:00",
         "operation_id": "549e4e5cc817866db724e61b200416752a8dc6bcab39452a17c6ffaf18067b60"
+      }
+    ],
+    "827:1": [
+      {
+        "reference": {
+          "id": 827,
+          "revision": 1,
+          "sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: Claude Code developer tool feature. muse-intake 2026-12-17: submitted by Diego via @ClaudeDevs tweet. Verified AI Letter. Image first Google Images Claude Code Anthropic.",
+            "evidence_sha256": "3864195fe0284af225120434fca7c4b33dc11c4620011cd91742c6452b1d0f00"
+          }
+        },
+        "sha256": "aa7327c1bb0e4dac412c1c543ae9e20127840fe72b9f05f45e253ec467f34f4d",
+        "reviewed_at": "2026-12-17T21:59:20.972466+00:00",
+        "operation_id": "muse-intake-20261217-claude-code-mid-taskreview-0151"
       }
     ]
   }
