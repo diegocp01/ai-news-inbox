@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2556,
-  "updated_at": "2026-12-17T21:53:45.188160+00:00",
+  "generation": 2557,
+  "updated_at": "2026-12-17T21:54:09.585947+00:00",
   "next_id": 827,
   "records": [
     {
@@ -85753,6 +85753,18 @@
         ],
         "duplicates": []
       }
+    },
+    "549e4e5cc817866db724e61b200416752a8dc6bcab39452a17c6ffaf18067b60": {
+      "sha256": "c70f4fa458e4bfb54c94868b34d0dc4bb10d2904584b806a143614137650f604",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 826,
+          "revision": 1,
+          "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f"
+        },
+        "editorial_sha256": "e56537ad8efc26242777e412bc676524e7d2ad9431cea947b5062ab2144bd6d8"
+      }
     }
   },
   "migration": {
@@ -105263,6 +105275,26 @@
         "sha256": "e7a65ba9d10700c24fa8af5e99d25962ad7b4767275f6d9af272ab10e59d48f9",
         "reviewed_at": "2026-12-17T20:59:36.275613+00:00",
         "operation_id": "bf7b5cc160e4abf1aa9ba80cea87bffb8ae5775c4852204cd15a6cf074b3277d"
+      }
+    ],
+    "826:1": [
+      {
+        "reference": {
+          "id": 826,
+          "revision": 1,
+          "sha256": "34908073dcaa728602353508cd8ee686761e9b932baaa9fcf5996aa4e48e1b5f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The company report summarizes reach, governance, safeguards, and community commitments rather than presenting a technical method.",
+            "evidence_sha256": "928011944753001c418f775aad6bb7066b20c764930235c3b1a9f237c3a01a7a"
+          }
+        },
+        "sha256": "e56537ad8efc26242777e412bc676524e7d2ad9431cea947b5062ab2144bd6d8",
+        "reviewed_at": "2026-12-17T21:54:09.585947+00:00",
+        "operation_id": "549e4e5cc817866db724e61b200416752a8dc6bcab39452a17c6ffaf18067b60"
       }
     ]
   }
