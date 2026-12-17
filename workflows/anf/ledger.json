@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2525,
-  "updated_at": "2026-12-17T15:38:12.567654+00:00",
-  "next_id": 816,
+  "generation": 2526,
+  "updated_at": "2026-12-17T15:38:13.757418+00:00",
+  "next_id": 817,
   "records": [
     {
       "id": 1,
@@ -10840,6 +10840,19 @@
           "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd",
           "source": "TestingCatalog",
           "request_id": "f6909f86b91e777722d393c8816547a3219beb97c904d6a500a67f9f22d231be",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 816,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T15:38:13.757418+00:00",
+          "block": "Title: OpenAI's first device reportedly slips to spring 2027\nURL: https://www.benzinga.com/content/64243428/openai-device-timeline-slips-company-looks-corporate-uses\nImage URL: https://cdn.ttweb.net/News/images/416872.jpg?preset=w800_q70\nSummary: The Information reports that the launch of OpenAI's first hardware device, expected to be a donut-shaped AI speaker priced above $300, has slipped from February to March or April 2027 at the earliest. Reports say the portable, battery-powered device could integrate with OpenAI's Dots agent and Skydive. OpenAI has not announced the device.",
+          "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8",
+          "source": "The Information (via Benzinga)",
+          "request_id": "1ed5dee6ae62b960bb77d645a3f91efe3e9c6990faf9ed9cd22bb31f5c3c9e24",
           "mode": "standard"
         }
       ]
@@ -23983,13 +23996,21 @@
       ]
     },
     "1ed5dee6ae62b960bb77d645a3f91efe3e9c6990faf9ed9cd22bb31f5c3c9e24": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T15:38:12.567654+00:00",
       "received_sequence": 744,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T15:38:13.757418+00:00",
+      "records": [
+        {
+          "id": 816,
+          "revision": 1,
+          "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8"
+        }
+      ]
     }
   },
   "batches": {
@@ -85076,6 +85097,21 @@
       "result": {
         "status": "received",
         "request_id": "1ed5dee6ae62b960bb77d645a3f91efe3e9c6990faf9ed9cd22bb31f5c3c9e24"
+      }
+    },
+    "97caaf3edbdd23b45937ed8c4fecb367d43188a9b432f3ad6c2212d21d4ba384": {
+      "sha256": "a230e0e6d937ae47bc0fb90af535cd2b97254693daebfb31b723f60b0bcaecb8",
+      "result": {
+        "status": "finalized",
+        "request_id": "1ed5dee6ae62b960bb77d645a3f91efe3e9c6990faf9ed9cd22bb31f5c3c9e24",
+        "records": [
+          {
+            "id": 816,
+            "revision": 1,
+            "sha256": "ec73a5f178652ffcf9a13d35ce2ad793dac807575085a0fd23092ce5e4901fc8"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
