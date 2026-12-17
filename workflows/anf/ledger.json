@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2494,
-  "updated_at": "2026-12-17T01:43:15.276032+00:00",
-  "next_id": 806,
+  "generation": 2497,
+  "updated_at": "2026-12-17T01:56:26.504338+00:00",
+  "next_id": 807,
   "records": [
     {
       "id": 1,
@@ -10708,6 +10708,19 @@
           "sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d",
           "source": "Meta",
           "request_id": "muse-intake-20261216-muse-video-2-image-2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 806,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T01:56:26.130088+00:00",
+          "block": "Title: Samsung raises Texas chip investment to $133 billion\nURL: https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor\nImage URL: https://cdn.mos.cms.futurecdn.net/t4KWtBvu5fADMgmoo2MaKg.jpg\nSummary: Samsung raised its Texas semiconductor investment from over $37 billion to up to $133 billion, the Commerce Department announced. About $75 billion of the additional $96 billion funds three more Taylor fabs for 2-nanometer and below logic, including high-bandwidth memory base dies and advanced packaging, bringing the total to five facilities. No timeline was given for the new fabs.",
+          "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1",
+          "source": "U.S. Department of Commerce",
+          "request_id": "muse-intake-20261216-samsung-texas-fabs",
           "mode": "standard"
         }
       ]
@@ -23700,6 +23713,23 @@
           "id": 805,
           "revision": 1,
           "sha256": "bdc1cebffd4f72cf34004c654c10cb97f150dac4ff6b59cc5804d4232782e90d"
+        }
+      ]
+    },
+    "muse-intake-20261216-samsung-texas-fabs": {
+      "status": "finalized",
+      "received_at": "2026-12-17T01:56:25.697008+00:00",
+      "received_sequence": 736,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T01:56:26.130088+00:00",
+      "records": [
+        {
+          "id": 806,
+          "revision": 1,
+          "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
         }
       ]
     }
@@ -83870,6 +83900,40 @@
         },
         "editorial_sha256": "ef1e3ab466b23ed67fd47c5216282cf1f0da0fd6590b68d6c6822dcca66b7f15"
       }
+    },
+    "muse-intake-20261216-samsung-texas-fabsreceive-2485": {
+      "sha256": "580440f48be3ce969a072eb6c8a50d4bba7a0d55f66f8a0543619b1bbc2ac71c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261216-samsung-texas-fabs"
+      }
+    },
+    "muse-intake-20261216-samsung-texas-fabsfinalize-5720": {
+      "sha256": "05ab7d6b7a5be3bc124d73ec3919f4722d3e608b8ce0987ad1e6fb7a76b44d20",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261216-samsung-texas-fabs",
+        "records": [
+          {
+            "id": 806,
+            "revision": 1,
+            "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261216-samsung-texas-fabsreview-7817": {
+      "sha256": "0e457b8712d1b88fcd07b8375de7ef0437b1dcce70f7a0d92772850652ede342",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 806,
+          "revision": 1,
+          "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+        },
+        "editorial_sha256": "c1b4e6858622b0f58fef2b7e8ed957bedc8a28d350575be0e995b694b67dd26a"
+      }
     }
   },
   "migration": {
@@ -102980,6 +103044,26 @@
         "sha256": "ef1e3ab466b23ed67fd47c5216282cf1f0da0fd6590b68d6c6822dcca66b7f15",
         "reviewed_at": "2026-12-17T01:43:15.276032+00:00",
         "operation_id": "muse-intake-20261216-muse-video-2-image-2review-8994"
+      }
+    ],
+    "806:1": [
+      {
+        "reference": {
+          "id": 806,
+          "revision": 1,
+          "sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: semiconductor investment announcement for general audience. muse-intake 2026-12-16: submitted by Diego via @CommerceGov tweet. Verified Commerce press release. Image first Google Images Samsung Texas chip fab.",
+            "evidence_sha256": "a8e41fce07cb19ea0818210120d3f50e5947c5cfc1ef52d3ae72224d3f1d72e1"
+          }
+        },
+        "sha256": "c1b4e6858622b0f58fef2b7e8ed957bedc8a28d350575be0e995b694b67dd26a",
+        "reviewed_at": "2026-12-17T01:56:26.504338+00:00",
+        "operation_id": "muse-intake-20261216-samsung-texas-fabsreview-7817"
       }
     ]
   }
