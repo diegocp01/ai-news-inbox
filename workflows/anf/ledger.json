@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2543,
-  "updated_at": "2026-12-17T19:41:12.669465+00:00",
-  "next_id": 822,
+  "generation": 2544,
+  "updated_at": "2026-12-17T19:41:13.895339+00:00",
+  "next_id": 823,
   "records": [
     {
       "id": 1,
@@ -10918,6 +10918,19 @@
           "sha256": "b4aadf1571bea9e930ddaaecc0f3cc0b2a48bea6ffbbdd59711d59e8a533222d",
           "source": "Claude",
           "request_id": "muse-intake-20261217-claude-quick-write",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 822,
+      "revisions": [
+        {
+          "created_at": "2026-12-17T19:41:13.895339+00:00",
+          "block": "Title: Anthropic paper details Claude agent biology discoveries\nURL: https://www.alphaxiv.org/abs/2612.scaling-agentic-discovery-reveals-anomalous-biological-phenomena\nImage URL: https://api.alphaxiv.org/open-graph/v1/paper/2612.scaling-agentic-discovery-reveals-anomalous-biological-phenomena.png?v=2\nSummary: An Anthropic paper says Claude agents exploring public biological datasets recorded about 2.3 million leads and curated 270 as conjectures. They report support for four, including a new family of RNA-guided enzymes that cut DNA. The paper describes a candidate 23rd amino acid, which would be the first new genetically encoded amino acid since 2002.",
+          "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365",
+          "source": "Anthropic (via alphaXiv)",
+          "request_id": "f2b2eebd07bf7497f4b8065aafe78a4ffed62037059cb504609184e2d56951d8",
           "mode": "standard"
         }
       ]
@@ -24163,13 +24176,21 @@
       ]
     },
     "f2b2eebd07bf7497f4b8065aafe78a4ffed62037059cb504609184e2d56951d8": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-17T19:41:12.669465+00:00",
       "received_sequence": 750,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-17T19:41:13.895339+00:00",
+      "records": [
+        {
+          "id": 822,
+          "revision": 1,
+          "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365"
+        }
+      ]
     }
   },
   "batches": {
@@ -85460,6 +85481,21 @@
       "result": {
         "status": "received",
         "request_id": "f2b2eebd07bf7497f4b8065aafe78a4ffed62037059cb504609184e2d56951d8"
+      }
+    },
+    "b77568da943736a65d70875bcbdb16c8eb4ec6943a5c89f0b1a35b5e3ac7f726": {
+      "sha256": "8aeb9a4fd67dd8c8a708399469b6b43202b3d8424fb6ca0974d1c58885510e64",
+      "result": {
+        "status": "finalized",
+        "request_id": "f2b2eebd07bf7497f4b8065aafe78a4ffed62037059cb504609184e2d56951d8",
+        "records": [
+          {
+            "id": 822,
+            "revision": 1,
+            "sha256": "3c37838cee786fbc1a1af13e2631f8135fa1b819e03442e2de1ba144c85d4365"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
