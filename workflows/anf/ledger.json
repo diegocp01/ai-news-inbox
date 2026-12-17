@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2523,
-  "updated_at": "2026-12-17T15:29:53.023055+00:00",
+  "generation": 2524,
+  "updated_at": "2026-12-17T15:29:54.373007+00:00",
   "next_id": 816,
   "records": [
     {
@@ -85049,6 +85049,18 @@
         ],
         "duplicates": []
       }
+    },
+    "06b18a52b679101e5f78b6249b1e310dad88055f1a127e1752b7c81abe584fc4": {
+      "sha256": "6c502e3e4d0012a678026b81d205c1ee563744d945f57dac804f6c8d6a801a26",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 815,
+          "revision": 1,
+          "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd"
+        },
+        "editorial_sha256": "483772b74d6d9bd800220bd17b1ae2defca67c8f43199157991abe13f08dccb0"
+      }
     }
   },
   "migration": {
@@ -104339,6 +104351,26 @@
         "sha256": "8fd67c78125ada97fe0c6cc35c7d45d63604e147731c310e1eba6396b9374052",
         "reviewed_at": "2026-12-17T15:12:52.941694+00:00",
         "operation_id": "muse-intake-20261217-astra-bare-desk-typingreview-5899"
+      }
+    ],
+    "815:1": [
+      {
+        "reference": {
+          "id": 815,
+          "revision": 1,
+          "sha256": "4e0d1f71c917131f18f500944cf088c859cf80ea1b1b81007b77f688449971fd"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer app feature: Claude Duet in Apple CarPlay, plus Mac and Calendar/Reminders notes; plain language, no ML-technical, developer/API, security or hardware terms. Precedents 654 (Duet CarPlay) and 413 (Gemini on CarPlay) general. App feature, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "9834b098a12e9d6369526aeef88030fd0515caf227e5d463b979468e070985d8"
+          }
+        },
+        "sha256": "483772b74d6d9bd800220bd17b1ae2defca67c8f43199157991abe13f08dccb0",
+        "reviewed_at": "2026-12-17T15:29:54.373007+00:00",
+        "operation_id": "06b18a52b679101e5f78b6249b1e310dad88055f1a127e1752b7c81abe584fc4"
       }
     ]
   }
