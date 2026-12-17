@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2529,
-  "updated_at": "2026-12-17T15:42:18.560442+00:00",
+  "generation": 2530,
+  "updated_at": "2026-12-17T15:42:19.865630+00:00",
   "next_id": 818,
   "records": [
     {
@@ -85177,6 +85177,18 @@
         ],
         "duplicates": []
       }
+    },
+    "142fc262dd22888434b6b305ce17c98ae1551c68379551d3c64190383e522a8c": {
+      "sha256": "6667169f558d1c2262781f7f9b5c3d699183c7a0812747565a4fe2fce1fec04a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 817,
+          "revision": 1,
+          "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40"
+        },
+        "editorial_sha256": "3031ed8d4ec4ff5b48d1183365e33ef350e3c9d385e065d52947a2db24b7ab86"
+      }
     }
   },
   "migration": {
@@ -104507,6 +104519,26 @@
         "sha256": "7eaf44d86c2b971372a5722d4fc17c11331e5ee09e83d1f2e77b77c0db2b2735",
         "reviewed_at": "2026-12-17T15:38:15.076402+00:00",
         "operation_id": "078da67a2ac2f62983a78dc2d06d57ad5d8d678ed565ea2b48e8a69e16b527a4"
+      }
+    ],
+    "817:1": [
+      {
+        "reference": {
+          "id": 817,
+          "revision": 1,
+          "sha256": "1e29d9d0f1cd05886d5e5d88055080787dc6b4141ed2dbc2e0717ed00e839b40"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer driver-assistance software release: openpilot 1.0 out of beta; summary is plain language with no ML-technical, developer/API, security or hardware-internals terms, and the precheck flagged none. comma is not a flagship lab and this is software, not a model tier, so no New AI Model prefix.",
+            "evidence_sha256": "97ea97242a5000d26f03fb481e31ec3063f783323d1454c039e79feb0070d918"
+          }
+        },
+        "sha256": "3031ed8d4ec4ff5b48d1183365e33ef350e3c9d385e065d52947a2db24b7ab86",
+        "reviewed_at": "2026-12-17T15:42:19.865630+00:00",
+        "operation_id": "142fc262dd22888434b6b305ce17c98ae1551c68379551d3c64190383e522a8c"
       }
     ]
   }
