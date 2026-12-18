@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2597,
-  "updated_at": "2026-12-18T17:54:42.549122+00:00",
+  "generation": 2598,
+  "updated_at": "2026-12-18T17:54:43.857378+00:00",
   "next_id": 840,
   "records": [
     {
@@ -87269,6 +87269,18 @@
         ],
         "duplicates": []
       }
+    },
+    "9606420a750e2d7601070059a21396bb126117d6cad56f4b4d949a81e00886fa": {
+      "sha256": "2bb72461a0e0e90a60b177684616daad5af0a022f05658e77ec1dc74a590a63d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 839,
+          "revision": 1,
+          "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3"
+        },
+        "editorial_sha256": "73cea1630db72d0d228d2c82611828d56e1b16df393e01f31bb670b85b1174c9"
+      }
     }
   },
   "migration": {
@@ -107039,6 +107051,26 @@
         "sha256": "68b8d8148cc559238ad9bb9fee922f754c8d46abe25973045bdb654f3cd28cc6",
         "reviewed_at": "2026-12-18T17:15:06.588051+00:00",
         "operation_id": "muse-intake-20261218-gpt-live-1-2review-6030"
+      }
+    ],
+    "839:1": [
+      {
+        "reference": {
+          "id": 839,
+          "revision": 1,
+          "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product feature: Grok Bot on Apple CarPlay, described in plain language (voice calls with a bot, mute and end controls, app version). No ML-technical, developer/API, security or hardware-internals terms; precheck flagged no DS terms. Grok Bot feature precedents 729, 799 and 801 and CarPlay precedents 413 and 654 are general. A product feature, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "284df889fdeb1dc20bcd75c095a48aae1834dff805a6fa3ddd88d6aacaf3964d"
+          }
+        },
+        "sha256": "73cea1630db72d0d228d2c82611828d56e1b16df393e01f31bb670b85b1174c9",
+        "reviewed_at": "2026-12-18T17:54:43.857378+00:00",
+        "operation_id": "9606420a750e2d7601070059a21396bb126117d6cad56f4b4d949a81e00886fa"
       }
     ]
   }
