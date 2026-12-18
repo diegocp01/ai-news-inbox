@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2622,
-  "updated_at": "2026-12-18T22:55:36.158000+00:00",
-  "next_id": 848,
+  "generation": 2625,
+  "updated_at": "2026-12-18T23:57:29.733571+00:00",
+  "next_id": 849,
   "records": [
     {
       "id": 1,
@@ -11258,6 +11258,19 @@
           "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf",
           "source": "OpenAI",
           "request_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 848,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T23:57:29.317437+00:00",
+          "block": "Title: Meta releases Muse Glimmer 1.5 open-weights model\nURL: https://artificialwatch.com/wire/meta-releases-muse-glimmer-1-5-open-weights\nImage URL: https://www.omgpu.com/wp-content/uploads/2026/08/Le-nouveau-modele-dIA-de-Meta-fonctionne-entierement-hors-ligne.jpg\nSummary: Meta released Muse Glimmer 1.5, a 30B open-weights model built for agentic and coding work on a supported Mac or PC with one consumer GPU. It is fully retrained on the Glimmer 1.0 architecture, reasons with fewer tool calls, and ships under Apache 2.0 with the open source muse-inference package.",
+          "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d",
+          "source": "ArtificialWatch",
+          "request_id": "muse-intake-20261218-muse-glimmer-15",
           "mode": "standard"
         }
       ]
@@ -24930,6 +24943,23 @@
           "id": 847,
           "revision": 1,
           "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf"
+        }
+      ]
+    },
+    "muse-intake-20261218-muse-glimmer-15": {
+      "status": "finalized",
+      "received_at": "2026-12-18T23:57:28.875359+00:00",
+      "received_sequence": 775,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T23:57:29.317437+00:00",
+      "records": [
+        {
+          "id": 848,
+          "revision": 1,
+          "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
         }
       ]
     }
@@ -87793,6 +87823,40 @@
         },
         "editorial_sha256": "8b11ce9277391df0a311b366bbba6e1163dc728d84e6dd8c42d35ac1ad69b1f9"
       }
+    },
+    "muse-intake-20261218-muse-glimmer-15receive-5275": {
+      "sha256": "8c498f4e6aaeb8f0869d68e3f6672c6f455cc90577f900905b662f1118791e59",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-muse-glimmer-15"
+      }
+    },
+    "muse-intake-20261218-muse-glimmer-15finalize-9480": {
+      "sha256": "9e94a47bbdfda965d5d91f9b496a5911664f44b87c71a6810f4d7dfcc54edfe7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-muse-glimmer-15",
+        "records": [
+          {
+            "id": 848,
+            "revision": 1,
+            "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-muse-glimmer-15review-6525": {
+      "sha256": "0f9a32ab03cec572c5f43eda521f8040d85930426e3f62e35b0db4dc57486124",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 848,
+          "revision": 1,
+          "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
+        },
+        "editorial_sha256": "6646cb5552be180268459e873958fd002ec2ba533ce2a9881c51c9b8ba91c6b8"
+      }
     }
   },
   "migration": {
@@ -107743,6 +107807,26 @@
         "sha256": "8b11ce9277391df0a311b366bbba6e1163dc728d84e6dd8c42d35ac1ad69b1f9",
         "reviewed_at": "2026-12-18T22:55:36.158000+00:00",
         "operation_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096_review"
+      }
+    ],
+    "848:1": [
+      {
+        "reference": {
+          "id": 848,
+          "revision": 1,
+          "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: open weights model release. muse-intake 2026-12-18: submitted by Diego via @AIatMeta tweet.",
+            "evidence_sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
+          }
+        },
+        "sha256": "6646cb5552be180268459e873958fd002ec2ba533ce2a9881c51c9b8ba91c6b8",
+        "reviewed_at": "2026-12-18T23:57:29.733571+00:00",
+        "operation_id": "muse-intake-20261218-muse-glimmer-15review-6525"
       }
     ]
   }
