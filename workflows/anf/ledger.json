@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2588,
-  "updated_at": "2026-12-18T14:18:14.071023+00:00",
+  "generation": 2589,
+  "updated_at": "2026-12-18T14:18:15.372480+00:00",
   "next_id": 837,
   "records": [
     {
@@ -87077,6 +87077,18 @@
         ],
         "duplicates": []
       }
+    },
+    "aae495101e514532eb499e602269515f1b339078bc26e0a3ea8473f1493d1a7e": {
+      "sha256": "a493a8f45e4ac1d0a8120867bea28f8e119eb80fff25b59817558c0a398eb14b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 836,
+          "revision": 1,
+          "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808"
+        },
+        "editorial_sha256": "d86a75f973f3144b7b37342558da2a0ad918d9e6e55aecc9a32d7fd17c41b2a8"
+      }
     }
   },
   "migration": {
@@ -106787,6 +106799,26 @@
         "sha256": "b9de536f8c8866e2ecb76a68cb55cc4471b7f239bb7d6b1f6c7b61ade5128d6c",
         "reviewed_at": "2026-12-18T13:01:58.077151+00:00",
         "operation_id": "muse-backfill-20261218-835-4043"
+      }
+    ],
+    "836:1": [
+      {
+        "reference": {
+          "id": 836,
+          "revision": 1,
+          "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Developer availability of ByteDance's Seedance 2.6 video generation model on the BytePlus API; the item is about API access, and the precheck flagged dev:API. API and developer availability precedents such as 824 (Muse Realtime Voice for developers) are technical. BytePlus/ByteDance is not one of the five flagship labs, and it is a video model, so no New AI Model prefix.",
+            "evidence_sha256": "bb938e59a2cfe4e0ee5706f392f072c24fca188588f12620960ad2a5b58e1047"
+          }
+        },
+        "sha256": "d86a75f973f3144b7b37342558da2a0ad918d9e6e55aecc9a32d7fd17c41b2a8",
+        "reviewed_at": "2026-12-18T14:18:15.372480+00:00",
+        "operation_id": "aae495101e514532eb499e602269515f1b339078bc26e0a3ea8473f1493d1a7e"
       }
     ]
   }
