@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2579,
-  "updated_at": "2026-12-18T12:39:35.723831+00:00",
-  "next_id": 834,
+  "generation": 2580,
+  "updated_at": "2026-12-18T12:47:07.165012+00:00",
+  "next_id": 836,
   "records": [
     {
       "id": 1,
@@ -11075,6 +11075,34 @@
           "source": "Nerds.xyz",
           "request_id": "muse-intake-20261217-chatgpt-dots-iphone-apps",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 834,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T12:47:07.165012+00:00",
+          "block": "Title: Anthropic Publishes 270 Biology Research Ideas Developed with Claude\nURL: https://www.anthropic.com/conjectures\nImage URL: https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg\nSummary: Anthropic published 270 biology research ideas developed by Claude agents and human scientists using public data. The company says it is offering up to $100 million in grants for researchers to investigate them. Anthropic reports preliminary experimental support for four ideas, while warning that some others may prove false or turn out to be already known.",
+          "sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7",
+          "source": "anthropic.com",
+          "request_id": "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 835,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T12:47:07.165012+00:00",
+          "block": "Title: Lutnick Proposes Rule to Disable Restricted Chips in China\nURL: https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/\nImage URL: https://blogs.nvidia.com/wp-content/uploads/2024/04/nvidiaheadquarters.jpg\nSummary: Commerce Secretary Howard Lutnick told senators his department is drafting a rule requiring chipmakers to disable export-restricted chips that reach China. He said he expected it within a month. Nvidia said in August 2025 that its GPUs have no kill switches and argued that adding them would create security risks and undermine trust in U.S. technology.",
+          "sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0",
+          "source": "techcrunch.com",
+          "request_id": "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -24523,14 +24551,27 @@
       ]
     },
     "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T12:39:35.723831+00:00",
       "received_sequence": 762,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-18T12:47:07.165012+00:00",
+      "records": [
+        {
+          "id": 834,
+          "revision": 1,
+          "sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7"
+        },
+        {
+          "id": 835,
+          "revision": 1,
+          "sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0"
+        }
+      ]
     }
   },
   "batches": {
@@ -86229,6 +86270,26 @@
       "result": {
         "status": "received",
         "request_id": "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77"
+      }
+    },
+    "9ba3499d94fcac3685764e2d3b59f214a20af9a4ef926cb416b8e6321573305b": {
+      "sha256": "65974d6518f082db254667cd7170663e072bebf55067bf5eb8d76ba889c55f6c",
+      "result": {
+        "status": "finalized",
+        "request_id": "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77",
+        "records": [
+          {
+            "id": 834,
+            "revision": 1,
+            "sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7"
+          },
+          {
+            "id": 835,
+            "revision": 1,
+            "sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
