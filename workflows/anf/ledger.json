@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2613,
-  "updated_at": "2026-12-18T22:05:36.818000+00:00",
+  "generation": 2614,
+  "updated_at": "2026-12-18T22:06:00.925000+00:00",
   "next_id": 845,
   "records": [
     {
@@ -87605,6 +87605,18 @@
         ],
         "duplicates": []
       }
+    },
+    "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d_review": {
+      "sha256": "379b8e1019ae404e94c5399a315b116dc34ada4c8f37ae7c949d0d684104f1b4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 844,
+          "revision": 1,
+          "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474"
+        },
+        "editorial_sha256": "940cfef378d57542dd3c1fb23672f95734d484f522727969bb16089d08167016"
+      }
     }
   },
   "migration": {
@@ -107475,6 +107487,26 @@
         "sha256": "ac30e6e984930d392785fb4ae91b1836c5d3e4e07355734a4264ed2799f0b74b",
         "reviewed_at": "2026-12-18T20:29:52.291501+00:00",
         "operation_id": "muse-intake-20261218-dots-mac-menu-barreview-9288"
+      }
+    ],
+    "844:1": [
+      {
+        "reference": {
+          "id": 844,
+          "revision": 1,
+          "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The announcement adds Windows availability for a desktop ChatGPT feature, without introducing a developer API or method.",
+            "evidence_sha256": "5981bab16a4df6757bb3a170b4814d13aa1a6ef520ee0717e2374e4f3cdcbd44"
+          }
+        },
+        "sha256": "940cfef378d57542dd3c1fb23672f95734d484f522727969bb16089d08167016",
+        "reviewed_at": "2026-12-18T22:06:00.925000+00:00",
+        "operation_id": "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d_review"
       }
     ]
   }
