@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2589,
-  "updated_at": "2026-12-18T14:18:15.372480+00:00",
-  "next_id": 837,
+  "generation": 2592,
+  "updated_at": "2026-12-18T16:47:42.010265+00:00",
+  "next_id": 838,
   "records": [
     {
       "id": 1,
@@ -11115,6 +11115,19 @@
           "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808",
           "source": "BytePlus (via Caixin Global)",
           "request_id": "7411d481bc482fd73d8949d9de94eab040397b3d0cd28eaf6de8c3eb9fe67f4b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 837,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T16:47:41.590248+00:00",
+          "block": "Title: Google introduces Gemini Helium for everyday tasks\nURL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nImage URL: https://9to5google.com/wp-content/uploads/sites/4/2025/07/gemini-new-logo-3.jpg?quality=82&strip=all&resize=1200,628\nSummary: Google introduced Gemini Helium, a fast model for high-volume workloads, parallel subagents and complex everyday tasks, replacing Hydrogen at the same price. It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app.",
+          "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56",
+          "source": "Google blog",
+          "request_id": "muse-intake-20261218-gemini-helium",
           "mode": "standard"
         }
       ]
@@ -24600,6 +24613,23 @@
           "id": 836,
           "revision": 1,
           "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808"
+        }
+      ]
+    },
+    "muse-intake-20261218-gemini-helium": {
+      "status": "finalized",
+      "received_at": "2026-12-18T16:47:41.125632+00:00",
+      "received_sequence": 764,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T16:47:41.590248+00:00",
+      "records": [
+        {
+          "id": 837,
+          "revision": 1,
+          "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
         }
       ]
     }
@@ -87089,6 +87119,40 @@
         },
         "editorial_sha256": "d86a75f973f3144b7b37342558da2a0ad918d9e6e55aecc9a32d7fd17c41b2a8"
       }
+    },
+    "muse-intake-20261218-gemini-heliumreceive-9308": {
+      "sha256": "14c32b238f7173d5cedc8484465d8f9bd19ba5b13e07d12b830bb465575f673d",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-gemini-helium"
+      }
+    },
+    "muse-intake-20261218-gemini-heliumfinalize-0931": {
+      "sha256": "b0492bc83cfa3d7b7585e7591420d5832bf7be256a25b97dd40ccdcf6b82cc34",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-gemini-helium",
+        "records": [
+          {
+            "id": 837,
+            "revision": 1,
+            "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-gemini-heliumreview-3008": {
+      "sha256": "62dd6d44771e0c151487dd66d2b1002d4b23daac5c12d4d5665f0a1e6ff1f44f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 837,
+          "revision": 1,
+          "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
+        },
+        "editorial_sha256": "ef43c2487785ebbcaf3c681974c4a4c77fa4a9ed7a57e2cb1934dac862c9200b"
+      }
     }
   },
   "migration": {
@@ -106819,6 +106883,26 @@
         "sha256": "d86a75f973f3144b7b37342558da2a0ad918d9e6e55aecc9a32d7fd17c41b2a8",
         "reviewed_at": "2026-12-18T14:18:15.372480+00:00",
         "operation_id": "aae495101e514532eb499e602269515f1b339078bc26e0a3ea8473f1493d1a7e"
+      }
+    ],
+    "837:1": [
+      {
+        "reference": {
+          "id": 837,
+          "revision": 1,
+          "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: speech-to-speech model API for developers. muse-intake 2026-12-18: submitted by Diego via @OfficialLoganK tweet. Verified Google blog. Image Google Images Gemini Helium.",
+            "evidence_sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
+          }
+        },
+        "sha256": "ef43c2487785ebbcaf3c681974c4a4c77fa4a9ed7a57e2cb1934dac862c9200b",
+        "reviewed_at": "2026-12-18T16:47:42.010265+00:00",
+        "operation_id": "muse-intake-20261218-gemini-heliumreview-3008"
       }
     ]
   }
