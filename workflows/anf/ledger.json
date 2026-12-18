@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2575,
-  "updated_at": "2026-12-18T03:51:35.956651+00:00",
-  "next_id": 833,
+  "generation": 2578,
+  "updated_at": "2026-12-18T04:17:09.076463+00:00",
+  "next_id": 834,
   "records": [
     {
       "id": 1,
@@ -11061,6 +11061,19 @@
           "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462",
           "source": "Google",
           "request_id": "0d346062244789230cd570fa6c8691a26e58d53613f25b57b2c66d0e71bc7074",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 833,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T04:17:08.681927+00:00",
+          "block": "Title: ChatGPT and dots connect to iPhone apps\nURL: https://nerds.xyz/2026/12/chatgpt-apple-watch-openai-siri/\nImage URL: https://www.macobserver.com/wp-content/uploads/2023/05/How-to-Install-and-Use-the-Official-ChatGPT-App-on-iPhone.jpg\nSummary: ChatGPT and a user's dot can now connect to apps on iPhone, starting with Reminders, Home, Contacts and Alarms, OpenAI announced. Users can ask their dot to add to a grocery list, turn on lights on the way home, update a contact or set alarms for an early flight.",
+          "sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f",
+          "source": "Nerds.xyz",
+          "request_id": "muse-intake-20261217-chatgpt-dots-iphone-apps",
           "mode": "standard"
         }
       ]
@@ -24489,6 +24502,23 @@
           "id": 832,
           "revision": 1,
           "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462"
+        }
+      ]
+    },
+    "muse-intake-20261217-chatgpt-dots-iphone-apps": {
+      "status": "finalized",
+      "received_at": "2026-12-18T04:17:08.243652+00:00",
+      "received_sequence": 761,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T04:17:08.681927+00:00",
+      "records": [
+        {
+          "id": 833,
+          "revision": 1,
+          "sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f"
         }
       ]
     }
@@ -86149,6 +86179,40 @@
         },
         "editorial_sha256": "03a9ca3e93afa91db9ad10cec5c492d49cc28c41cbbdf2a2fb52ea2c297688c9"
       }
+    },
+    "muse-intake-20261217-chatgpt-dots-iphone-appsreceive-9404": {
+      "sha256": "042d177f4a46162bb7b6c0f100178a703bb7a464de0f332c22f654141ff791e9",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-chatgpt-dots-iphone-apps"
+      }
+    },
+    "muse-intake-20261217-chatgpt-dots-iphone-appsfinalize-6186": {
+      "sha256": "ee92a4e73236e5701f72c9f9fed9ff292a8750ad1ceffb5fc59f04a72a3afae1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-chatgpt-dots-iphone-apps",
+        "records": [
+          {
+            "id": 833,
+            "revision": 1,
+            "sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-chatgpt-dots-iphone-appsreview-5720": {
+      "sha256": "92362c3015678f0053d7c8757fd1934feaabe72c0e001e6dfe205efbc9f470a7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 833,
+          "revision": 1,
+          "sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f"
+        },
+        "editorial_sha256": "d1dfb4acae808d51ef1f91e138ca26f825954b39de1862fdcd4535bb0b247016"
+      }
     }
   },
   "migration": {
@@ -105799,6 +105863,26 @@
         "sha256": "03a9ca3e93afa91db9ad10cec5c492d49cc28c41cbbdf2a2fb52ea2c297688c9",
         "reviewed_at": "2026-12-18T03:51:35.956651+00:00",
         "operation_id": "1d5600f8ab27f130dfa7985d0e43e4edbb0a84c61c68a58c61ebe6f4683e67db"
+      }
+    ],
+    "833:1": [
+      {
+        "reference": {
+          "id": 833,
+          "revision": 1,
+          "sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-17: submitted by Diego via @ChatGPT thread tweet. Verified Nerds.xyz. Image first Google Images ChatGPT iPhone app.",
+            "evidence_sha256": "b62d4dd27d050283377b8d1c1e2ae7e2bbdf1598a6d125b31380f5f40bce2e2f"
+          }
+        },
+        "sha256": "d1dfb4acae808d51ef1f91e138ca26f825954b39de1862fdcd4535bb0b247016",
+        "reviewed_at": "2026-12-18T04:17:09.076463+00:00",
+        "operation_id": "muse-intake-20261217-chatgpt-dots-iphone-appsreview-5720"
       }
     ]
   }
