@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2604,
-  "updated_at": "2026-12-18T18:57:35+00:00",
-  "next_id": 842,
+  "generation": 2607,
+  "updated_at": "2026-12-18T20:27:00.787601+00:00",
+  "next_id": 843,
   "records": [
     {
       "id": 1,
@@ -11180,6 +11180,19 @@
           "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986",
           "source": "Grok Build",
           "request_id": "23865e7cdb9e193f2278cdebdea88e669339c3c03a24bfc4070b096b0ff78d3a",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 842,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T20:27:00.382319+00:00",
+          "block": "Title: OpenAI measures human oversight of Codex research\nURL: https://haveainews.com/en/news/measuring-human-oversight-of-agent-mediated-ai-research\nImage URL: https://aisharenet.com/wp-content/uploads/2025/04/3cd3bfea96991b3.png\nSummary: OpenAI shared early findings on human oversight of AI-assisted research, studying how agents influence research design decisions and how well researchers understand Codex sessions. Codex research design decisions rose 16 times from April to November, while researchers correctly identified its most important decisions 51 percent of the time. The work aims to measure and preserve human understanding.",
+          "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6",
+          "source": "Have AI News",
+          "request_id": "muse-intake-20261218-openai-human-oversight",
           "mode": "standard"
         }
       ]
@@ -24750,6 +24763,23 @@
           "id": 841,
           "revision": 1,
           "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986"
+        }
+      ]
+    },
+    "muse-intake-20261218-openai-human-oversight": {
+      "status": "finalized",
+      "received_at": "2026-12-18T20:26:59.958052+00:00",
+      "received_sequence": 769,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T20:27:00.382319+00:00",
+      "records": [
+        {
+          "id": 842,
+          "revision": 1,
+          "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
         }
       ]
     }
@@ -87409,6 +87439,40 @@
         },
         "editorial_sha256": "070bb3596f505fcd5c2463c099f1aeb80839ef1fa5e417edc9958e1bb5fe5642"
       }
+    },
+    "muse-intake-20261218-openai-human-oversightreceive-2283": {
+      "sha256": "b427aab91991ecb12e238f504a285a328107ca16a1c5637b69930bb369f08b5f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-openai-human-oversight"
+      }
+    },
+    "muse-intake-20261218-openai-human-oversightfinalize-8454": {
+      "sha256": "a963879594d8629bdb1fbb0987fb00cc9ebc34d8402793c609eec84e807bab28",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-openai-human-oversight",
+        "records": [
+          {
+            "id": 842,
+            "revision": 1,
+            "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-openai-human-oversightreview-5958": {
+      "sha256": "328dcff19b21e2e17d381ade9a3cd786d336d777829617a5ec1688c59336c424",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 842,
+          "revision": 1,
+          "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
+        },
+        "editorial_sha256": "4e1b430ac210c7ea0c587eca71f6b257acae6b8a4c620cf6c4d4a05829baf6e8"
+      }
     }
   },
   "migration": {
@@ -107239,6 +107303,26 @@
         "sha256": "070bb3596f505fcd5c2463c099f1aeb80839ef1fa5e417edc9958e1bb5fe5642",
         "reviewed_at": "2026-12-18T18:57:35+00:00",
         "operation_id": "b78afa32ffc777b6d540ab6fb9ef97ebf4f13161025f55e41b82213aa2c0ed2f"
+      }
+    ],
+    "842:1": [
+      {
+        "reference": {
+          "id": 842,
+          "revision": 1,
+          "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent oversight measurement study. muse-intake 2026-12-18: submitted by Diego via @OpenAI tweet. Verified Have AI News summary of OpenAI study.",
+            "evidence_sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
+          }
+        },
+        "sha256": "4e1b430ac210c7ea0c587eca71f6b257acae6b8a4c620cf6c4d4a05829baf6e8",
+        "reviewed_at": "2026-12-18T20:27:00.787601+00:00",
+        "operation_id": "muse-intake-20261218-openai-human-oversightreview-5958"
       }
     ]
   }
