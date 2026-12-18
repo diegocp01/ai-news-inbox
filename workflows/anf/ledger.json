@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2571,
-  "updated_at": "2026-12-18T03:51:25.172856+00:00",
+  "generation": 2572,
+  "updated_at": "2026-12-18T03:51:26.503225+00:00",
   "next_id": 832,
   "records": [
     {
@@ -86073,6 +86073,18 @@
         ],
         "duplicates": []
       }
+    },
+    "f933e2e15faa9a247646f156492c6691a250cd7be2070cc108447bdca21fe037": {
+      "sha256": "660f835c0860d3c2ce51b6bec8e14bfd0fde2b28872f983a20434c881f2956ec",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 831,
+          "revision": 1,
+          "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe"
+        },
+        "editorial_sha256": "7354736cf4fe5c42c3f843972fccd49a6b0f2025854b8f8ca68e5ca5e4358fb3"
+      }
     }
   },
   "migration": {
@@ -105683,6 +105695,26 @@
         "sha256": "2ca4f22c77f1375a2b6da22af382d0d098be527d80eb5e8ce4ab4b8ede77fee3",
         "reviewed_at": "2026-12-18T03:46:07.388450+00:00",
         "operation_id": "muse-intake-20261217-chatgpt-dots-watchreview-8130"
+      }
+    ],
+    "831:1": [
+      {
+        "reference": {
+          "id": 831,
+          "revision": 1,
+          "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Roadmap post from Elon Musk with planned Grok release dates, written in plain language: Grok 4.8 next week, Grok 4.9 in about three or four weeks, a larger model starting training on Christmas Eve. The summary avoids the post's training terms (reinforcement learning, looped, parameter counts), and the precheck flagged no DS terms. Musk-statement precedents 64 and 317 are general. No prefix: this is a timeline announcement, not a released model tier.",
+            "evidence_sha256": "908a4a8eae3e2f4e36178c24e079edcaa14f54da4d7f5c9e17ad365adb72916e"
+          }
+        },
+        "sha256": "7354736cf4fe5c42c3f843972fccd49a6b0f2025854b8f8ca68e5ca5e4358fb3",
+        "reviewed_at": "2026-12-18T03:51:26.503225+00:00",
+        "operation_id": "f933e2e15faa9a247646f156492c6691a250cd7be2070cc108447bdca21fe037"
       }
     ]
   }
