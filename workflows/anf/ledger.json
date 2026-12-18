@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2566,
-  "updated_at": "2026-12-18T01:32:24.627509+00:00",
-  "next_id": 830,
+  "generation": 2569,
+  "updated_at": "2026-12-18T03:46:07.388450+00:00",
+  "next_id": 831,
   "records": [
     {
       "id": 1,
@@ -11022,6 +11022,19 @@
           "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb",
           "source": "Andon Labs",
           "request_id": "6a015fefc392ebacfab6d860535a6ed12ff83d0b426f0e36ec55000c3d65a154",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 830,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T03:46:06.982872+00:00",
+          "block": "Title: ChatGPT dots roll out on Apple Watch\nURL: https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/\nImage URL: https://images.macrumors.com/t/U08g5ST2GOm3IfyA6alGwP2HgF4=/1920x/article-new/2023/03/petey-chatgpt-apple-watch.jpg\nSummary: OpenAI is rolling out dots on Apple Watch, its first ChatGPT app for the wrist, requiring watchOS 26 or later. Users can read their dot's messages, dictate a reply or call it from the watch face. On iPhone, ChatGPT and dots can now help with Reminders, Alarms, Home lights and contacts, and dots can sit in the Mac menu bar.",
+          "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a",
+          "source": "9to5Mac",
+          "request_id": "muse-intake-20261217-chatgpt-dots-watch",
           "mode": "standard"
         }
       ]
@@ -24399,6 +24412,23 @@
           "id": 829,
           "revision": 1,
           "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb"
+        }
+      ]
+    },
+    "muse-intake-20261217-chatgpt-dots-watch": {
+      "status": "finalized",
+      "received_at": "2026-12-18T03:46:06.558300+00:00",
+      "received_sequence": 758,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T03:46:06.982872+00:00",
+      "records": [
+        {
+          "id": 830,
+          "revision": 1,
+          "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a"
         }
       ]
     }
@@ -85957,6 +85987,40 @@
         },
         "editorial_sha256": "d3946437fca953f34d59338778897942f4811b316b76cb5d11dc8b8f86a9285e"
       }
+    },
+    "muse-intake-20261217-chatgpt-dots-watchreceive-2902": {
+      "sha256": "18de2ab2c014557cbca03e3e14ec7950690625fdbd2708ef43337c7a151dc780",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261217-chatgpt-dots-watch"
+      }
+    },
+    "muse-intake-20261217-chatgpt-dots-watchfinalize-6963": {
+      "sha256": "f32312bebfea389ff90ed3b8bd73a3bb564cf5b438b91e677a022274f28279b3",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261217-chatgpt-dots-watch",
+        "records": [
+          {
+            "id": 830,
+            "revision": 1,
+            "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261217-chatgpt-dots-watchreview-8130": {
+      "sha256": "dec1f838623c88e2bdf7cfbbb55a7a7af1dfd60f4780c0e88aa6e19aca3fafe7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 830,
+          "revision": 1,
+          "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a"
+        },
+        "editorial_sha256": "2ca4f22c77f1375a2b6da22af382d0d098be527d80eb5e8ce4ab4b8ede77fee3"
+      }
     }
   },
   "migration": {
@@ -105547,6 +105611,26 @@
         "sha256": "d3946437fca953f34d59338778897942f4811b316b76cb5d11dc8b8f86a9285e",
         "reviewed_at": "2026-12-18T01:32:24.627509+00:00",
         "operation_id": "e8556efd6856f5b47374998ac8f9b3e65d763792adcbe5794ecef9982630caf9"
+      }
+    ],
+    "830:1": [
+      {
+        "reference": {
+          "id": 830,
+          "revision": 1,
+          "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-17: submitted by Diego via @ChatGPT tweet. Verified 9to5Mac. Image first Google Images ChatGPT Apple Watch.",
+            "evidence_sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a"
+          }
+        },
+        "sha256": "2ca4f22c77f1375a2b6da22af382d0d098be527d80eb5e8ce4ab4b8ede77fee3",
+        "reviewed_at": "2026-12-18T03:46:07.388450+00:00",
+        "operation_id": "muse-intake-20261217-chatgpt-dots-watchreview-8130"
       }
     ]
   }
