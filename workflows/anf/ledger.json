@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2612,
-  "updated_at": "2026-12-18T22:04:39.676000+00:00",
-  "next_id": 844,
+  "generation": 2613,
+  "updated_at": "2026-12-18T22:05:36.818000+00:00",
+  "next_id": 845,
   "records": [
     {
       "id": 1,
@@ -11206,6 +11206,19 @@
           "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2",
           "source": "Neowin",
           "request_id": "muse-intake-20261218-dots-mac-menu-bar",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 844,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T22:05:36.818000+00:00",
+          "block": "Title: OpenAI brings Skydive to Windows\nURL:\nImage URL: https://i.ytimg.com/vi/suIHOhNhgao/maxresdefault.jpg\nSummary: OpenAI added Windows support to Skydive in the ChatGPT desktop app. Users can speak or type a request and, with permission, Skydive can use its own cursor to click, type, and navigate in apps. It requires Windows 10 version 2004 or later, including Windows 11.",
+          "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474",
+          "source": "OpenAI",
+          "request_id": "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d",
           "mode": "standard"
         }
       ]
@@ -24814,13 +24827,21 @@
       ]
     },
     "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T22:03:30.047000+00:00",
       "received_sequence": 771,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T22:05:36.818000+00:00",
+      "records": [
+        {
+          "id": 844,
+          "revision": 1,
+          "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474"
+        }
+      ]
     },
     "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b": {
       "status": "received",
@@ -87568,6 +87589,21 @@
       "result": {
         "status": "received",
         "request_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b"
+      }
+    },
+    "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d_finalize": {
+      "sha256": "859981e8ec9f3ea21d422d84e9b5045321c6e865a1a3b3a894522f3141915f96",
+      "result": {
+        "status": "finalized",
+        "request_id": "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d",
+        "records": [
+          {
+            "id": 844,
+            "revision": 1,
+            "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
