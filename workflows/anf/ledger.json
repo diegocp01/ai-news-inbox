@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2573,
-  "updated_at": "2026-12-18T03:51:33.412714+00:00",
-  "next_id": 832,
+  "generation": 2574,
+  "updated_at": "2026-12-18T03:51:34.685347+00:00",
+  "next_id": 833,
   "records": [
     {
       "id": 1,
@@ -11048,6 +11048,19 @@
           "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe",
           "source": "Elon Musk (via TokenPost)",
           "request_id": "4f77fa7a74fa5ca5c5cb2819142de068c21239187657be2706b142bc54931d59",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 832,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T03:51:34.685347+00:00",
+          "block": "Title: Google says AI traffic light project spans over 100 cities\nURL: https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-live-2784x1566.width-1300.jpg\nSummary: Google says its Green Light project, which uses AI and Google Maps driving trends to optimize traffic light timing, is active in over 100 cities. Google says the adjustments reduce vehicle stops by up to 30% and lower emissions by up to 10% at intersections. It works with existing traffic systems and needs no new hardware.",
+          "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462",
+          "source": "Google",
+          "request_id": "0d346062244789230cd570fa6c8691a26e58d53613f25b57b2c66d0e71bc7074",
           "mode": "standard"
         }
       ]
@@ -24463,13 +24476,21 @@
       ]
     },
     "0d346062244789230cd570fa6c8691a26e58d53613f25b57b2c66d0e71bc7074": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T03:51:33.412714+00:00",
       "received_sequence": 760,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T03:51:34.685347+00:00",
+      "records": [
+        {
+          "id": 832,
+          "revision": 1,
+          "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462"
+        }
+      ]
     }
   },
   "batches": {
@@ -86100,6 +86121,21 @@
       "result": {
         "status": "received",
         "request_id": "0d346062244789230cd570fa6c8691a26e58d53613f25b57b2c66d0e71bc7074"
+      }
+    },
+    "048a9083a47187c3a741e35dfa86592d5d04b83576d146a89e83e92d18d451f4": {
+      "sha256": "7381f8d50804d9f70ef4b14dcb56e3a55a4152814249bd7dd860023cd810a3d8",
+      "result": {
+        "status": "finalized",
+        "request_id": "0d346062244789230cd570fa6c8691a26e58d53613f25b57b2c66d0e71bc7074",
+        "records": [
+          {
+            "id": 832,
+            "revision": 1,
+            "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
