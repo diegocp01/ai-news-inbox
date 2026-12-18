@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2570,
-  "updated_at": "2026-12-18T03:51:23.808674+00:00",
-  "next_id": 831,
+  "generation": 2571,
+  "updated_at": "2026-12-18T03:51:25.172856+00:00",
+  "next_id": 832,
   "records": [
     {
       "id": 1,
@@ -11035,6 +11035,19 @@
           "sha256": "93a485ebbbb65eab7cb939985a4d2b6a442225e6a8de62262f916429f1e0c96a",
           "source": "9to5Mac",
           "request_id": "muse-intake-20261217-chatgpt-dots-watch",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 831,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T03:51:25.172856+00:00",
+          "block": "Title: Musk says Grok 4.8 will be released next week\nURL: https://www.tokenpost.com/news/technology/77878\nImage URL: https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/f3a27a4d7227dffcff3c7bc4e45e4fcf601562e8a3a3661a04de14688b989259.webp\nSummary: Elon Musk says Grok 4.8 will be released next week. He calls it a major improvement over Grok 4.7, but not yet a leading model. Musk says Grok 4.9 is expected in about three or four weeks, and a larger Grok model starts training on Christmas Eve. The dates are plans, and Grok 4.8 is not out yet.",
+          "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe",
+          "source": "Elon Musk (via TokenPost)",
+          "request_id": "4f77fa7a74fa5ca5c5cb2819142de068c21239187657be2706b142bc54931d59",
           "mode": "standard"
         }
       ]
@@ -24433,13 +24446,21 @@
       ]
     },
     "4f77fa7a74fa5ca5c5cb2819142de068c21239187657be2706b142bc54931d59": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T03:51:23.808674+00:00",
       "received_sequence": 759,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T03:51:25.172856+00:00",
+      "records": [
+        {
+          "id": 831,
+          "revision": 1,
+          "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe"
+        }
+      ]
     }
   },
   "batches": {
@@ -86036,6 +86057,21 @@
       "result": {
         "status": "received",
         "request_id": "4f77fa7a74fa5ca5c5cb2819142de068c21239187657be2706b142bc54931d59"
+      }
+    },
+    "2090e47f17c4e1d923b4e699aa99500e785512b77faef1ae90b39b97e71d42d1": {
+      "sha256": "aacce74105bf9e09ed6a8b1bb19ce021109779db7dbd721da5a6aa2d98e70c97",
+      "result": {
+        "status": "finalized",
+        "request_id": "4f77fa7a74fa5ca5c5cb2819142de068c21239187657be2706b142bc54931d59",
+        "records": [
+          {
+            "id": 831,
+            "revision": 1,
+            "sha256": "64a20b71c8c7ceb46a2be7fb4911ada97ff7af62825088a7ba1558aa1ec0bbbe"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
