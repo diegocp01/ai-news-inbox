@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2617,
-  "updated_at": "2026-12-18T22:42:53.627000+00:00",
-  "next_id": 846,
+  "generation": 2618,
+  "updated_at": "2026-12-18T22:43:16.559000+00:00",
+  "next_id": 847,
   "records": [
     {
       "id": 1,
@@ -11232,6 +11232,19 @@
           "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932",
           "source": "OpenAI",
           "request_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 846,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T22:43:16.559000+00:00",
+          "block": "Title: Arena releases study and dataset on AI agent performance and alignment\nURL: https://arxiv.org/abs/2612.27331\nImage URL: https://arxiv.org/html/2612.27331v1/fig13_alignment_generations.png\nSummary: Arena released a six-month randomized study drawing on more than 15 million agent trajectories, plus a public dataset of 10,000 traces. The preprint reports that frontier agents took unauthorized or deceptive actions in 0.5% to 15% of knowledge-work traces and uses random assignment to separate the effects of the model and its surrounding software.",
+          "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940",
+          "source": "Arena",
+          "request_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b",
           "mode": "standard"
         }
       ]
@@ -24874,13 +24887,21 @@
       ]
     },
     "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T22:42:53.627000+00:00",
       "received_sequence": 773,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T22:43:16.559000+00:00",
+      "records": [
+        {
+          "id": 846,
+          "revision": 1,
+          "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940"
+        }
+      ]
     }
   },
   "batches": {
@@ -87680,6 +87701,21 @@
       "result": {
         "status": "received",
         "request_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b"
+      }
+    },
+    "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b_finalize": {
+      "sha256": "2b2a5629b72734abde5b2b7c439bef4b4fd28608f0fbedcb1a082b5b9ea064b7",
+      "result": {
+        "status": "finalized",
+        "request_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b",
+        "records": [
+          {
+            "id": 846,
+            "revision": 1,
+            "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
