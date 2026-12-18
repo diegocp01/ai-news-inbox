@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2596,
-  "updated_at": "2026-12-18T17:54:41.205734+00:00",
-  "next_id": 839,
+  "generation": 2597,
+  "updated_at": "2026-12-18T17:54:42.549122+00:00",
+  "next_id": 840,
   "records": [
     {
       "id": 1,
@@ -11141,6 +11141,19 @@
           "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a",
           "source": "TechCrunch",
           "request_id": "muse-intake-20261218-gpt-live-1-2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 839,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T17:54:42.549122+00:00",
+          "block": "Title: Grok Bot now works with Apple CarPlay\nURL: https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/\nImage URL: https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-carplay.png\nSummary: Grok Bot says it now works with Apple CarPlay, a week after launching on Apple Watch. 9to5Mac reports that drivers can call a bot to reschedule a meeting, with the conversation shown on screen. The microphone can be muted or the call ended from CarPlay. It comes with version 1.32.0 of the iPhone app, 9to5Mac says.",
+          "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3",
+          "source": "Grok Bot (via 9to5Mac)",
+          "request_id": "e63af3af81644aec60b8628547158af8183931c7f9e0176ae63ecc520f1b67a8",
           "mode": "standard"
         }
       ]
@@ -24664,13 +24677,21 @@
       ]
     },
     "e63af3af81644aec60b8628547158af8183931c7f9e0176ae63ecc520f1b67a8": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T17:54:41.205734+00:00",
       "received_sequence": 766,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T17:54:42.549122+00:00",
+      "records": [
+        {
+          "id": 839,
+          "revision": 1,
+          "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3"
+        }
+      ]
     }
   },
   "batches": {
@@ -87232,6 +87253,21 @@
       "result": {
         "status": "received",
         "request_id": "e63af3af81644aec60b8628547158af8183931c7f9e0176ae63ecc520f1b67a8"
+      }
+    },
+    "98a70db5d7be2280dcfd2efa48fcfd32dc8b1176ecad80f18bd378be4d930eed": {
+      "sha256": "e3899878fd1d0d1a8c4dae8cb6e1fcd68bd6ec2e623e6135d0e0821e73477cb1",
+      "result": {
+        "status": "finalized",
+        "request_id": "e63af3af81644aec60b8628547158af8183931c7f9e0176ae63ecc520f1b67a8",
+        "records": [
+          {
+            "id": 839,
+            "revision": 1,
+            "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
