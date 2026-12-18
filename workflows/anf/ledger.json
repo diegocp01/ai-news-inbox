@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2574,
-  "updated_at": "2026-12-18T03:51:34.685347+00:00",
+  "generation": 2575,
+  "updated_at": "2026-12-18T03:51:35.956651+00:00",
   "next_id": 833,
   "records": [
     {
@@ -86137,6 +86137,18 @@
         ],
         "duplicates": []
       }
+    },
+    "1d5600f8ab27f130dfa7985d0e43e4edbb0a84c61c68a58c61ebe6f4683e67db": {
+      "sha256": "9ab994ad6f502553db8aa32c01de6212c166f41e862db081d8871f53c980e832",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 832,
+          "revision": 1,
+          "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462"
+        },
+        "editorial_sha256": "03a9ca3e93afa91db9ad10cec5c492d49cc28c41cbbdf2a2fb52ea2c297688c9"
+      }
     }
   },
   "migration": {
@@ -105767,6 +105779,26 @@
         "sha256": "7354736cf4fe5c42c3f843972fccd49a6b0f2025854b8f8ca68e5ca5e4358fb3",
         "reviewed_at": "2026-12-18T03:51:26.503225+00:00",
         "operation_id": "f933e2e15faa9a247646f156492c6691a250cd7be2070cc108447bdca21fe037"
+      }
+    ],
+    "832:1": [
+      {
+        "reference": {
+          "id": 832,
+          "revision": 1,
+          "sha256": "aa223873ddbb462d6059f31d0ab6d785a2c699845a281e93e1e4c0a8a8b01462"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Public-interest update on Google's Green Light project, which uses AI and Google Maps driving trends to help cities time traffic lights, described in plain language: over 100 cities, up to 30% fewer stops, up to 10% lower emissions, no new hardware. No ML-technical, developer/API, security or hardware-internals terms; precheck flagged no DS terms. Not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "72fb7738536371708016bd028516a838b698fb5f8f3335ef8231827c87e38520"
+          }
+        },
+        "sha256": "03a9ca3e93afa91db9ad10cec5c492d49cc28c41cbbdf2a2fb52ea2c297688c9",
+        "reviewed_at": "2026-12-18T03:51:35.956651+00:00",
+        "operation_id": "1d5600f8ab27f130dfa7985d0e43e4edbb0a84c61c68a58c61ebe6f4683e67db"
       }
     ]
   }
