@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2621,
-  "updated_at": "2026-12-18T22:55:14.942000+00:00",
+  "generation": 2622,
+  "updated_at": "2026-12-18T22:55:36.158000+00:00",
   "next_id": 848,
   "records": [
     {
@@ -87781,6 +87781,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096_review": {
+      "sha256": "eb1f430c312393bb4778c0680e2ae0cb1e7e01fb5cd2d767099fc99dcc3b195f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 847,
+          "revision": 1,
+          "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf"
+        },
+        "editorial_sha256": "8b11ce9277391df0a311b366bbba6e1163dc728d84e6dd8c42d35ac1ad69b1f9"
+      }
     }
   },
   "migration": {
@@ -107711,6 +107723,26 @@
         "sha256": "28cbb936f50b0a50da4421d3c6c61d201922bc3628c3ab3ca3acaa0b8fcbd5bb",
         "reviewed_at": "2026-12-18T22:43:38.454000+00:00",
         "operation_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b_review"
+      }
+    ],
+    "847:1": [
+      {
+        "reference": {
+          "id": 847,
+          "revision": 1,
+          "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The report measures the implementation and hardware-specific optimization of an attention kernel against an estimated roofline.",
+            "evidence_sha256": "982db893761857bf53e9fa072a4abdd27133bdc4ce11bbdf742726e69729496b"
+          }
+        },
+        "sha256": "8b11ce9277391df0a311b366bbba6e1163dc728d84e6dd8c42d35ac1ad69b1f9",
+        "reviewed_at": "2026-12-18T22:55:36.158000+00:00",
+        "operation_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096_review"
       }
     ]
   }
