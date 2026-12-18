@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2587,
-  "updated_at": "2026-12-18T14:18:12.702612+00:00",
-  "next_id": 836,
+  "generation": 2588,
+  "updated_at": "2026-12-18T14:18:14.071023+00:00",
+  "next_id": 837,
   "records": [
     {
       "id": 1,
@@ -11103,6 +11103,19 @@
           "request_id": "f42b53d8cf89e00bb04dd6a530a65914a049365a1b312ff39be185ef6b81fc77",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 836,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T14:18:14.071023+00:00",
+          "block": "Title: BytePlus makes Seedance 2.6 video model available on its API\nURL: https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html\nImage URL: https://img.caixin.com/2026-12-16/179739796636679.jpg\nSummary: BytePlus says its video generation model Seedance 2.6 is now live on the BytePlus API. BytePlus says it improves on Seedance 2.5 in high-dynamic motion, visual aesthetics and instruction following. ByteDance first unveiled Seedance 2.6 on December 16. BytePlus says a faster version, Seedance 2.6 flash, is coming to the API within a week.",
+          "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808",
+          "source": "BytePlus (via Caixin Global)",
+          "request_id": "7411d481bc482fd73d8949d9de94eab040397b3d0cd28eaf6de8c3eb9fe67f4b",
+          "mode": "standard"
         }
       ]
     }
@@ -24574,13 +24587,21 @@
       ]
     },
     "7411d481bc482fd73d8949d9de94eab040397b3d0cd28eaf6de8c3eb9fe67f4b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T14:18:12.702612+00:00",
       "received_sequence": 763,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T14:18:14.071023+00:00",
+      "records": [
+        {
+          "id": 836,
+          "revision": 1,
+          "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808"
+        }
+      ]
     }
   },
   "batches": {
@@ -87040,6 +87061,21 @@
       "result": {
         "status": "received",
         "request_id": "7411d481bc482fd73d8949d9de94eab040397b3d0cd28eaf6de8c3eb9fe67f4b"
+      }
+    },
+    "5f874e7d293d19abe9835c10289734228c75ce3870e17529354f2c818d7f4bb9": {
+      "sha256": "93ee6b76e41493e3c3892f24957fea3fee6c4ee2278db6461d5d80cbee4a14aa",
+      "result": {
+        "status": "finalized",
+        "request_id": "7411d481bc482fd73d8949d9de94eab040397b3d0cd28eaf6de8c3eb9fe67f4b",
+        "records": [
+          {
+            "id": 836,
+            "revision": 1,
+            "sha256": "941b5cee581e85ca7b2ce6f28d9e68122293a75182a3aae466d1afbf74777808"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
