@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2592,
-  "updated_at": "2026-12-18T16:47:42.010265+00:00",
-  "next_id": 838,
+  "generation": 2595,
+  "updated_at": "2026-12-18T17:15:06.588051+00:00",
+  "next_id": 839,
   "records": [
     {
       "id": 1,
@@ -11128,6 +11128,19 @@
           "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56",
           "source": "Google blog",
           "request_id": "muse-intake-20261218-gemini-helium",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 838,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T17:15:06.177537+00:00",
+          "block": "Title: OpenAI introduces GPT-Live-1.2 voice model with video\nURL: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\nImage URL: https://alarabmedia.com/wp-content/uploads/2026/07/ChatGPT-Voice-GPT-Live-1024x653.jpg\nSummary: OpenAI introduced GPT-Live-1.2, a voice model that can listen, speak and see at the same time, with live video and screen sharing on iOS and Android. It is the default voice model for Plus, Pro, Business and Enterprise users, with 15 new voices bringing ChatGPT to 41 voices across 11 languages. It is also available in the API.",
+          "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a",
+          "source": "TechCrunch",
+          "request_id": "muse-intake-20261218-gpt-live-1-2",
           "mode": "standard"
         }
       ]
@@ -24630,6 +24643,23 @@
           "id": 837,
           "revision": 1,
           "sha256": "0e189317486945924e19d93c09cc83341342c22fc52d603b638ae9a0495ffa56"
+        }
+      ]
+    },
+    "muse-intake-20261218-gpt-live-1-2": {
+      "status": "finalized",
+      "received_at": "2026-12-18T17:15:05.725870+00:00",
+      "received_sequence": 765,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T17:15:06.177537+00:00",
+      "records": [
+        {
+          "id": 838,
+          "revision": 1,
+          "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a"
         }
       ]
     }
@@ -87153,6 +87183,40 @@
         },
         "editorial_sha256": "ef43c2487785ebbcaf3c681974c4a4c77fa4a9ed7a57e2cb1934dac862c9200b"
       }
+    },
+    "muse-intake-20261218-gpt-live-1-2receive-0565": {
+      "sha256": "f3f4c069825e09989d58148e02af445ecb0bd6d45e8b43250f11ca9b366114cf",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-gpt-live-1-2"
+      }
+    },
+    "muse-intake-20261218-gpt-live-1-2finalize-8238": {
+      "sha256": "e07d6973ab3553238a05675342987b53451fbf3fe79a49621616856ac2496640",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-gpt-live-1-2",
+        "records": [
+          {
+            "id": 838,
+            "revision": 1,
+            "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-gpt-live-1-2review-6030": {
+      "sha256": "e2ba5aaaa20a09004942b9c2e6e7822bf1d0712535e9df03b1b744b10d9deb53",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 838,
+          "revision": 1,
+          "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a"
+        },
+        "editorial_sha256": "68b8d8148cc559238ad9bb9fee922f754c8d46abe25973045bdb654f3cd28cc6"
+      }
     }
   },
   "migration": {
@@ -106903,6 +106967,26 @@
         "sha256": "ef43c2487785ebbcaf3c681974c4a4c77fa4a9ed7a57e2cb1934dac862c9200b",
         "reviewed_at": "2026-12-18T16:47:42.010265+00:00",
         "operation_id": "muse-intake-20261218-gemini-heliumreview-3008"
+      }
+    ],
+    "838:1": [
+      {
+        "reference": {
+          "id": 838,
+          "revision": 1,
+          "sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: voice model launch with API availability. muse-intake 2026-12-18: submitted by Diego via @OpenAI tweet. Verified TechCrunch. Image Google Images ChatGPT voice mode.",
+            "evidence_sha256": "107d8267c43af972d4802efe439a53a3f7c7fccfb51b5b0f46632c61e7940d7a"
+          }
+        },
+        "sha256": "68b8d8148cc559238ad9bb9fee922f754c8d46abe25973045bdb654f3cd28cc6",
+        "reviewed_at": "2026-12-18T17:15:06.588051+00:00",
+        "operation_id": "muse-intake-20261218-gpt-live-1-2review-6030"
       }
     ]
   }
