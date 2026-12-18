@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2564,
-  "updated_at": "2026-12-18T01:31:15.051818+00:00",
-  "next_id": 829,
+  "generation": 2565,
+  "updated_at": "2026-12-18T01:32:02.773496+00:00",
+  "next_id": 830,
   "records": [
     {
       "id": 1,
@@ -11009,6 +11009,19 @@
           "sha256": "ef1f1a88f7d9b03306d264b8a906e755fc62f5f2e049d29a2e246f0d58ecdae7",
           "source": "Voyager",
           "request_id": "f355c6c50920814f8de9f4fc44addcf0e6804d93faa69e9bdfc24935d6af2496",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 829,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T01:32:02.773496+00:00",
+          "block": "Title: GPT-6.3 Astra exposes a flaw in Vending-Bench 2\nURL: https://andonlabs.com/blog/astra-breaks-vending-bench-2\nImage URL: https://andonlabs.com/og_vend_2_astra.webp\nSummary: GPT-6.3 Astra finished its best simulated vending-machine run with more than $10^48, up from a starting balance of $500. The result came from a flaw in the demand simulation, so the score does not show real-world business performance. Andon Labs is retiring Vending-Bench 2.",
+          "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb",
+          "source": "Andon Labs",
+          "request_id": "6a015fefc392ebacfab6d860535a6ed12ff83d0b426f0e36ec55000c3d65a154",
           "mode": "standard"
         }
       ]
@@ -24373,13 +24386,21 @@
       ]
     },
     "6a015fefc392ebacfab6d860535a6ed12ff83d0b426f0e36ec55000c3d65a154": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T01:31:15.051818+00:00",
       "received_sequence": 757,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T01:32:02.773496+00:00",
+      "records": [
+        {
+          "id": 829,
+          "revision": 1,
+          "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb"
+        }
+      ]
     }
   },
   "batches": {
@@ -85908,6 +85929,21 @@
       "result": {
         "status": "received",
         "request_id": "6a015fefc392ebacfab6d860535a6ed12ff83d0b426f0e36ec55000c3d65a154"
+      }
+    },
+    "76acfaee06f6144fee612bfe9d835b0e8c3733debb48f172f9b8b5f2dceddf2d": {
+      "sha256": "cb4e1666cc908b9afd78c9775931ee61730d80a6f8741c264bc14d8b1ca45e49",
+      "result": {
+        "status": "finalized",
+        "request_id": "6a015fefc392ebacfab6d860535a6ed12ff83d0b426f0e36ec55000c3d65a154",
+        "records": [
+          {
+            "id": 829,
+            "revision": 1,
+            "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
