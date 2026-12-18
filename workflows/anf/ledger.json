@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2607,
-  "updated_at": "2026-12-18T20:27:00.787601+00:00",
-  "next_id": 843,
+  "generation": 2610,
+  "updated_at": "2026-12-18T20:29:52.291501+00:00",
+  "next_id": 844,
   "records": [
     {
       "id": 1,
@@ -11193,6 +11193,19 @@
           "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6",
           "source": "Have AI News",
           "request_id": "muse-intake-20261218-openai-human-oversight",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 843,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T20:29:51.861711+00:00",
+          "block": "Title: ChatGPT dots can now live in Mac menu bar\nURL: https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/\nImage URL: https://www.powerpage.org/wp-content/uploads/2024/12/chatgpt-macos-mac-apps.jpg.webp\nSummary: OpenAI now lets users pin their dot to the macOS menu bar, so the personal agent is reachable from anywhere on the Mac without opening ChatGPT. Users enable it from the dot's profile in ChatGPT for Mac by choosing Customize, then Menu bar. It joins the Apple Watch and iPhone app updates.",
+          "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2",
+          "source": "Neowin",
+          "request_id": "muse-intake-20261218-dots-mac-menu-bar",
           "mode": "standard"
         }
       ]
@@ -24780,6 +24793,23 @@
           "id": 842,
           "revision": 1,
           "sha256": "694ab2ab28e00b44ea65e74d91aee31efe8a06b9803544116f4a0d0de74751a6"
+        }
+      ]
+    },
+    "muse-intake-20261218-dots-mac-menu-bar": {
+      "status": "finalized",
+      "received_at": "2026-12-18T20:29:51.418390+00:00",
+      "received_sequence": 770,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T20:29:51.861711+00:00",
+      "records": [
+        {
+          "id": 843,
+          "revision": 1,
+          "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2"
         }
       ]
     }
@@ -87473,6 +87503,40 @@
         },
         "editorial_sha256": "4e1b430ac210c7ea0c587eca71f6b257acae6b8a4c620cf6c4d4a05829baf6e8"
       }
+    },
+    "muse-intake-20261218-dots-mac-menu-barreceive-7763": {
+      "sha256": "ab2f6cc4dcb929c6686559c9b315e41b852c6407e59a43a0eb1769258bcba192",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-dots-mac-menu-bar"
+      }
+    },
+    "muse-intake-20261218-dots-mac-menu-barfinalize-0121": {
+      "sha256": "e957031085c4f19b2e208001864e4668ca6636707a4e20bd227e0576df190440",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-dots-mac-menu-bar",
+        "records": [
+          {
+            "id": 843,
+            "revision": 1,
+            "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-dots-mac-menu-barreview-9288": {
+      "sha256": "d071bb4ea03781bbc7bb6cae38cedca6fb85c4026c6b2d0d5f9885ccca13a4bd",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 843,
+          "revision": 1,
+          "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2"
+        },
+        "editorial_sha256": "ac30e6e984930d392785fb4ae91b1836c5d3e4e07355734a4264ed2799f0b74b"
+      }
     }
   },
   "migration": {
@@ -107323,6 +107387,26 @@
         "sha256": "4e1b430ac210c7ea0c587eca71f6b257acae6b8a4c620cf6c4d4a05829baf6e8",
         "reviewed_at": "2026-12-18T20:27:00.787601+00:00",
         "operation_id": "muse-intake-20261218-openai-human-oversightreview-5958"
+      }
+    ],
+    "843:1": [
+      {
+        "reference": {
+          "id": 843,
+          "revision": 1,
+          "sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-18: Diego self-email Add this, confirmed file Dec 18. Third dots thread tweet.",
+            "evidence_sha256": "081bbdd076dc7b62dccf47bbb632e897737b937708f99a77d9594ca70cc834d2"
+          }
+        },
+        "sha256": "ac30e6e984930d392785fb4ae91b1836c5d3e4e07355734a4264ed2799f0b74b",
+        "reviewed_at": "2026-12-18T20:29:52.291501+00:00",
+        "operation_id": "muse-intake-20261218-dots-mac-menu-barreview-9288"
       }
     ]
   }
