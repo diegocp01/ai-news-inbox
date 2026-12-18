@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2602,
-  "updated_at": "2026-12-18T18:56:27+00:00",
-  "next_id": 841,
+  "generation": 2603,
+  "updated_at": "2026-12-18T18:56:58+00:00",
+  "next_id": 842,
   "records": [
     {
       "id": 1,
@@ -11167,6 +11167,19 @@
           "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178",
           "source": "9to5Mac",
           "request_id": "muse-intake-20261218-chatgpt-voice-video-app",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 841,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T18:56:58+00:00",
+          "block": "Title: Grok Build adds Mac cloud agents and Android emulator support\nURL: https://grok.com/news/grok-build-adds-mac-vms\nImage URL: https://grok.com/grok-marketing-site/images/news-covers/grok/grok-build-adds-mac-vms-e01e17f6.png\nSummary: Grok Build’s macOS cloud agents are in beta with Xcode and iOS Simulator preinstalled, so they can build and test iOS apps and attach recordings to pull requests. Linux agents now run hardware-accelerated Android emulators through nested virtualization. One project can run agents across macOS, Linux, and Windows in parallel.",
+          "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986",
+          "source": "Grok Build",
+          "request_id": "23865e7cdb9e193f2278cdebdea88e669339c3c03a24bfc4070b096b0ff78d3a",
           "mode": "standard"
         }
       ]
@@ -24724,13 +24737,21 @@
       ]
     },
     "23865e7cdb9e193f2278cdebdea88e669339c3c03a24bfc4070b096b0ff78d3a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T18:56:27+00:00",
       "received_sequence": 768,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T18:56:58+00:00",
+      "records": [
+        {
+          "id": 841,
+          "revision": 1,
+          "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986"
+        }
+      ]
     }
   },
   "batches": {
@@ -87360,6 +87381,21 @@
       "result": {
         "status": "received",
         "request_id": "23865e7cdb9e193f2278cdebdea88e669339c3c03a24bfc4070b096b0ff78d3a"
+      }
+    },
+    "19c87a8b8e4305321cf1ee46ee235cc52aaa822b453e7558219c9558a6e090e2": {
+      "sha256": "f2218887af6b3834bd562865129272426548b6f3b19d30666d55d164255a9733",
+      "result": {
+        "status": "finalized",
+        "request_id": "23865e7cdb9e193f2278cdebdea88e669339c3c03a24bfc4070b096b0ff78d3a",
+        "records": [
+          {
+            "id": 841,
+            "revision": 1,
+            "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
