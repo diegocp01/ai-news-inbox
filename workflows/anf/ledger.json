@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2614,
-  "updated_at": "2026-12-18T22:06:00.925000+00:00",
-  "next_id": 845,
+  "generation": 2615,
+  "updated_at": "2026-12-18T22:06:24.416000+00:00",
+  "next_id": 846,
   "records": [
     {
       "id": 1,
@@ -11219,6 +11219,19 @@
           "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474",
           "source": "OpenAI",
           "request_id": "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 845,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T22:06:24.416000+00:00",
+          "block": "Title: OpenAI launches ChatGPT for Marketing\nURL: https://www.youtube.com/watch?v=3ZQbp3FMCyA\nImage URL: https://i.ytimg.com/vi/3ZQbp3FMCyA/maxresdefault.jpg\nSummary: OpenAI introduced a Marketing plugin that uses brand guidelines, customer research, and past campaigns to help teams write creative briefs, explore ad concepts, draft emails, and analyze performance. Partner plugins connect tools such as Canva, Figma, HubSpot, and Runway.",
+          "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932",
+          "source": "OpenAI",
+          "request_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b",
           "mode": "standard"
         }
       ]
@@ -24844,13 +24857,21 @@
       ]
     },
     "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T22:04:39.676000+00:00",
       "received_sequence": 772,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T22:06:24.416000+00:00",
+      "records": [
+        {
+          "id": 845,
+          "revision": 1,
+          "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932"
+        }
+      ]
     }
   },
   "batches": {
@@ -87616,6 +87637,21 @@
           "sha256": "03b1af18015bfe770dab9f63de59c3f21aedc8399820144aa0e32897ebd6f474"
         },
         "editorial_sha256": "940cfef378d57542dd3c1fb23672f95734d484f522727969bb16089d08167016"
+      }
+    },
+    "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b_finalize": {
+      "sha256": "e255aed8897002b47144723340e512856ebcd7c0836df033466c1389d19f21c5",
+      "result": {
+        "status": "finalized",
+        "request_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b",
+        "records": [
+          {
+            "id": 845,
+            "revision": 1,
+            "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
