@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2603,
-  "updated_at": "2026-12-18T18:56:58+00:00",
+  "generation": 2604,
+  "updated_at": "2026-12-18T18:57:35+00:00",
   "next_id": 842,
   "records": [
     {
@@ -87397,6 +87397,18 @@
         ],
         "duplicates": []
       }
+    },
+    "b78afa32ffc777b6d540ab6fb9ef97ebf4f13161025f55e41b82213aa2c0ed2f": {
+      "sha256": "fa5a2c17d91c481699d89b37bc4eb0911e62997fe19b1d2d45d6ceff2fa3a1cf",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 841,
+          "revision": 1,
+          "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986"
+        },
+        "editorial_sha256": "070bb3596f505fcd5c2463c099f1aeb80839ef1fa5e417edc9958e1bb5fe5642"
+      }
     }
   },
   "migration": {
@@ -107207,6 +107219,26 @@
         "sha256": "57a6f43d5f3714e3c6e45e64c0e51200a7f15e8f7677556a8d255b72d880e2be",
         "reviewed_at": "2026-12-18T18:00:20.986312+00:00",
         "operation_id": "muse-intake-20261218-chatgpt-voice-video-appreview-6562"
+      }
+    ],
+    "841:1": [
+      {
+        "reference": {
+          "id": 841,
+          "revision": 1,
+          "sha256": "927b845fdd0a99507dedf3d3051100cd63c775ef689a9865026c1eb9c89cc986"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "The release explains macOS build agents and Linux nested virtualization for emulator-based testing.",
+            "evidence_sha256": "1c4e292837f712da7b5f1c397d2e64332d937333604b2a7ae10b2f9292a28890"
+          }
+        },
+        "sha256": "070bb3596f505fcd5c2463c099f1aeb80839ef1fa5e417edc9958e1bb5fe5642",
+        "reviewed_at": "2026-12-18T18:57:35+00:00",
+        "operation_id": "b78afa32ffc777b6d540ab6fb9ef97ebf4f13161025f55e41b82213aa2c0ed2f"
       }
     ]
   }
