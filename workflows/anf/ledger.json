@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2565,
-  "updated_at": "2026-12-18T01:32:02.773496+00:00",
+  "generation": 2566,
+  "updated_at": "2026-12-18T01:32:24.627509+00:00",
   "next_id": 830,
   "records": [
     {
@@ -85945,6 +85945,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e8556efd6856f5b47374998ac8f9b3e65d763792adcbe5794ecef9982630caf9": {
+      "sha256": "de4dcf66d13bbfcbfbc436024ebc1110bee180e7851fd912b315afd8928e9287",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 829,
+          "revision": 1,
+          "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb"
+        },
+        "editorial_sha256": "d3946437fca953f34d59338778897942f4811b316b76cb5d11dc8b8f86a9285e"
+      }
     }
   },
   "migration": {
@@ -105515,6 +105527,26 @@
         "sha256": "b4d1bbd4a8bde0741f0c3a58204fa02f906d9a6bb32ec725a530b92d7417ca1a",
         "reviewed_at": "2026-12-17T22:00:00.054521+00:00",
         "operation_id": "d230a8bf532b0788d422d535f0677473606c1a764cd8413fc8b21f95da60bf2d"
+      }
+    ],
+    "829:1": [
+      {
+        "reference": {
+          "id": 829,
+          "revision": 1,
+          "sha256": "3552b59a0dec724d62de2e613c625e50f459197996648e0f5a36fa865d47b9fb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The report documents an agent evaluation, anomalous simulation results, and a benchmark design limitation.",
+            "evidence_sha256": "1b8483977f4fc9b511aaeecf85b31640e1d551bdf1bf884606e69104158e38ae"
+          }
+        },
+        "sha256": "d3946437fca953f34d59338778897942f4811b316b76cb5d11dc8b8f86a9285e",
+        "reviewed_at": "2026-12-18T01:32:24.627509+00:00",
+        "operation_id": "e8556efd6856f5b47374998ac8f9b3e65d763792adcbe5794ecef9982630caf9"
       }
     ]
   }
