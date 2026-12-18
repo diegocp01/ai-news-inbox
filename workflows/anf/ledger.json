@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2580,
-  "updated_at": "2026-12-18T12:47:07.165012+00:00",
+  "generation": 2582,
+  "updated_at": "2026-12-18T13:01:58.077151+00:00",
   "next_id": 836,
   "records": [
     {
@@ -86291,6 +86291,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261218-834-6531": {
+      "sha256": "6c447b925cddb76059faf85eefd06f3b9d57a1d18b0fc7fc3751b5d21edf04bd",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 834,
+          "revision": 1,
+          "sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7"
+        },
+        "editorial_sha256": "e01cafe2be5190d142bf1361233c2aff18c2b4ddcbeb722ef159d7ecbf0aa50e"
+      }
+    },
+    "muse-backfill-20261218-835-4043": {
+      "sha256": "c9fa287a6e8feddce35ee415a89ae22dcbfc37d859355e3bc51064373148890b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 835,
+          "revision": 1,
+          "sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0"
+        },
+        "editorial_sha256": "b9de536f8c8866e2ecb76a68cb55cc4471b7f239bb7d6b1f6c7b61ade5128d6c"
+      }
     }
   },
   "migration": {
@@ -105961,6 +105985,46 @@
         "sha256": "d1dfb4acae808d51ef1f91e138ca26f825954b39de1862fdcd4535bb0b247016",
         "reviewed_at": "2026-12-18T04:17:09.076463+00:00",
         "operation_id": "muse-intake-20261217-chatgpt-dots-iphone-appsreview-5720"
+      }
+    ],
+    "834:1": [
+      {
+        "reference": {
+          "id": 834,
+          "revision": 1,
+          "sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Anthropic published 270 biology research ideas developed by Claude agents and human scientists using public data, offering up to $100 million in grants to investigate them, with preliminary experimental support reported for four. This is AI used as an instrument to produce results in biology, so per the Dec 2 rule it is general, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-18: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "e3c7a079a42aed0f5a12f6adc32f758ec47bd7dbcae6d63644418c65600f34e7"
+          }
+        },
+        "sha256": "e01cafe2be5190d142bf1361233c2aff18c2b4ddcbeb722ef159d7ecbf0aa50e",
+        "reviewed_at": "2026-12-18T13:01:57.632114+00:00",
+        "operation_id": "muse-backfill-20261218-834-6531"
+      }
+    ],
+    "835:1": [
+      {
+        "reference": {
+          "id": 835,
+          "revision": 1,
+          "sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Commerce Secretary Howard Lutnick told senators his department is drafting a rule requiring chipmakers to disable export-restricted chips that reach China, expected within a month, while Nvidia has said its GPUs have no kill switches. This is an export-control policy story for a general audience, not an open model release, a computer science paper, or an API or parameters story. muse-compile-backfill 2026-12-18: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5307921626dfc1445e37f07b7a50cc4f4008935d4b27093c8ac97407281aadf0"
+          }
+        },
+        "sha256": "b9de536f8c8866e2ecb76a68cb55cc4471b7f239bb7d6b1f6c7b61ade5128d6c",
+        "reviewed_at": "2026-12-18T13:01:58.077151+00:00",
+        "operation_id": "muse-backfill-20261218-835-4043"
       }
     ]
   }
