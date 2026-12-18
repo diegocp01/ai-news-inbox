@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2615,
-  "updated_at": "2026-12-18T22:06:24.416000+00:00",
+  "generation": 2616,
+  "updated_at": "2026-12-18T22:06:43.744000+00:00",
   "next_id": 846,
   "records": [
     {
@@ -87653,6 +87653,18 @@
         ],
         "duplicates": []
       }
+    },
+    "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b_review": {
+      "sha256": "71759e6b2c4647f81c502043284371711e896f6876a507183f97d6768eac7cd6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 845,
+          "revision": 1,
+          "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932"
+        },
+        "editorial_sha256": "827ee4bf35e0862ab5185521b6329c61c84479cb12feab69ecf09da2fca26638"
+      }
     }
   },
   "migration": {
@@ -107543,6 +107555,26 @@
         "sha256": "940cfef378d57542dd3c1fb23672f95734d484f522727969bb16089d08167016",
         "reviewed_at": "2026-12-18T22:06:00.925000+00:00",
         "operation_id": "b254cc5d2368ff20ae0ce4e3f63c19b23e96ffdedba87748821d723d202f2a3d_review"
+      }
+    ],
+    "845:1": [
+      {
+        "reference": {
+          "id": 845,
+          "revision": 1,
+          "sha256": "0173fa173fff6cdbb13ef1c11c9475a38166202fe226945c9ef7cd9ec2116932"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "The launch targets marketing teams using connected creative and campaign tools, rather than software developers.",
+            "evidence_sha256": "0e82c73a236f711035808533b9bb7e439057a3fe9788ad120d509b67b0e730b1"
+          }
+        },
+        "sha256": "827ee4bf35e0862ab5185521b6329c61c84479cb12feab69ecf09da2fca26638",
+        "reviewed_at": "2026-12-18T22:06:43.744000+00:00",
+        "operation_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b_review"
       }
     ]
   }
