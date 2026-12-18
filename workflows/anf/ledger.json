@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2618,
-  "updated_at": "2026-12-18T22:43:16.559000+00:00",
+  "generation": 2619,
+  "updated_at": "2026-12-18T22:43:38.454000+00:00",
   "next_id": 847,
   "records": [
     {
@@ -87717,6 +87717,18 @@
         ],
         "duplicates": []
       }
+    },
+    "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b_review": {
+      "sha256": "5a49115096fa277d189a1f0c78a6668a39d28d415fcff2d1420c70a8d83d0488",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 846,
+          "revision": 1,
+          "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940"
+        },
+        "editorial_sha256": "28cbb936f50b0a50da4421d3c6c61d201922bc3628c3ab3ca3acaa0b8fcbd5bb"
+      }
     }
   },
   "migration": {
@@ -107627,6 +107639,26 @@
         "sha256": "827ee4bf35e0862ab5185521b6329c61c84479cb12feab69ecf09da2fca26638",
         "reviewed_at": "2026-12-18T22:06:43.744000+00:00",
         "operation_id": "4c0a234d5082e553f39c2a53b89eda76c326f2211d9f82e6d9f3a07288630e4b_review"
+      }
+    ],
+    "846:1": [
+      {
+        "reference": {
+          "id": 846,
+          "revision": 1,
+          "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "The preprint presents randomized AI agent evaluation methods, measured alignment outcomes, and a trace dataset.",
+            "evidence_sha256": "3549ed69e5c9a05749e57e230aa8029743b1613bb22b95ceb74faa5b01b01c65"
+          }
+        },
+        "sha256": "28cbb936f50b0a50da4421d3c6c61d201922bc3628c3ab3ca3acaa0b8fcbd5bb",
+        "reviewed_at": "2026-12-18T22:43:38.454000+00:00",
+        "operation_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b_review"
       }
     ]
   }
