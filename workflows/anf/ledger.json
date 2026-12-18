@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2598,
-  "updated_at": "2026-12-18T17:54:43.857378+00:00",
-  "next_id": 840,
+  "generation": 2601,
+  "updated_at": "2026-12-18T18:00:20.986312+00:00",
+  "next_id": 841,
   "records": [
     {
       "id": 1,
@@ -11154,6 +11154,19 @@
           "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3",
           "source": "Grok Bot (via 9to5Mac)",
           "request_id": "e63af3af81644aec60b8628547158af8183931c7f9e0176ae63ecc520f1b67a8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 840,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T18:00:20.582189+00:00",
+          "block": "Title: ChatGPT voice can now see with live video\nURL: https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/\nImage URL: https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2023/09/person-using-chatgpt-whisper-on-iphone.jpg?q=49&fit=crop&w=825&dpr=2\nSummary: ChatGPT voice in the app can now see through live video and phone screen sharing, powered by GPT-Live-1.2 on iOS and Android. Users can show ChatGPT what their camera sees or talk through what is on their screen during a voice conversation. It is the default for Plus, Pro, Business and Enterprise users, with 15 new voices added.",
+          "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178",
+          "source": "9to5Mac",
+          "request_id": "muse-intake-20261218-chatgpt-voice-video-app",
           "mode": "standard"
         }
       ]
@@ -24690,6 +24703,23 @@
           "id": 839,
           "revision": 1,
           "sha256": "d696870736b6e4ee47d6c90d62e02b1f55b90bb259dceee92cd5ea2d1b5c3aa3"
+        }
+      ]
+    },
+    "muse-intake-20261218-chatgpt-voice-video-app": {
+      "status": "finalized",
+      "received_at": "2026-12-18T18:00:20.132558+00:00",
+      "received_sequence": 767,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T18:00:20.582189+00:00",
+      "records": [
+        {
+          "id": 840,
+          "revision": 1,
+          "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178"
         }
       ]
     }
@@ -87281,6 +87311,40 @@
         },
         "editorial_sha256": "73cea1630db72d0d228d2c82611828d56e1b16df393e01f31bb670b85b1174c9"
       }
+    },
+    "muse-intake-20261218-chatgpt-voice-video-appreceive-9428": {
+      "sha256": "b2e1e35fa4fb1b20dd5df6f7359083e1f506cc62de8343acdeb5932d99591a55",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261218-chatgpt-voice-video-app"
+      }
+    },
+    "muse-intake-20261218-chatgpt-voice-video-appfinalize-6559": {
+      "sha256": "19ecd171bb61af2ed1e08af26529988457925958ef8d7a8820cadae339f8d729",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261218-chatgpt-voice-video-app",
+        "records": [
+          {
+            "id": 840,
+            "revision": 1,
+            "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261218-chatgpt-voice-video-appreview-6562": {
+      "sha256": "f11e24648d5df8b40e6f71ff7fd9c098a994d4390cd09052916503d81372b277",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 840,
+          "revision": 1,
+          "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178"
+        },
+        "editorial_sha256": "57a6f43d5f3714e3c6e45e64c0e51200a7f15e8f7677556a8d255b72d880e2be"
+      }
     }
   },
   "migration": {
@@ -107071,6 +107135,26 @@
         "sha256": "73cea1630db72d0d228d2c82611828d56e1b16df393e01f31bb670b85b1174c9",
         "reviewed_at": "2026-12-18T17:54:43.857378+00:00",
         "operation_id": "9606420a750e2d7601070059a21396bb126117d6cad56f4b4d949a81e00886fa"
+      }
+    ],
+    "840:1": [
+      {
+        "reference": {
+          "id": 840,
+          "revision": 1,
+          "sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-18: submitted by Diego via @OpenAI tweet, app angle separate from API record 838. Verified 9to5Mac.",
+            "evidence_sha256": "c2330d6ea4ce3c9ce813261e4e22760d54b98ba6288338e36952380ad8a03178"
+          }
+        },
+        "sha256": "57a6f43d5f3714e3c6e45e64c0e51200a7f15e8f7677556a8d255b72d880e2be",
+        "reviewed_at": "2026-12-18T18:00:20.986312+00:00",
+        "operation_id": "muse-intake-20261218-chatgpt-voice-video-appreview-6562"
       }
     ]
   }
