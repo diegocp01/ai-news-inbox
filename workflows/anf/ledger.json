@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2620,
-  "updated_at": "2026-12-18T22:54:11.165000+00:00",
-  "next_id": 847,
+  "generation": 2621,
+  "updated_at": "2026-12-18T22:55:14.942000+00:00",
+  "next_id": 848,
   "records": [
     {
       "id": 1,
@@ -11245,6 +11245,19 @@
           "sha256": "6bc17077b599460ad000853ac9beeb85a8d9e04234c210db2073c211733fb940",
           "source": "Arena",
           "request_id": "1d69e4f4344a5b014bc982855de2552e824a6750d6821fa415564290d7ebc58b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 847,
+      "revisions": [
+        {
+          "created_at": "2026-12-18T22:55:14.942000+00:00",
+          "block": "Title: OpenAI models build an inference kernel reaching 97% of Etched’s estimated ceiling\nURL:\nImage URL: https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill\nSummary: OpenAI and Etched report that OpenAI models built a numerically accurate Kimi-K3 Gated MLA kernel from scratch using documentation for Etched’s custom chip architecture. In 28 hours, the kernel reached 97% of its estimated performance ceiling. That figure measures the kernel, not end-to-end inference speed.",
+          "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf",
+          "source": "OpenAI",
+          "request_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096",
           "mode": "standard"
         }
       ]
@@ -24904,13 +24917,21 @@
       ]
     },
     "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-18T22:54:11.165000+00:00",
       "received_sequence": 774,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-18T22:55:14.942000+00:00",
+      "records": [
+        {
+          "id": 847,
+          "revision": 1,
+          "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf"
+        }
+      ]
     }
   },
   "batches": {
@@ -87744,6 +87765,21 @@
       "result": {
         "status": "received",
         "request_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096"
+      }
+    },
+    "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096_finalize": {
+      "sha256": "5326274752350c17dc50be83ad8b1878bbab75daacefc5c180976733a5829695",
+      "result": {
+        "status": "finalized",
+        "request_id": "d8f05c0a7ed2811e3ffcbb7bb5c64f5dccf310a4732de7b282dd914cc674b096",
+        "records": [
+          {
+            "id": 847,
+            "revision": 1,
+            "sha256": "a63cb90856548caad23aa64f4e0417f2b9cc0c10ccf14409ab4532caa2efbaaf"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
