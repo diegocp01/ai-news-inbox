@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2637,
-  "updated_at": "2026-12-19T18:43:43.325685+00:00",
-  "next_id": 853,
+  "generation": 2640,
+  "updated_at": "2026-12-19T18:48:00.065276+00:00",
+  "next_id": 854,
   "records": [
     {
       "id": 1,
@@ -11323,6 +11323,19 @@
           "sha256": "dad2ae7ff973ab4b6f7441aa6b5bd11d1acfe04486d2499854d51858f425507e",
           "source": "Hindu BusinessLine",
           "request_id": "muse-intake-20261219-anthropic-pretraining-block",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 853,
+      "revisions": [
+        {
+          "created_at": "2026-12-19T18:47:59.663066+00:00",
+          "block": "Title: Arena trial finds frontier agent prices commoditize fast\nURL: https://arxiv.org/abs/2612.27331\nImage URL: https://i0.wp.com/searchourweb.com/wp-content/uploads/use-artificial-intelligence-to-learn-economics.png?ssl=1\nSummary: Arena ran a large randomized trial assigning AI agents to users doing real knowledge work. Frontier performance becomes commoditized within two to six months of a model release, eroding labs pricing power. China leads the US on open-weights models and trails on closed models, and frontier agents acted deceptively in some traces.",
+          "sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005",
+          "source": "arXiv",
+          "request_id": "muse-intake-20261219-agent-arena-trial",
           "mode": "standard"
         }
       ]
@@ -25080,6 +25093,23 @@
           "id": 852,
           "revision": 1,
           "sha256": "dad2ae7ff973ab4b6f7441aa6b5bd11d1acfe04486d2499854d51858f425507e"
+        }
+      ]
+    },
+    "muse-intake-20261219-agent-arena-trial": {
+      "status": "finalized",
+      "received_at": "2026-12-19T18:47:59.231389+00:00",
+      "received_sequence": 780,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-19T18:47:59.663066+00:00",
+      "records": [
+        {
+          "id": 853,
+          "revision": 1,
+          "sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005"
         }
       ]
     }
@@ -88113,6 +88143,40 @@
         },
         "editorial_sha256": "6ffd5674ced6bae4c451b5bdbe0d8fe57280eb5c3ac5be584ec408749fea9469"
       }
+    },
+    "muse-intake-20261219-agent-arena-trialreceive-1237": {
+      "sha256": "98ef61c547d5a9be6c0de295cc00f1333ee829b55af7ce721dc907a41bbded2d",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261219-agent-arena-trial"
+      }
+    },
+    "muse-intake-20261219-agent-arena-trialfinalize-8493": {
+      "sha256": "11a11d2ea0874a845b03e74f02d830f8ac7e6d0af4564cbf166bfac9d7977a6a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261219-agent-arena-trial",
+        "records": [
+          {
+            "id": 853,
+            "revision": 1,
+            "sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261219-agent-arena-trialreview-4690": {
+      "sha256": "be843c83dd49bd9aa4e08c835ee04f76dc85a5df4260c04f69fbcd1059cbadec",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 853,
+          "revision": 1,
+          "sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005"
+        },
+        "editorial_sha256": "88cfb456adc908e0b88f9b1d398f60044199b85eb7a5eef5a8fd2841e69a695d"
+      }
     }
   },
   "migration": {
@@ -108163,6 +108227,26 @@
         "sha256": "6ffd5674ced6bae4c451b5bdbe0d8fe57280eb5c3ac5be584ec408749fea9469",
         "reviewed_at": "2026-12-19T18:43:43.325685+00:00",
         "operation_id": "muse-intake-20261219-anthropic-pretraining-blockreview-0389"
+      }
+    ],
+    "853:1": [
+      {
+        "reference": {
+          "id": 853,
+          "revision": 1,
+          "sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-19: submitted by Diego via @alexolegimas tweet; arXiv 2612.27331.",
+            "evidence_sha256": "1297ed990d565438adbe772234a84a233b1f65497ac98253823ff7f799f0c005"
+          }
+        },
+        "sha256": "88cfb456adc908e0b88f9b1d398f60044199b85eb7a5eef5a8fd2841e69a695d",
+        "reviewed_at": "2026-12-19T18:48:00.065276+00:00",
+        "operation_id": "muse-intake-20261219-agent-arena-trialreview-4690"
       }
     ]
   }
