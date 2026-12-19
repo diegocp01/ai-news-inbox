@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2633,
-  "updated_at": "2026-12-19T18:36:02.367237+00:00",
+  "generation": 2634,
+  "updated_at": "2026-12-19T18:36:03.790398+00:00",
   "next_id": 852,
   "records": [
     {
@@ -88037,6 +88037,18 @@
         ],
         "duplicates": []
       }
+    },
+    "7e93f012e0b9dad45cc1ff4ea8ae575816ded8172af7ebcb2ba5cb30da3e86b9": {
+      "sha256": "ab78804dff7207672be99a197b054fa08074117154f3035c50a4e03ae08dd552",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 851,
+          "revision": 1,
+          "sha256": "91aee6fe329e455270b8f27b9bfee34f98b3569575cda7470b0d87bc57cef8b6"
+        },
+        "editorial_sha256": "48b046b1c92a43960f585db499a6c75619c30cf1464e2dafa7ee264a38cfdaae"
+      }
     }
   },
   "migration": {
@@ -108047,6 +108059,26 @@
         "sha256": "457f6b0adc4a76111b72ba7672302beb8a5ee9d5a0a7df8412eeae51c601a9a3",
         "reviewed_at": "2026-12-19T15:00:54.578849+00:00",
         "operation_id": "muse-intake-20261219-astra-book-pagereview-1855"
+      }
+    ],
+    "851:1": [
+      {
+        "reference": {
+          "id": 851,
+          "revision": 1,
+          "sha256": "91aee6fe329e455270b8f27b9bfee34f98b3569575cda7470b0d87bc57cef8b6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Quantum physics paper where AI is the instrument: the author's AI statement says GPT-6.3 Astra discovered the main proofs of the global Markov property. Under the Dec 2 DS boundary, results in another field produced with AI stay general; precedents 442, 771 and 822. Summary is plain language apart from the problem name, and precheck flagged no DS terms. A research result, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "d6f3ac1315bf40f86afc207fbbf886cfd772df1d21ecb8724821c5c4a2d5651a"
+          }
+        },
+        "sha256": "48b046b1c92a43960f585db499a6c75619c30cf1464e2dafa7ee264a38cfdaae",
+        "reviewed_at": "2026-12-19T18:36:03.790398+00:00",
+        "operation_id": "7e93f012e0b9dad45cc1ff4ea8ae575816ded8172af7ebcb2ba5cb30da3e86b9"
       }
     ]
   }
