@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2628,
-  "updated_at": "2026-12-19T06:35:28.624474+00:00",
-  "next_id": 850,
+  "generation": 2631,
+  "updated_at": "2026-12-19T15:00:54.578849+00:00",
+  "next_id": 851,
   "records": [
     {
       "id": 1,
@@ -11284,6 +11284,19 @@
           "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112",
           "source": "wpnews",
           "request_id": "muse-intake-20261219-vending-bench-3",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 850,
+      "revisions": [
+        {
+          "created_at": "2026-12-19T15:00:54.157592+00:00",
+          "block": "Title: GPT-6.3 Astra infers book page from reader eyes\nURL: https://globaleye24.com/news/gpt-6-3-astra-infers-a-readers-book-page-from-their-eyes-6051\nImage URL: https://www.desktophut.com/images/thumb_1655459829_646698.jpg\nSummary: A user says GPT-6.3 Astra identified exactly which page of a book he was reading by watching his eyes in a 55-second webcam recording. The clip showed his face and the book cover, but the actual page was never visible. The model correctly guessed page 6 of Quantum Computing Since Democritus.",
+          "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523",
+          "source": "GlobalEye24",
+          "request_id": "muse-intake-20261219-astra-book-page",
           "mode": "standard"
         }
       ]
@@ -24990,6 +25003,23 @@
           "id": 849,
           "revision": 1,
           "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
+        }
+      ]
+    },
+    "muse-intake-20261219-astra-book-page": {
+      "status": "finalized",
+      "received_at": "2026-12-19T15:00:53.685263+00:00",
+      "received_sequence": 777,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-19T15:00:54.157592+00:00",
+      "records": [
+        {
+          "id": 850,
+          "revision": 1,
+          "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523"
         }
       ]
     }
@@ -87921,6 +87951,40 @@
         },
         "editorial_sha256": "d577d4b22ea0bc5450c7e8f79989940cb2c0d015736652a816e246f442541658"
       }
+    },
+    "muse-intake-20261219-astra-book-pagereceive-2952": {
+      "sha256": "76262575a15721ca273562c6d8f67c0b162a5a485a988ee6bec18713aec25ba8",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261219-astra-book-page"
+      }
+    },
+    "muse-intake-20261219-astra-book-pagefinalize-9678": {
+      "sha256": "9975e4d2cedbbfbbcf9199f8fa8dabd8f33ddb7ea8badbdbe6ac0fa1511f3097",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261219-astra-book-page",
+        "records": [
+          {
+            "id": 850,
+            "revision": 1,
+            "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261219-astra-book-pagereview-1855": {
+      "sha256": "a26bf706367c9cd7029f138f8edbd20abb77c92564d0100a27e74c005f9ff7bb",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 850,
+          "revision": 1,
+          "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523"
+        },
+        "editorial_sha256": "457f6b0adc4a76111b72ba7672302beb8a5ee9d5a0a7df8412eeae51c601a9a3"
+      }
     }
   },
   "migration": {
@@ -107911,6 +107975,26 @@
         "sha256": "d577d4b22ea0bc5450c7e8f79989940cb2c0d015736652a816e246f442541658",
         "reviewed_at": "2026-12-19T06:35:28.624474+00:00",
         "operation_id": "muse-intake-20261219-vending-bench-3review-5631"
+      }
+    ],
+    "850:1": [
+      {
+        "reference": {
+          "id": 850,
+          "revision": 1,
+          "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-19: submitted by Diego via @srijitiyer tweet.",
+            "evidence_sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523"
+          }
+        },
+        "sha256": "457f6b0adc4a76111b72ba7672302beb8a5ee9d5a0a7df8412eeae51c601a9a3",
+        "reviewed_at": "2026-12-19T15:00:54.578849+00:00",
+        "operation_id": "muse-intake-20261219-astra-book-pagereview-1855"
       }
     ]
   }
