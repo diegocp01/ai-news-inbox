@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2642,
-  "updated_at": "2026-12-19T20:01:06.143589+00:00",
+  "generation": 2643,
+  "updated_at": "2026-12-19T20:01:34.574617+00:00",
   "next_id": 855,
   "records": [
     {
@@ -88229,6 +88229,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c88d8e3d8624a39f11fadee04e3add2ab7b537aa81cdb621d591730592d991a6": {
+      "sha256": "5bdbc58d14fea763c269ca1981eb1e602d34a8ded143b919793231f9d47ffb47",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 854,
+          "revision": 1,
+          "sha256": "cc7a36ccd79f65279bb79769e321669c938d2b8a657cbab2872e33b04daa09ab"
+        },
+        "editorial_sha256": "c2d3a6255b3a4f28a50c1c6870ed3604caf5baed97296f2f0171a8f2b866ca34"
+      }
     }
   },
   "migration": {
@@ -108299,6 +108311,26 @@
         "sha256": "88cfb456adc908e0b88f9b1d398f60044199b85eb7a5eef5a8fd2841e69a695d",
         "reviewed_at": "2026-12-19T18:48:00.065276+00:00",
         "operation_id": "muse-intake-20261219-agent-arena-trialreview-4690"
+      }
+    ],
+    "854:1": [
+      {
+        "reference": {
+          "id": 854,
+          "revision": 1,
+          "sha256": "cc7a36ccd79f65279bb79769e321669c938d2b8a657cbab2872e33b04daa09ab"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "A firsthand write-up describes a multi-agent visual reconstruction workflow, a validation example, and fragment placement counts.",
+            "evidence_sha256": "33b200a05770bb756bb2d44f7eb9446c7c8b8a1a5d0072dff0e9402e03d8a5e5"
+          }
+        },
+        "sha256": "c2d3a6255b3a4f28a50c1c6870ed3604caf5baed97296f2f0171a8f2b866ca34",
+        "reviewed_at": "2026-12-19T20:01:34.574617+00:00",
+        "operation_id": "c88d8e3d8624a39f11fadee04e3add2ab7b537aa81cdb621d591730592d991a6"
       }
     ]
   }
