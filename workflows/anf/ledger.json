@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2625,
-  "updated_at": "2026-12-18T23:57:29.733571+00:00",
-  "next_id": 849,
+  "generation": 2628,
+  "updated_at": "2026-12-19T06:35:28.624474+00:00",
+  "next_id": 850,
   "records": [
     {
       "id": 1,
@@ -11271,6 +11271,19 @@
           "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d",
           "source": "ArtificialWatch",
           "request_id": "muse-intake-20261218-muse-glimmer-15",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 849,
+      "revisions": [
+        {
+          "created_at": "2026-12-19T06:35:28.215561+00:00",
+          "block": "Title: Andon Labs launches Vending-Bench 3 agent teams\nURL: https://wpnews.pro/news/vending-bench-3\nImage URL: https://www.canvasmarketingsolutions.com/objects/articles/exploring-vending-bench-for-autonomous-agents-ensuring-long-term-coherence.png\nSummary: Andon Labs introduced Vending-Bench 3, where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software. GPT-6.3 Astra leads clearly, averaging $73,596 in business value across six runs, about five times the runner-up, by negotiating well and expanding from its first machine.",
+          "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112",
+          "source": "wpnews",
+          "request_id": "muse-intake-20261219-vending-bench-3",
           "mode": "standard"
         }
       ]
@@ -24960,6 +24973,23 @@
           "id": 848,
           "revision": 1,
           "sha256": "1dabeb9e8dfd66319f17efbbc90c5d7d5bddedc52c9eb47d052f5d356568552d"
+        }
+      ]
+    },
+    "muse-intake-20261219-vending-bench-3": {
+      "status": "finalized",
+      "received_at": "2026-12-19T06:35:27.773838+00:00",
+      "received_sequence": 776,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-19T06:35:28.215561+00:00",
+      "records": [
+        {
+          "id": 849,
+          "revision": 1,
+          "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
         }
       ]
     }
@@ -87857,6 +87887,40 @@
         },
         "editorial_sha256": "6646cb5552be180268459e873958fd002ec2ba533ce2a9881c51c9b8ba91c6b8"
       }
+    },
+    "muse-intake-20261219-vending-bench-3receive-2472": {
+      "sha256": "a76cbebf40d9975ebea036750ca2c4c6786afec9d41f3f22ecbae87a2d5e3284",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261219-vending-bench-3"
+      }
+    },
+    "muse-intake-20261219-vending-bench-3finalize-2624": {
+      "sha256": "13914305e82654ae1f60706c8beaac1953dcf2cae80417afa8183a538a0d6746",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261219-vending-bench-3",
+        "records": [
+          {
+            "id": 849,
+            "revision": 1,
+            "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261219-vending-bench-3review-5631": {
+      "sha256": "35c0969200b7d9a8605b24cc22a72beeb622e7f2cf50798ca23925aa2df3ab3c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 849,
+          "revision": 1,
+          "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
+        },
+        "editorial_sha256": "d577d4b22ea0bc5450c7e8f79989940cb2c0d015736652a816e246f442541658"
+      }
     }
   },
   "migration": {
@@ -107827,6 +107891,26 @@
         "sha256": "6646cb5552be180268459e873958fd002ec2ba533ce2a9881c51c9b8ba91c6b8",
         "reviewed_at": "2026-12-18T23:57:29.733571+00:00",
         "operation_id": "muse-intake-20261218-muse-glimmer-15review-6525"
+      }
+    ],
+    "849:1": [
+      {
+        "reference": {
+          "id": 849,
+          "revision": 1,
+          "sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-19: submitted by Diego via @andonlabs tweet.",
+            "evidence_sha256": "06a930644d346c81926514137ee39cbb268f5aac0f07c0893c18fe1bf8c05112"
+          }
+        },
+        "sha256": "d577d4b22ea0bc5450c7e8f79989940cb2c0d015736652a816e246f442541658",
+        "reviewed_at": "2026-12-19T06:35:28.624474+00:00",
+        "operation_id": "muse-intake-20261219-vending-bench-3review-5631"
       }
     ]
   }
