@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2632,
-  "updated_at": "2026-12-19T18:36:01.075846+00:00",
-  "next_id": 851,
+  "generation": 2633,
+  "updated_at": "2026-12-19T18:36:02.367237+00:00",
+  "next_id": 852,
   "records": [
     {
       "id": 1,
@@ -11297,6 +11297,19 @@
           "sha256": "a73a50cd57ec4ca52ed8d55129eb291789c62f286001421ffa88ad86224dc523",
           "source": "GlobalEye24",
           "request_id": "muse-intake-20261219-astra-book-page",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 851,
+      "revisions": [
+        {
+          "created_at": "2026-12-19T18:36:02.367237+00:00",
+          "block": "Title: Physicist credits GPT-6.3 Astra with proof of open quantum problem\nURL: https://hexagonmath.org/2612.03328v1\nImage URL: https://hexagonmath.org/social-card/2612.03328v1\nSummary: Physicist Isaac Kim says GPT-6.3 Astra found a proof for an open problem, the global Markov property of quantum Gibbs states. His paper says the model discovered the main proofs and wrote the first draft. Kim says he edited it heavily and checked the proofs. The paper is posted on Hexagon.",
+          "sha256": "91aee6fe329e455270b8f27b9bfee34f98b3569575cda7470b0d87bc57cef8b6",
+          "source": "Isaac Kim (via Hexagon)",
+          "request_id": "504fa1bf055cb927b721f87644685fabc9c0550e8f1f17dd62a74b09103dcf8e",
           "mode": "standard"
         }
       ]
@@ -25024,13 +25037,21 @@
       ]
     },
     "504fa1bf055cb927b721f87644685fabc9c0550e8f1f17dd62a74b09103dcf8e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-19T18:36:01.075846+00:00",
       "received_sequence": 778,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-19T18:36:02.367237+00:00",
+      "records": [
+        {
+          "id": 851,
+          "revision": 1,
+          "sha256": "91aee6fe329e455270b8f27b9bfee34f98b3569575cda7470b0d87bc57cef8b6"
+        }
+      ]
     }
   },
   "batches": {
@@ -88000,6 +88021,21 @@
       "result": {
         "status": "received",
         "request_id": "504fa1bf055cb927b721f87644685fabc9c0550e8f1f17dd62a74b09103dcf8e"
+      }
+    },
+    "61575307ced3dc79dbca00e20f16f117690fb6f3f72a9ba1112d3dd8344aef4c": {
+      "sha256": "22f2cb7fdc0772ed94ecf9bc256555e597d4944ccb355a884ef81a119b09bbac",
+      "result": {
+        "status": "finalized",
+        "request_id": "504fa1bf055cb927b721f87644685fabc9c0550e8f1f17dd62a74b09103dcf8e",
+        "records": [
+          {
+            "id": 851,
+            "revision": 1,
+            "sha256": "91aee6fe329e455270b8f27b9bfee34f98b3569575cda7470b0d87bc57cef8b6"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
