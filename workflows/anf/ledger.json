@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2649,
-  "updated_at": "2026-12-20T03:49:54.681437+00:00",
-  "next_id": 857,
+  "generation": 2652,
+  "updated_at": "2026-12-20T14:18:03.847233+00:00",
+  "next_id": 858,
   "records": [
     {
       "id": 1,
@@ -11375,6 +11375,19 @@
           "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c",
           "source": "AI Frontier Post",
           "request_id": "muse-intake-20261219-declaude-backlash",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 857,
+      "revisions": [
+        {
+          "created_at": "2026-12-20T14:18:03.443104+00:00",
+          "block": "Title: Atoosa Kasirzadeh writes guide to AI epistemic storm\nURL: https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm\nImage URL: https://www.comnews.ru/sites/default/files2019/styles/large/public/articles/2026-12/1-blindmenandelephant-imagesyntxaigptimage-1200x800.jpg?itok=0BEXF-tF\nSummary: Atoosa Kasirzadeh wrote Part I of a guide to navigating what she calls the AI epistemic storm in 2027. She warns researchers, journalists and the public may struggle to make sense of AI change from any single perspective. The guide urges seeing the whole picture and actively shaping what comes next.",
+          "sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea",
+          "source": "Atoosatopia",
+          "request_id": "muse-intake-20261220-epistemic-storm",
           "mode": "standard"
         }
       ]
@@ -25200,6 +25213,23 @@
           "id": 856,
           "revision": 1,
           "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
+        }
+      ]
+    },
+    "muse-intake-20261220-epistemic-storm": {
+      "status": "finalized",
+      "received_at": "2026-12-20T14:18:02.999482+00:00",
+      "received_sequence": 784,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-20T14:18:03.443104+00:00",
+      "records": [
+        {
+          "id": 857,
+          "revision": 1,
+          "sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea"
         }
       ]
     }
@@ -88369,6 +88399,40 @@
         },
         "editorial_sha256": "9c4fa9bfc8cf62ce8642e736411c527e874a3e63b7a329bd22c3ed7b766b4b21"
       }
+    },
+    "muse-intake-20261220-epistemic-stormreceive-9664": {
+      "sha256": "902f0556c7061c33ec4ceaaaf02104e5834c8391535450533b9a48fb33aa144e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261220-epistemic-storm"
+      }
+    },
+    "muse-intake-20261220-epistemic-stormfinalize-3081": {
+      "sha256": "f01cc3e2dda1a33ef763697c3d38350fd399167638ab1d8e7a398dd7a49a59e1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261220-epistemic-storm",
+        "records": [
+          {
+            "id": 857,
+            "revision": 1,
+            "sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261220-epistemic-stormreview-3085": {
+      "sha256": "04f5806aeb02f77df4dca0abd80a45dc653e44d3e09e37d0aed845dc24a14617",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 857,
+          "revision": 1,
+          "sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea"
+        },
+        "editorial_sha256": "94deb2bd3b7c51708cf6210f2a6202fa6448c941a817d032ef271c7177ec0b98"
+      }
     }
   },
   "migration": {
@@ -108499,6 +108563,26 @@
         "sha256": "9c4fa9bfc8cf62ce8642e736411c527e874a3e63b7a329bd22c3ed7b766b4b21",
         "reviewed_at": "2026-12-20T03:49:54.681437+00:00",
         "operation_id": "muse-intake-20261219-declaude-backlashreview-4525"
+      }
+    ],
+    "857:1": [
+      {
+        "reference": {
+          "id": 857,
+          "revision": 1,
+          "sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-20: submitted by Diego via @dr_atoosa tweet.",
+            "evidence_sha256": "28c4dfe6de0127bc0fc1391c9a287c6b6cf72ca031849a2fbb6c83c242c73eea"
+          }
+        },
+        "sha256": "94deb2bd3b7c51708cf6210f2a6202fa6448c941a817d032ef271c7177ec0b98",
+        "reviewed_at": "2026-12-20T14:18:03.847233+00:00",
+        "operation_id": "muse-intake-20261220-epistemic-stormreview-3085"
       }
     ]
   }
