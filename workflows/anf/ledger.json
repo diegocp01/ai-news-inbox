@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2660,
-  "updated_at": "2026-12-20T23:51:58.837309+00:00",
+  "generation": 2661,
+  "updated_at": "2026-12-20T23:52:00.272047+00:00",
   "next_id": 861,
   "records": [
     {
@@ -88613,6 +88613,18 @@
         ],
         "duplicates": []
       }
+    },
+    "68da8bf2cb234195a1e767a9f248621e3dd5806267de408af0d91edf324bec4f": {
+      "sha256": "33564a9026dca8f290be9296a34add1d06192a6fc00d6f29bad68386fde14386",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 860,
+          "revision": 1,
+          "sha256": "a834f90971a19dfde34df0cdd958ef40e0728e3376891eaf0703e4311906bec7"
+        },
+        "editorial_sha256": "9b34b1ec4e78ee2d504ebb465b1aea5446251abe7e7c82b1687a3f36c32d5eed"
+      }
     }
   },
   "migration": {
@@ -108803,6 +108815,26 @@
         "sha256": "da148793e27596fbd0ce3a4d53b4699279866fa76305db1751e2aa88ae1064b6",
         "reviewed_at": "2026-12-20T23:40:40.334124+00:00",
         "operation_id": "muse-intake-20261220-eim1-goal-driftreview-8544"
+      }
+    ],
+    "860:1": [
+      {
+        "reference": {
+          "id": 860,
+          "revision": 1,
+          "sha256": "a834f90971a19dfde34df0cdd958ef40e0728e3376891eaf0703e4311906bec7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Open-weights model release: NVIDIA's Nemotron-Labs Cascade-3 is a 30B MoE coding model with about 3B active parameters, described with parameter counts, weights and benchmark scores. Dec 2 DS rule: open source models are DS. NVIDIA open-weight precedents 248 and 605 are technical. NVIDIA is not one of the five flagship labs, and the model is specialized for coding, so no New AI Model prefix.",
+            "evidence_sha256": "f2f4775287d52176c399c931cb5c4d54373ec95d36bbfe61b9537caccc375dd6"
+          }
+        },
+        "sha256": "9b34b1ec4e78ee2d504ebb465b1aea5446251abe7e7c82b1687a3f36c32d5eed",
+        "reviewed_at": "2026-12-20T23:52:00.272047+00:00",
+        "operation_id": "68da8bf2cb234195a1e767a9f248621e3dd5806267de408af0d91edf324bec4f"
       }
     ]
   }
