@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2646,
-  "updated_at": "2026-12-20T01:50:18.631020+00:00",
-  "next_id": 856,
+  "generation": 2649,
+  "updated_at": "2026-12-20T03:49:54.681437+00:00",
+  "next_id": 857,
   "records": [
     {
       "id": 1,
@@ -11362,6 +11362,19 @@
           "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028",
           "source": "alphaXiv",
           "request_id": "muse-intake-20261219-bsd-rank-proof",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 856,
+      "revisions": [
+        {
+          "created_at": "2026-12-20T03:49:54.250074+00:00",
+          "block": "Title: Calls to declaude spread after Anthropic research limits\nURL: https://aifrontierpost.com/articles/declaude-backlash-lecun-musk-anthropic-pretraining-block-dec19/\nImage URL: https://50244918.fs1.hubspotusercontent-na1.net/hubfs/50244918/__hs-marketplace__/Claude%20800x800%20(1)-1.png\nSummary: Calls to declaude spread across the AI community after Anthropic said its next Opus model will block Claude help with LLM pretraining research. Yann LeCun told users it was time to declaude, and critics objected that Anthropic internal models face no such limits. Some users posted cancellations.",
+          "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c",
+          "source": "AI Frontier Post",
+          "request_id": "muse-intake-20261219-declaude-backlash",
           "mode": "standard"
         }
       ]
@@ -25170,6 +25183,23 @@
           "id": 855,
           "revision": 1,
           "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
+        }
+      ]
+    },
+    "muse-intake-20261219-declaude-backlash": {
+      "status": "finalized",
+      "received_at": "2026-12-20T03:49:53.780784+00:00",
+      "received_sequence": 783,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-20T03:49:54.250074+00:00",
+      "records": [
+        {
+          "id": 856,
+          "revision": 1,
+          "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
         }
       ]
     }
@@ -88305,6 +88335,40 @@
         },
         "editorial_sha256": "07174460da701e4796060902dafb1c4b0915546b0e1280500ce8892c6605cf27"
       }
+    },
+    "muse-intake-20261219-declaude-backlashreceive-1184": {
+      "sha256": "e22376cdd00199d797874e839a40fde38d46ff79e96699c5ad1349f6534e8d76",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261219-declaude-backlash"
+      }
+    },
+    "muse-intake-20261219-declaude-backlashfinalize-5472": {
+      "sha256": "6451e682f258b692149eaaa353a90963ea724915eb6cf14c0b9dc6f381e18292",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261219-declaude-backlash",
+        "records": [
+          {
+            "id": 856,
+            "revision": 1,
+            "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261219-declaude-backlashreview-4525": {
+      "sha256": "8514e6d2ebcf689a968b063b2f7f345bac19c8e9c02857f6f3e2098dd0cbd90a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 856,
+          "revision": 1,
+          "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
+        },
+        "editorial_sha256": "9c4fa9bfc8cf62ce8642e736411c527e874a3e63b7a329bd22c3ed7b766b4b21"
+      }
     }
   },
   "migration": {
@@ -108415,6 +108479,26 @@
         "sha256": "07174460da701e4796060902dafb1c4b0915546b0e1280500ce8892c6605cf27",
         "reviewed_at": "2026-12-20T01:50:18.631020+00:00",
         "operation_id": "muse-intake-20261219-bsd-rank-proofreview-0046"
+      }
+    ],
+    "856:1": [
+      {
+        "reference": {
+          "id": 856,
+          "revision": 1,
+          "sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-19: submitted by Diego via @Polymarket tweet.",
+            "evidence_sha256": "53415a10f8c0dfe1ea266ed0c4f1a04afdde346c69e5f852e6d4532e4832011c"
+          }
+        },
+        "sha256": "9c4fa9bfc8cf62ce8642e736411c527e874a3e63b7a329bd22c3ed7b766b4b21",
+        "reviewed_at": "2026-12-20T03:49:54.681437+00:00",
+        "operation_id": "muse-intake-20261219-declaude-backlashreview-4525"
       }
     ]
   }
