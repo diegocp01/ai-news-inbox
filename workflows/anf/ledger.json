@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2654,
-  "updated_at": "2026-12-20T14:18:34.994261+00:00",
+  "generation": 2655,
+  "updated_at": "2026-12-20T14:18:36.597411+00:00",
   "next_id": 859,
   "records": [
     {
@@ -88485,6 +88485,18 @@
         ],
         "duplicates": []
       }
+    },
+    "2e0329ba0ed63d564960c131fcdf2131c2f4da725303ae84f6111ab8f0d5fc64": {
+      "sha256": "1d7305fda4f79ded9a8a70c1de518e4a54b6c2d2ef4059bc13540d4180a58b35",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 858,
+          "revision": 1,
+          "sha256": "fd00637beab62de29b27a01395f0ee090cc6758807e8892e7fa0ca542c54b379"
+        },
+        "editorial_sha256": "59d2fe94bcc06b9ad8bb0ef425207ab8f64809da71a626c5986eed0cf88ba2c6"
+      }
     }
   },
   "migration": {
@@ -108635,6 +108647,26 @@
         "sha256": "94deb2bd3b7c51708cf6210f2a6202fa6448c941a817d032ef271c7177ec0b98",
         "reviewed_at": "2026-12-20T14:18:03.847233+00:00",
         "operation_id": "muse-intake-20261220-epistemic-stormreview-3085"
+      }
+    ],
+    "858:1": [
+      {
+        "reference": {
+          "id": 858,
+          "revision": 1,
+          "sha256": "fd00637beab62de29b27a01395f0ee090cc6758807e8892e7fa0ca542c54b379"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "ML research system: an autonomous agent that adapts LLMs to a domain expert's data, routing between supervised fine-tuning and automated prompt optimization, with a companion computer science paper (arXiv 2612.25603). The summary uses the ML-technical term fine-tuning, which precheck flags. Dec 2 DS rule: computer science papers and ML tooling are DS; AI is not the instrument for a result in another field here. Fine-tuning/ML-methods precedents 467 and 618 are technical. A research system, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "b5dcc9639f343e828834dca519363cb384167e28faf4ca2bd79a13392116fa9e"
+          }
+        },
+        "sha256": "59d2fe94bcc06b9ad8bb0ef425207ab8f64809da71a626c5986eed0cf88ba2c6",
+        "reviewed_at": "2026-12-20T14:18:36.597411+00:00",
+        "operation_id": "2e0329ba0ed63d564960c131fcdf2131c2f4da725303ae84f6111ab8f0d5fc64"
       }
     ]
   }
