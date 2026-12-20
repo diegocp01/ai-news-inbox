@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2643,
-  "updated_at": "2026-12-19T20:01:34.574617+00:00",
-  "next_id": 855,
+  "generation": 2646,
+  "updated_at": "2026-12-20T01:50:18.631020+00:00",
+  "next_id": 856,
   "records": [
     {
       "id": 1,
@@ -11349,6 +11349,19 @@
           "sha256": "cc7a36ccd79f65279bb79769e321669c938d2b8a657cbab2872e33b04daa09ab",
           "source": "Thijs Simonian",
           "request_id": "bf6f88cfa0971ff6234e887fb583b4f2318c32d3fdd3c66fbc8a1f58815e3fd5",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 855,
+      "revisions": [
+        {
+          "created_at": "2026-12-20T01:50:18.219589+00:00",
+          "block": "Title: OpenAI paper claims Birch Swinnerton-Dyer rank proof\nURL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture\nImage URL: https://formpdf.net/wp-content/uploads/2025/11/math-5020-the-arithmetic-of-elliptic-curves-lvaro-lozano-robledo-1024x870.jpg\nSummary: Sam Altman shared an OpenAI Math preprint claiming a proof of the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over the rationals. The paper claims the two ranks are equal for every such curve. Independent verification by the mathematical community is still pending from mathematicians.",
+          "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028",
+          "source": "alphaXiv",
+          "request_id": "muse-intake-20261219-bsd-rank-proof",
           "mode": "standard"
         }
       ]
@@ -25140,6 +25153,23 @@
           "id": 854,
           "revision": 1,
           "sha256": "cc7a36ccd79f65279bb79769e321669c938d2b8a657cbab2872e33b04daa09ab"
+        }
+      ]
+    },
+    "muse-intake-20261219-bsd-rank-proof": {
+      "status": "finalized",
+      "received_at": "2026-12-20T01:50:17.767534+00:00",
+      "received_sequence": 782,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-20T01:50:18.219589+00:00",
+      "records": [
+        {
+          "id": 855,
+          "revision": 1,
+          "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
         }
       ]
     }
@@ -88241,6 +88271,40 @@
         },
         "editorial_sha256": "c2d3a6255b3a4f28a50c1c6870ed3604caf5baed97296f2f0171a8f2b866ca34"
       }
+    },
+    "muse-intake-20261219-bsd-rank-proofreceive-8074": {
+      "sha256": "bd75c8e9be087e3239eb4bc453a8008436b37233b4e5f3d41459bbcd6289ab25",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261219-bsd-rank-proof"
+      }
+    },
+    "muse-intake-20261219-bsd-rank-prooffinalize-2649": {
+      "sha256": "31b66a87943dc225f693a9f9787f6726d8017dcb164468f28fa10ac3b3058050",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261219-bsd-rank-proof",
+        "records": [
+          {
+            "id": 855,
+            "revision": 1,
+            "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261219-bsd-rank-proofreview-0046": {
+      "sha256": "5b346f860a0cef51580d64885279ab74a19c2b428914ebb4d91a0e011db631e6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 855,
+          "revision": 1,
+          "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
+        },
+        "editorial_sha256": "07174460da701e4796060902dafb1c4b0915546b0e1280500ce8892c6605cf27"
+      }
     }
   },
   "migration": {
@@ -108331,6 +108395,26 @@
         "sha256": "c2d3a6255b3a4f28a50c1c6870ed3604caf5baed97296f2f0171a8f2b866ca34",
         "reviewed_at": "2026-12-19T20:01:34.574617+00:00",
         "operation_id": "c88d8e3d8624a39f11fadee04e3add2ab7b537aa81cdb621d591730592d991a6"
+      }
+    ],
+    "855:1": [
+      {
+        "reference": {
+          "id": 855,
+          "revision": 1,
+          "sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-19: submitted by Diego via @sama tweet.",
+            "evidence_sha256": "15a326c7888d5284f63d64393ee2233e614b45b4806430a4667c6c24aeb25028"
+          }
+        },
+        "sha256": "07174460da701e4796060902dafb1c4b0915546b0e1280500ce8892c6605cf27",
+        "reviewed_at": "2026-12-20T01:50:18.631020+00:00",
+        "operation_id": "muse-intake-20261219-bsd-rank-proofreview-0046"
       }
     ]
   }
