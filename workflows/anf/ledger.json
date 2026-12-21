@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2663,
-  "updated_at": "2026-12-21T00:36:10.523868+00:00",
+  "generation": 2664,
+  "updated_at": "2026-12-21T00:36:12.029262+00:00",
   "next_id": 862,
   "records": [
     {
@@ -88677,6 +88677,18 @@
         ],
         "duplicates": []
       }
+    },
+    "f399214505f3f9dd052b1576ffb8af0296b463bc78bfcd85847678f2d612c1fd": {
+      "sha256": "413085c016ecb311df4fc510849180345b757026a80769e66da608c8d510054c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 861,
+          "revision": 1,
+          "sha256": "e100263ff9b21eb4223f1ce0910ba3a77f5d817073f119a2c8935d6ecf5d50c2"
+        },
+        "editorial_sha256": "717fa569e776c0df0b2b17f4a9bddd8b32123fc1e12f0f591f98c2ce3465438c"
+      }
     }
   },
   "migration": {
@@ -108887,6 +108899,26 @@
         "sha256": "9b34b1ec4e78ee2d504ebb465b1aea5446251abe7e7c82b1687a3f36c32d5eed",
         "reviewed_at": "2026-12-20T23:52:00.272047+00:00",
         "operation_id": "68da8bf2cb234195a1e767a9f248621e3dd5806267de408af0d91edf324bec4f"
+      }
+    ],
+    "861:1": [
+      {
+        "reference": {
+          "id": 861,
+          "revision": 1,
+          "sha256": "e100263ff9b21eb4223f1ce0910ba3a77f5d817073f119a2c8935d6ecf5d50c2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Opinion essay by Microsoft CEO Satya Nadella on AI and cyber defense, written for a general audience in plain language. The summary avoids ML-technical, developer/API and security-internals terms; precheck flagged no DS terms. Policy and industry essays from executives are general; precedents 783, 588 and 857. An essay, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "15eb29b34aa078d0da98a0e68c8418618957d360a732b3791d962118cd4235a4"
+          }
+        },
+        "sha256": "717fa569e776c0df0b2b17f4a9bddd8b32123fc1e12f0f591f98c2ce3465438c",
+        "reviewed_at": "2026-12-21T00:36:12.029262+00:00",
+        "operation_id": "f399214505f3f9dd052b1576ffb8af0296b463bc78bfcd85847678f2d612c1fd"
       }
     ]
   }
