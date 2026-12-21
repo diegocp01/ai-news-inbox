@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2662,
-  "updated_at": "2026-12-21T00:36:08.955988+00:00",
-  "next_id": 861,
+  "generation": 2663,
+  "updated_at": "2026-12-21T00:36:10.523868+00:00",
+  "next_id": 862,
   "records": [
     {
       "id": 1,
@@ -11427,6 +11427,19 @@
           "sha256": "a834f90971a19dfde34df0cdd958ef40e0728e3376891eaf0703e4311906bec7",
           "source": "NVIDIA",
           "request_id": "234d37b583e9660a1190d3a1a9f60cc5d95d19a1e4cda597d4c836e2d46ac7e8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 861,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T00:36:10.523868+00:00",
+          "block": "Title: Satya Nadella calls for stronger, cheaper AI cyber defense\nURL: https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12\nImage URL: https://i.insider.com/6b00231773f126f9eccb8b02?width=1300&format=jpeg\nSummary: Microsoft CEO Satya Nadella wrote in an essay that AI has lowered the bar for cyberattacks. He says defenders should get trusted early access to advanced AI. He warns that each more powerful model could raise what businesses pay for defense. He proposes defense systems that mix models and are priced at the cost of compute.",
+          "sha256": "e100263ff9b21eb4223f1ce0910ba3a77f5d817073f119a2c8935d6ecf5d50c2",
+          "source": "Microsoft (via Business Insider)",
+          "request_id": "f198006a9bffb67a856b570b501c900bfee580ffb8bab2e040d0220a6de099b2",
           "mode": "standard"
         }
       ]
@@ -25324,13 +25337,21 @@
       ]
     },
     "f198006a9bffb67a856b570b501c900bfee580ffb8bab2e040d0220a6de099b2": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-21T00:36:08.955988+00:00",
       "received_sequence": 788,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T00:36:10.523868+00:00",
+      "records": [
+        {
+          "id": 861,
+          "revision": 1,
+          "sha256": "e100263ff9b21eb4223f1ce0910ba3a77f5d817073f119a2c8935d6ecf5d50c2"
+        }
+      ]
     }
   },
   "batches": {
@@ -88640,6 +88661,21 @@
       "result": {
         "status": "received",
         "request_id": "f198006a9bffb67a856b570b501c900bfee580ffb8bab2e040d0220a6de099b2"
+      }
+    },
+    "6979f5e6b73db3d5f53d40ae9ead7c1d582d8e7044bfb9bf4cd5ee87fccafa4a": {
+      "sha256": "af17c7cb2a8bb628f3851017f62a1e992c7cf37e21b7c1cb54a63718b066c627",
+      "result": {
+        "status": "finalized",
+        "request_id": "f198006a9bffb67a856b570b501c900bfee580ffb8bab2e040d0220a6de099b2",
+        "records": [
+          {
+            "id": 861,
+            "revision": 1,
+            "sha256": "e100263ff9b21eb4223f1ce0910ba3a77f5d817073f119a2c8935d6ecf5d50c2"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
