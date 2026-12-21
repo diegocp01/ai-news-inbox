@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2701,
-  "updated_at": "2026-12-21T23:54:45.677827+00:00",
+  "generation": 2702,
+  "updated_at": "2026-12-21T23:55:55.652172+00:00",
   "next_id": 874,
   "records": [
     {
@@ -90282,6 +90282,18 @@
         ],
         "duplicates": []
       }
+    },
+    "2ad967af4a45b5b70484178922c9088beeae86c4d9be5efa453fcb26dffb02a7": {
+      "sha256": "a87be52eb5c59ddbd7fb111541754e8814114418fff5d530fec6601f1ff8b52c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 873,
+          "revision": 1,
+          "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+        },
+        "editorial_sha256": "c3b1e3b3fdeae8a8abe216485037ca1fc7d4b087690aa32a56a650f8d430f623"
+      }
     }
   },
   "migration": {
@@ -110732,6 +110744,26 @@
         "sha256": "114b8d9a7eaf469465dfa4c8dd1263115f6ffe6a4b8247ae2c61ecd9d8c4b8ae",
         "reviewed_at": "2026-12-21T21:46:11.468380+00:00",
         "operation_id": "muse-intake-20261221-muse-shared-spacesreview-1930"
+      }
+    ],
+    "873:1": [
+      {
+        "reference": {
+          "id": 873,
+          "revision": 1,
+          "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Anthropic explains how the constitution informs alignment training and specifies human oversight during autonomous multi-agent work.",
+            "evidence_sha256": "eda185de9b1eab3605162d117980075f27709ecf22aad082faa41db5e503d58c"
+          }
+        },
+        "sha256": "c3b1e3b3fdeae8a8abe216485037ca1fc7d4b087690aa32a56a650f8d430f623",
+        "reviewed_at": "2026-12-21T23:55:55.652172+00:00",
+        "operation_id": "2ad967af4a45b5b70484178922c9088beeae86c4d9be5efa453fcb26dffb02a7"
       }
     ]
   }
