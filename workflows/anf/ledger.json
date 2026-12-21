@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2695,
-  "updated_at": "2026-12-21T21:35:09.649212+00:00",
+  "generation": 2696,
+  "updated_at": "2026-12-21T21:35:11.055003+00:00",
   "next_id": 872,
   "records": [
     {
@@ -90154,6 +90154,18 @@
         ],
         "duplicates": []
       }
+    },
+    "58444e01cb15236fc54d1786459f20e0a0e7fa2c9e96563f571f1b30cc607573": {
+      "sha256": "30b9d9c3e6494257afd0d3f622ea71c25f328c7bb6d90651791628e95758c0d0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 871,
+          "revision": 1,
+          "sha256": "4a00b7abba462544b06552aaeade775ec6ea223bdc82186ddd5a98706e61a1e4"
+        },
+        "editorial_sha256": "8711ab5df5e0a1ef5734b8913b652851a8d5b9d3f96618894ce1c40dde96a5df"
+      }
     }
   },
   "migration": {
@@ -110564,6 +110576,26 @@
         "sha256": "6821915ee596bcbde40adc94232e8c2eda850a3db55315fac3169e35744404c7",
         "reviewed_at": "2026-12-21T21:33:36.025269+00:00",
         "operation_id": "muse-intake-20261221-gpt62-cyber2review-6575"
+      }
+    ],
+    "871:1": [
+      {
+        "reference": {
+          "id": 871,
+          "revision": 1,
+          "sha256": "4a00b7abba462544b06552aaeade775ec6ea223bdc82186ddd5a98706e61a1e4"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Developer guidance: a playbook on Anthropic's developer blog (claude.dev, 'technical writing for people building with Claude') on prompting and using Claude Opus 5.6, with side-by-side comparisons against Opus 5.5 and notes for API users. Aimed at developers building with Claude; claude.dev precedent 688 is technical (technical_practice). A guide, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "c7323e0618b913e48a8088b51cd117da4d31614d4c96e74178dc5c99ee4dad57"
+          }
+        },
+        "sha256": "8711ab5df5e0a1ef5734b8913b652851a8d5b9d3f96618894ce1c40dde96a5df",
+        "reviewed_at": "2026-12-21T21:35:11.055003+00:00",
+        "operation_id": "58444e01cb15236fc54d1786459f20e0a0e7fa2c9e96563f571f1b30cc607573"
       }
     ]
   }
