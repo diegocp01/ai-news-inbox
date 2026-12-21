@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2686,
-  "updated_at": "2026-12-21T19:58:14.307181+00:00",
+  "generation": 2687,
+  "updated_at": "2026-12-21T19:58:15.687817+00:00",
   "next_id": 869,
   "records": [
     {
@@ -89962,6 +89962,18 @@
         ],
         "duplicates": []
       }
+    },
+    "875135aaa49770b3ed0234ceb224d7cd797ff98c0110a03c542750ee63eaeed6": {
+      "sha256": "ed0fd253cb1408c5c30f2ce62dcbb69dcee78a0e4ea772c2a5f5b35fb3ad2323",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 868,
+          "revision": 1,
+          "sha256": "4c2532e34ce4333d82d2d07664a5b61dd203c3a88d7e7f40144fba4e58304339"
+        },
+        "editorial_sha256": "30a72938f5fe0a02c507fdf22de57b4840b12e4e6e6800a2f1fdb3b494580b8d"
+      }
     }
   },
   "migration": {
@@ -110312,6 +110324,26 @@
         "sha256": "1bad67d0cdd5ff9c31b94319031ce41c8074c9fcb427a0e07995aca5141f043d",
         "reviewed_at": "2026-12-21T19:09:07.549780+00:00",
         "operation_id": "muse-intake-20261221-bots-slack2review-8051"
+      }
+    ],
+    "868:1": [
+      {
+        "reference": {
+          "id": 868,
+          "revision": 1,
+          "sha256": "4c2532e34ce4333d82d2d07664a5b61dd203c3a88d7e7f40144fba4e58304339"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: a new proprietary flagship Claude model release from Anthropic for coding, analysis and design, available across the Claude apps and all platforms. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. Non-DS flagship model tier from Anthropic, so the title takes the 'New AI Model: ' prefix, following precedent 377 (Claude Fable 5.2 and Mythos 5.2).",
+            "evidence_sha256": "9d73225b02bf7fbe9f88b7e33977930675801ef1037c1325fc0eaf3f19643b4d"
+          }
+        },
+        "sha256": "30a72938f5fe0a02c507fdf22de57b4840b12e4e6e6800a2f1fdb3b494580b8d",
+        "reviewed_at": "2026-12-21T19:58:15.687817+00:00",
+        "operation_id": "875135aaa49770b3ed0234ceb224d7cd797ff98c0110a03c542750ee63eaeed6"
       }
     ]
   }
