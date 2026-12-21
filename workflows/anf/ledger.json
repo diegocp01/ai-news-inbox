@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2679,
-  "updated_at": "2026-12-21T18:57:26.310595+00:00",
-  "next_id": 866,
+  "generation": 2680,
+  "updated_at": "2026-12-21T18:57:27.708355+00:00",
+  "next_id": 867,
   "records": [
     {
       "id": 1,
@@ -11492,6 +11492,19 @@
           "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c",
           "source": "Anthropic",
           "request_id": "deda0ebf382a257bc7db8034a4ceb1267797f558e3aad495c3806e1b917d91fa",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 866,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T18:57:27.708355+00:00",
+          "block": "Title: Google launches Antigravity mobile app on Android and iOS\nURL: https://antigravity.google/blog/antigravity-mobile/\nImage URL: https://antigravity.google/assets/image/blog/antigravity-mobile-wide.png?v=cd1bda78\nSummary: Google released an Antigravity mobile app for Android and iOS to manage coding agents. Users can start remote agents in Google's cloud without a laptop, or pair with Antigravity on desktop to review plans and code diffs. Notifications arrive when an agent needs input or finishes. The app is not available in the EEA, UK or Switzerland.",
+          "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88",
+          "source": "Google Antigravity",
+          "request_id": "75a93c666aa113e35565f92596cc7507c59bd4633414df429f26c549b9e06564",
           "mode": "standard"
         }
       ]
@@ -25462,13 +25475,21 @@
       ]
     },
     "75a93c666aa113e35565f92596cc7507c59bd4633414df429f26c549b9e06564": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-21T18:57:26.310595+00:00",
       "received_sequence": 792,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T18:57:27.708355+00:00",
+      "records": [
+        {
+          "id": 866,
+          "revision": 1,
+          "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+        }
+      ]
     }
   },
   "batches": {
@@ -89797,6 +89818,21 @@
       "result": {
         "status": "received",
         "request_id": "75a93c666aa113e35565f92596cc7507c59bd4633414df429f26c549b9e06564"
+      }
+    },
+    "fb705a26bd3c9fcc6ce80483b79f9acb533eb74e645543c0e96c8df7298fe1c6": {
+      "sha256": "90006670b1fa4cfbe73dbde42d596865da610c781d16662111a8b7a9474cf2c7",
+      "result": {
+        "status": "finalized",
+        "request_id": "75a93c666aa113e35565f92596cc7507c59bd4633414df429f26c549b9e06564",
+        "records": [
+          {
+            "id": 866,
+            "revision": 1,
+            "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
