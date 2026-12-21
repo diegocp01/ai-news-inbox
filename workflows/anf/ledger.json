@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2689,
-  "updated_at": "2026-12-21T21:28:28.506927+00:00",
+  "generation": 2690,
+  "updated_at": "2026-12-21T21:28:29.812126+00:00",
   "next_id": 870,
   "records": [
     {
@@ -90026,6 +90026,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ac472ea7df8b260ba8dc5120ca4ece2250b9a3e7702589a60c92a790825bf7fb": {
+      "sha256": "ceaf187ab12b956e54f1baa7b7d566e1a79d069d0b38ca30bd1148839dd772a9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 869,
+          "revision": 1,
+          "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+        },
+        "editorial_sha256": "f94976f25728601a821a46f0d1544d28be844f40d2110ea3af87541c2e3d1368"
+      }
     }
   },
   "migration": {
@@ -110396,6 +110408,26 @@
         "sha256": "30a72938f5fe0a02c507fdf22de57b4840b12e4e6e6800a2f1fdb3b494580b8d",
         "reviewed_at": "2026-12-21T19:58:15.687817+00:00",
         "operation_id": "875135aaa49770b3ed0234ceb224d7cd797ff98c0110a03c542750ee63eaeed6"
+      }
+    ],
+    "869:1": [
+      {
+        "reference": {
+          "id": 869,
+          "revision": 1,
+          "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: a consumer product feature launch for Meta's Muse personal agent. Muse Network lets people's Muses coordinate plans, and spaces can now be shared for collaboration. The item is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. A feature rollout, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "12311c5e65855d3b4babac149294b6ecf66350bbff387186698415464ec0dff3"
+          }
+        },
+        "sha256": "f94976f25728601a821a46f0d1544d28be844f40d2110ea3af87541c2e3d1368",
+        "reviewed_at": "2026-12-21T21:28:29.812126+00:00",
+        "operation_id": "ac472ea7df8b260ba8dc5120ca4ece2250b9a3e7702589a60c92a790825bf7fb"
       }
     ]
   }
