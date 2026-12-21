@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2680,
-  "updated_at": "2026-12-21T18:57:27.708355+00:00",
+  "generation": 2681,
+  "updated_at": "2026-12-21T18:57:29.175844+00:00",
   "next_id": 867,
   "records": [
     {
@@ -89834,6 +89834,18 @@
         ],
         "duplicates": []
       }
+    },
+    "cac8c963446426c0fe91df05211ad1d68beffc45dbc4318c279b3a785e6b30fe": {
+      "sha256": "6d8e6de9d8944424b3a323a2348d3ab3ed9bd85d2e4753055706fc49e62fb49b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 866,
+          "revision": 1,
+          "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+        },
+        "editorial_sha256": "daf5c89bd390aac61785c6c2e315c6b781bdeb38cb7b1d4212684fdf7e04d682"
+      }
     }
   },
   "migration": {
@@ -110144,6 +110156,26 @@
         "sha256": "2aecd6819e8049657948c75a41b713b59affa15687ed93d7191ac54787477c34",
         "reviewed_at": "2026-12-21T18:25:01.760906+00:00",
         "operation_id": "7f4c63ab0cbe0965768ae1c4769aa4f326336f82ada390d22d47fefff39956ec"
+      }
+    ],
+    "866:1": [
+      {
+        "reference": {
+          "id": 866,
+          "revision": 1,
+          "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Developer tool: a mobile app for Google Antigravity, an agent-first software development platform, for managing coding agents, reviewing plans and code diffs, and pairing with the desktop app or CLI. Antigravity precedent 433 is technical (developer_tool). A product feature rollout, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "97333814eaf02e3e8798ec7cc5250f12db700afba62cd5568c02289950ecf8e2"
+          }
+        },
+        "sha256": "daf5c89bd390aac61785c6c2e315c6b781bdeb38cb7b1d4212684fdf7e04d682",
+        "reviewed_at": "2026-12-21T18:57:29.175844+00:00",
+        "operation_id": "cac8c963446426c0fe91df05211ad1d68beffc45dbc4318c279b3a785e6b30fe"
       }
     ]
   }
