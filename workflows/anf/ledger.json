@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2677,
-  "updated_at": "2026-12-21T18:25:00.324095+00:00",
+  "generation": 2678,
+  "updated_at": "2026-12-21T18:25:01.760906+00:00",
   "next_id": 866,
   "records": [
     {
@@ -89770,6 +89770,18 @@
         ],
         "duplicates": []
       }
+    },
+    "7f4c63ab0cbe0965768ae1c4769aa4f326336f82ada390d22d47fefff39956ec": {
+      "sha256": "646e8faf23371f18d19f754431d390ea2814df36d75bf0c14b8444f248028476",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 865,
+          "revision": 1,
+          "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+        },
+        "editorial_sha256": "2aecd6819e8049657948c75a41b713b59affa15687ed93d7191ac54787477c34"
+      }
     }
   },
   "migration": {
@@ -110060,6 +110072,26 @@
         "sha256": "739840de840cf0092b348156d7949a5ce5528b9a70a77fa14e1800ec2cca3fee",
         "reviewed_at": "2026-12-21T15:50:31.011139+00:00",
         "operation_id": "muse-intake-20261221-gpt-ada-voyagerreview-6430"
+      }
+    ],
+    "865:1": [
+      {
+        "reference": {
+          "id": 865,
+          "revision": 1,
+          "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "AI safety research reports: Anthropic's technical reports on its alignment training methods and alignment evaluations, published with its Alignment Blog. The topic is model training and safety evaluation methodology aimed at researchers; Anthropic alignment-research precedents 285 and 710 are technical. Reports, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "186e76f1752eb71e37254cf80558ceae81620c1b559d92bffe7f676bb1cc8372"
+          }
+        },
+        "sha256": "2aecd6819e8049657948c75a41b713b59affa15687ed93d7191ac54787477c34",
+        "reviewed_at": "2026-12-21T18:25:01.760906+00:00",
+        "operation_id": "7f4c63ab0cbe0965768ae1c4769aa4f326336f82ada390d22d47fefff39956ec"
       }
     ]
   }
