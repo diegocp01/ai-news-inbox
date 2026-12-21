@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2676,
-  "updated_at": "2026-12-21T18:24:58.818182+00:00",
-  "next_id": 865,
+  "generation": 2677,
+  "updated_at": "2026-12-21T18:25:00.324095+00:00",
+  "next_id": 866,
   "records": [
     {
       "id": 1,
@@ -11479,6 +11479,19 @@
           "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261221-gpt-ada-voyager",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 865,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T18:25:00.324095+00:00",
+          "block": "Title: Anthropic publishes two reports on how it aligns Claude\nURL: https://www.anthropic.com/research/aligning-claude\nImage URL: https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg\nSummary: Anthropic published two reports on how it trains Claude to behave safely and honestly. One covers its alignment training methods as of December 2026. The other describes alignment evaluations, such as replaying internal sessions. Anthropic says models with better scores tended to be flagged less often for misbehavior. Its tests may miss subtle or rare failures.",
+          "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c",
+          "source": "Anthropic",
+          "request_id": "deda0ebf382a257bc7db8034a4ceb1267797f558e3aad495c3806e1b917d91fa",
           "mode": "standard"
         }
       ]
@@ -25432,13 +25445,21 @@
       ]
     },
     "deda0ebf382a257bc7db8034a4ceb1267797f558e3aad495c3806e1b917d91fa": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-21T18:24:58.818182+00:00",
       "received_sequence": 791,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T18:25:00.324095+00:00",
+      "records": [
+        {
+          "id": 865,
+          "revision": 1,
+          "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+        }
+      ]
     }
   },
   "batches": {
@@ -89733,6 +89754,21 @@
       "result": {
         "status": "received",
         "request_id": "deda0ebf382a257bc7db8034a4ceb1267797f558e3aad495c3806e1b917d91fa"
+      }
+    },
+    "9cf6bd966800f40cfa8c42585e58b30ddac91cf5dfe6ca2f802fe46944714fc5": {
+      "sha256": "e7a3f6031a90fb3b56ce808037b3a256cfc56c1e2cd7dab8d493bd7966f4cafd",
+      "result": {
+        "status": "finalized",
+        "request_id": "deda0ebf382a257bc7db8034a4ceb1267797f558e3aad495c3806e1b917d91fa",
+        "records": [
+          {
+            "id": 865,
+            "revision": 1,
+            "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
