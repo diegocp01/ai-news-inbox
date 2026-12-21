@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2690,
-  "updated_at": "2026-12-21T21:28:29.812126+00:00",
-  "next_id": 870,
+  "generation": 2693,
+  "updated_at": "2026-12-21T21:33:36.025269+00:00",
+  "next_id": 871,
   "records": [
     {
       "id": 1,
@@ -11544,6 +11544,19 @@
           "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558",
           "source": "Meta",
           "request_id": "014ede7add24af76e65de5cffdb1e65d4fdb434c1d4b5bb8e330e3d0e4b97680",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 870,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T21:33:35.618293+00:00",
+          "block": "Title: GPT-6.2 Cyber hits 82.7 percent on ExploitBench Plus\nURL: https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047\nImage URL: https://chainaiwire.com/wp-content/uploads/2026/12/gpt62-cyber-featured-1280x720-1.webp\nSummary: OpenAI introduced GPT-6.2 Cyber, its best model for finding exploits, writing patches and red teaming those fixes before release. It achieved arbitrary code execution in 82.7 percent of ExploitBench Plus cases. OpenAI is giving select Daybreak Red customers access, including through Amazon Bedrock, and expanding Daybreak Blue alpha.",
+          "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261221-gpt62-cyber2",
           "mode": "standard"
         }
       ]
@@ -25578,6 +25591,23 @@
           "id": 869,
           "revision": 1,
           "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+        }
+      ]
+    },
+    "muse-intake-20261221-gpt62-cyber2": {
+      "status": "finalized",
+      "received_at": "2026-12-21T21:33:35.199447+00:00",
+      "received_sequence": 796,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T21:33:35.618293+00:00",
+      "records": [
+        {
+          "id": 870,
+          "revision": 1,
+          "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
         }
       ]
     }
@@ -90038,6 +90068,40 @@
         },
         "editorial_sha256": "f94976f25728601a821a46f0d1544d28be844f40d2110ea3af87541c2e3d1368"
       }
+    },
+    "muse-intake-20261221-gpt62-cyber2receive-1461": {
+      "sha256": "942b899ded4690a57d914d9ab50051e82fbfe6cdd964fe6d3f8dc5e9c3d00d80",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261221-gpt62-cyber2"
+      }
+    },
+    "muse-intake-20261221-gpt62-cyber2finalize-6447": {
+      "sha256": "467ac4ff0d08adb8473d8acc1bb6834022c680498d7c1f5f23b4f047a858bedf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261221-gpt62-cyber2",
+        "records": [
+          {
+            "id": 870,
+            "revision": 1,
+            "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261221-gpt62-cyber2review-6575": {
+      "sha256": "3932ae0fdad81a5e05fd5a7229dc8282973407cb744834e04b4a0b8f67956dd3",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 870,
+          "revision": 1,
+          "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+        },
+        "editorial_sha256": "6821915ee596bcbde40adc94232e8c2eda850a3db55315fac3169e35744404c7"
+      }
     }
   },
   "migration": {
@@ -110428,6 +110492,26 @@
         "sha256": "f94976f25728601a821a46f0d1544d28be844f40d2110ea3af87541c2e3d1368",
         "reviewed_at": "2026-12-21T21:28:29.812126+00:00",
         "operation_id": "ac472ea7df8b260ba8dc5120ca4ece2250b9a3e7702589a60c92a790825bf7fb"
+      }
+    ],
+    "870:1": [
+      {
+        "reference": {
+          "id": 870,
+          "revision": 1,
+          "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135114759423078503; URL from Google title search first same-story article.",
+            "evidence_sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+          }
+        },
+        "sha256": "6821915ee596bcbde40adc94232e8c2eda850a3db55315fac3169e35744404c7",
+        "reviewed_at": "2026-12-21T21:33:36.025269+00:00",
+        "operation_id": "muse-intake-20261221-gpt62-cyber2review-6575"
       }
     ]
   }
