@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2688,
-  "updated_at": "2026-12-21T21:28:27.214859+00:00",
-  "next_id": 869,
+  "generation": 2689,
+  "updated_at": "2026-12-21T21:28:28.506927+00:00",
+  "next_id": 870,
   "records": [
     {
       "id": 1,
@@ -11531,6 +11531,19 @@
           "sha256": "4c2532e34ce4333d82d2d07664a5b61dd203c3a88d7e7f40144fba4e58304339",
           "source": "Anthropic",
           "request_id": "a18ca877d56e938d2e1c8309b0f625cd273e1486cbce81aae2ffd390f99ac0d0",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 869,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T21:28:28.506927+00:00",
+          "block": "Title: Meta introduces Muse Network for coordinating plans between Muses\nURL: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\nImage URL: https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200\nSummary: Meta introduced Muse Network, which lets a Muse coordinate plans with the Muses of people its user trusts. Meta says users choose who to connect with and what their Muse can share. Spaces built in Muse can now be shared for collaboration on planners, lists and trackers. Both features are starting to roll out.",
+          "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558",
+          "source": "Meta",
+          "request_id": "014ede7add24af76e65de5cffdb1e65d4fdb434c1d4b5bb8e330e3d0e4b97680",
           "mode": "standard"
         }
       ]
@@ -25552,13 +25565,21 @@
       ]
     },
     "014ede7add24af76e65de5cffdb1e65d4fdb434c1d4b5bb8e330e3d0e4b97680": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-21T21:28:27.214859+00:00",
       "received_sequence": 795,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T21:28:28.506927+00:00",
+      "records": [
+        {
+          "id": 869,
+          "revision": 1,
+          "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+        }
+      ]
     }
   },
   "batches": {
@@ -89989,6 +90010,21 @@
       "result": {
         "status": "received",
         "request_id": "014ede7add24af76e65de5cffdb1e65d4fdb434c1d4b5bb8e330e3d0e4b97680"
+      }
+    },
+    "6a5ab1fe79c55580f60bb65811d020fcef6a9243686d89fc12b9f0f5f41f6d47": {
+      "sha256": "e8eb4f81a85b4f15a634d473c25d8a6f629061fc116b856ac521b1ad6e8fcc22",
+      "result": {
+        "status": "finalized",
+        "request_id": "014ede7add24af76e65de5cffdb1e65d4fdb434c1d4b5bb8e330e3d0e4b97680",
+        "records": [
+          {
+            "id": 869,
+            "revision": 1,
+            "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
