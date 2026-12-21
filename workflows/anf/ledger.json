@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2672,
-  "updated_at": "2026-12-21T14:18:33.987920+00:00",
-  "next_id": 864,
+  "generation": 2675,
+  "updated_at": "2026-12-21T15:50:31.011139+00:00",
+  "next_id": 865,
   "records": [
     {
       "id": 1,
@@ -11466,6 +11466,19 @@
           "sha256": "c8b5865dc0b25f1ec06ca17c479d32a95946f15b0db1a526eb731ecded65e6fe",
           "source": "arXiv",
           "request_id": "b84005aee7137d676c6a1e18ccb9ae8ae1ef32560022d4b80bd22b96591fe7a9",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 864,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T15:50:30.543182+00:00",
+          "block": "Title: New AI Model: OpenAI Voyager gives partners GPT-Ada access\nURL: https://pulse2.com/openai-launches-voyager-program-to-give-partners-early-access-to-gpt-ada/\nImage URL: https://toolnavs.com/uploads/articles/openai-voyager-gpt-ada-20261221.jpg\nSummary: OpenAI launched Voyager, a program giving select companies and researchers access to emerging models, starting with GPT-Ada in Codex, the API and partner platforms. Early partners include AMD, Shopify, Higgsfield, Epic Games and Diode Computers. OpenAI says GPT-Ada has helped in chip design, kernel optimization, software engineering, games and physics.",
+          "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261221-gpt-ada-voyager",
           "mode": "standard"
         }
       ]
@@ -25398,6 +25411,23 @@
           "id": 863,
           "revision": 1,
           "sha256": "c8b5865dc0b25f1ec06ca17c479d32a95946f15b0db1a526eb731ecded65e6fe"
+        }
+      ]
+    },
+    "muse-intake-20261221-gpt-ada-voyager": {
+      "status": "finalized",
+      "received_at": "2026-12-21T15:50:30.050991+00:00",
+      "received_sequence": 790,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T15:50:30.543182+00:00",
+      "records": [
+        {
+          "id": 864,
+          "revision": 1,
+          "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
         }
       ]
     }
@@ -89654,6 +89684,40 @@
           "planned_from_head": "39c213a1a90d9084a4bddcb2d8434f8acb2d5ea4"
         }
       }
+    },
+    "muse-intake-20261221-gpt-ada-voyagerreceive-8832": {
+      "sha256": "c1eecdd4a0965634b2aa4ebc5b69032e4e88a5ffea2a6df30ec5c961d9e5cc52",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261221-gpt-ada-voyager"
+      }
+    },
+    "muse-intake-20261221-gpt-ada-voyagerfinalize-7103": {
+      "sha256": "6a6161a665dfa54b7b868d96d259d9f988642240692dba2b599fac94b2a55198",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261221-gpt-ada-voyager",
+        "records": [
+          {
+            "id": 864,
+            "revision": 1,
+            "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261221-gpt-ada-voyagerreview-6430": {
+      "sha256": "9b9f0e50b6bdfb8b12bcfeea16ec7922c9443c12dbf06d8fc0ac5ce290191b9c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 864,
+          "revision": 1,
+          "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+        },
+        "editorial_sha256": "739840de840cf0092b348156d7949a5ce5528b9a70a77fa14e1800ec2cca3fee"
+      }
     }
   },
   "migration": {
@@ -109924,6 +109988,26 @@
         "sha256": "5d0441cfe0b7d2eae7265bdc40b50037bfa30533a3467aa8652e0a324e4b2dc4",
         "reviewed_at": "2026-12-21T13:07:54.426515+00:00",
         "operation_id": "muse-backfill-20261221-863-6259"
+      }
+    ],
+    "864:1": [
+      {
+        "reference": {
+          "id": 864,
+          "revision": 1,
+          "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135014448427565210; URL from Google title search first same-story article.",
+            "evidence_sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+          }
+        },
+        "sha256": "739840de840cf0092b348156d7949a5ce5528b9a70a77fa14e1800ec2cca3fee",
+        "reviewed_at": "2026-12-21T15:50:31.011139+00:00",
+        "operation_id": "muse-intake-20261221-gpt-ada-voyagerreview-6430"
       }
     ]
   }
