@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2666,
-  "updated_at": "2026-12-21T12:04:27+00:00",
+  "generation": 2668,
+  "updated_at": "2026-12-21T13:07:54.426515+00:00",
   "next_id": 864,
   "records": [
     {
@@ -88764,6 +88764,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261221-862-8881": {
+      "sha256": "4447340db39d76973b17026b6dac9aac81106aa3d9b2e1273564a0ad26ce765c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 862,
+          "revision": 1,
+          "sha256": "5dba419455b76aea0d7e4bcb8d9f90c935353ebe1a189bc63be5a2d2f74b35ba"
+        },
+        "editorial_sha256": "47d1017027f1e0c1a308e1ac1b8e2d6aee27f15dcd8cd2cc937a780b26c6525c"
+      }
+    },
+    "muse-backfill-20261221-863-6259": {
+      "sha256": "7e787c576a099ede5b771bd9ea4071313f1bd25268137b76198a270319d80546",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 863,
+          "revision": 1,
+          "sha256": "c8b5865dc0b25f1ec06ca17c479d32a95946f15b0db1a526eb731ecded65e6fe"
+        },
+        "editorial_sha256": "5d0441cfe0b7d2eae7265bdc40b50037bfa30533a3467aa8652e0a324e4b2dc4"
+      }
     }
   },
   "migration": {
@@ -108994,6 +109018,46 @@
         "sha256": "717fa569e776c0df0b2b17f4a9bddd8b32123fc1e12f0f591f98c2ce3465438c",
         "reviewed_at": "2026-12-21T00:36:12.029262+00:00",
         "operation_id": "f399214505f3f9dd052b1576ffb8af0296b463bc78bfcd85847678f2d612c1fd"
+      }
+    ],
+    "862:1": [
+      {
+        "reference": {
+          "id": 862,
+          "revision": 1,
+          "sha256": "5dba419455b76aea0d7e4bcb8d9f90c935353ebe1a189bc63be5a2d2f74b35ba"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Liu and colleagues' Delta3R is an arXiv computer science paper estimating scene geometry and camera poses from streaming video using a fixed-size memory updated frame by frame, evaluated on a 119-scene benchmark. A CS paper is ds:true per the Dec 2 rule. muse-compile-backfill 2026-12-21: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5dba419455b76aea0d7e4bcb8d9f90c935353ebe1a189bc63be5a2d2f74b35ba"
+          }
+        },
+        "sha256": "47d1017027f1e0c1a308e1ac1b8e2d6aee27f15dcd8cd2cc937a780b26c6525c",
+        "reviewed_at": "2026-12-21T13:07:53.953567+00:00",
+        "operation_id": "muse-backfill-20261221-862-8881"
+      }
+    ],
+    "863:1": [
+      {
+        "reference": {
+          "id": 863,
+          "revision": 1,
+          "sha256": "c8b5865dc0b25f1ec06ca17c479d32a95946f15b0db1a526eb731ecded65e6fe"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Zhang and colleagues' PITA is an arXiv computer science paper handling image generation and visual questions directly in pixel space without a separate image encoder or decoder at inference. A CS paper is ds:true per the Dec 2 rule. muse-compile-backfill 2026-12-21: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "c8b5865dc0b25f1ec06ca17c479d32a95946f15b0db1a526eb731ecded65e6fe"
+          }
+        },
+        "sha256": "5d0441cfe0b7d2eae7265bdc40b50037bfa30533a3467aa8652e0a324e4b2dc4",
+        "reviewed_at": "2026-12-21T13:07:54.426515+00:00",
+        "operation_id": "muse-backfill-20261221-863-6259"
       }
     ]
   }
