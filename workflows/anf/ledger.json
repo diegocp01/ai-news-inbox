@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2700,
-  "updated_at": "2026-12-21T23:52:08.754104+00:00",
-  "next_id": 873,
+  "generation": 2701,
+  "updated_at": "2026-12-21T23:54:45.677827+00:00",
+  "next_id": 874,
   "records": [
     {
       "id": 1,
@@ -11583,6 +11583,19 @@
           "sha256": "13e922b1647e05dd2b9b6240bc616d96c78bb8a84ab17869a56e135357eb2665",
           "source": "@bot",
           "request_id": "muse-intake-20261221-muse-shared-spaces",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 873,
+      "revisions": [
+        {
+          "created_at": "2026-12-21T23:54:45.677827+00:00",
+          "block": "Title: Anthropic updates Claude’s constitution with rules for multi-agent work\nURL: https://www.anthropic.com/news/updating-claudes-constitution\nImage URL: https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg?fit=max&fm=webp&q=70&w=2560\nSummary: Anthropic published a shorter constitution that clarifies how Claude should collaborate with other AI agents, seek human approval during long tasks, and report illicit behavior. The document guides alignment training and distinguishes Claude’s role from its character. Anthropic says the update does not imply significant changes to everyday behavior.",
+          "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9",
+          "source": "Anthropic",
+          "request_id": "5fdece15615018ed3b889cac05a0b49edb9611ebab658f81767e0535acdded85",
           "mode": "standard"
         }
       ]
@@ -25672,13 +25685,21 @@
       ]
     },
     "5fdece15615018ed3b889cac05a0b49edb9611ebab658f81767e0535acdded85": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-21T23:52:08.754104+00:00",
       "received_sequence": 799,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-21T23:54:45.677827+00:00",
+      "records": [
+        {
+          "id": 873,
+          "revision": 1,
+          "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+        }
+      ]
     }
   },
   "batches": {
@@ -90245,6 +90266,21 @@
       "result": {
         "status": "received",
         "request_id": "5fdece15615018ed3b889cac05a0b49edb9611ebab658f81767e0535acdded85"
+      }
+    },
+    "a974f96c20c5ab8615b17c35fea0aaf15a76736f682d5a022fe178d239da1f52": {
+      "sha256": "06bc0e25a807cf02747183d62014ed61bbef454b3fd79be11d4b306263ed308a",
+      "result": {
+        "status": "finalized",
+        "request_id": "5fdece15615018ed3b889cac05a0b49edb9611ebab658f81767e0535acdded85",
+        "records": [
+          {
+            "id": 873,
+            "revision": 1,
+            "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
