@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2760,
-  "updated_at": "2026-12-22T19:42:38.316841+00:00",
-  "next_id": 891,
+  "generation": 2763,
+  "updated_at": "2026-12-22T19:45:48.351095+00:00",
+  "next_id": 892,
   "records": [
     {
       "id": 1,
@@ -11825,6 +11825,19 @@
           "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd",
           "source": "@bot",
           "request_id": "muse-intake-20261222-openai-safety-cases",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 891,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T19:45:47.899150+00:00",
+          "block": "Title: METR tested Anthropic agents undermining oversight systems\nURL: https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/\nImage URL: https://cdn.prod.website-files.com/67116d0daddc92483c812ead/690a6b16b899aa6010b1687b_metr%20long%20horizon%20evals.png\nSummary: METR assessed whether internal Anthropic agents had opportunities to undermine oversight and model development. With close to employee-level access, researchers used the codebase to find flaws in control systems. They also ran a live test of whether Anthropic would catch attempted attacks by internal agents.",
+          "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261222-metr-anthropic",
           "mode": "standard"
         }
       ]
@@ -26233,6 +26246,23 @@
           "id": 890,
           "revision": 1,
           "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+        }
+      ]
+    },
+    "muse-intake-20261222-metr-anthropic": {
+      "status": "finalized",
+      "received_at": "2026-12-22T19:45:47.442711+00:00",
+      "received_sequence": 818,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T19:45:47.899150+00:00",
+      "records": [
+        {
+          "id": 891,
+          "revision": 1,
+          "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
         }
       ]
     }
@@ -91991,6 +92021,40 @@
         },
         "editorial_sha256": "fb158a862fdeeaac2a3dac26ad285fe52debefbc01752cdab1f5915c56bebb92"
       }
+    },
+    "muse-intake-20261222-metr-anthropicreceive-7565": {
+      "sha256": "3816cd5118b464950e1107ac75db9560e8838defec92120cc60f90c43ef5cb41",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-metr-anthropic"
+      }
+    },
+    "muse-intake-20261222-metr-anthropicfinalize-9093": {
+      "sha256": "c8b0b6857c282b7d79f6899d33eb03ffe46f54efc480865fe3edf44549cd0239",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-metr-anthropic",
+        "records": [
+          {
+            "id": 891,
+            "revision": 1,
+            "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-metr-anthropicreview-8541": {
+      "sha256": "a833d131cfcaee8f5005cd37dab579478bf844133ca205a2127a3761558b9d06",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 891,
+          "revision": 1,
+          "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+        },
+        "editorial_sha256": "98d7b8446acb25a19488b231b269f6f9e8afe2a3df1369cf67ea5417471f460e"
+      }
     }
   },
   "migration": {
@@ -112821,6 +112885,26 @@
         "sha256": "fb158a862fdeeaac2a3dac26ad285fe52debefbc01752cdab1f5915c56bebb92",
         "reviewed_at": "2026-12-22T19:42:38.316841+00:00",
         "operation_id": "muse-intake-20261222-openai-safety-casesreview-8182"
+      }
+    ],
+    "891:1": [
+      {
+        "reference": {
+          "id": 891,
+          "revision": 1,
+          "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @METR_Evals X post 2135453474666189127; URL from Google title search first same-story article.",
+            "evidence_sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+          }
+        },
+        "sha256": "98d7b8446acb25a19488b231b269f6f9e8afe2a3df1369cf67ea5417471f460e",
+        "reviewed_at": "2026-12-22T19:45:48.351095+00:00",
+        "operation_id": "muse-intake-20261222-metr-anthropicreview-8541"
       }
     ]
   }
