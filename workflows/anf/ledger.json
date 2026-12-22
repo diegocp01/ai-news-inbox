@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2715,
-  "updated_at": "2026-12-22T03:30:19.527857+00:00",
-  "next_id": 877,
+  "generation": 2716,
+  "updated_at": "2026-12-22T03:30:21.087147+00:00",
+  "next_id": 878,
   "records": [
     {
       "id": 1,
@@ -11643,6 +11643,19 @@
           "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261221-kimi-k32-flash",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 877,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T03:30:21.087147+00:00",
+          "block": "Title: Vals AI agents build a 100-million-parameter language model by hand\nURL: https://vuink.com/post/inyf-d-dnv/research/hand-built-language-model\nImage URL: https://web.archive.org/web/20261221205139id_/https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif\nSummary: Vals AI reports that 200 GPT-Ada agents built a 100-million-parameter language model by hand, setting the weights without training. Vals AI says the model predicted Wikipedia text better than the PPMd compressor and a 2013 LSTM. It scored 28.4% on GSM8K and 39% on HumanEval. Vals AI says trained models still do far better at language.",
+          "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052",
+          "source": "Vals AI",
+          "request_id": "25155f9e2fbf7f340b8d41d524129efcc0e01c641e50c52e207ab71fa500ed4d",
           "mode": "standard"
         }
       ]
@@ -25817,13 +25830,21 @@
       ]
     },
     "25155f9e2fbf7f340b8d41d524129efcc0e01c641e50c52e207ab71fa500ed4d": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T03:30:19.527857+00:00",
       "received_sequence": 804,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T03:30:21.087147+00:00",
+      "records": [
+        {
+          "id": 877,
+          "revision": 1,
+          "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+        }
+      ]
     }
   },
   "batches": {
@@ -90556,6 +90577,21 @@
       "result": {
         "status": "received",
         "request_id": "25155f9e2fbf7f340b8d41d524129efcc0e01c641e50c52e207ab71fa500ed4d"
+      }
+    },
+    "c942ce2def7d623bcc1566f81f12d3639dd608e97a1883d409e807479582f384": {
+      "sha256": "a996fb0a5201ad854b5df0c0c7c94966b44097b6312d78269ba283403097e722",
+      "result": {
+        "status": "finalized",
+        "request_id": "25155f9e2fbf7f340b8d41d524129efcc0e01c641e50c52e207ab71fa500ed4d",
+        "records": [
+          {
+            "id": 877,
+            "revision": 1,
+            "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
