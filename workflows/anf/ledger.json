@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2745,
-  "updated_at": "2026-12-22T17:17:51.929197+00:00",
-  "next_id": 886,
+  "generation": 2748,
+  "updated_at": "2026-12-22T17:22:42.641174+00:00",
+  "next_id": 887,
   "records": [
     {
       "id": 1,
@@ -11760,6 +11760,19 @@
           "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077",
           "source": "Anthropic",
           "request_id": "5a8ff955cd795f577bf7097cd15b38acec17da7e7402dcc302a0b743f474f474",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 886,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T17:22:42.219349+00:00",
+          "block": "Title: Boris Cherny says software singularity has arrived\nURL: https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/\nImage URL: https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a10d40a2751238ea0648361_london-keynote.webp\nSummary: Boris Cherny, creator of Claude Code, says software is now faster to build than to plan, calling it the software singularity. AI writes nearly 100 percent of code at Anthropic, he said. One product engineer now does the work of 10 to 100 engineers from a few years ago.",
+          "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261222-cherny-singularity",
           "mode": "standard"
         }
       ]
@@ -26083,6 +26096,23 @@
           "id": 885,
           "revision": 1,
           "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+        }
+      ]
+    },
+    "muse-intake-20261222-cherny-singularity": {
+      "status": "finalized",
+      "received_at": "2026-12-22T17:22:41.782348+00:00",
+      "received_sequence": 813,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T17:22:42.219349+00:00",
+      "records": [
+        {
+          "id": 886,
+          "revision": 1,
+          "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
         }
       ]
     }
@@ -91671,6 +91701,40 @@
         },
         "editorial_sha256": "1933badeab548fe22a5bf53dabb946a01821f5116920e893a3981f343023c038"
       }
+    },
+    "muse-intake-20261222-cherny-singularityreceive-7207": {
+      "sha256": "0deece7aeada60240dacc2033d30a68a2a2e182ef68b48636bec070e502b56f8",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-cherny-singularity"
+      }
+    },
+    "muse-intake-20261222-cherny-singularityfinalize-6688": {
+      "sha256": "85746ff3ce615b7046a0d9e799030ff66019ed352b6b2c7d23f3761ef512be60",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-cherny-singularity",
+        "records": [
+          {
+            "id": 886,
+            "revision": 1,
+            "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-cherny-singularityreview-1993": {
+      "sha256": "ede1845eba054793bc564f869a66889cdaa44e4d3c7f05eed5ffbd9845ab975f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 886,
+          "revision": 1,
+          "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+        },
+        "editorial_sha256": "854b73e8b3c82ad1f2aefb7aa23f27c1176772c01b10f833a70fb69de0db67cb"
+      }
     }
   },
   "migration": {
@@ -112401,6 +112465,26 @@
         "sha256": "1933badeab548fe22a5bf53dabb946a01821f5116920e893a3981f343023c038",
         "reviewed_at": "2026-12-22T17:17:51.929197+00:00",
         "operation_id": "0369303d2f6c247300e74c5e93f7dd7c766b1d68b67e8345fb20eba4fcd744d1"
+      }
+    ],
+    "886:1": [
+      {
+        "reference": {
+          "id": 886,
+          "revision": 1,
+          "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @bcherny X post 2135160262756123032; URL from Google title search first same-story article.",
+            "evidence_sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+          }
+        },
+        "sha256": "854b73e8b3c82ad1f2aefb7aa23f27c1176772c01b10f833a70fb69de0db67cb",
+        "reviewed_at": "2026-12-22T17:22:42.641174+00:00",
+        "operation_id": "muse-intake-20261222-cherny-singularityreview-1993"
       }
     ]
   }
