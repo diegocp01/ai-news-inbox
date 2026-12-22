@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2748,
-  "updated_at": "2026-12-22T17:22:42.641174+00:00",
-  "next_id": 887,
+  "generation": 2751,
+  "updated_at": "2026-12-22T18:28:23.035997+00:00",
+  "next_id": 888,
   "records": [
     {
       "id": 1,
@@ -11773,6 +11773,19 @@
           "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261222-cherny-singularity",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 887,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T18:28:22.616479+00:00",
+          "block": "Title: Physicist describes using Claude to hunt dark matter\nURL: https://scalevise.com/resources/ben-safdi-claude-axion-dark-matter-search/\nImage URL: https://www.quantumdiaries.org/wp-content/uploads/2014/10/axions.jpg\nSummary: Professor Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate. Dark matter makes up most of the matter in the universe, yet scientists do not know what it is, Anthropic said in the guest post.",
+          "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-claude-dark-matter",
           "mode": "standard"
         }
       ]
@@ -26113,6 +26126,23 @@
           "id": 886,
           "revision": 1,
           "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+        }
+      ]
+    },
+    "muse-intake-20261222-claude-dark-matter": {
+      "status": "finalized",
+      "received_at": "2026-12-22T18:28:22.160990+00:00",
+      "received_sequence": 814,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T18:28:22.616479+00:00",
+      "records": [
+        {
+          "id": 887,
+          "revision": 1,
+          "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
         }
       ]
     }
@@ -91735,6 +91765,40 @@
         },
         "editorial_sha256": "854b73e8b3c82ad1f2aefb7aa23f27c1176772c01b10f833a70fb69de0db67cb"
       }
+    },
+    "muse-intake-20261222-claude-dark-matterreceive-5877": {
+      "sha256": "594366b9043379a6806c947a3c5d8694150aa96f90f94a21caa07342a2bf526c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-claude-dark-matter"
+      }
+    },
+    "muse-intake-20261222-claude-dark-matterfinalize-8836": {
+      "sha256": "0b6cfecb3d75533b3cb1b44cfc08becc13963dc49690b1e917d33eac441514ac",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-claude-dark-matter",
+        "records": [
+          {
+            "id": 887,
+            "revision": 1,
+            "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-claude-dark-matterreview-9269": {
+      "sha256": "29f3393915780be3cd3b589de41412ac03b46d475618471bb74098d4f509cee0",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 887,
+          "revision": 1,
+          "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+        },
+        "editorial_sha256": "3ca1b457409fef0e791865522e696e26723a50420d13ea6c5da2e56207464637"
+      }
     }
   },
   "migration": {
@@ -112485,6 +112549,26 @@
         "sha256": "854b73e8b3c82ad1f2aefb7aa23f27c1176772c01b10f833a70fb69de0db67cb",
         "reviewed_at": "2026-12-22T17:22:42.641174+00:00",
         "operation_id": "muse-intake-20261222-cherny-singularityreview-1993"
+      }
+    ],
+    "887:1": [
+      {
+        "reference": {
+          "id": 887,
+          "revision": 1,
+          "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI as instrument in physics, for general audience. muse-intake 2026-12-22: submitted by Diego via @AnthropicAI X post 2135433803820892562; URL from Google title search first same-story article.",
+            "evidence_sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+          }
+        },
+        "sha256": "3ca1b457409fef0e791865522e696e26723a50420d13ea6c5da2e56207464637",
+        "reviewed_at": "2026-12-22T18:28:23.035997+00:00",
+        "operation_id": "muse-intake-20261222-claude-dark-matterreview-9269"
       }
     ]
   }
