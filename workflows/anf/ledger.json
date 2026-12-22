@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2709,
-  "updated_at": "2026-12-22T01:36:56.322659+00:00",
-  "next_id": 875,
+  "generation": 2710,
+  "updated_at": "2026-12-22T01:36:57.896946+00:00",
+  "next_id": 876,
   "records": [
     {
       "id": 1,
@@ -11617,6 +11617,19 @@
           "sha256": "c42d614af13dc485b136ea8a2cc6f7d2108de48bdb3baeaa8d7cd33e2503f822",
           "source": "@askalphaxiv X post 2135132892875686168",
           "request_id": "muse-correct-20261221-874-ds",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 875,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T01:36:57.896946+00:00",
+          "block": "Title: Anthropic reports on its 14-day AI self-improvement speed limit\nURL: https://www.anthropic.com/news/piloting-a-speed-limit\nImage URL: https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg\nSummary: Anthropic says it piloted a 14-day waiting period in which a new model could be used for safety work but not to build more capable models. It estimates 0.3% of the model's usage went to such research, compared with about 12% for its previous frontier model. Anthropic calls it a small test under rules it wrote itself.",
+          "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282",
+          "source": "Anthropic",
+          "request_id": "65c66de81e28621465ef134362c3a35d7832833f2470ba5b6fa761f9bd6fd255",
           "mode": "standard"
         }
       ]
@@ -25757,13 +25770,21 @@
       ]
     },
     "65c66de81e28621465ef134362c3a35d7832833f2470ba5b6fa761f9bd6fd255": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T01:36:56.322659+00:00",
       "received_sequence": 802,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T01:36:57.896946+00:00",
+      "records": [
+        {
+          "id": 875,
+          "revision": 1,
+          "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+        }
+      ]
     }
   },
   "batches": {
@@ -90428,6 +90449,21 @@
       "result": {
         "status": "received",
         "request_id": "65c66de81e28621465ef134362c3a35d7832833f2470ba5b6fa761f9bd6fd255"
+      }
+    },
+    "e7bd848b0e5222bef7d9b8959bd79bcf86996d7e072ca6561536244885eb4ee8": {
+      "sha256": "ef09a945ad6d822a96d2ff189448e66dfba2593b5a5a57f937253147879b93da",
+      "result": {
+        "status": "finalized",
+        "request_id": "65c66de81e28621465ef134362c3a35d7832833f2470ba5b6fa761f9bd6fd255",
+        "records": [
+          {
+            "id": 875,
+            "revision": 1,
+            "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
