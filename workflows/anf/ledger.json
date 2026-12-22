@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2743,
-  "updated_at": "2026-12-22T17:17:48.335389+00:00",
-  "next_id": 885,
+  "generation": 2744,
+  "updated_at": "2026-12-22T17:17:50.308354+00:00",
+  "next_id": 886,
   "records": [
     {
       "id": 1,
@@ -11747,6 +11747,19 @@
           "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3",
           "source": "Mistral AI",
           "request_id": "6a4a1725f885879de47a265bb92a105fff4a0ddcd44f1cb92ebe8ef4a2e1606d",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 885,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T17:17:50.308354+00:00",
+          "block": "Title: Anthropic says internal Model 8 finished training on December 3\nURL: https://www.anthropic.com/news/piloting-a-speed-limit\nImage URL: https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg\nSummary: Anthropic says it finished training an internal model, Model 8, on December 3. In most tests, Model 8 was no more capable than Model 7, but slightly better at machine learning research. For 14 days, Model 8 could do safety work but not build more capable models. Anthropic calls the pilot a small first test.",
+          "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077",
+          "source": "Anthropic",
+          "request_id": "5a8ff955cd795f577bf7097cd15b38acec17da7e7402dcc302a0b743f474f474",
           "mode": "standard"
         }
       ]
@@ -26057,13 +26070,21 @@
       ]
     },
     "5a8ff955cd795f577bf7097cd15b38acec17da7e7402dcc302a0b743f474f474": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T17:17:48.335389+00:00",
       "received_sequence": 812,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T17:17:50.308354+00:00",
+      "records": [
+        {
+          "id": 885,
+          "revision": 1,
+          "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+        }
+      ]
     }
   },
   "batches": {
@@ -91622,6 +91643,21 @@
       "result": {
         "status": "received",
         "request_id": "5a8ff955cd795f577bf7097cd15b38acec17da7e7402dcc302a0b743f474f474"
+      }
+    },
+    "6ca8d112493beb91c2e36aa87784d8a248d1634ee6ca5ad177ae1f66cf8dad65": {
+      "sha256": "7bf73caaff2cecf28af8af5dfb033cb274dab43ded2c17fdda1b7da104430c2c",
+      "result": {
+        "status": "finalized",
+        "request_id": "5a8ff955cd795f577bf7097cd15b38acec17da7e7402dcc302a0b743f474f474",
+        "records": [
+          {
+            "id": 885,
+            "revision": 1,
+            "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
