@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2740,
-  "updated_at": "2026-12-22T17:10:57.260993+00:00",
-  "next_id": 884,
+  "generation": 2741,
+  "updated_at": "2026-12-22T17:10:59.096665+00:00",
+  "next_id": 885,
   "records": [
     {
       "id": 1,
@@ -11734,6 +11734,19 @@
           "sha256": "92b324cb77388e8a1604ed81c3967f36ec9bcadbd002419f84cb90847221305a",
           "source": "Anthropic",
           "request_id": "dd8764a456ac491343d51a4950f2449b5cb155cafad6f9c1ba37459fcfab8be0",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 884,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T17:10:59.096665+00:00",
+          "block": "Title: Mistral launches Discovery team for open AI science research\nURL: https://web.archive.org/web/20261222162603/https://mistral.ai/news/mistral-discovery/\nImage URL: https://ecosistemastartup.com/wp-content/uploads/2026/12/mistral-discovery-ia-cientifica-1200x675.jpg\nSummary: Mistral announced Mistral Discovery, a team of scientists, AI researchers and engineers. Mistral says the team will research with scientists inside and outside the company and shape open models and tools for science. The team has a dozen scientists and partners including CNRS, INRIA and CERN. Mistral says it releases its methods and datasets openly.",
+          "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3",
+          "source": "Mistral AI",
+          "request_id": "6a4a1725f885879de47a265bb92a105fff4a0ddcd44f1cb92ebe8ef4a2e1606d",
           "mode": "standard"
         }
       ]
@@ -26027,13 +26040,21 @@
       ]
     },
     "6a4a1725f885879de47a265bb92a105fff4a0ddcd44f1cb92ebe8ef4a2e1606d": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T17:10:57.260993+00:00",
       "received_sequence": 811,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T17:10:59.096665+00:00",
+      "records": [
+        {
+          "id": 884,
+          "revision": 1,
+          "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+        }
+      ]
     }
   },
   "batches": {
@@ -91558,6 +91579,21 @@
       "result": {
         "status": "received",
         "request_id": "6a4a1725f885879de47a265bb92a105fff4a0ddcd44f1cb92ebe8ef4a2e1606d"
+      }
+    },
+    "f03e05dfaea170108f4b9f649212a8942b0a49a34ea888d0a36e6c7a297b3247": {
+      "sha256": "b9de51680529dab0d1c19c6c5a37f788065be89e564e1837826090ab866064fc",
+      "result": {
+        "status": "finalized",
+        "request_id": "6a4a1725f885879de47a265bb92a105fff4a0ddcd44f1cb92ebe8ef4a2e1606d",
+        "records": [
+          {
+            "id": 884,
+            "revision": 1,
+            "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
