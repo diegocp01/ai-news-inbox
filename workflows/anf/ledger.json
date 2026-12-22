@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2751,
-  "updated_at": "2026-12-22T18:28:23.035997+00:00",
-  "next_id": 888,
+  "generation": 2754,
+  "updated_at": "2026-12-22T18:46:34.187702+00:00",
+  "next_id": 889,
   "records": [
     {
       "id": 1,
@@ -11786,6 +11786,19 @@
           "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c",
           "source": "@bot",
           "request_id": "muse-intake-20261222-claude-dark-matter",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 888,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T18:46:33.770082+00:00",
+          "block": "Title: Grok Bot can now join iMessage group chats\nURL: https://thegrokbotguide.com/grok-bot-on-your-phone/\nImage URL: https://www.technostation.com/wp-content/uploads/2024/03/X-Rolls-Out-AI-Chatbot-Grok-696x399.jpg\nSummary: Grok Bot can now join iMessage group chats with friends, the company said. Users can also text their Bot directly in iMessage. The group chat launch brings the assistant into shared Apple messaging threads, where people already talk with contacts and groups every single day together.",
+          "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-grok-group-chats",
           "mode": "standard"
         }
       ]
@@ -26143,6 +26156,23 @@
           "id": 887,
           "revision": 1,
           "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+        }
+      ]
+    },
+    "muse-intake-20261222-grok-group-chats": {
+      "status": "finalized",
+      "received_at": "2026-12-22T18:46:33.328318+00:00",
+      "received_sequence": 815,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T18:46:33.770082+00:00",
+      "records": [
+        {
+          "id": 888,
+          "revision": 1,
+          "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
         }
       ]
     }
@@ -91799,6 +91829,40 @@
         },
         "editorial_sha256": "3ca1b457409fef0e791865522e696e26723a50420d13ea6c5da2e56207464637"
       }
+    },
+    "muse-intake-20261222-grok-group-chatsreceive-4681": {
+      "sha256": "2fb2904cb892db121d271549f38433f93e99ed35bf36aafd37002add4f41dbd1",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-grok-group-chats"
+      }
+    },
+    "muse-intake-20261222-grok-group-chatsfinalize-7161": {
+      "sha256": "ce0ece658c774b152ef37c0788ca1d6cb5c1008b9314b362c515a55f6c72dea1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-grok-group-chats",
+        "records": [
+          {
+            "id": 888,
+            "revision": 1,
+            "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-grok-group-chatsreview-8494": {
+      "sha256": "691de4c0eb32dcffb6ae69f2d4adc05fdadad68299df3ee1467a0ed5c4359b5c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 888,
+          "revision": 1,
+          "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+        },
+        "editorial_sha256": "c83878ff4f9c0dd57c1e8d18e9389dd4b404e3edd3e802e194da2badfda81bf7"
+      }
     }
   },
   "migration": {
@@ -112569,6 +112633,26 @@
         "sha256": "3ca1b457409fef0e791865522e696e26723a50420d13ea6c5da2e56207464637",
         "reviewed_at": "2026-12-22T18:28:23.035997+00:00",
         "operation_id": "muse-intake-20261222-claude-dark-matterreview-9269"
+      }
+    ],
+    "888:1": [
+      {
+        "reference": {
+          "id": 888,
+          "revision": 1,
+          "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135437161763844393; URL from Google title search first same-story article.",
+            "evidence_sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+          }
+        },
+        "sha256": "c83878ff4f9c0dd57c1e8d18e9389dd4b404e3edd3e802e194da2badfda81bf7",
+        "reviewed_at": "2026-12-22T18:46:34.187702+00:00",
+        "operation_id": "muse-intake-20261222-grok-group-chatsreview-8494"
       }
     ]
   }
