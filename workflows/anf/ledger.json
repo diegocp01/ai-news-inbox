@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2728,
-  "updated_at": "2026-12-22T15:53:20.910871+00:00",
-  "next_id": 880,
+  "generation": 2729,
+  "updated_at": "2026-12-22T15:53:22.669615+00:00",
+  "next_id": 881,
   "records": [
     {
       "id": 1,
@@ -11682,6 +11682,19 @@
           "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f",
           "source": "World Labs",
           "request_id": "ebb456943b411a0cbc2c40af19988e5d54c682370b597016009070d930fae37f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 880,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T15:53:22.669615+00:00",
+          "block": "Title: SpaceX aims to cap Starship flight with unprecedented rocket recovery\nURL: https://kathmandupost.com/science-technology/2026/12/22/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery\nImage URL: https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/IX3YCNY4TROIZNJTAD7FV3WJ3U-1797936681.jpg\nSummary: Reuters reports that SpaceX's Starship was in orbit on Tuesday, nearing a planned return to its Texas launch tower. Its booster was caught at the same tower on Monday. Reuters says catching the ship too would be the first full recovery of an orbital-class spacecraft. The ship's return was still ahead on Tuesday morning.",
+          "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00",
+          "source": "Reuters",
+          "request_id": "2f87b692beefb97e4369c26d8c27a47bb97b96553c63cf67dd69a38c0cb721da",
           "mode": "standard"
         }
       ]
@@ -25907,13 +25920,21 @@
       ]
     },
     "2f87b692beefb97e4369c26d8c27a47bb97b96553c63cf67dd69a38c0cb721da": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T15:53:20.910871+00:00",
       "received_sequence": 807,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T15:53:22.669615+00:00",
+      "records": [
+        {
+          "id": 880,
+          "revision": 1,
+          "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+        }
+      ]
     }
   },
   "batches": {
@@ -91302,6 +91323,21 @@
       "result": {
         "status": "received",
         "request_id": "2f87b692beefb97e4369c26d8c27a47bb97b96553c63cf67dd69a38c0cb721da"
+      }
+    },
+    "bdefd6bb43e06a519b1b1f95b77f0978d0db210ef0dae1c622ac7ea382566663": {
+      "sha256": "a1907da69b33dc0e45d119c54f6a2a4ad82a8b8e5cddebdbdc2230b6b23da0f1",
+      "result": {
+        "status": "finalized",
+        "request_id": "2f87b692beefb97e4369c26d8c27a47bb97b96553c63cf67dd69a38c0cb721da",
+        "records": [
+          {
+            "id": 880,
+            "revision": 1,
+            "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
