@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2716,
-  "updated_at": "2026-12-22T03:30:21.087147+00:00",
+  "generation": 2717,
+  "updated_at": "2026-12-22T03:30:22.568982+00:00",
   "next_id": 878,
   "records": [
     {
@@ -90593,6 +90593,18 @@
         ],
         "duplicates": []
       }
+    },
+    "a930b1a78d00240fe59c68eb1f79c7e926e297ba3c5691551af5b0eebaa43743": {
+      "sha256": "0b620fe4a866e4b16aaf66ad9400c44fbaffa1a61d99ae633f3153c21c55e762",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 877,
+          "revision": 1,
+          "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+        },
+        "editorial_sha256": "ecacc3fd2ce1b92ccf954ac861038e5a8616eb7a0f062b777d6a144aa2fd0630"
+      }
     }
   },
   "migration": {
@@ -111143,6 +111155,26 @@
         "sha256": "f2daaad518680a69e6b02d5d2696f454549a28b254f08a8bba139174b4830347",
         "reviewed_at": "2026-12-22T03:11:55.058116+00:00",
         "operation_id": "muse-intake-20261221-kimi-k32-flashreview-6792"
+      }
+    ],
+    "877:1": [
+      {
+        "reference": {
+          "id": 877,
+          "revision": 1,
+          "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "ML research result: Vals AI reports 200 GPT-Ada agents hand-built a 100-million-parameter transformer without training, with results on enwik8 bits per byte, GSM8K and HumanEval. The story relies on ML-technical terms (parameters, weights, training, benchmark scores), and the DS lint flags 'weights'. A Vals AI research report, not a flagship model release, so no New AI Model prefix.",
+            "evidence_sha256": "f37a9253091689de4e2d237cfa55366296ee88c24298a7c24aab48b6491d4b55"
+          }
+        },
+        "sha256": "ecacc3fd2ce1b92ccf954ac861038e5a8616eb7a0f062b777d6a144aa2fd0630",
+        "reviewed_at": "2026-12-22T03:30:22.568982+00:00",
+        "operation_id": "a930b1a78d00240fe59c68eb1f79c7e926e297ba3c5691551af5b0eebaa43743"
       }
     ]
   }
