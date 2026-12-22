@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2757,
-  "updated_at": "2026-12-22T19:07:19.829448+00:00",
-  "next_id": 890,
+  "generation": 2760,
+  "updated_at": "2026-12-22T19:42:38.316841+00:00",
+  "next_id": 891,
   "records": [
     {
       "id": 1,
@@ -11812,6 +11812,19 @@
           "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b",
           "source": "@bot",
           "request_id": "muse-intake-20261222-jarvis-case",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 890,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T19:42:37.880799+00:00",
+          "block": "Title: OpenAI requires safety cases for inference research\nURL: \nImage URL: https://www.engadget.com/img/gallery/fired-openai-safety-researchers-dispute-their-dismissals-in-open-letter/intro-1791534127.jpg\nSummary: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for controlling risk from new workloads and capabilities. OpenAI shared a redacted safety case from its most recent frontier reinforcement learning training run to invite discussion.",
+          "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-openai-safety-cases",
           "mode": "standard"
         }
       ]
@@ -26203,6 +26216,23 @@
           "id": 889,
           "revision": 1,
           "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+        }
+      ]
+    },
+    "muse-intake-20261222-openai-safety-cases": {
+      "status": "finalized",
+      "received_at": "2026-12-22T19:42:37.429073+00:00",
+      "received_sequence": 817,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T19:42:37.880799+00:00",
+      "records": [
+        {
+          "id": 890,
+          "revision": 1,
+          "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
         }
       ]
     }
@@ -91927,6 +91957,40 @@
         },
         "editorial_sha256": "3fcef4a876f50301581fe2e5c54ef57a8f7e6c416d5689b8d514f81fcab519c7"
       }
+    },
+    "muse-intake-20261222-openai-safety-casesreceive-0578": {
+      "sha256": "2bba94699238ae2a2e4cde1e1f9998e7340d4f980d02b4e866988b349703d518",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-openai-safety-cases"
+      }
+    },
+    "muse-intake-20261222-openai-safety-casesfinalize-5340": {
+      "sha256": "1770a7152ec6dc6243b6045518f2dd7ffd34939f0307a685c7ee184f4364cd10",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-openai-safety-cases",
+        "records": [
+          {
+            "id": 890,
+            "revision": 1,
+            "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-openai-safety-casesreview-8182": {
+      "sha256": "5a83b94cb5edba62dd6706c5c960b73abec86cd75e81c40b66d16a4dc672937c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 890,
+          "revision": 1,
+          "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+        },
+        "editorial_sha256": "fb158a862fdeeaac2a3dac26ad285fe52debefbc01752cdab1f5915c56bebb92"
+      }
     }
   },
   "migration": {
@@ -112737,6 +112801,26 @@
         "sha256": "3fcef4a876f50301581fe2e5c54ef57a8f7e6c416d5689b8d514f81fcab519c7",
         "reviewed_at": "2026-12-22T19:07:19.829448+00:00",
         "operation_id": "muse-intake-20261222-jarvis-casereview-3489"
+      }
+    ],
+    "890:1": [
+      {
+        "reference": {
+          "id": 890,
+          "revision": 1,
+          "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135455971493441626; no same-story article found, empty URL.",
+            "evidence_sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+          }
+        },
+        "sha256": "fb158a862fdeeaac2a3dac26ad285fe52debefbc01752cdab1f5915c56bebb92",
+        "reviewed_at": "2026-12-22T19:42:38.316841+00:00",
+        "operation_id": "muse-intake-20261222-openai-safety-casesreview-8182"
       }
     ]
   }
