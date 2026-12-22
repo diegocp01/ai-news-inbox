@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2741,
-  "updated_at": "2026-12-22T17:10:59.096665+00:00",
+  "generation": 2742,
+  "updated_at": "2026-12-22T17:11:00.645435+00:00",
   "next_id": 885,
   "records": [
     {
@@ -91595,6 +91595,18 @@
         ],
         "duplicates": []
       }
+    },
+    "3ee637c3661fbece8c52b36e420afd02f7557fe08d915b07daeb2dd3abf2f2d8": {
+      "sha256": "5345f6758e5f90e5fe712cb90f3d091753e6b515df594f8ec3a7aff023385b20",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 884,
+          "revision": 1,
+          "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+        },
+        "editorial_sha256": "df8514ea1f24c52e70ea92edae1eae226987775deaf36f779dda18eb31a68214"
+      }
     }
   },
   "migration": {
@@ -112285,6 +112297,26 @@
         "sha256": "5ad273865ca1f6754588f0c6faca9df63121a4cdfa4b2cabf5b952f8559041ad",
         "reviewed_at": "2026-12-22T16:38:22.170736+00:00",
         "operation_id": "eb82e4784013dcaec798af34cd968e00f64905f2db562668d4b021e90d94eb58"
+      }
+    ],
+    "884:1": [
+      {
+        "reference": {
+          "id": 884,
+          "revision": 1,
+          "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Mistral launched Mistral Discovery, a research team for AI-assisted science, described in plain language. AI is the instrument for scientific research, which the Dec 2 boundary treats as general, and the summary uses no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none). A research team launch from Mistral, not a flagship-lab model tier, so no prefix.",
+            "evidence_sha256": "847f1d868b48bb06a526fd10b652e15f74ff03d0c9c1774c02bf23a859a085b1"
+          }
+        },
+        "sha256": "df8514ea1f24c52e70ea92edae1eae226987775deaf36f779dda18eb31a68214",
+        "reviewed_at": "2026-12-22T17:11:00.645435+00:00",
+        "operation_id": "3ee637c3661fbece8c52b36e420afd02f7557fe08d915b07daeb2dd3abf2f2d8"
       }
     ]
   }
