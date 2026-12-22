@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2723,
-  "updated_at": "2026-12-22T03:43:59.350145+00:00",
+  "generation": 2724,
+  "updated_at": "2026-12-22T13:01:51.006491+00:00",
   "next_id": 880,
   "records": [
     {
@@ -43019,9 +43019,243 @@
       },
       "acknowledged_at": "2026-12-21T14:18:33.987920+00:00",
       "checkpoint_after": 863
+    },
+    "dae4201bed0e2b33689ec66e": {
+      "batch_id": "dae4201bed0e2b33689ec66e",
+      "status": "prepared",
+      "checkpoint_before": 863,
+      "prepared_at": "2026-12-22T13:01:51.006491+00:00",
+      "intake_cutoff": 806,
+      "records": [
+        {
+          "id": 864,
+          "revision": 1,
+          "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+        },
+        {
+          "id": 865,
+          "revision": 1,
+          "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+        },
+        {
+          "id": 866,
+          "revision": 1,
+          "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+        },
+        {
+          "id": 867,
+          "revision": 1,
+          "sha256": "f9129eb44756e0e7c073b9a60859b57a4cd7a5d83972539dcb8b3056383d1d32"
+        },
+        {
+          "id": 868,
+          "revision": 1,
+          "sha256": "4c2532e34ce4333d82d2d07664a5b61dd203c3a88d7e7f40144fba4e58304339"
+        },
+        {
+          "id": 869,
+          "revision": 1,
+          "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+        },
+        {
+          "id": 870,
+          "revision": 1,
+          "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+        },
+        {
+          "id": 871,
+          "revision": 1,
+          "sha256": "4a00b7abba462544b06552aaeade775ec6ea223bdc82186ddd5a98706e61a1e4"
+        },
+        {
+          "id": 872,
+          "revision": 1,
+          "sha256": "13e922b1647e05dd2b9b6240bc616d96c78bb8a84ab17869a56e135357eb2665"
+        },
+        {
+          "id": 873,
+          "revision": 1,
+          "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+        },
+        {
+          "id": 874,
+          "revision": 2,
+          "sha256": "c42d614af13dc485b136ea8a2cc6f7d2108de48bdb3baeaa8d7cd33e2503f822"
+        },
+        {
+          "id": 875,
+          "revision": 1,
+          "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+        },
+        {
+          "id": 876,
+          "revision": 1,
+          "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+        },
+        {
+          "id": 877,
+          "revision": 1,
+          "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+        },
+        {
+          "id": 878,
+          "revision": 1,
+          "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+        },
+        {
+          "id": 879,
+          "revision": 1,
+          "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+        }
+      ],
+      "first_id": 864,
+      "last_id": 879,
+      "count": 16,
+      "txt_path": "workflows/anf/batches/dae4201bed0e2b33689ec66e.txt",
+      "json_path": "workflows/anf/batches/dae4201bed0e2b33689ec66e.json",
+      "txt_sha256": "84124ea74c368148d1ddd8ec7b0f5a67eb83da191d7802dd6535323798073f5e",
+      "json_sha256": "11bd7e766627d8b3534973ec05f89970b93ca37dcd831c41505eff9810944656",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135014448427565210; URL from Google title search first same-story article.",
+            "evidence_sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "AI safety research reports: Anthropic's technical reports on its alignment training methods and alignment evaluations, published with its Alignment Blog. The topic is model training and safety evaluation methodology aimed at researchers; Anthropic alignment-research precedents 285 and 710 are technical. Reports, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "186e76f1752eb71e37254cf80558ceae81620c1b559d92bffe7f676bb1cc8372"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Developer tool: a mobile app for Google Antigravity, an agent-first software development platform, for managing coding agents, reviewing plans and code diffs, and pairing with the desktop app or CLI. Antigravity precedent 433 is technical (developer_tool). A product feature rollout, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "97333814eaf02e3e8798ec7cc5250f12db700afba62cd5568c02289950ecf8e2"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-21: submitted by Diego via @bot X post 2135075913108783477; URL from Google title search first same-story article.",
+            "evidence_sha256": "f9129eb44756e0e7c073b9a60859b57a4cd7a5d83972539dcb8b3056383d1d32"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: a new proprietary flagship Claude model release from Anthropic for coding, analysis and design, available across the Claude apps and all platforms. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. Non-DS flagship model tier from Anthropic, so the title takes the 'New AI Model: ' prefix, following precedent 377 (Claude Fable 5.2 and Mythos 5.2).",
+            "evidence_sha256": "9d73225b02bf7fbe9f88b7e33977930675801ef1037c1325fc0eaf3f19643b4d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: a consumer product feature launch for Meta's Muse personal agent. Muse Network lets people's Muses coordinate plans, and spaces can now be shared for collaboration. The item is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. A feature rollout, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "12311c5e65855d3b4babac149294b6ecf66350bbff387186698415464ec0dff3"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135114759423078503; URL from Google title search first same-story article.",
+            "evidence_sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Developer guidance: a playbook on Anthropic's developer blog (claude.dev, 'technical writing for people building with Claude') on prompting and using Claude Opus 5.6, with side-by-side comparisons against Opus 5.5 and notes for API users. Aimed at developers building with Claude; claude.dev precedent 688 is technical (technical_practice). A guide, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "c7323e0618b913e48a8088b51cd117da4d31614d4c96e74178dc5c99ee4dad57"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-21: submitted by Diego via @Muse X post 2135118114207547806; URL from Google title search first same-story article.",
+            "evidence_sha256": "13e922b1647e05dd2b9b6240bc616d96c78bb8a84ab17869a56e135357eb2665"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Anthropic explains how the constitution informs alignment training and specifies human oversight during autonomous multi-agent work.",
+            "evidence_sha256": "eda185de9b1eab3605162d117980075f27709ecf22aad082faa41db5e503d58c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical: Diego directed ds:true Dec 21; autoresearch hill climbing and open source research harness for technical audience. muse-correct 2026-12-21: audience changed general to technical per Diego; block unchanged.",
+            "evidence_sha256": "c42d614af13dc485b136ea8a2cc6f7d2108de48bdb3baeaa8d7cd33e2503f822"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: an AI governance and safety policy story. Anthropic reports results from its 14-day pilot waiting period on using a new internal model for capabilities research, shared for other labs and policymakers. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. AI policy precedents 788 and 665 are general. A policy pilot report, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "312baccd1ab26d8b8e2cc5e3105e0c5449c16160fe1fa9dff308abf72cefe8db"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @Kimi_Moonshot X post 2135195945151471724; URL from Google title search first same-story article, kimi.ai blocked.",
+            "evidence_sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "ML research result: Vals AI reports 200 GPT-Ada agents hand-built a 100-million-parameter transformer without training, with results on enwik8 bits per byte, GSM8K and HumanEval. The story relies on ML-technical terms (parameters, weights, training, benchmark scores), and the DS lint flags 'weights'. A Vals AI research report, not a flagship model release, so no New AI Model prefix.",
+            "evidence_sha256": "f37a9253091689de4e2d237cfa55366296ee88c24298a7c24aab48b6491d4b55"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @ClaudeDevs X post 2135133028045173113; URL from Google title search first same-story article.",
+            "evidence_sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: World Labs shared research on Martel, a model that generates persistent 3D worlds from a single image. The summary is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms, and the DS lint finds none. A research post about a 3D world generator from World Labs, not a flagship-lab model tier, and a 3D/world generation model, so no New AI Model prefix.",
+            "evidence_sha256": "d144d9be697564cdf1cc30fb4470c0ab97000d6472311a807341cc30306ae972"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-22T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "dae4201bed0e2b33689ec66e",
   "replacement_batch": null,
   "checkpoint": 863,
   "checkpoint_history": [
@@ -90732,6 +90966,247 @@
           "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
         },
         "editorial_sha256": "a9e3b6a2010cf8b23b4ed38616af323828ac98a9e8f2457b1a2fcb31f961ce8e"
+      }
+    },
+    "muse-compile-20261222-1301-7764": {
+      "sha256": "723ddd707d2b1549fa57a2c547c77b43a9e202dee0e886beb1ba3cefa89c7ef7",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "dae4201bed0e2b33689ec66e",
+          "status": "prepared",
+          "checkpoint_before": 863,
+          "prepared_at": "2026-12-22T13:01:51.006491+00:00",
+          "intake_cutoff": 806,
+          "records": [
+            {
+              "id": 864,
+              "revision": 1,
+              "sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+            },
+            {
+              "id": 865,
+              "revision": 1,
+              "sha256": "b9b24ebc67a7bca674aef98085befacfe23babd420f171e99a0de8d5a03c082c"
+            },
+            {
+              "id": 866,
+              "revision": 1,
+              "sha256": "f9a27fe29ad5bca721b5adc6a06fb786ce4d82ee0712f4ec516f43504a130c88"
+            },
+            {
+              "id": 867,
+              "revision": 1,
+              "sha256": "f9129eb44756e0e7c073b9a60859b57a4cd7a5d83972539dcb8b3056383d1d32"
+            },
+            {
+              "id": 868,
+              "revision": 1,
+              "sha256": "4c2532e34ce4333d82d2d07664a5b61dd203c3a88d7e7f40144fba4e58304339"
+            },
+            {
+              "id": 869,
+              "revision": 1,
+              "sha256": "b668de1523f7be44942e8bcfbec70474752e908692f4a66350965f21e9e7d558"
+            },
+            {
+              "id": 870,
+              "revision": 1,
+              "sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+            },
+            {
+              "id": 871,
+              "revision": 1,
+              "sha256": "4a00b7abba462544b06552aaeade775ec6ea223bdc82186ddd5a98706e61a1e4"
+            },
+            {
+              "id": 872,
+              "revision": 1,
+              "sha256": "13e922b1647e05dd2b9b6240bc616d96c78bb8a84ab17869a56e135357eb2665"
+            },
+            {
+              "id": 873,
+              "revision": 1,
+              "sha256": "3c34cee3f382abba1b3076af231ea0ad002898facb95290f867b53b24dea67c9"
+            },
+            {
+              "id": 874,
+              "revision": 2,
+              "sha256": "c42d614af13dc485b136ea8a2cc6f7d2108de48bdb3baeaa8d7cd33e2503f822"
+            },
+            {
+              "id": 875,
+              "revision": 1,
+              "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+            },
+            {
+              "id": 876,
+              "revision": 1,
+              "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+            },
+            {
+              "id": 877,
+              "revision": 1,
+              "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+            },
+            {
+              "id": 878,
+              "revision": 1,
+              "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+            },
+            {
+              "id": 879,
+              "revision": 1,
+              "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+            }
+          ],
+          "first_id": 864,
+          "last_id": 879,
+          "count": 16,
+          "txt_path": "workflows/anf/batches/dae4201bed0e2b33689ec66e.txt",
+          "json_path": "workflows/anf/batches/dae4201bed0e2b33689ec66e.json",
+          "txt_sha256": "84124ea74c368148d1ddd8ec7b0f5a67eb83da191d7802dd6535323798073f5e",
+          "json_sha256": "11bd7e766627d8b3534973ec05f89970b93ca37dcd831c41505eff9810944656",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135014448427565210; URL from Google title search first same-story article.",
+                "evidence_sha256": "21608890fb03bb59a42321409d2d13a3e4253adf605de27454f85a21f73cccd9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "AI safety research reports: Anthropic's technical reports on its alignment training methods and alignment evaluations, published with its Alignment Blog. The topic is model training and safety evaluation methodology aimed at researchers; Anthropic alignment-research precedents 285 and 710 are technical. Reports, not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "186e76f1752eb71e37254cf80558ceae81620c1b559d92bffe7f676bb1cc8372"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "developer_tool",
+                "rationale": "Developer tool: a mobile app for Google Antigravity, an agent-first software development platform, for managing coding agents, reviewing plans and code diffs, and pairing with the desktop app or CLI. Antigravity precedent 433 is technical (developer_tool). A product feature rollout, not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "97333814eaf02e3e8798ec7cc5250f12db700afba62cd5568c02289950ecf8e2"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-21: submitted by Diego via @bot X post 2135075913108783477; URL from Google title search first same-story article.",
+                "evidence_sha256": "f9129eb44756e0e7c073b9a60859b57a4cd7a5d83972539dcb8b3056383d1d32"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not DS: a new proprietary flagship Claude model release from Anthropic for coding, analysis and design, available across the Claude apps and all platforms. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. Non-DS flagship model tier from Anthropic, so the title takes the 'New AI Model: ' prefix, following precedent 377 (Claude Fable 5.2 and Mythos 5.2).",
+                "evidence_sha256": "9d73225b02bf7fbe9f88b7e33977930675801ef1037c1325fc0eaf3f19643b4d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not DS: a consumer product feature launch for Meta's Muse personal agent. Muse Network lets people's Muses coordinate plans, and spaces can now be shared for collaboration. The item is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. A feature rollout, not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "12311c5e65855d3b4babac149294b6ecf66350bbff387186698415464ec0dff3"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @OpenAI X post 2135114759423078503; URL from Google title search first same-story article.",
+                "evidence_sha256": "5ef66c0193f247f3c93162a9b45d3a062fbfe5c0c4c93f56edd78fd507ecc2ac"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "technical_practice",
+                "rationale": "Developer guidance: a playbook on Anthropic's developer blog (claude.dev, 'technical writing for people building with Claude') on prompting and using Claude Opus 5.6, with side-by-side comparisons against Opus 5.5 and notes for API users. Aimed at developers building with Claude; claude.dev precedent 688 is technical (technical_practice). A guide, not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "c7323e0618b913e48a8088b51cd117da4d31614d4c96e74178dc5c99ee4dad57"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product rollout for general audience. muse-intake 2026-12-21: submitted by Diego via @Muse X post 2135118114207547806; URL from Google title search first same-story article.",
+                "evidence_sha256": "13e922b1647e05dd2b9b6240bc616d96c78bb8a84ab17869a56e135357eb2665"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "technical_practice",
+                "rationale": "Anthropic explains how the constitution informs alignment training and specifies human oversight during autonomous multi-agent work.",
+                "evidence_sha256": "eda185de9b1eab3605162d117980075f27709ecf22aad082faa41db5e503d58c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical: Diego directed ds:true Dec 21; autoresearch hill climbing and open source research harness for technical audience. muse-correct 2026-12-21: audience changed general to technical per Diego; block unchanged.",
+                "evidence_sha256": "c42d614af13dc485b136ea8a2cc6f7d2108de48bdb3baeaa8d7cd33e2503f822"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not DS: an AI governance and safety policy story. Anthropic reports results from its 14-day pilot waiting period on using a new internal model for capabilities research, shared for other labs and policymakers. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. AI policy precedents 788 and 665 are general. A policy pilot report, not a model release, so no New AI Model prefix.",
+                "evidence_sha256": "312baccd1ab26d8b8e2cc5e3105e0c5449c16160fe1fa9dff308abf72cefe8db"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @Kimi_Moonshot X post 2135195945151471724; URL from Google title search first same-story article, kimi.ai blocked.",
+                "evidence_sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "ML research result: Vals AI reports 200 GPT-Ada agents hand-built a 100-million-parameter transformer without training, with results on enwik8 bits per byte, GSM8K and HumanEval. The story relies on ML-technical terms (parameters, weights, training, benchmark scores), and the DS lint flags 'weights'. A Vals AI research report, not a flagship model release, so no New AI Model prefix.",
+                "evidence_sha256": "f37a9253091689de4e2d237cfa55366296ee88c24298a7c24aab48b6491d4b55"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @ClaudeDevs X post 2135133028045173113; URL from Google title search first same-story article.",
+                "evidence_sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: World Labs shared research on Martel, a model that generates persistent 3D worlds from a single image. The summary is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms, and the DS lint finds none. A research post about a 3D world generator from World Labs, not a flagship-lab model tier, and a 3D/world generation model, so no New AI Model prefix.",
+                "evidence_sha256": "d144d9be697564cdf1cc30fb4470c0ab97000d6472311a807341cc30306ae972"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-22T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
