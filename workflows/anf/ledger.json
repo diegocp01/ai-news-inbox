@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2730,
-  "updated_at": "2026-12-22T15:53:24.363373+00:00",
-  "next_id": 881,
+  "generation": 2733,
+  "updated_at": "2026-12-22T16:06:13.787075+00:00",
+  "next_id": 882,
   "records": [
     {
       "id": 1,
@@ -11695,6 +11695,19 @@
           "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00",
           "source": "Reuters",
           "request_id": "2f87b692beefb97e4369c26d8c27a47bb97b96553c63cf67dd69a38c0cb721da",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 881,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T16:06:13.374202+00:00",
+          "block": "Title: Physicists present AI-built de Sitter model in M theory\nURL: https://siliconpost.tech/articles/openai-gpt-ada-physics-preprints/\nImage URL: https://scitechdaily.com/images/de-Sitter-Universe-Holography.jpg\nSummary: G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba presented an explicit de Sitter model in M theory developed with a frontier OpenAI model. They find a metastable de Sitter minimum at large radius, with cosmological constant about 7 times 10 to the minus 35. They supply Python code and Lean verification.",
+          "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-de-sitter",
           "mode": "standard"
         }
       ]
@@ -25933,6 +25946,23 @@
           "id": 880,
           "revision": 1,
           "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+        }
+      ]
+    },
+    "muse-intake-20261222-de-sitter": {
+      "status": "finalized",
+      "received_at": "2026-12-22T16:06:12.939479+00:00",
+      "received_sequence": 808,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T16:06:13.374202+00:00",
+      "records": [
+        {
+          "id": 881,
+          "revision": 1,
+          "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
         }
       ]
     }
@@ -91351,6 +91381,40 @@
         },
         "editorial_sha256": "92418740848c190ed94931ca62db0e4a30b40300dab466446dc5cd83200f01c1"
       }
+    },
+    "muse-intake-20261222-de-sitterreceive-9478": {
+      "sha256": "3366f40c073589ee498e59e59050a98b1cacca905d03aa4881f7e710e4b57622",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-de-sitter"
+      }
+    },
+    "muse-intake-20261222-de-sitterfinalize-1093": {
+      "sha256": "29fdecf92e2433bccbe3a6c1fa0c3e58f5c72edd513b309a934b2ff9beaa6f68",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-de-sitter",
+        "records": [
+          {
+            "id": 881,
+            "revision": 1,
+            "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-de-sitterreview-4879": {
+      "sha256": "cc9ae3a80992e4fa5d8961bec28e5ec82a1d9cbbd8dd98a697ceee1153d8bf33",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 881,
+          "revision": 1,
+          "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+        },
+        "editorial_sha256": "13cbc432adf66b7dcfb8d5f3893c39e4185889248c599d8e6972164d942fa6e5"
+      }
     }
   },
   "migration": {
@@ -111981,6 +112045,26 @@
         "sha256": "92418740848c190ed94931ca62db0e4a30b40300dab466446dc5cd83200f01c1",
         "reviewed_at": "2026-12-22T15:53:24.363373+00:00",
         "operation_id": "c5d2dc5bf263436b89fcb427e90ae90af6ee4a2aece6992f085ed812f771876d"
+      }
+    ],
+    "881:1": [
+      {
+        "reference": {
+          "id": 881,
+          "revision": 1,
+          "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI as instrument producing a physics result, audience follows the field of the result. muse-intake 2026-12-22: submitted by Diego via arXiv 2612.30255; URL from Google title search first same-story article.",
+            "evidence_sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+          }
+        },
+        "sha256": "13cbc432adf66b7dcfb8d5f3893c39e4185889248c599d8e6972164d942fa6e5",
+        "reviewed_at": "2026-12-22T16:06:13.787075+00:00",
+        "operation_id": "muse-intake-20261222-de-sitterreview-4879"
       }
     ]
   }
