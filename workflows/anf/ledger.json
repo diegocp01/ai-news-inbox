@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2711,
-  "updated_at": "2026-12-22T01:36:59.407764+00:00",
-  "next_id": 876,
+  "generation": 2714,
+  "updated_at": "2026-12-22T03:11:55.058116+00:00",
+  "next_id": 877,
   "records": [
     {
       "id": 1,
@@ -11630,6 +11630,19 @@
           "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282",
           "source": "Anthropic",
           "request_id": "65c66de81e28621465ef134362c3a35d7832833f2470ba5b6fa761f9bd6fd255",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 876,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T03:11:54.630857+00:00",
+          "block": "Title: Moonshot introduces Kimi K3.2 Flash for everyday work\nURL: https://digialps.com/kimi-k3-2-flash-price-1m-context-weights-pending/\nImage URL: https://www.thewirechina.com/wp-content/uploads/2026/08/KIMI-scaled.jpg\nSummary: Moonshot introduced Kimi K3.2 Flash, its first Flash model for everyday work, built for speed and cost efficiency. It has 1M context and native image and video inputs. It is rolling out across Kimi Work, Kimi Code, Kimi.ai and the Kimi app. API pricing is $0.30 per million input tokens.",
+          "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261221-kimi-k32-flash",
           "mode": "standard"
         }
       ]
@@ -25783,6 +25796,23 @@
           "id": 875,
           "revision": 1,
           "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+        }
+      ]
+    },
+    "muse-intake-20261221-kimi-k32-flash": {
+      "status": "finalized",
+      "received_at": "2026-12-22T03:11:54.164118+00:00",
+      "received_sequence": 803,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T03:11:54.630857+00:00",
+      "records": [
+        {
+          "id": 876,
+          "revision": 1,
+          "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
         }
       ]
     }
@@ -90477,6 +90507,40 @@
         },
         "editorial_sha256": "241ee6d7983f0d736c1aee0951c755d128c8c62e580dd9f57f728efc15995b40"
       }
+    },
+    "muse-intake-20261221-kimi-k32-flashreceive-6193": {
+      "sha256": "79c652f4e4327508014e15707821d4c9f86814fcc23457fa9b9b703559fe918f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261221-kimi-k32-flash"
+      }
+    },
+    "muse-intake-20261221-kimi-k32-flashfinalize-1498": {
+      "sha256": "a4b7068758e25c2c7b2d2bffd9a3555522535237277628e922e268c6d39bf6da",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261221-kimi-k32-flash",
+        "records": [
+          {
+            "id": 876,
+            "revision": 1,
+            "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261221-kimi-k32-flashreview-6792": {
+      "sha256": "cd1295213b7c79b08026c9ac8be1f638f7918e41feee9e6b7de029b1c314d11e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 876,
+          "revision": 1,
+          "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+        },
+        "editorial_sha256": "f2daaad518680a69e6b02d5d2696f454549a28b254f08a8bba139174b4830347"
+      }
     }
   },
   "migration": {
@@ -111007,6 +111071,26 @@
         "sha256": "241ee6d7983f0d736c1aee0951c755d128c8c62e580dd9f57f728efc15995b40",
         "reviewed_at": "2026-12-22T01:36:59.407764+00:00",
         "operation_id": "0a638bd4226293174aea8ec9d448db6489cccdbc345843f498e8eed1d96029e8"
+      }
+    ],
+    "876:1": [
+      {
+        "reference": {
+          "id": 876,
+          "revision": 1,
+          "sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @Kimi_Moonshot X post 2135195945151471724; URL from Google title search first same-story article, kimi.ai blocked.",
+            "evidence_sha256": "cd31564d4c4ae3f0822698e44d0235b9d8a81a744e1a39542a45ceb22aedf8a6"
+          }
+        },
+        "sha256": "f2daaad518680a69e6b02d5d2696f454549a28b254f08a8bba139174b4830347",
+        "reviewed_at": "2026-12-22T03:11:55.058116+00:00",
+        "operation_id": "muse-intake-20261221-kimi-k32-flashreview-6792"
       }
     ]
   }
