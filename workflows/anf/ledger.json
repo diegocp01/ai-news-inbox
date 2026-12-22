@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2710,
-  "updated_at": "2026-12-22T01:36:57.896946+00:00",
+  "generation": 2711,
+  "updated_at": "2026-12-22T01:36:59.407764+00:00",
   "next_id": 876,
   "records": [
     {
@@ -90465,6 +90465,18 @@
         ],
         "duplicates": []
       }
+    },
+    "0a638bd4226293174aea8ec9d448db6489cccdbc345843f498e8eed1d96029e8": {
+      "sha256": "d991b46c25bdc3d9efa420b2ecc1b10d3ec440f8fb01d1b94f1637c7293c572c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 875,
+          "revision": 1,
+          "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+        },
+        "editorial_sha256": "241ee6d7983f0d736c1aee0951c755d128c8c62e580dd9f57f728efc15995b40"
+      }
     }
   },
   "migration": {
@@ -110975,6 +110987,26 @@
         "sha256": "3cf221211a0895f5d0f0b53518119e04c023bbc27a5bb81438fbc3942fb093a3",
         "reviewed_at": "2026-12-22T00:43:36.772421+00:00",
         "operation_id": "muse-correct-20261221-874-ds-review-6563"
+      }
+    ],
+    "875:1": [
+      {
+        "reference": {
+          "id": 875,
+          "revision": 1,
+          "sha256": "61d502f3d9b6d1013fa8aebe2b8ec743b9724667ca9033583565758a535c3282"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not DS: an AI governance and safety policy story. Anthropic reports results from its 14-day pilot waiting period on using a new internal model for capabilities research, shared for other labs and policymakers. The summary stays in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms. AI policy precedents 788 and 665 are general. A policy pilot report, not a model release, so no New AI Model prefix.",
+            "evidence_sha256": "312baccd1ab26d8b8e2cc5e3105e0c5449c16160fe1fa9dff308abf72cefe8db"
+          }
+        },
+        "sha256": "241ee6d7983f0d736c1aee0951c755d128c8c62e580dd9f57f728efc15995b40",
+        "reviewed_at": "2026-12-22T01:36:59.407764+00:00",
+        "operation_id": "0a638bd4226293174aea8ec9d448db6489cccdbc345843f498e8eed1d96029e8"
       }
     ]
   }
