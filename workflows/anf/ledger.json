@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2744,
-  "updated_at": "2026-12-22T17:17:50.308354+00:00",
+  "generation": 2745,
+  "updated_at": "2026-12-22T17:17:51.929197+00:00",
   "next_id": 886,
   "records": [
     {
@@ -91659,6 +91659,18 @@
         ],
         "duplicates": []
       }
+    },
+    "0369303d2f6c247300e74c5e93f7dd7c766b1d68b67e8345fb20eba4fcd744d1": {
+      "sha256": "8d1b8c3b791ddf69ce0d800a6161ae8489bde9d6ad81c7be86d8ce40ae5bce1d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 885,
+          "revision": 1,
+          "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+        },
+        "editorial_sha256": "1933badeab548fe22a5bf53dabb946a01821f5116920e893a3981f343023c038"
+      }
     }
   },
   "migration": {
@@ -112369,6 +112381,26 @@
         "sha256": "df8514ea1f24c52e70ea92edae1eae226987775deaf36f779dda18eb31a68214",
         "reviewed_at": "2026-12-22T17:11:00.645435+00:00",
         "operation_id": "3ee637c3661fbece8c52b36e420afd02f7557fe08d915b07daeb2dd3abf2f2d8"
+      }
+    ],
+    "885:1": [
+      {
+        "reference": {
+          "id": 885,
+          "revision": 1,
+          "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "AI governance and safety policy story: Anthropic's report on its internal Model 8 and the 14-day speed-limit pilot, in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general, matching the earlier speed-limit pilot record. An internal model discussed in a policy report, not a model release, so no prefix.",
+            "evidence_sha256": "003871b18fafeeaf0300f6b9e81c69bae9663ee1237ef172c74defecd2aa1787"
+          }
+        },
+        "sha256": "1933badeab548fe22a5bf53dabb946a01821f5116920e893a3981f343023c038",
+        "reviewed_at": "2026-12-22T17:17:51.929197+00:00",
+        "operation_id": "0369303d2f6c247300e74c5e93f7dd7c766b1d68b67e8345fb20eba4fcd744d1"
       }
     ]
   }
