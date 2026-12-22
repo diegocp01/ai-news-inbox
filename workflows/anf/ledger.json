@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2722,
-  "updated_at": "2026-12-22T03:43:57.863182+00:00",
+  "generation": 2723,
+  "updated_at": "2026-12-22T03:43:59.350145+00:00",
   "next_id": 880,
   "records": [
     {
@@ -90721,6 +90721,18 @@
         ],
         "duplicates": []
       }
+    },
+    "4e9e773b4202fcb8e9510143ba52a2efff7fb81cf8aaa600b0ac4371fa6ca811": {
+      "sha256": "ff55bedf74347dc32f3490185b8edd3cf81d4d86f945c2380d13ca1d19f9054e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 879,
+          "revision": 1,
+          "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+        },
+        "editorial_sha256": "a9e3b6a2010cf8b23b4ed38616af323828ac98a9e8f2457b1a2fcb31f961ce8e"
+      }
     }
   },
   "migration": {
@@ -111311,6 +111323,26 @@
         "sha256": "eb0616eb0d7dfb8aae34cc8732e11c31446714d4fe8bd8460ea055005b84def8",
         "reviewed_at": "2026-12-22T03:43:11.134519+00:00",
         "operation_id": "muse-intake-20261221-claude-thinkingreview-8181"
+      }
+    ],
+    "879:1": [
+      {
+        "reference": {
+          "id": 879,
+          "revision": 1,
+          "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: World Labs shared research on Martel, a model that generates persistent 3D worlds from a single image. The summary is in plain language and does not rely on ML-technical, developer/API, security or hardware-internals terms, and the DS lint finds none. A research post about a 3D world generator from World Labs, not a flagship-lab model tier, and a 3D/world generation model, so no New AI Model prefix.",
+            "evidence_sha256": "d144d9be697564cdf1cc30fb4470c0ab97000d6472311a807341cc30306ae972"
+          }
+        },
+        "sha256": "a9e3b6a2010cf8b23b4ed38616af323828ac98a9e8f2457b1a2fcb31f961ce8e",
+        "reviewed_at": "2026-12-22T03:43:59.350145+00:00",
+        "operation_id": "4e9e773b4202fcb8e9510143ba52a2efff7fb81cf8aaa600b0ac4371fa6ca811"
       }
     ]
   }
