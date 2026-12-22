@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2721,
-  "updated_at": "2026-12-22T03:43:56.456012+00:00",
-  "next_id": 879,
+  "generation": 2722,
+  "updated_at": "2026-12-22T03:43:57.863182+00:00",
+  "next_id": 880,
   "records": [
     {
       "id": 1,
@@ -11669,6 +11669,19 @@
           "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261221-claude-thinking",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 879,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T03:43:57.863182+00:00",
+          "block": "Title: World Labs shares research on Martel, a 3D world generator\nURL: https://www.vp-land.com/stories/world-labs-new-martel-model-turns-one-image-into-an-editable-3d-world-from-a-street-block\nImage URL: https://piqvbzhttirzocvnnlhc.supabase.co/storage/v1/object/public/story-images/thumbnails/127c89c7-2f2a-436c-92f8-46f1bd434b66/d0b132bf-f116-43f7-b89e-d8268b0a35c4-1.jpg\nSummary: World Labs shared research on Martel, a model that generates persistent 3D worlds from a single image. Built on its Atlas world model, Martel can create scenes from a 10-meter block to a whole city. World Labs says every view is rendered from the same scene, so objects stay in place. World Labs calls Martel a research exploration.",
+          "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f",
+          "source": "World Labs",
+          "request_id": "ebb456943b411a0cbc2c40af19988e5d54c682370b597016009070d930fae37f",
           "mode": "standard"
         }
       ]
@@ -25877,13 +25890,21 @@
       ]
     },
     "ebb456943b411a0cbc2c40af19988e5d54c682370b597016009070d930fae37f": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-22T03:43:56.456012+00:00",
       "received_sequence": 806,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T03:43:57.863182+00:00",
+      "records": [
+        {
+          "id": 879,
+          "revision": 1,
+          "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+        }
+      ]
     }
   },
   "batches": {
@@ -90684,6 +90705,21 @@
       "result": {
         "status": "received",
         "request_id": "ebb456943b411a0cbc2c40af19988e5d54c682370b597016009070d930fae37f"
+      }
+    },
+    "bf2bc19436aea5f1dc8f1377d8d841dff8d7bd63ea0737993fff42afefcbf675": {
+      "sha256": "bc02927eee2442004e58003663fbc586ddc68fb31ae34e12f96c55439beb556d",
+      "result": {
+        "status": "finalized",
+        "request_id": "ebb456943b411a0cbc2c40af19988e5d54c682370b597016009070d930fae37f",
+        "records": [
+          {
+            "id": 879,
+            "revision": 1,
+            "sha256": "7deb4a9f53e1837143930bda012f331d05851b5538088f2f166c326931e51c2f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
