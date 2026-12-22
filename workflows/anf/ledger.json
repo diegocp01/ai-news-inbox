@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2769,
-  "updated_at": "2026-12-22T21:04:42.349826+00:00",
-  "next_id": 894,
+  "generation": 2772,
+  "updated_at": "2026-12-22T21:32:29.700041+00:00",
+  "next_id": 895,
   "records": [
     {
       "id": 1,
@@ -11864,6 +11864,19 @@
           "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845",
           "source": "@bot",
           "request_id": "muse-intake-20261222-chatgpt-finance",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 894,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T21:32:29.271094+00:00",
+          "block": "Title: Claude artifacts can use camera, microphone now\nURL: \nImage URL: https://www.socialmediaexaminer.com/wp-content/uploads/2025/07/combining-ai-tools-for-better-results-claude-artifacts.png\nSummary: Claude artifacts can now use camera and microphone, Anthropic said. Developers can build apps that follow movement, respond to voice, and react to music. Each artifact asks for access first. The feature is available on web and desktop for all plans, opt-in for Enterprise customers.",
+          "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261222-claude-artifacts-camera",
           "mode": "standard"
         }
       ]
@@ -26323,6 +26336,23 @@
           "id": 893,
           "revision": 1,
           "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+        }
+      ]
+    },
+    "muse-intake-20261222-claude-artifacts-camera": {
+      "status": "finalized",
+      "received_at": "2026-12-22T21:32:28.835258+00:00",
+      "received_sequence": 821,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T21:32:29.271094+00:00",
+      "records": [
+        {
+          "id": 894,
+          "revision": 1,
+          "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
         }
       ]
     }
@@ -92183,6 +92213,40 @@
         },
         "editorial_sha256": "d69bc0cf01215f4efcc4427012e8dad965d7923308547b6839e01846a5f59188"
       }
+    },
+    "muse-intake-20261222-claude-artifacts-camerareceive-5628": {
+      "sha256": "36b12f530a96eb8ce8a4bc68ea28c76cc5e3d5b9764c3baf9421a5eac715d54f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-claude-artifacts-camera"
+      }
+    },
+    "muse-intake-20261222-claude-artifacts-camerafinalize-9399": {
+      "sha256": "531e44abbf79ccd07ffd3cc73938c4e3f893e11509c917dccda5f2f8036c8468",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-claude-artifacts-camera",
+        "records": [
+          {
+            "id": 894,
+            "revision": 1,
+            "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-claude-artifacts-camerareview-7131": {
+      "sha256": "b4c00d8f39fbd6896513a7295f1e42380cdbc6e1bf72662de0287f3c149f3bf9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 894,
+          "revision": 1,
+          "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+        },
+        "editorial_sha256": "04bd5698b36048f08c4d6df77a3e1ff3e86dffb13ad979df1c4550133bf7f3be"
+      }
     }
   },
   "migration": {
@@ -113073,6 +113137,26 @@
         "sha256": "d69bc0cf01215f4efcc4427012e8dad965d7923308547b6839e01846a5f59188",
         "reviewed_at": "2026-12-22T21:04:42.349826+00:00",
         "operation_id": "muse-intake-20261222-chatgpt-financereview-6804"
+      }
+    ],
+    "894:1": [
+      {
+        "reference": {
+          "id": 894,
+          "revision": 1,
+          "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @ClaudeDevs X post 2135482569533657371; no same-story article found, empty URL.",
+            "evidence_sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+          }
+        },
+        "sha256": "04bd5698b36048f08c4d6df77a3e1ff3e86dffb13ad979df1c4550133bf7f3be",
+        "reviewed_at": "2026-12-22T21:32:29.700041+00:00",
+        "operation_id": "muse-intake-20261222-claude-artifacts-camerareview-7131"
       }
     ]
   }
