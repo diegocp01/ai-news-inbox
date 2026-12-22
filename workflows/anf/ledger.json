@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2754,
-  "updated_at": "2026-12-22T18:46:34.187702+00:00",
-  "next_id": 889,
+  "generation": 2757,
+  "updated_at": "2026-12-22T19:07:19.829448+00:00",
+  "next_id": 890,
   "records": [
     {
       "id": 1,
@@ -11799,6 +11799,19 @@
           "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3",
           "source": "@bot",
           "request_id": "muse-intake-20261222-grok-group-chats",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 889,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T19:07:19.399909+00:00",
+          "block": "Title: Jarvis phone case sees, hears, acts for users\nURL: \nImage URL: https://ih1.redbubble.net/image.491393696.2724/icr,iphone_17_tough,back,a,x600-pad,600x600,f8f8f8.u1.jpg\nSummary: Jarvis is a phone case that sees what users see, hears what they hear, and acts on their behalf, its maker said. The team wants to give 8 billion people their own personal AI. Preorders are open at jarvis.shop, according to the launch post shared online today.",
+          "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-jarvis-case",
           "mode": "standard"
         }
       ]
@@ -26173,6 +26186,23 @@
           "id": 888,
           "revision": 1,
           "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+        }
+      ]
+    },
+    "muse-intake-20261222-jarvis-case": {
+      "status": "finalized",
+      "received_at": "2026-12-22T19:07:18.953020+00:00",
+      "received_sequence": 816,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T19:07:19.399909+00:00",
+      "records": [
+        {
+          "id": 889,
+          "revision": 1,
+          "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
         }
       ]
     }
@@ -91863,6 +91893,40 @@
         },
         "editorial_sha256": "c83878ff4f9c0dd57c1e8d18e9389dd4b404e3edd3e802e194da2badfda81bf7"
       }
+    },
+    "muse-intake-20261222-jarvis-casereceive-8424": {
+      "sha256": "45f4bb973b481873ee15c5414df8b8e2454260e28eb6b6cb7cb15b53cbb69096",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-jarvis-case"
+      }
+    },
+    "muse-intake-20261222-jarvis-casefinalize-0509": {
+      "sha256": "b1b9935036cb2dc8aee7b6259f1210c974c4540b33d5d29c4b8c617904de253d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-jarvis-case",
+        "records": [
+          {
+            "id": 889,
+            "revision": 1,
+            "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-jarvis-casereview-3489": {
+      "sha256": "9ceb4e100930559d82bdd428bbfe105be3a2eb6ac713618ba5c1c72c22200589",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 889,
+          "revision": 1,
+          "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+        },
+        "editorial_sha256": "3fcef4a876f50301581fe2e5c54ef57a8f7e6c416d5689b8d514f81fcab519c7"
+      }
     }
   },
   "migration": {
@@ -112653,6 +112717,26 @@
         "sha256": "c83878ff4f9c0dd57c1e8d18e9389dd4b404e3edd3e802e194da2badfda81bf7",
         "reviewed_at": "2026-12-22T18:46:34.187702+00:00",
         "operation_id": "muse-intake-20261222-grok-group-chatsreview-8494"
+      }
+    ],
+    "889:1": [
+      {
+        "reference": {
+          "id": 889,
+          "revision": 1,
+          "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @abdullababakre X post 2135406218130956574; no same-story article found, empty URL.",
+            "evidence_sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+          }
+        },
+        "sha256": "3fcef4a876f50301581fe2e5c54ef57a8f7e6c416d5689b8d514f81fcab519c7",
+        "reviewed_at": "2026-12-22T19:07:19.829448+00:00",
+        "operation_id": "muse-intake-20261222-jarvis-casereview-3489"
       }
     ]
   }
