@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2729,
-  "updated_at": "2026-12-22T15:53:22.669615+00:00",
+  "generation": 2730,
+  "updated_at": "2026-12-22T15:53:24.363373+00:00",
   "next_id": 881,
   "records": [
     {
@@ -91339,6 +91339,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c5d2dc5bf263436b89fcb427e90ae90af6ee4a2aece6992f085ed812f771876d": {
+      "sha256": "0a39fd579c6de589df9391257c162fd803df29e54e4edfc1804c05478c80da75",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 880,
+          "revision": 1,
+          "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+        },
+        "editorial_sha256": "92418740848c190ed94931ca62db0e4a30b40300dab466446dc5cd83200f01c1"
+      }
     }
   },
   "migration": {
@@ -111949,6 +111961,26 @@
         "sha256": "a9e3b6a2010cf8b23b4ed38616af323828ac98a9e8f2457b1a2fcb31f961ce8e",
         "reviewed_at": "2026-12-22T03:43:59.350145+00:00",
         "operation_id": "4e9e773b4202fcb8e9510143ba52a2efff7fb81cf8aaa600b0ac4371fa6ca811"
+      }
+    ],
+    "880:1": [
+      {
+        "reference": {
+          "id": 880,
+          "revision": 1,
+          "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Spaceflight news about a Starship test flight recovery; no ML-technical, developer, security or computer-internals terms, so general.",
+            "evidence_sha256": "b402d6274e9368f1b202820a23b18929d0fb5aa1fbd6f706f7951ae9253d5e37"
+          }
+        },
+        "sha256": "92418740848c190ed94931ca62db0e4a30b40300dab466446dc5cd83200f01c1",
+        "reviewed_at": "2026-12-22T15:53:24.363373+00:00",
+        "operation_id": "c5d2dc5bf263436b89fcb427e90ae90af6ee4a2aece6992f085ed812f771876d"
       }
     ]
   }
