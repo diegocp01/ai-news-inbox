@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2766,
-  "updated_at": "2026-12-22T19:48:59.442024+00:00",
-  "next_id": 893,
+  "generation": 2769,
+  "updated_at": "2026-12-22T21:04:42.349826+00:00",
+  "next_id": 894,
   "records": [
     {
       "id": 1,
@@ -11851,6 +11851,19 @@
           "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f",
           "source": "@bot",
           "request_id": "muse-intake-20261222-alex-imas",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 893,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T21:04:41.895380+00:00",
+          "block": "Title: ChatGPT Financial Services gains Astra, Company Screeners\nURL: https://www.datastudios.org/post/chatgpt-for-financial-services-gpt-6-3-astra-company-screeners-lseg-grata\nImage URL: https://mmpubsitesv2.s3.ap-south-1.amazonaws.com/infotech/images/news/8b389917-45a4-482f-8cfe-95dfdcc191ec.png\nSummary: ChatGPT for Financial Services now pairs GPT-6.3 Astra financial reasoning with Company Screeners, more precise financial search, and richer built-in data. Financial professionals can evaluate more investment opportunities in greater depth, OpenAI said, with tools built alongside financial experts for complex financial work every day.",
+          "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-chatgpt-finance",
           "mode": "standard"
         }
       ]
@@ -26293,6 +26306,23 @@
           "id": 892,
           "revision": 1,
           "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+        }
+      ]
+    },
+    "muse-intake-20261222-chatgpt-finance": {
+      "status": "finalized",
+      "received_at": "2026-12-22T21:04:41.405419+00:00",
+      "received_sequence": 820,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T21:04:41.895380+00:00",
+      "records": [
+        {
+          "id": 893,
+          "revision": 1,
+          "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
         }
       ]
     }
@@ -92119,6 +92149,40 @@
         },
         "editorial_sha256": "85e8fd2743ca4a86c53c60b8c1e71e4e94da94de5739bc58ac63154219b91101"
       }
+    },
+    "muse-intake-20261222-chatgpt-financereceive-0333": {
+      "sha256": "7d3f84b3b10f4358318a75fed2b84c1158ee274630ada2cbfc21df3185308330",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-chatgpt-finance"
+      }
+    },
+    "muse-intake-20261222-chatgpt-financefinalize-3944": {
+      "sha256": "725e77e7336c113217a32013caaa9b623c5c5bf4bf443f67f3a5390292ac7aa7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-chatgpt-finance",
+        "records": [
+          {
+            "id": 893,
+            "revision": 1,
+            "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-chatgpt-financereview-6804": {
+      "sha256": "5dc5be7ac517aae4e7906fb0c037e05caa9250b25548efb6c4f87d7d5417ac88",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 893,
+          "revision": 1,
+          "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+        },
+        "editorial_sha256": "d69bc0cf01215f4efcc4427012e8dad965d7923308547b6839e01846a5f59188"
+      }
     }
   },
   "migration": {
@@ -112989,6 +113053,26 @@
         "sha256": "85e8fd2743ca4a86c53c60b8c1e71e4e94da94de5739bc58ac63154219b91101",
         "reviewed_at": "2026-12-22T19:48:59.442024+00:00",
         "operation_id": "muse-intake-20261222-alex-imasreview-9662"
+      }
+    ],
+    "893:1": [
+      {
+        "reference": {
+          "id": 893,
+          "revision": 1,
+          "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135466129850249397; URL from Google title search first same-story article.",
+            "evidence_sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+          }
+        },
+        "sha256": "d69bc0cf01215f4efcc4427012e8dad965d7923308547b6839e01846a5f59188",
+        "reviewed_at": "2026-12-22T21:04:42.349826+00:00",
+        "operation_id": "muse-intake-20261222-chatgpt-financereview-6804"
       }
     ]
   }
