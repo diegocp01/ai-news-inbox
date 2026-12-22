@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2733,
-  "updated_at": "2026-12-22T16:06:13.787075+00:00",
-  "next_id": 882,
+  "generation": 2736,
+  "updated_at": "2026-12-22T16:21:45.763274+00:00",
+  "next_id": 883,
   "records": [
     {
       "id": 1,
@@ -11708,6 +11708,19 @@
           "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3",
           "source": "@bot",
           "request_id": "muse-intake-20261222-de-sitter",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 882,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T16:21:45.342504+00:00",
+          "block": "Title: OpenAI is opening a Toronto office for dozens\nURL: https://thegranite.to/en/news/openai-secures-downtown-toronto-office-for-more-than-100-employees-and-p-69623c/\nImage URL: https://freight.cargo.site/w/1200/i/J2320369084017534821449265851241/DSCF4796.jpg\nSummary: OpenAI is opening a Toronto office with a planned staff of several dozen, tapping the city AI and engineering talent pool. The bureau has space for over 100 people in technical and non-technical roles. It comes amid a big Canada push for the ChatGPT maker, The Globe and Mail reported.",
+          "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-openai-toronto",
           "mode": "standard"
         }
       ]
@@ -25963,6 +25976,23 @@
           "id": 881,
           "revision": 1,
           "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+        }
+      ]
+    },
+    "muse-intake-20261222-openai-toronto": {
+      "status": "finalized",
+      "received_at": "2026-12-22T16:21:44.892269+00:00",
+      "received_sequence": 809,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T16:21:45.342504+00:00",
+      "records": [
+        {
+          "id": 882,
+          "revision": 1,
+          "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
         }
       ]
     }
@@ -91415,6 +91445,40 @@
         },
         "editorial_sha256": "13cbc432adf66b7dcfb8d5f3893c39e4185889248c599d8e6972164d942fa6e5"
       }
+    },
+    "muse-intake-20261222-openai-torontoreceive-4421": {
+      "sha256": "91d89bd06676c7a3a94c0e7151721353397b68f91a9cb5b14f9e05137b5e8db1",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-openai-toronto"
+      }
+    },
+    "muse-intake-20261222-openai-torontofinalize-4942": {
+      "sha256": "39ee547972d53a17e530028bf89f554f14760772cb4f17c9ef9bcb65b91d3e11",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-openai-toronto",
+        "records": [
+          {
+            "id": 882,
+            "revision": 1,
+            "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-openai-torontoreview-2470": {
+      "sha256": "715b870a6ce12a3911017cff8884c60692d2b2f7e067990cd94b85fe592fc05f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 882,
+          "revision": 1,
+          "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+        },
+        "editorial_sha256": "0de0dffe3ba7e4cb35f37b80de75096e72e12876f0586a918753dfc4bf097fd5"
+      }
     }
   },
   "migration": {
@@ -112065,6 +112129,26 @@
         "sha256": "13cbc432adf66b7dcfb8d5f3893c39e4185889248c599d8e6972164d942fa6e5",
         "reviewed_at": "2026-12-22T16:06:13.787075+00:00",
         "operation_id": "muse-intake-20261222-de-sitterreview-4879"
+      }
+    ],
+    "882:1": [
+      {
+        "reference": {
+          "id": 882,
+          "revision": 1,
+          "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: company office and hiring news for general audience. muse-intake 2026-12-22: submitted by Diego via @muradhem X post 2135371956514078822; URL from Google title search first same-story article.",
+            "evidence_sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+          }
+        },
+        "sha256": "0de0dffe3ba7e4cb35f37b80de75096e72e12876f0586a918753dfc4bf097fd5",
+        "reviewed_at": "2026-12-22T16:21:45.763274+00:00",
+        "operation_id": "muse-intake-20261222-openai-torontoreview-2470"
       }
     ]
   }
