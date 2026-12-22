@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2772,
-  "updated_at": "2026-12-22T21:32:29.700041+00:00",
-  "next_id": 895,
+  "generation": 2775,
+  "updated_at": "2026-12-22T22:14:44.888057+00:00",
+  "next_id": 896,
   "records": [
     {
       "id": 1,
@@ -11877,6 +11877,19 @@
           "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261222-claude-artifacts-camera",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 895,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T22:14:44.425195+00:00",
+          "block": "Title: Anthropic top researchers burn $252,000 daily tokens\nURL: https://huggingnews.com/ai/anthropics-top-researchers-spend-252000-a-day-on-tokens-up-300x-since-ja-e056deb3\nImage URL: https://aistify.com/wp-content/uploads/2026/11/anthropic-tao-lin-ai-slowdown-jobs-human-control-interview-1200x800-1.jpg\nSummary: API-equivalent token spend for a 90th-percentile Anthropic researcher surged 300 times since January to $252,000 a day. The top 10 percent now use over a quarter million dollars in tokens daily, while median researcher spend grew 100 times to $23,000 a day at API list prices.",
+          "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-anthropic-spend",
           "mode": "standard"
         }
       ]
@@ -26353,6 +26366,23 @@
           "id": 894,
           "revision": 1,
           "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+        }
+      ]
+    },
+    "muse-intake-20261222-anthropic-spend": {
+      "status": "finalized",
+      "received_at": "2026-12-22T22:14:43.953519+00:00",
+      "received_sequence": 822,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T22:14:44.425195+00:00",
+      "records": [
+        {
+          "id": 895,
+          "revision": 1,
+          "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
         }
       ]
     }
@@ -92247,6 +92277,40 @@
         },
         "editorial_sha256": "04bd5698b36048f08c4d6df77a3e1ff3e86dffb13ad979df1c4550133bf7f3be"
       }
+    },
+    "muse-intake-20261222-anthropic-spendreceive-3379": {
+      "sha256": "3c1abe8fe7a2c9b74745a87e7d902ce518dc9630b2f8384010243030f99befed",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-anthropic-spend"
+      }
+    },
+    "muse-intake-20261222-anthropic-spendfinalize-1782": {
+      "sha256": "7148df3d769f130757b03abcf844f55d641a39ab09ddf8f71058f5adefe45017",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-anthropic-spend",
+        "records": [
+          {
+            "id": 895,
+            "revision": 1,
+            "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-anthropic-spendreview-4728": {
+      "sha256": "c260355ec26aedb4d77f65d2637856a342ede26956db03172a5648dbb997072b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 895,
+          "revision": 1,
+          "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+        },
+        "editorial_sha256": "2a374f60b54b72b6cfe215a4ef5c29248094e4c211bef54fffcad3ea0bffe53a"
+      }
     }
   },
   "migration": {
@@ -113157,6 +113221,26 @@
         "sha256": "04bd5698b36048f08c4d6df77a3e1ff3e86dffb13ad979df1c4550133bf7f3be",
         "reviewed_at": "2026-12-22T21:32:29.700041+00:00",
         "operation_id": "muse-intake-20261222-claude-artifacts-camerareview-7131"
+      }
+    ],
+    "895:1": [
+      {
+        "reference": {
+          "id": 895,
+          "revision": 1,
+          "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @mtslive X post 2135435948347547869; URL from Google title search first same-story article.",
+            "evidence_sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+          }
+        },
+        "sha256": "2a374f60b54b72b6cfe215a4ef5c29248094e4c211bef54fffcad3ea0bffe53a",
+        "reviewed_at": "2026-12-22T22:14:44.888057+00:00",
+        "operation_id": "muse-intake-20261222-anthropic-spendreview-4728"
       }
     ]
   }
