@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2775,
-  "updated_at": "2026-12-22T22:14:44.888057+00:00",
-  "next_id": 896,
+  "generation": 2778,
+  "updated_at": "2026-12-22T23:12:45.884591+00:00",
+  "next_id": 897,
   "records": [
     {
       "id": 1,
@@ -11890,6 +11890,19 @@
           "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04",
           "source": "@bot",
           "request_id": "muse-intake-20261222-anthropic-spend",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 896,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T23:12:45.438629+00:00",
+          "block": "Title: Claude 3D Builds enters beta for printing\nURL: https://www.datacamp.com/blog/claude-3d-builds\nImage URL: https://lukaszhodorowicz.pl/wp-content/uploads/2026/12/co-to-jest-claude-3d-builds-ilustracja-1.webp\nSummary: Claude 3D Builds is now in beta. Users describe an object, try it in a simulation, then print it or build it themselves. One example is a winged unicorn toy whose gears make its legs trot and wings flap when pushed along the floor by hand.",
+          "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-claude-3d-builds",
           "mode": "standard"
         }
       ]
@@ -26383,6 +26396,23 @@
           "id": 895,
           "revision": 1,
           "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+        }
+      ]
+    },
+    "muse-intake-20261222-claude-3d-builds": {
+      "status": "finalized",
+      "received_at": "2026-12-22T23:12:44.949484+00:00",
+      "received_sequence": 823,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T23:12:45.438629+00:00",
+      "records": [
+        {
+          "id": 896,
+          "revision": 1,
+          "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
         }
       ]
     }
@@ -92311,6 +92341,40 @@
         },
         "editorial_sha256": "2a374f60b54b72b6cfe215a4ef5c29248094e4c211bef54fffcad3ea0bffe53a"
       }
+    },
+    "muse-intake-20261222-claude-3d-buildsreceive-2860": {
+      "sha256": "223c92e52de6dbc3d2b0f3a683a3214412c03ddec03db8478e78b44a42833abe",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-claude-3d-builds"
+      }
+    },
+    "muse-intake-20261222-claude-3d-buildsfinalize-6628": {
+      "sha256": "a94c7a6b7fc69bf9dbfc90b97d6f7ae183730d57891c10cf60bd204aff423608",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-claude-3d-builds",
+        "records": [
+          {
+            "id": 896,
+            "revision": 1,
+            "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-claude-3d-buildsreview-9942": {
+      "sha256": "effdd27adc3c80bb2dc6848ca9e98736992d394153cedae72dbd36faaab1f656",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 896,
+          "revision": 1,
+          "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+        },
+        "editorial_sha256": "ccf2b149d18f42d16fe41c1443a3f5c33503aa11d43d979bea5f27b1d941acc1"
+      }
     }
   },
   "migration": {
@@ -113241,6 +113305,26 @@
         "sha256": "2a374f60b54b72b6cfe215a4ef5c29248094e4c211bef54fffcad3ea0bffe53a",
         "reviewed_at": "2026-12-22T22:14:44.888057+00:00",
         "operation_id": "muse-intake-20261222-anthropic-spendreview-4728"
+      }
+    ],
+    "896:1": [
+      {
+        "reference": {
+          "id": 896,
+          "revision": 1,
+          "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @ClaudeAI X post 2135497794446372898; URL from Google title search first same-story article.",
+            "evidence_sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+          }
+        },
+        "sha256": "ccf2b149d18f42d16fe41c1443a3f5c33503aa11d43d979bea5f27b1d941acc1",
+        "reviewed_at": "2026-12-22T23:12:45.884591+00:00",
+        "operation_id": "muse-intake-20261222-claude-3d-buildsreview-9942"
       }
     ]
   }
