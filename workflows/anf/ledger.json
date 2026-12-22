@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2717,
-  "updated_at": "2026-12-22T03:30:22.568982+00:00",
-  "next_id": 878,
+  "generation": 2720,
+  "updated_at": "2026-12-22T03:43:11.134519+00:00",
+  "next_id": 879,
   "records": [
     {
       "id": 1,
@@ -11656,6 +11656,19 @@
           "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052",
           "source": "Vals AI",
           "request_id": "25155f9e2fbf7f340b8d41d524129efcc0e01c641e50c52e207ab71fa500ed4d",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 878,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T03:43:10.710062+00:00",
+          "block": "Title: Claude thinking summaries now arrive after each block\nURL: https://developerscodex.com/claude-opus-5-6-thinking-summaries/\nImage URL: https://scx2.b-cdn.net/gfx/news/2026/anthropic-has-released.jpg\nSummary: For developers building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each thinking block finishes instead of streaming. Response text still streams. Developers can show titles or token counts in beta so users see that Claude is working, Anthropic said.",
+          "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261221-claude-thinking",
           "mode": "standard"
         }
       ]
@@ -25843,6 +25856,23 @@
           "id": 877,
           "revision": 1,
           "sha256": "c70052ff008eb685b6dee3206aea1fabba3263979b10ced607d36b50ac523052"
+        }
+      ]
+    },
+    "muse-intake-20261221-claude-thinking": {
+      "status": "finalized",
+      "received_at": "2026-12-22T03:43:10.208900+00:00",
+      "received_sequence": 805,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T03:43:10.710062+00:00",
+      "records": [
+        {
+          "id": 878,
+          "revision": 1,
+          "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
         }
       ]
     }
@@ -90605,6 +90635,40 @@
         },
         "editorial_sha256": "ecacc3fd2ce1b92ccf954ac861038e5a8616eb7a0f062b777d6a144aa2fd0630"
       }
+    },
+    "muse-intake-20261221-claude-thinkingreceive-6872": {
+      "sha256": "9d89a49a9b8b32e2c2d2b1e136914500742b1d0d90222809365da7b60d19d52a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261221-claude-thinking"
+      }
+    },
+    "muse-intake-20261221-claude-thinkingfinalize-8552": {
+      "sha256": "caffde66a74a47d72d5e3e7cd2391c4bb6c8854e6f1716455fa2ce8f0a3d8b3c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261221-claude-thinking",
+        "records": [
+          {
+            "id": 878,
+            "revision": 1,
+            "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261221-claude-thinkingreview-8181": {
+      "sha256": "7851c284cfc10f2cf9da080e23aa4c3f7edf6db4a6582ece2d7ab3ba16f0a427",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 878,
+          "revision": 1,
+          "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+        },
+        "editorial_sha256": "eb0616eb0d7dfb8aae34cc8732e11c31446714d4fe8bd8460ea055005b84def8"
+      }
     }
   },
   "migration": {
@@ -111175,6 +111239,26 @@
         "sha256": "ecacc3fd2ce1b92ccf954ac861038e5a8616eb7a0f062b777d6a144aa2fd0630",
         "reviewed_at": "2026-12-22T03:30:22.568982+00:00",
         "operation_id": "a930b1a78d00240fe59c68eb1f79c7e926e297ba3c5691551af5b0eebaa43743"
+      }
+    ],
+    "878:1": [
+      {
+        "reference": {
+          "id": 878,
+          "revision": 1,
+          "sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-21: submitted by Diego via @ClaudeDevs X post 2135133028045173113; URL from Google title search first same-story article.",
+            "evidence_sha256": "d44286c8d903dadc6517976ba9111fc66fdc1a30bc238bf968e217b6bb5e3fb9"
+          }
+        },
+        "sha256": "eb0616eb0d7dfb8aae34cc8732e11c31446714d4fe8bd8460ea055005b84def8",
+        "reviewed_at": "2026-12-22T03:43:11.134519+00:00",
+        "operation_id": "muse-intake-20261221-claude-thinkingreview-8181"
       }
     ]
   }
