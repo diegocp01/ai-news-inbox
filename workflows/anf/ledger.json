@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2763,
-  "updated_at": "2026-12-22T19:45:48.351095+00:00",
-  "next_id": 892,
+  "generation": 2766,
+  "updated_at": "2026-12-22T19:48:59.442024+00:00",
+  "next_id": 893,
   "records": [
     {
       "id": 1,
@@ -11838,6 +11838,19 @@
           "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261222-metr-anthropic",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 892,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T19:48:59.001343+00:00",
+          "block": "Title: Alex Imas marks year writing on AI\nURL: https://aleximas.substack.com/p/someday-we-will-all-be-artists\nImage URL: https://bfi.uchicago.edu/wp-content/uploads/2022/04/Alex_Imas_10-e1650466169101.jpeg\nSummary: Economist Alex Imas marked a year publishing research on Substack, after two decades in academia. He highlighted his favorite article, Someday we will all be artists, on the future of work, art, and what remains distinctly human as AI changes the world around us all.",
+          "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-alex-imas",
           "mode": "standard"
         }
       ]
@@ -26263,6 +26276,23 @@
           "id": 891,
           "revision": 1,
           "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+        }
+      ]
+    },
+    "muse-intake-20261222-alex-imas": {
+      "status": "finalized",
+      "received_at": "2026-12-22T19:48:58.514465+00:00",
+      "received_sequence": 819,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T19:48:59.001343+00:00",
+      "records": [
+        {
+          "id": 892,
+          "revision": 1,
+          "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
         }
       ]
     }
@@ -92055,6 +92085,40 @@
         },
         "editorial_sha256": "98d7b8446acb25a19488b231b269f6f9e8afe2a3df1369cf67ea5417471f460e"
       }
+    },
+    "muse-intake-20261222-alex-imasreceive-8518": {
+      "sha256": "af7db379b3acbbb36755e46bb63d571967b910d91da45f319732f31107ef378a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-alex-imas"
+      }
+    },
+    "muse-intake-20261222-alex-imasfinalize-1764": {
+      "sha256": "cdbddcc473b078a7be4a76d45e9dc0a6e46d68eb199a05c41d1ef2583da0f7bf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-alex-imas",
+        "records": [
+          {
+            "id": 892,
+            "revision": 1,
+            "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-alex-imasreview-9662": {
+      "sha256": "daf23c33bf9a169c3b7308e642a6a04da330fa1cf1950e659cf4bd91597a7db2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 892,
+          "revision": 1,
+          "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+        },
+        "editorial_sha256": "85e8fd2743ca4a86c53c60b8c1e71e4e94da94de5739bc58ac63154219b91101"
+      }
     }
   },
   "migration": {
@@ -112905,6 +112969,26 @@
         "sha256": "98d7b8446acb25a19488b231b269f6f9e8afe2a3df1369cf67ea5417471f460e",
         "reviewed_at": "2026-12-22T19:45:48.351095+00:00",
         "operation_id": "muse-intake-20261222-metr-anthropicreview-8541"
+      }
+    ],
+    "892:1": [
+      {
+        "reference": {
+          "id": 892,
+          "revision": 1,
+          "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @alexolegimas X post 2135414714507165728; URL from Google title search first same-story article.",
+            "evidence_sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+          }
+        },
+        "sha256": "85e8fd2743ca4a86c53c60b8c1e71e4e94da94de5739bc58ac63154219b91101",
+        "reviewed_at": "2026-12-22T19:48:59.442024+00:00",
+        "operation_id": "muse-intake-20261222-alex-imasreview-9662"
       }
     ]
   }
