@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2778,
-  "updated_at": "2026-12-22T23:12:45.884591+00:00",
-  "next_id": 897,
+  "generation": 2781,
+  "updated_at": "2026-12-22T23:16:22.563615+00:00",
+  "next_id": 898,
   "records": [
     {
       "id": 1,
@@ -11903,6 +11903,19 @@
           "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218",
           "source": "@bot",
           "request_id": "muse-intake-20261222-claude-3d-builds",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 897,
+      "revisions": [
+        {
+          "created_at": "2026-12-22T23:16:22.105151+00:00",
+          "block": "Title: Grok Bot doubles weekly limits through January\nURL: \nImage URL: https://xkqmrzsqzudcsmcjwfir.supabase.co/storage/v1/object/public/formation-resources/news/grok-bot-cover-1787834616006.png\nSummary: Grok Bot doubled weekly limits for all users through January 4, the company said. The temporary increase gives every Grok Bot user twice the usual weekly allowance during the holiday period, before limits return to normal after the January 4 deadline finally passes for everyone.",
+          "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d",
+          "source": "@bot",
+          "request_id": "muse-intake-20261222-grok-limits",
           "mode": "standard"
         }
       ]
@@ -26413,6 +26426,23 @@
           "id": 896,
           "revision": 1,
           "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+        }
+      ]
+    },
+    "muse-intake-20261222-grok-limits": {
+      "status": "finalized",
+      "received_at": "2026-12-22T23:16:21.630709+00:00",
+      "received_sequence": 824,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-22T23:16:22.105151+00:00",
+      "records": [
+        {
+          "id": 897,
+          "revision": 1,
+          "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
         }
       ]
     }
@@ -92375,6 +92405,40 @@
         },
         "editorial_sha256": "ccf2b149d18f42d16fe41c1443a3f5c33503aa11d43d979bea5f27b1d941acc1"
       }
+    },
+    "muse-intake-20261222-grok-limitsreceive-3687": {
+      "sha256": "af2b1b0ba60b6a62dc50938a4594a1b7a92e5e662f1b07461223484ca8f79441",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261222-grok-limits"
+      }
+    },
+    "muse-intake-20261222-grok-limitsfinalize-2713": {
+      "sha256": "01aa821618e5012d4c0a50f066cd5c580e5c6bfaf99d953bfd124a9e35135d3f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261222-grok-limits",
+        "records": [
+          {
+            "id": 897,
+            "revision": 1,
+            "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261222-grok-limitsreview-0317": {
+      "sha256": "a6cc4d74e0ac788f42268dab539b1ed5b4d2bc5bc129e06442dd6feff5032a62",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 897,
+          "revision": 1,
+          "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+        },
+        "editorial_sha256": "ee08ba5d51322f1771a703587819a665029d1a3aa0cd2d32b586c53b01197159"
+      }
     }
   },
   "migration": {
@@ -113325,6 +113389,26 @@
         "sha256": "ccf2b149d18f42d16fe41c1443a3f5c33503aa11d43d979bea5f27b1d941acc1",
         "reviewed_at": "2026-12-22T23:12:45.884591+00:00",
         "operation_id": "muse-intake-20261222-claude-3d-buildsreview-9942"
+      }
+    ],
+    "897:1": [
+      {
+        "reference": {
+          "id": 897,
+          "revision": 1,
+          "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135511441415491678; no same-story article found, empty URL.",
+            "evidence_sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+          }
+        },
+        "sha256": "ee08ba5d51322f1771a703587819a665029d1a3aa0cd2d32b586c53b01197159",
+        "reviewed_at": "2026-12-22T23:16:22.563615+00:00",
+        "operation_id": "muse-intake-20261222-grok-limitsreview-0317"
       }
     ]
   }
