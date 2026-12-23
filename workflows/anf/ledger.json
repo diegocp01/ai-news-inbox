@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2815,
-  "updated_at": "2026-12-23T20:42:19.370964+00:00",
-  "next_id": 908,
+  "generation": 2818,
+  "updated_at": "2026-12-23T20:46:38.201817+00:00",
+  "next_id": 909,
   "records": [
     {
       "id": 1,
@@ -12046,6 +12046,19 @@
           "sha256": "f366f2a89851a277be47c4a73e835680c519ee3db7ea8094cd220a3b36ff597c",
           "source": "@dabit3",
           "request_id": "04e3526568cd770cf3f88087df5d7052e6d4996030cbae4798d67a238a1597bb",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 908,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T20:46:37.735881+00:00",
+          "block": "Title: Claude widgets gain Lock Screen, Opus styles\nURL: https://emergent.fm/news/675\nImage URL: https://diginoy.com/wp-content/uploads/2026/12/7ibl6sdhjakh1-scaled.jpg\nSummary: Claude widgets on iPhone and Android gained new options. Users can ask Claude Opus 5.6 for a style and get a matching widget, add widgets to the Lock Screen, Control Center, or iPhone Action button, and change settings such as city or temperature units. Updating the Claude app enables them.",
+          "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421",
+          "source": "@bot",
+          "request_id": "muse-intake-20261223-claude-widgets",
           "mode": "standard"
         }
       ]
@@ -26743,6 +26756,23 @@
           "id": 907,
           "revision": 1,
           "sha256": "f366f2a89851a277be47c4a73e835680c519ee3db7ea8094cd220a3b36ff597c"
+        }
+      ]
+    },
+    "muse-intake-20261223-claude-widgets": {
+      "status": "finalized",
+      "received_at": "2026-12-23T20:46:37.228488+00:00",
+      "received_sequence": 835,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T20:46:37.735881+00:00",
+      "records": [
+        {
+          "id": 908,
+          "revision": 1,
+          "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
         }
       ]
     }
@@ -93711,6 +93741,40 @@
         },
         "editorial_sha256": "f67e47caa58904032533d18f8c8766d4f466ce9be8bf33ece1c676a40a4f0390"
       }
+    },
+    "muse-intake-20261223-claude-widgetsreceive-2795": {
+      "sha256": "c87b063401fa47571178f73c91233674f4eb0c320902c049903ca57e25d4a26e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-claude-widgets"
+      }
+    },
+    "muse-intake-20261223-claude-widgetsfinalize-6933": {
+      "sha256": "7c471b20178447469c50b3c3cc675f9604633a77444a050082932d68e56dd63a",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-claude-widgets",
+        "records": [
+          {
+            "id": 908,
+            "revision": 1,
+            "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-claude-widgetsreview-8414": {
+      "sha256": "5dd13cead991306340835fd2f28b89928f5beb78ef8df355b2654960bb262563",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 908,
+          "revision": 1,
+          "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
+        },
+        "editorial_sha256": "6425a59dd8f00724592a1697619caba818082ef37b706b9444412e198c9b976f"
+      }
     }
   },
   "migration": {
@@ -114881,6 +114945,26 @@
         "sha256": "f67e47caa58904032533d18f8c8766d4f466ce9be8bf33ece1c676a40a4f0390",
         "reviewed_at": "2026-12-23T20:42:19.370964+00:00",
         "operation_id": "092d63ae57fc25508b8853a45e1a3422fa92db36135ac9da95791ccd6d663118"
+      }
+    ],
+    "908:1": [
+      {
+        "reference": {
+          "id": 908,
+          "revision": 1,
+          "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-23: submitted by Diego via @ClaudeAI X post 2135828725987987575; URL from Google title search first same-story article.",
+            "evidence_sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
+          }
+        },
+        "sha256": "6425a59dd8f00724592a1697619caba818082ef37b706b9444412e198c9b976f",
+        "reviewed_at": "2026-12-23T20:46:38.201817+00:00",
+        "operation_id": "muse-intake-20261223-claude-widgetsreview-8414"
       }
     ]
   }
