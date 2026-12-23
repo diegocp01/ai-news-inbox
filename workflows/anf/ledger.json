@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2804,
-  "updated_at": "2026-12-23T18:01:18.204682+00:00",
-  "next_id": 904,
+  "generation": 2805,
+  "updated_at": "2026-12-23T18:01:19.620970+00:00",
+  "next_id": 905,
   "records": [
     {
       "id": 1,
@@ -11994,6 +11994,19 @@
           "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261223-laser-blue",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 904,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T18:01:19.620970+00:00",
+          "block": "Title: METR says Anthropic's Model 7 disproved two math conjectures\nURL: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/\nImage URL: https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png\nSummary: METR researcher Ryan Greenblatt says Anthropic's internal Model 7 disproved Alon's coupon-collector conjecture and the volume conjecture for all knots. METR says it tested Model 7 on open math problems with short proofs or disproofs, without letting it write out its reasoning. It says the model resolved many. Both were resolved in preprints published in November 2026, METR notes.",
+          "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7",
+          "source": "METR",
+          "request_id": "a20449c68cddda53317f8fa9e1d065b3c04490797d00c4d2cf00ba97f386aa78",
           "mode": "standard"
         }
       ]
@@ -26627,13 +26640,21 @@
       ]
     },
     "a20449c68cddda53317f8fa9e1d065b3c04490797d00c4d2cf00ba97f386aa78": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T18:01:18.204682+00:00",
       "received_sequence": 831,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T18:01:19.620970+00:00",
+      "records": [
+        {
+          "id": 904,
+          "revision": 1,
+          "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7"
+        }
+      ]
     }
   },
   "batches": {
@@ -93470,6 +93491,21 @@
       "result": {
         "status": "received",
         "request_id": "a20449c68cddda53317f8fa9e1d065b3c04490797d00c4d2cf00ba97f386aa78"
+      }
+    },
+    "416023716be79f59688cfb62eefb37c1e8140b56cbaa7a6a47753149ad42d6d3": {
+      "sha256": "ce8ca62c1044be7d5ae0d726dde01a617a769545348008ba0a8b98ada2bb5f42",
+      "result": {
+        "status": "finalized",
+        "request_id": "a20449c68cddda53317f8fa9e1d065b3c04490797d00c4d2cf00ba97f386aa78",
+        "records": [
+          {
+            "id": 904,
+            "revision": 1,
+            "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
