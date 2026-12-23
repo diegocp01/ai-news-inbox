@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2827,
-  "updated_at": "2026-12-23T22:48:36.730986+00:00",
-  "next_id": 912,
+  "generation": 2830,
+  "updated_at": "2026-12-23T22:59:17.834806+00:00",
+  "next_id": 913,
   "records": [
     {
       "id": 1,
@@ -12098,6 +12098,19 @@
           "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7",
           "source": "@thinkymachines",
           "request_id": "489c8f95d6d43a40fdfebf96eea375a3c77eb224a32a260d091b23b3b250e227",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 912,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T22:59:17.405285+00:00",
+          "block": "Title: Skyfall controls Mac locally in 82 milliseconds\nURL: https://www.launchvideo.com/directory/skyfall-pyckamil\nImage URL: https://cdn.launchpadly.co/screenshots/31722a3e-4716-41ea-880f-d3b928c0cba9.webp\nSummary: Skyfall is an open-source computer-use agent that controls a Mac in as little as 82 milliseconds. It runs 100 percent locally on Apple's Neural Engine, two to three times faster than the leading open-source cloud-based solution. It costs nothing to run, with nothing leaving the Mac.",
+          "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261223-skyfall",
           "mode": "standard"
         }
       ]
@@ -26863,6 +26876,23 @@
           "id": 911,
           "revision": 1,
           "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7"
+        }
+      ]
+    },
+    "muse-intake-20261223-skyfall": {
+      "status": "finalized",
+      "received_at": "2026-12-23T22:59:16.831790+00:00",
+      "received_sequence": 839,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T22:59:17.405285+00:00",
+      "records": [
+        {
+          "id": 912,
+          "revision": 1,
+          "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
         }
       ]
     }
@@ -93967,6 +93997,40 @@
         },
         "editorial_sha256": "761a0cf04df170a5adf34c12e7fc389c07b3b8487a688e4cf7d9a76f3e6e2b6a"
       }
+    },
+    "muse-intake-20261223-skyfallreceive-9035": {
+      "sha256": "57ecec1feaa0ae0514d19b932803a7c32e0eb4a835acaed629f671f6bf4b663c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-skyfall"
+      }
+    },
+    "muse-intake-20261223-skyfallfinalize-2911": {
+      "sha256": "9b3990736105f59d37da6e160e626e9c397247e91d21120632f83da4268bccd7",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-skyfall",
+        "records": [
+          {
+            "id": 912,
+            "revision": 1,
+            "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-skyfallreview-7069": {
+      "sha256": "7212e8395e8fe65a08dcbba09e8b4aeda50480ce448f7276e8bd86bf9d5a78b4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 912,
+          "revision": 1,
+          "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
+        },
+        "editorial_sha256": "384f1c10f931020599ff2f6915132a8938f7b3b5d25717551fcaa8dcc28550e4"
+      }
     }
   },
   "migration": {
@@ -115217,6 +115281,26 @@
         "sha256": "761a0cf04df170a5adf34c12e7fc389c07b3b8487a688e4cf7d9a76f3e6e2b6a",
         "reviewed_at": "2026-12-23T22:48:36.730986+00:00",
         "operation_id": "6b41796e59d5a911328305cd764e85d7027744bf56ffb6620d5f2cd28464b898"
+      }
+    ],
+    "912:1": [
+      {
+        "reference": {
+          "id": 912,
+          "revision": 1,
+          "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-23: submitted by Diego via @kamilpyc X post 2135131770118909999; URL from Google title search same-story article.",
+            "evidence_sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
+          }
+        },
+        "sha256": "384f1c10f931020599ff2f6915132a8938f7b3b5d25717551fcaa8dcc28550e4",
+        "reviewed_at": "2026-12-23T22:59:17.834806+00:00",
+        "operation_id": "muse-intake-20261223-skyfallreview-7069"
       }
     ]
   }
