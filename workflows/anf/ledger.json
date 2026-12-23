@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2800,
-  "updated_at": "2026-12-23T17:27:33.461812+00:00",
-  "next_id": 903,
+  "generation": 2803,
+  "updated_at": "2026-12-23T18:00:41.039465+00:00",
+  "next_id": 904,
   "records": [
     {
       "id": 1,
@@ -11981,6 +11981,19 @@
           "sha256": "eae03a311011ea621f27e88b286b1629c0b6314503aea283c2d89c82272f9116",
           "source": "Grok Bot",
           "request_id": "73ebd3cd5d7104c729d848fb9ab0786a1cdd6dc2c9dcb49ccb1578ee0931823c",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 903,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T18:00:40.598309+00:00",
+          "block": "Title: Fortytwo launches Laser Blue post-trained model\nURL: https://tpsreport.news/news/fortytwo-laser-blue-swarm-decoder-deepseek-v4-1-flash\nImage URL: https://nanimation.com/wp-content/uploads/2026/04/Mascot-3-—-Tech-Robot-for-AIWeb-Dev-pages-1024x683.webp\nSummary: Fortytwo introduced Laser Blue, its first post-trained AI model, built for software development, machine learning research, and complex agentic workflows. It claims up to 10 times fewer tokens per solved coding task than DeepSeek V4.1 Flash and 20 times greater cost efficiency than Neon. It is available via API and on-premises.",
+          "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261223-laser-blue",
           "mode": "standard"
         }
       ]
@@ -26593,6 +26606,23 @@
           "id": 902,
           "revision": 1,
           "sha256": "eae03a311011ea621f27e88b286b1629c0b6314503aea283c2d89c82272f9116"
+        }
+      ]
+    },
+    "muse-intake-20261223-laser-blue": {
+      "status": "finalized",
+      "received_at": "2026-12-23T18:00:40.086932+00:00",
+      "received_sequence": 830,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T18:00:40.598309+00:00",
+      "records": [
+        {
+          "id": 903,
+          "revision": 1,
+          "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8"
         }
       ]
     }
@@ -93391,6 +93421,40 @@
         },
         "editorial_sha256": "26941fb683d52fc839514e7a5be32dbf40654beb90d9fa0212657202162af74e"
       }
+    },
+    "muse-intake-20261223-laser-bluereceive-7627": {
+      "sha256": "cfae374f0546d78948fa1795dc7d60c3a24f3db56f262da451f7538714c298ae",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-laser-blue"
+      }
+    },
+    "muse-intake-20261223-laser-bluefinalize-4099": {
+      "sha256": "e275610f371b1c746b8f8f77e645a63687f9ab116d1bba314502615da4ccbf6e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-laser-blue",
+        "records": [
+          {
+            "id": 903,
+            "revision": 1,
+            "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-laser-bluereview-6042": {
+      "sha256": "b543d2348ea3e141f4077f374a4d94495ad487938a8e45c0fda1fdb6d19dd332",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 903,
+          "revision": 1,
+          "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8"
+        },
+        "editorial_sha256": "332e4c8369bebfe069f277a3d5f23595ca8f784e933bfae9e9bf40ce822302d1"
+      }
     }
   },
   "migration": {
@@ -114461,6 +114525,26 @@
         "sha256": "26941fb683d52fc839514e7a5be32dbf40654beb90d9fa0212657202162af74e",
         "reviewed_at": "2026-12-23T17:27:33.461812+00:00",
         "operation_id": "ac27e89eafd7af51937616d7ce2982c2505217e05ad078670adc3d0de6113581"
+      }
+    ],
+    "903:1": [
+      {
+        "reference": {
+          "id": 903,
+          "revision": 1,
+          "sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-23: submitted by Diego via @fortytwo X post 2135786530879013323; URL from Google title search first same-story article.",
+            "evidence_sha256": "6be91967fa11445201698add51af5aa29f28d9915e8dbbc6dffa1a21fe1351e8"
+          }
+        },
+        "sha256": "332e4c8369bebfe069f277a3d5f23595ca8f784e933bfae9e9bf40ce822302d1",
+        "reviewed_at": "2026-12-23T18:00:41.039465+00:00",
+        "operation_id": "muse-intake-20261223-laser-bluereview-6042"
       }
     ]
   }
