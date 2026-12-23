@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2782,
-  "updated_at": "2026-12-23T01:46:29.104278+00:00",
-  "next_id": 898,
+  "generation": 2783,
+  "updated_at": "2026-12-23T01:46:30.695953+00:00",
+  "next_id": 899,
   "records": [
     {
       "id": 1,
@@ -11916,6 +11916,19 @@
           "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d",
           "source": "@bot",
           "request_id": "muse-intake-20261222-grok-limits",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 898,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T01:46:30.695953+00:00",
+          "block": "Title: ChatGPT dots can now take notes and help during meetings\nURL: https://clubmartech.com.br/noticias/chatgpt-dot-acompanha-reunioes/\nImage URL: https://clubmartech.com.br/wp-content/uploads/2026/12/chatgpt-dot-acompanha-reunioes.webp\nSummary: OpenAI says a ChatGPT dot can now follow and transcribe meetings with everyone's permission. It uses the computer's audio and does not join the call. Users can message their dot privately during a meeting and it may offer to draft promised work. It is rolling out to eligible Business and Enterprise users on the macOS desktop app.",
+          "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9",
+          "source": "OpenAI",
+          "request_id": "6b51ad76cb6d7c3b4f29211bacaaed6b896535d60fffded6f0afc2fe1502c8d2",
           "mode": "standard"
         }
       ]
@@ -26447,13 +26460,21 @@
       ]
     },
     "6b51ad76cb6d7c3b4f29211bacaaed6b896535d60fffded6f0afc2fe1502c8d2": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T01:46:29.104278+00:00",
       "received_sequence": 825,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T01:46:30.695953+00:00",
+      "records": [
+        {
+          "id": 898,
+          "revision": 1,
+          "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+        }
+      ]
     }
   },
   "batches": {
@@ -92454,6 +92475,21 @@
       "result": {
         "status": "received",
         "request_id": "6b51ad76cb6d7c3b4f29211bacaaed6b896535d60fffded6f0afc2fe1502c8d2"
+      }
+    },
+    "78a6157285bfb24c28073efc19dc055b13bfabf939fbce4fccba45807673b7e8": {
+      "sha256": "889bb58e251a28a1c5c104bf9a196ed3295f56713890c37712aa548fa6808fb7",
+      "result": {
+        "status": "finalized",
+        "request_id": "6b51ad76cb6d7c3b4f29211bacaaed6b896535d60fffded6f0afc2fe1502c8d2",
+        "records": [
+          {
+            "id": 898,
+            "revision": 1,
+            "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
