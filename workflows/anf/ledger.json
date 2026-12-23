@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2793,
-  "updated_at": "2026-12-23T17:24:10.355161+00:00",
+  "generation": 2794,
+  "updated_at": "2026-12-23T17:24:11.781199+00:00",
   "next_id": 901,
   "records": [
     {
@@ -93251,6 +93251,18 @@
         ],
         "duplicates": []
       }
+    },
+    "481bb8bb949803c840b7f0d794af996252bd1a2b20c2f9aca4d89b57de3b448d": {
+      "sha256": "ff4d51ec94610f5d7e35655c955d7f77140ea5e423901946842c8411cc057c98",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 900,
+          "revision": 1,
+          "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872"
+        },
+        "editorial_sha256": "1f04899e16aa269cb35529591fad346d7ca37a3c22eef00817f0c2ddd6dcba34"
+      }
     }
   },
   "migration": {
@@ -114261,6 +114273,26 @@
         "sha256": "4af85cbf4273261dc9070218edaea8c1ad7c69a84482894318d08647fcd1223d",
         "reviewed_at": "2026-12-23T14:50:22.279970+00:00",
         "operation_id": "ce946f1e90885aca61a95463558b040f70a423139335876933fa2204675fa11c"
+      }
+    ],
+    "900:1": [
+      {
+        "reference": {
+          "id": 900,
+          "revision": 1,
+          "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Z.ai's GLM-5.4 open-weight release is an ML-technical story relying on terms such as open weights, Loop Transformer architecture and deployment frameworks like vLLM and SGLang.",
+            "evidence_sha256": "af38661fdcf325b24a611b82dc29fee8a5b23154a8577088f74a1c1d9db08a32"
+          }
+        },
+        "sha256": "1f04899e16aa269cb35529591fad346d7ca37a3c22eef00817f0c2ddd6dcba34",
+        "reviewed_at": "2026-12-23T17:24:11.781199+00:00",
+        "operation_id": "481bb8bb949803c840b7f0d794af996252bd1a2b20c2f9aca4d89b57de3b448d"
       }
     ]
   }
