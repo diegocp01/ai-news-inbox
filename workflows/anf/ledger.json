@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2792,
-  "updated_at": "2026-12-23T17:24:08.977612+00:00",
-  "next_id": 900,
+  "generation": 2793,
+  "updated_at": "2026-12-23T17:24:10.355161+00:00",
+  "next_id": 901,
   "records": [
     {
       "id": 1,
@@ -11942,6 +11942,19 @@
           "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513",
           "source": "Grok Bot",
           "request_id": "89d61724237935cb06b4a2536bc7c6446bb73846207721263a35d275a1f04e15",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 900,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T17:24:10.355161+00:00",
+          "block": "Title: Z.ai releases open weights for its GLM-5.4 flagship model\nURL: https://web.archive.org/web/20261223143839/https://huggingface.co/zai-org/GLM-5.4\nImage URL: https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&h=720&fit=fill\nSummary: Z.ai says GLM-5.4 is now open-weight, a month after launch. Z.ai describes it as its first flagship model built on the Loop Transformer architecture, which runs a block of 28 layers twice. It can be deployed with SGLang, vLLM, TokenSpeed and Transformers. The license requires Z.ai's security review only for model-as-a-service businesses earning over $1 billion.",
+          "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872",
+          "source": "Z.ai",
+          "request_id": "e4dc3a425b2bf1e40160c52b8121c514f533dbf1d39983771bb1ce517ba7118f",
           "mode": "standard"
         }
       ]
@@ -26507,13 +26520,21 @@
       ]
     },
     "e4dc3a425b2bf1e40160c52b8121c514f533dbf1d39983771bb1ce517ba7118f": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T17:24:08.977612+00:00",
       "received_sequence": 827,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T17:24:10.355161+00:00",
+      "records": [
+        {
+          "id": 900,
+          "revision": 1,
+          "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872"
+        }
+      ]
     }
   },
   "batches": {
@@ -93214,6 +93235,21 @@
       "result": {
         "status": "received",
         "request_id": "e4dc3a425b2bf1e40160c52b8121c514f533dbf1d39983771bb1ce517ba7118f"
+      }
+    },
+    "1d260f6cf63fcfd787a4b39887f0aa6746e4f7c5e8a37e758d622fdc163cc799": {
+      "sha256": "b84e4233cfaf19ad64174258037031fbfc5405e087e0a7715720560147853cab",
+      "result": {
+        "status": "finalized",
+        "request_id": "e4dc3a425b2bf1e40160c52b8121c514f533dbf1d39983771bb1ce517ba7118f",
+        "records": [
+          {
+            "id": 900,
+            "revision": 1,
+            "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
