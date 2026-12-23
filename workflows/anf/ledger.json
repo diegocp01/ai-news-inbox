@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2821,
-  "updated_at": "2026-12-23T21:09:37.845877+00:00",
-  "next_id": 910,
+  "generation": 2824,
+  "updated_at": "2026-12-23T21:23:28.838943+00:00",
+  "next_id": 911,
   "records": [
     {
       "id": 1,
@@ -12072,6 +12072,19 @@
           "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0",
           "source": "@bot",
           "request_id": "muse-intake-20261223-altman-agency",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 910,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T21:23:28.378579+00:00",
+          "block": "Title: Anthropic formalizes quantum topology in Lean\nURL: https://aiparabellum.com/anthropic-claude-golden-library-lean-mathematics/\nImage URL: https://keepcoding.io/wp-content/uploads/2024/07/topologia-cuantica-1.jpg\nSummary: Mathematician David Jordan worked with Anthropic to formalize quantum topology, a field almost entirely unrepresented in Lean. Their methods produced a library of high-quality formal mathematics, described in a guest post. The repository covers major results including the cobordism hypothesis and geometric Langlands, previously absent from Lean.",
+          "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9",
+          "source": "@bot",
+          "request_id": "muse-intake-20261223-quantum-topology",
           "mode": "standard"
         }
       ]
@@ -26803,6 +26816,23 @@
           "id": 909,
           "revision": 1,
           "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
+        }
+      ]
+    },
+    "muse-intake-20261223-quantum-topology": {
+      "status": "finalized",
+      "received_at": "2026-12-23T21:23:27.890508+00:00",
+      "received_sequence": 837,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T21:23:28.378579+00:00",
+      "records": [
+        {
+          "id": 910,
+          "revision": 1,
+          "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9"
         }
       ]
     }
@@ -93839,6 +93869,40 @@
         },
         "editorial_sha256": "bdb1725c1b3e3bafde165ba5a2376214624a78ff8ff87ee2195a0394d2fad4b6"
       }
+    },
+    "muse-intake-20261223-quantum-topologyreceive-7965": {
+      "sha256": "d5cec7bd1bbe6040b803e74e2acf968531373b03aeb88081e7b24cdbd4a32914",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-quantum-topology"
+      }
+    },
+    "muse-intake-20261223-quantum-topologyfinalize-0891": {
+      "sha256": "398874e56adde3e6787fa66014c3517d8c4d62ff9482441209a1748b0a5dc786",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-quantum-topology",
+        "records": [
+          {
+            "id": 910,
+            "revision": 1,
+            "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-quantum-topologyreview-8129": {
+      "sha256": "f437d3f10a985c7cab4a0139329462099ddaf29aa0d6638eb008fc8ed46f0713",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 910,
+          "revision": 1,
+          "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9"
+        },
+        "editorial_sha256": "2efe649b459f31f190a43445a6d63dc5b0fe240d90ee4a26c8f17ee75f576779"
+      }
     }
   },
   "migration": {
@@ -115049,6 +115113,26 @@
         "sha256": "bdb1725c1b3e3bafde165ba5a2376214624a78ff8ff87ee2195a0394d2fad4b6",
         "reviewed_at": "2026-12-23T21:09:37.845877+00:00",
         "operation_id": "muse-intake-20261223-altman-agencyreview-7090"
+      }
+    ],
+    "910:1": [
+      {
+        "reference": {
+          "id": 910,
+          "revision": 1,
+          "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-23: submitted by Diego via @AnthropicAI X post 2135847190467641383; URL from Google title search same-story article.",
+            "evidence_sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9"
+          }
+        },
+        "sha256": "2efe649b459f31f190a43445a6d63dc5b0fe240d90ee4a26c8f17ee75f576779",
+        "reviewed_at": "2026-12-23T21:23:28.838943+00:00",
+        "operation_id": "muse-intake-20261223-quantum-topologyreview-8129"
       }
     ]
   }
