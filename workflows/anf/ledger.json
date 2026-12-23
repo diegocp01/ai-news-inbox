@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2783,
-  "updated_at": "2026-12-23T01:46:30.695953+00:00",
+  "generation": 2784,
+  "updated_at": "2026-12-23T01:46:32.196986+00:00",
   "next_id": 899,
   "records": [
     {
@@ -92491,6 +92491,18 @@
         ],
         "duplicates": []
       }
+    },
+    "66ef47109cc2416ab7ca5de3139274a41f14576814a3de21c39172af15884e54": {
+      "sha256": "a4d92d84b1c0dba1b5698a08c3bca5d71a5045f3b4eee0fdb3b05cd263720b8a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 898,
+          "revision": 1,
+          "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+        },
+        "editorial_sha256": "f849a66ca192b5bced1283aa6e0f3335c6a41e22fbc9d1e89ff6ea97f591cb3d"
+      }
     }
   },
   "migration": {
@@ -113461,6 +113473,26 @@
         "sha256": "ee08ba5d51322f1771a703587819a665029d1a3aa0cd2d32b586c53b01197159",
         "reviewed_at": "2026-12-22T23:16:22.563615+00:00",
         "operation_id": "muse-intake-20261222-grok-limitsreview-0317"
+      }
+    ],
+    "898:1": [
+      {
+        "reference": {
+          "id": 898,
+          "revision": 1,
+          "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer/business product feature: ChatGPT dots can follow and transcribe meetings, described in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general. A feature rollout, not a model release, so no prefix.",
+            "evidence_sha256": "6a06390affc3aad4edc9bcb47f4b85bd8a3f1a90f9417a5ae9d87003061bc9cc"
+          }
+        },
+        "sha256": "f849a66ca192b5bced1283aa6e0f3335c6a41e22fbc9d1e89ff6ea97f591cb3d",
+        "reviewed_at": "2026-12-23T01:46:32.196986+00:00",
+        "operation_id": "66ef47109cc2416ab7ca5de3139274a41f14576814a3de21c39172af15884e54"
       }
     ]
   }
