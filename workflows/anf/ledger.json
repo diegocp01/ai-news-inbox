@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2805,
-  "updated_at": "2026-12-23T18:01:19.620970+00:00",
+  "generation": 2806,
+  "updated_at": "2026-12-23T18:01:21.088050+00:00",
   "next_id": 905,
   "records": [
     {
@@ -93507,6 +93507,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c3e4526148f92f3a63feac2b84f28e1b5388b9a27da90534abd68edc0f6d1f2d": {
+      "sha256": "df8f2b59a1acef7cb9c34385be35b6e1e5ebf26dfa0d00193c10698e95fbd644",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 904,
+          "revision": 1,
+          "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7"
+        },
+        "editorial_sha256": "84b6274cfa3b71561673cf246ea6a6b0e6f50f13bdcc1c0cd7ad064aab79bb10"
+      }
     }
   },
   "migration": {
@@ -114597,6 +114609,26 @@
         "sha256": "332e4c8369bebfe069f277a3d5f23595ca8f784e933bfae9e9bf40ce822302d1",
         "reviewed_at": "2026-12-23T18:00:41.039465+00:00",
         "operation_id": "muse-intake-20261223-laser-bluereview-6042"
+      }
+    ],
+    "904:1": [
+      {
+        "reference": {
+          "id": 904,
+          "revision": 1,
+          "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Math conjectures disproved by an AI model, where AI is the instrument for a math result; under the Dec 2 boundary this stays general, and the summary avoids ML terms such as chain-of-thought.",
+            "evidence_sha256": "ba1f5b53ab2291d4bc8fde4d3a7a3b2a0950cf9512fd2b359195dbad3a759e29"
+          }
+        },
+        "sha256": "84b6274cfa3b71561673cf246ea6a6b0e6f50f13bdcc1c0cd7ad064aab79bb10",
+        "reviewed_at": "2026-12-23T18:01:21.088050+00:00",
+        "operation_id": "c3e4526148f92f3a63feac2b84f28e1b5388b9a27da90534abd68edc0f6d1f2d"
       }
     ]
   }
