@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2796,
-  "updated_at": "2026-12-23T17:27:16.150228+00:00",
+  "generation": 2797,
+  "updated_at": "2026-12-23T17:27:17.554989+00:00",
   "next_id": 902,
   "records": [
     {
@@ -93315,6 +93315,18 @@
         ],
         "duplicates": []
       }
+    },
+    "3f6c609853564d119b070a60db27d3d17f03d759342f6ce2812f3d2d4cd17b98": {
+      "sha256": "b8a6160870e7abd8a0ad825af8527ec79ab49732f32c7c5e3ab0d98ee0014c75",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 901,
+          "revision": 1,
+          "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57"
+        },
+        "editorial_sha256": "94b75528219edb29a23ba516b8872d85ce0dc0eb8642035bc965bdb262cdfd8f"
+      }
     }
   },
   "migration": {
@@ -114345,6 +114357,26 @@
         "sha256": "1f04899e16aa269cb35529591fad346d7ca37a3c22eef00817f0c2ddd6dcba34",
         "reviewed_at": "2026-12-23T17:24:11.781199+00:00",
         "operation_id": "481bb8bb949803c840b7f0d794af996252bd1a2b20c2f9aca4d89b57de3b448d"
+      }
+    ],
+    "901:1": [
+      {
+        "reference": {
+          "id": 901,
+          "revision": 1,
+          "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Grok Bot quality-of-life updates (proactive help, phone calls, web page watching) are consumer product features in plain language with no DS terms.",
+            "evidence_sha256": "bbf2a2c63bb6598c4a09a785497c5fa94ade9399fd4c3969f2158c556f9a5538"
+          }
+        },
+        "sha256": "94b75528219edb29a23ba516b8872d85ce0dc0eb8642035bc965bdb262cdfd8f",
+        "reviewed_at": "2026-12-23T17:27:17.554989+00:00",
+        "operation_id": "3f6c609853564d119b070a60db27d3d17f03d759342f6ce2812f3d2d4cd17b98"
       }
     ]
   }
