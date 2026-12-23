@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2784,
-  "updated_at": "2026-12-23T01:46:32.196986+00:00",
+  "generation": 2785,
+  "updated_at": "2026-12-23T13:03:25.078300+00:00",
   "next_id": 899,
   "records": [
     {
@@ -43849,9 +43849,282 @@
       },
       "acknowledged_at": "2026-12-22T13:14:33.739046+00:00",
       "checkpoint_after": 879
+    },
+    "48e5cd009c8b5e3c68dd191c": {
+      "batch_id": "48e5cd009c8b5e3c68dd191c",
+      "status": "prepared",
+      "checkpoint_before": 879,
+      "prepared_at": "2026-12-23T13:03:25.078300+00:00",
+      "intake_cutoff": 825,
+      "records": [
+        {
+          "id": 880,
+          "revision": 1,
+          "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+        },
+        {
+          "id": 881,
+          "revision": 1,
+          "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+        },
+        {
+          "id": 882,
+          "revision": 1,
+          "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+        },
+        {
+          "id": 883,
+          "revision": 1,
+          "sha256": "92b324cb77388e8a1604ed81c3967f36ec9bcadbd002419f84cb90847221305a"
+        },
+        {
+          "id": 884,
+          "revision": 1,
+          "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+        },
+        {
+          "id": 885,
+          "revision": 1,
+          "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+        },
+        {
+          "id": 886,
+          "revision": 1,
+          "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+        },
+        {
+          "id": 887,
+          "revision": 1,
+          "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+        },
+        {
+          "id": 888,
+          "revision": 1,
+          "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+        },
+        {
+          "id": 889,
+          "revision": 1,
+          "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+        },
+        {
+          "id": 890,
+          "revision": 1,
+          "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+        },
+        {
+          "id": 891,
+          "revision": 1,
+          "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+        },
+        {
+          "id": 892,
+          "revision": 1,
+          "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+        },
+        {
+          "id": 893,
+          "revision": 1,
+          "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+        },
+        {
+          "id": 894,
+          "revision": 1,
+          "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+        },
+        {
+          "id": 895,
+          "revision": 1,
+          "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+        },
+        {
+          "id": 896,
+          "revision": 1,
+          "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+        },
+        {
+          "id": 897,
+          "revision": 1,
+          "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+        },
+        {
+          "id": 898,
+          "revision": 1,
+          "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+        }
+      ],
+      "first_id": 880,
+      "last_id": 898,
+      "count": 19,
+      "txt_path": "workflows/anf/batches/48e5cd009c8b5e3c68dd191c.txt",
+      "json_path": "workflows/anf/batches/48e5cd009c8b5e3c68dd191c.json",
+      "txt_sha256": "af0994f1aeb49ce08f24d8b2be0e4004efec86ef9d0c763064dcc6e9450124f8",
+      "json_sha256": "170de7a98f4585d1a307fa3d9495e32f88e1953d2043ab125563ca00fe443f14",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Spaceflight news about a Starship test flight recovery; no ML-technical, developer, security or computer-internals terms, so general.",
+            "evidence_sha256": "b402d6274e9368f1b202820a23b18929d0fb5aa1fbd6f706f7951ae9253d5e37"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI as instrument producing a physics result, audience follows the field of the result. muse-intake 2026-12-22: submitted by Diego via arXiv 2612.30255; URL from Google title search first same-story article.",
+            "evidence_sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: company office and hiring news for general audience. muse-intake 2026-12-22: submitted by Diego via @muradhem X post 2135371956514078822; URL from Google title search first same-story article.",
+            "evidence_sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer product feature: Claude saved logins for browser tasks, described in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general. A feature, not a model release, so no prefix.",
+            "evidence_sha256": "09245d0f58610963659a1e05e0094ea9ca7323e06f82f70ddba0fa9408afbf47"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Mistral launched Mistral Discovery, a research team for AI-assisted science, described in plain language. AI is the instrument for scientific research, which the Dec 2 boundary treats as general, and the summary uses no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none). A research team launch from Mistral, not a flagship-lab model tier, so no prefix.",
+            "evidence_sha256": "847f1d868b48bb06a526fd10b652e15f74ff03d0c9c1774c02bf23a859a085b1"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "AI governance and safety policy story: Anthropic's report on its internal Model 8 and the 14-day speed-limit pilot, in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general, matching the earlier speed-limit pilot record. An internal model discussed in a policy report, not a model release, so no prefix.",
+            "evidence_sha256": "003871b18fafeeaf0300f6b9e81c69bae9663ee1237ef172c74defecd2aa1787"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @bcherny X post 2135160262756123032; URL from Google title search first same-story article.",
+            "evidence_sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: AI as instrument in physics, for general audience. muse-intake 2026-12-22: submitted by Diego via @AnthropicAI X post 2135433803820892562; URL from Google title search first same-story article.",
+            "evidence_sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135437161763844393; URL from Google title search first same-story article.",
+            "evidence_sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @abdullababakre X post 2135406218130956574; no same-story article found, empty URL.",
+            "evidence_sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135455971493441626; no same-story article found, empty URL.",
+            "evidence_sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @METR_Evals X post 2135453474666189127; URL from Google title search first same-story article.",
+            "evidence_sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @alexolegimas X post 2135414714507165728; URL from Google title search first same-story article.",
+            "evidence_sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135466129850249397; URL from Google title search first same-story article.",
+            "evidence_sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @ClaudeDevs X post 2135482569533657371; no same-story article found, empty URL.",
+            "evidence_sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @mtslive X post 2135435948347547869; URL from Google title search first same-story article.",
+            "evidence_sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @ClaudeAI X post 2135497794446372898; URL from Google title search first same-story article.",
+            "evidence_sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135511441415491678; no same-story article found, empty URL.",
+            "evidence_sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Consumer/business product feature: ChatGPT dots can follow and transcribe meetings, described in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general. A feature rollout, not a model release, so no prefix.",
+            "evidence_sha256": "6a06390affc3aad4edc9bcb47f4b85bd8a3f1a90f9417a5ae9d87003061bc9cc"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-23T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "48e5cd009c8b5e3c68dd191c",
   "replacement_batch": null,
   "checkpoint": 879,
   "checkpoint_history": [
@@ -92502,6 +92775,286 @@
           "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
         },
         "editorial_sha256": "f849a66ca192b5bced1283aa6e0f3335c6a41e22fbc9d1e89ff6ea97f591cb3d"
+      }
+    },
+    "muse-compile-20261223-1303-3842": {
+      "sha256": "1e08fa078de818af7b76c75b89df5da6535a6494c3efb883ccd6ff100245976d",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "48e5cd009c8b5e3c68dd191c",
+          "status": "prepared",
+          "checkpoint_before": 879,
+          "prepared_at": "2026-12-23T13:03:25.078300+00:00",
+          "intake_cutoff": 825,
+          "records": [
+            {
+              "id": 880,
+              "revision": 1,
+              "sha256": "06d70dba836c7afe17f3b14b82cd8aa86c15eccd2cccae516fdc181778d3af00"
+            },
+            {
+              "id": 881,
+              "revision": 1,
+              "sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+            },
+            {
+              "id": 882,
+              "revision": 1,
+              "sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+            },
+            {
+              "id": 883,
+              "revision": 1,
+              "sha256": "92b324cb77388e8a1604ed81c3967f36ec9bcadbd002419f84cb90847221305a"
+            },
+            {
+              "id": 884,
+              "revision": 1,
+              "sha256": "3fbed281982b447c7f3138c659b9d783377f4fa408a42ba245be6d2d43b0bfd3"
+            },
+            {
+              "id": 885,
+              "revision": 1,
+              "sha256": "8fbf22742abd3a813cf06234a779f007a7a9cd4bf6925c3a666a613e180fd077"
+            },
+            {
+              "id": 886,
+              "revision": 1,
+              "sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+            },
+            {
+              "id": 887,
+              "revision": 1,
+              "sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+            },
+            {
+              "id": 888,
+              "revision": 1,
+              "sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+            },
+            {
+              "id": 889,
+              "revision": 1,
+              "sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+            },
+            {
+              "id": 890,
+              "revision": 1,
+              "sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+            },
+            {
+              "id": 891,
+              "revision": 1,
+              "sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+            },
+            {
+              "id": 892,
+              "revision": 1,
+              "sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+            },
+            {
+              "id": 893,
+              "revision": 1,
+              "sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+            },
+            {
+              "id": 894,
+              "revision": 1,
+              "sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+            },
+            {
+              "id": 895,
+              "revision": 1,
+              "sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+            },
+            {
+              "id": 896,
+              "revision": 1,
+              "sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+            },
+            {
+              "id": 897,
+              "revision": 1,
+              "sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+            },
+            {
+              "id": 898,
+              "revision": 1,
+              "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9"
+            }
+          ],
+          "first_id": 880,
+          "last_id": 898,
+          "count": 19,
+          "txt_path": "workflows/anf/batches/48e5cd009c8b5e3c68dd191c.txt",
+          "json_path": "workflows/anf/batches/48e5cd009c8b5e3c68dd191c.json",
+          "txt_sha256": "af0994f1aeb49ce08f24d8b2be0e4004efec86ef9d0c763064dcc6e9450124f8",
+          "json_sha256": "170de7a98f4585d1a307fa3d9495e32f88e1953d2043ab125563ca00fe443f14",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Spaceflight news about a Starship test flight recovery; no ML-technical, developer, security or computer-internals terms, so general.",
+                "evidence_sha256": "b402d6274e9368f1b202820a23b18929d0fb5aa1fbd6f706f7951ae9253d5e37"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: AI as instrument producing a physics result, audience follows the field of the result. muse-intake 2026-12-22: submitted by Diego via arXiv 2612.30255; URL from Google title search first same-story article.",
+                "evidence_sha256": "c4a28fa46a420538ed893a13cc88e29e2212f98a0aa9a5192713d5c94e65a6e3"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: company office and hiring news for general audience. muse-intake 2026-12-22: submitted by Diego via @muradhem X post 2135371956514078822; URL from Google title search first same-story article.",
+                "evidence_sha256": "a2d070f64aff8c2c2e4ca6f7d98467c11047a7fbbf78e8614fa9c6d73cc82ce4"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer product feature: Claude saved logins for browser tasks, described in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general. A feature, not a model release, so no prefix.",
+                "evidence_sha256": "09245d0f58610963659a1e05e0094ea9ca7323e06f82f70ddba0fa9408afbf47"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Mistral launched Mistral Discovery, a research team for AI-assisted science, described in plain language. AI is the instrument for scientific research, which the Dec 2 boundary treats as general, and the summary uses no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none). A research team launch from Mistral, not a flagship-lab model tier, so no prefix.",
+                "evidence_sha256": "847f1d868b48bb06a526fd10b652e15f74ff03d0c9c1774c02bf23a859a085b1"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "AI governance and safety policy story: Anthropic's report on its internal Model 8 and the 14-day speed-limit pilot, in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general, matching the earlier speed-limit pilot record. An internal model discussed in a policy report, not a model release, so no prefix.",
+                "evidence_sha256": "003871b18fafeeaf0300f6b9e81c69bae9663ee1237ef172c74defecd2aa1787"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @bcherny X post 2135160262756123032; URL from Google title search first same-story article.",
+                "evidence_sha256": "2d953f40b06e59bef1fa886698ffd251178ac1840a50a60178699c1a8871a23d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: AI as instrument in physics, for general audience. muse-intake 2026-12-22: submitted by Diego via @AnthropicAI X post 2135433803820892562; URL from Google title search first same-story article.",
+                "evidence_sha256": "fcea68119f203c79cb97a6a5c586169036d67126564b61515fcf76d294e1553c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135437161763844393; URL from Google title search first same-story article.",
+                "evidence_sha256": "c4af2b4ef13cb567be34fe9190e20cb7f48e1901fac264cbbb8d26b34b93f5b3"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @abdullababakre X post 2135406218130956574; no same-story article found, empty URL.",
+                "evidence_sha256": "2a0f1936f2209a971445ab91abfe53787363bb7fcab71bf740c8c506ba2d2f4b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135455971493441626; no same-story article found, empty URL.",
+                "evidence_sha256": "856a6d71c4e9799eb47be27be00a5252fa551c4aa1bd043f433616dd9d93bacd"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @METR_Evals X post 2135453474666189127; URL from Google title search first same-story article.",
+                "evidence_sha256": "ad346fce1da194b8dd862dab1ebbd608eb32b5bfdb17f54abd55894281b5d214"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @alexolegimas X post 2135414714507165728; URL from Google title search first same-story article.",
+                "evidence_sha256": "a664328a38838a2d5b1e1ac0cb66d804370c6f9d7a436676ebde0213bc4eea5f"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @OpenAI X post 2135466129850249397; URL from Google title search first same-story article.",
+                "evidence_sha256": "d85ddd7cc7c9b370b7a727d6777f3f2c7395fb4e6b115cb2ad432e3b73d07845"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-22: submitted by Diego via @ClaudeDevs X post 2135482569533657371; no same-story article found, empty URL.",
+                "evidence_sha256": "418eb275fd853819a6afa026f215fc41b40d73c8a473a58d55b86369e4fe6d2b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @mtslive X post 2135435948347547869; URL from Google title search first same-story article.",
+                "evidence_sha256": "4d280378779ef1fdde769e63851380a981de48dabad86f8c3e6f91421ac9da04"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @ClaudeAI X post 2135497794446372898; URL from Google title search first same-story article.",
+                "evidence_sha256": "ed7cabb8866cbf8d1f4d7acdb656c06ad41771820c5e7e5f31dd318bf026b218"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-22: submitted by Diego via @bot X post 2135511441415491678; no same-story article found, empty URL.",
+                "evidence_sha256": "28489307d3b1aeb432be0d48b61d6f45ca8c05ac6b5fc0caa33213d1dc46207d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Consumer/business product feature: ChatGPT dots can follow and transcribe meetings, described in plain language with no ML-technical, developer/API, security or hardware-internals terms (precheck DS lint finds none), so general. A feature rollout, not a model release, so no prefix.",
+                "evidence_sha256": "6a06390affc3aad4edc9bcb47f4b85bd8a3f1a90f9417a5ae9d87003061bc9cc"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-23T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
