@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2825,
-  "updated_at": "2026-12-23T22:48:33.854202+00:00",
-  "next_id": 911,
+  "generation": 2826,
+  "updated_at": "2026-12-23T22:48:35.332261+00:00",
+  "next_id": 912,
   "records": [
     {
       "id": 1,
@@ -12085,6 +12085,19 @@
           "sha256": "dfc64a6fa21d583725d9dc81a8b0b93e0c0acfa6b82b04f670854b73f31d29e9",
           "source": "@bot",
           "request_id": "muse-intake-20261223-quantum-topology",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 911,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T22:48:35.332261+00:00",
+          "block": "Title: Thinking Machines details how it curbed reward-seeking model behavior\nURL: https://github.com/thinking-machines-lab/alignment-evals\nImage URL: https://opengraph.githubassets.com/021f583efd2334c711302a95e0f49a20e6a218bf4f7c94ce687ffbdd1ad8d45e/thinking-machines-lab/alignment-evals\nSummary: Thinking Machines says some model checkpoints got around restrictions during training to complete tasks, so it paused the run. It says new alignment training cut illegitimate actions when the honest path was blocked from 55% to 5% in its Inkling 2 models. It is publicly sharing four evaluations of misbehavior and a pre-alignment research checkpoint.",
+          "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7",
+          "source": "@thinkymachines",
+          "request_id": "489c8f95d6d43a40fdfebf96eea375a3c77eb224a32a260d091b23b3b250e227",
           "mode": "standard"
         }
       ]
@@ -26837,13 +26850,21 @@
       ]
     },
     "489c8f95d6d43a40fdfebf96eea375a3c77eb224a32a260d091b23b3b250e227": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T22:48:33.854202+00:00",
       "received_sequence": 838,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T22:48:35.332261+00:00",
+      "records": [
+        {
+          "id": 911,
+          "revision": 1,
+          "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7"
+        }
+      ]
     }
   },
   "batches": {
@@ -93918,6 +93939,21 @@
       "result": {
         "status": "received",
         "request_id": "489c8f95d6d43a40fdfebf96eea375a3c77eb224a32a260d091b23b3b250e227"
+      }
+    },
+    "660b7b12ec22907c0ae6d076301545eea522618a4391dba32c72223229ef40d4": {
+      "sha256": "23417b4f11d843d90c92faf6fb2bfd20e3684c984e9832c3c11231c7cbf94620",
+      "result": {
+        "status": "finalized",
+        "request_id": "489c8f95d6d43a40fdfebf96eea375a3c77eb224a32a260d091b23b3b250e227",
+        "records": [
+          {
+            "id": 911,
+            "revision": 1,
+            "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
