@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2826,
-  "updated_at": "2026-12-23T22:48:35.332261+00:00",
+  "generation": 2827,
+  "updated_at": "2026-12-23T22:48:36.730986+00:00",
   "next_id": 912,
   "records": [
     {
@@ -93955,6 +93955,18 @@
         ],
         "duplicates": []
       }
+    },
+    "6b41796e59d5a911328305cd764e85d7027744bf56ffb6620d5f2cd28464b898": {
+      "sha256": "66723908aa52c5d4d4069790028c8dea0cb7dc1dcfd50dc264b9103f5c4227f4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 911,
+          "revision": 1,
+          "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7"
+        },
+        "editorial_sha256": "761a0cf04df170a5adf34c12e7fc389c07b3b8487a688e4cf7d9a76f3e6e2b6a"
+      }
     }
   },
   "migration": {
@@ -115185,6 +115197,26 @@
         "sha256": "2efe649b459f31f190a43445a6d63dc5b0fe240d90ee4a26c8f17ee75f576779",
         "reviewed_at": "2026-12-23T21:23:28.838943+00:00",
         "operation_id": "muse-intake-20261223-quantum-topologyreview-8129"
+      }
+    ],
+    "911:1": [
+      {
+        "reference": {
+          "id": 911,
+          "revision": 1,
+          "sha256": "a1a2510aaba47d8f8d878b7f4be8a5a2013ebad69e63f0da8dee708ac4df86b7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical (DS), research: an alignment research post about reward-seeking misbehavior that emerged during reinforcement-learning training, alignment training interventions, released misbehavior evaluations and a pre-alignment research checkpoint, aimed at alignment and control researchers. Not a new model tier, and Thinking Machines is not a prefix lab, so no prefix.",
+            "evidence_sha256": "290d204a9469cc8a1032b0125ba5ecff46fc6a31d1d1ab5785ce24630d77fb8f"
+          }
+        },
+        "sha256": "761a0cf04df170a5adf34c12e7fc389c07b3b8487a688e4cf7d9a76f3e6e2b6a",
+        "reviewed_at": "2026-12-23T22:48:36.730986+00:00",
+        "operation_id": "6b41796e59d5a911328305cd764e85d7027744bf56ffb6620d5f2cd28464b898"
       }
     ]
   }
