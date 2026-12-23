@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2789,
-  "updated_at": "2026-12-23T14:50:19.252826+00:00",
-  "next_id": 899,
+  "generation": 2790,
+  "updated_at": "2026-12-23T14:50:20.764624+00:00",
+  "next_id": 900,
   "records": [
     {
       "id": 1,
@@ -11929,6 +11929,19 @@
           "sha256": "d1daee8064b4906950a8114608439480215e539e775e53b0b99dde9fc7c17be9",
           "source": "OpenAI",
           "request_id": "6b51ad76cb6d7c3b4f29211bacaaed6b896535d60fffded6f0afc2fe1502c8d2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 899,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T14:50:20.764624+00:00",
+          "block": "Title: Grok Bot adds local connectors for tools on users' computers\nURL: https://docs.grok.com/grok-bot/computer-and-apps#connect-an-app\nImage URL: https://docs.grok.com/api/og?t=eyJ0aXRsZSI6IlVzZSB0aGUgY29tcHV0ZXIgYW5kIGFwcHMiLCJ2IjoiMTMiLCJzY29wZSI6Imdyb2stYm90Iiwic2VjdGlvbiI6IlVzZSBHcm9rIEJvdCJ9.tZHLD6oYrIvjqhxdkF5qbZYNWy_kvH8Hzcid6LtKp3E\nSummary: Kiara, a SpaceXSI field engineer, says local connectors are now live in Grok Bot, letting bots use MCP tools on a user's computer, such as command-line scripts, localhost servers, Blender or Unity. She says each connector has its own permission setting and works only in personal chats. The linked docs page does not yet describe local connectors.",
+          "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513",
+          "source": "Grok Bot",
+          "request_id": "89d61724237935cb06b4a2536bc7c6446bb73846207721263a35d275a1f04e15",
           "mode": "standard"
         }
       ]
@@ -26477,13 +26490,21 @@
       ]
     },
     "89d61724237935cb06b4a2536bc7c6446bb73846207721263a35d275a1f04e15": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T14:50:19.252826+00:00",
       "received_sequence": 826,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T14:50:20.764624+00:00",
+      "records": [
+        {
+          "id": 899,
+          "revision": 1,
+          "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513"
+        }
+      ]
     }
   },
   "batches": {
@@ -93150,6 +93171,21 @@
       "result": {
         "status": "received",
         "request_id": "89d61724237935cb06b4a2536bc7c6446bb73846207721263a35d275a1f04e15"
+      }
+    },
+    "b9392fa34a1849d4eaa7a8c653a555b0ef04ae935fa9b628c69e3a139aee28e0": {
+      "sha256": "4df1188fcc855cfa73482e4616d420e1e7851fc53a4bb0e19d0c6bb785278645",
+      "result": {
+        "status": "finalized",
+        "request_id": "89d61724237935cb06b4a2536bc7c6446bb73846207721263a35d275a1f04e15",
+        "records": [
+          {
+            "id": 899,
+            "revision": 1,
+            "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
