@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2818,
-  "updated_at": "2026-12-23T20:46:38.201817+00:00",
-  "next_id": 909,
+  "generation": 2821,
+  "updated_at": "2026-12-23T21:09:37.845877+00:00",
+  "next_id": 910,
   "records": [
     {
       "id": 1,
@@ -12059,6 +12059,19 @@
           "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421",
           "source": "@bot",
           "request_id": "muse-intake-20261223-claude-widgets",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 909,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T21:09:37.413886+00:00",
+          "block": "Title: Altman proposes federal agency for superintelligence\nURL: https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/\nImage URL: https://www.timesofai.com/wp-content/uploads/2026/02/Sam-Altman-OpenAI.webp\nSummary: Sam Altman called this an urgent moment for AI, saying models are now smarter than people in some important ways. OpenAI proposed a federal agency with a dual mandate: protecting people from serious AI harms and ensuring abundant access to the technology. It would focus only on companies developing the most advanced systems.",
+          "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0",
+          "source": "@bot",
+          "request_id": "muse-intake-20261223-altman-agency",
           "mode": "standard"
         }
       ]
@@ -26773,6 +26786,23 @@
           "id": 908,
           "revision": 1,
           "sha256": "0073ca3423990ca571c58c34f71b853d0ffb39044a573c4a61ff6e16a8b6b421"
+        }
+      ]
+    },
+    "muse-intake-20261223-altman-agency": {
+      "status": "finalized",
+      "received_at": "2026-12-23T21:09:36.954172+00:00",
+      "received_sequence": 836,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T21:09:37.413886+00:00",
+      "records": [
+        {
+          "id": 909,
+          "revision": 1,
+          "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
         }
       ]
     }
@@ -93775,6 +93805,40 @@
         },
         "editorial_sha256": "6425a59dd8f00724592a1697619caba818082ef37b706b9444412e198c9b976f"
       }
+    },
+    "muse-intake-20261223-altman-agencyreceive-6101": {
+      "sha256": "dbdc8f1bbd65f42d5109f366ad4648960a0b12612be42697cd9fcc3c6e91a61e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-altman-agency"
+      }
+    },
+    "muse-intake-20261223-altman-agencyfinalize-5795": {
+      "sha256": "315a6ccf5b6ad930eb696054f3029e3e3476b6c31a130ab572f19893ff161adf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-altman-agency",
+        "records": [
+          {
+            "id": 909,
+            "revision": 1,
+            "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-altman-agencyreview-7090": {
+      "sha256": "15c8038c8fede19628e992ecb7e824244325ff64ac972df746a382da0b787e45",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 909,
+          "revision": 1,
+          "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
+        },
+        "editorial_sha256": "bdb1725c1b3e3bafde165ba5a2376214624a78ff8ff87ee2195a0394d2fad4b6"
+      }
     }
   },
   "migration": {
@@ -114965,6 +115029,26 @@
         "sha256": "6425a59dd8f00724592a1697619caba818082ef37b706b9444412e198c9b976f",
         "reviewed_at": "2026-12-23T20:46:38.201817+00:00",
         "operation_id": "muse-intake-20261223-claude-widgetsreview-8414"
+      }
+    ],
+    "909:1": [
+      {
+        "reference": {
+          "id": 909,
+          "revision": 1,
+          "sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-23: submitted by Diego via @sama X post 2135841878721589325; URL from Google title search same-story article.",
+            "evidence_sha256": "70a0fccf9a6736ce843b5f471d688cdd16e1842fd1917e607aa5144d151842b0"
+          }
+        },
+        "sha256": "bdb1725c1b3e3bafde165ba5a2376214624a78ff8ff87ee2195a0394d2fad4b6",
+        "reviewed_at": "2026-12-23T21:09:37.845877+00:00",
+        "operation_id": "muse-intake-20261223-altman-agencyreview-7090"
       }
     ]
   }
