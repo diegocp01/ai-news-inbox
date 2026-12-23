@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2798,
-  "updated_at": "2026-12-23T17:27:30.628247+00:00",
-  "next_id": 902,
+  "generation": 2799,
+  "updated_at": "2026-12-23T17:27:32.023709+00:00",
+  "next_id": 903,
   "records": [
     {
       "id": 1,
@@ -11968,6 +11968,19 @@
           "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57",
           "source": "Grok Bot",
           "request_id": "176db6a980c61419e79d6d6562c06ff4ac7b0ad6cbad74510a846d3a42f3742a",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 902,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T17:27:32.023709+00:00",
+          "block": "Title: Matt Palmer explains three levels of working with Grok Bot\nURL: https://www.youtube.com/watch?v=nxi9M5jVTs0\nImage URL: https://i.ytimg.com/vi/nxi9M5jVTs0/maxresdefault.jpg\nSummary: SpaceXSI's Matt Palmer posted a video on Grok Bot and Grok Build for engineering. He calls Grok Bot lighter, for knowledge work, and Grok Build a heavier coding tool. He outlines three levels: an assistant, a Bot with a set job, and a team of Bots. He says a software factory means agents do more work and people review code.",
+          "sha256": "eae03a311011ea621f27e88b286b1629c0b6314503aea283c2d89c82272f9116",
+          "source": "Grok Bot",
+          "request_id": "73ebd3cd5d7104c729d848fb9ab0786a1cdd6dc2c9dcb49ccb1578ee0931823c",
           "mode": "standard"
         }
       ]
@@ -26567,13 +26580,21 @@
       ]
     },
     "73ebd3cd5d7104c729d848fb9ab0786a1cdd6dc2c9dcb49ccb1578ee0931823c": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T17:27:30.628247+00:00",
       "received_sequence": 829,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T17:27:32.023709+00:00",
+      "records": [
+        {
+          "id": 902,
+          "revision": 1,
+          "sha256": "eae03a311011ea621f27e88b286b1629c0b6314503aea283c2d89c82272f9116"
+        }
+      ]
     }
   },
   "batches": {
@@ -93342,6 +93363,21 @@
       "result": {
         "status": "received",
         "request_id": "73ebd3cd5d7104c729d848fb9ab0786a1cdd6dc2c9dcb49ccb1578ee0931823c"
+      }
+    },
+    "dfa68abef5a2b2319986aadef41f41e503757a25a1568ffe1745457e8a818da2": {
+      "sha256": "377283ddc0e2847b12535f1239b2a45fa366213213e69131029321d5c5bd9ae2",
+      "result": {
+        "status": "finalized",
+        "request_id": "73ebd3cd5d7104c729d848fb9ab0786a1cdd6dc2c9dcb49ccb1578ee0931823c",
+        "records": [
+          {
+            "id": 902,
+            "revision": 1,
+            "sha256": "eae03a311011ea621f27e88b286b1629c0b6314503aea283c2d89c82272f9116"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
