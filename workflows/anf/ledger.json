@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2790,
-  "updated_at": "2026-12-23T14:50:20.764624+00:00",
+  "generation": 2791,
+  "updated_at": "2026-12-23T14:50:22.279970+00:00",
   "next_id": 900,
   "records": [
     {
@@ -93187,6 +93187,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ce946f1e90885aca61a95463558b040f70a423139335876933fa2204675fa11c": {
+      "sha256": "e665182286dbae3990a6046dc4ec1d2926872fcc6b8e257dc6f27da88c31a0ce",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 899,
+          "revision": 1,
+          "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513"
+        },
+        "editorial_sha256": "4af85cbf4273261dc9070218edaea8c1ad7c69a84482894318d08647fcd1223d"
+      }
     }
   },
   "migration": {
@@ -114177,6 +114189,26 @@
         "sha256": "f849a66ca192b5bced1283aa6e0f3335c6a41e22fbc9d1e89ff6ea97f591cb3d",
         "reviewed_at": "2026-12-23T01:46:32.196986+00:00",
         "operation_id": "66ef47109cc2416ab7ca5de3139274a41f14576814a3de21c39172af15884e54"
+      }
+    ],
+    "899:1": [
+      {
+        "reference": {
+          "id": 899,
+          "revision": 1,
+          "sha256": "997b9053eeaeddcb63adb9445e6fb213aded584d940ca99144b3fc263f9da513"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Grok Bot local connectors let bots use MCP tools and servers on the user's computer, relying on developer terms such as MCP, localhost servers and command-line scripts.",
+            "evidence_sha256": "326b1fffcffaecc3bbddf9449178566c5075493cb844c715608e066581a3b8bd"
+          }
+        },
+        "sha256": "4af85cbf4273261dc9070218edaea8c1ad7c69a84482894318d08647fcd1223d",
+        "reviewed_at": "2026-12-23T14:50:22.279970+00:00",
+        "operation_id": "ce946f1e90885aca61a95463558b040f70a423139335876933fa2204675fa11c"
       }
     ]
   }
