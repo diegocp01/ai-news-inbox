@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2809,
-  "updated_at": "2026-12-23T18:29:18.759719+00:00",
-  "next_id": 906,
+  "generation": 2812,
+  "updated_at": "2026-12-23T20:40:40.513444+00:00",
+  "next_id": 907,
   "records": [
     {
       "id": 1,
@@ -12020,6 +12020,19 @@
           "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664",
           "source": "@bot",
           "request_id": "muse-intake-20261223-nmr",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 906,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T20:40:39.930974+00:00",
+          "block": "Title: Claude Code Projects can message each other\nURL: https://www.datastudios.org/post/claude-projects-message-each-other-beta-pro-max-ultra\nImage URL: https://i.pinimg.com/originals/c1/b4/ce/c1b4ce8025d0b71698ea91a8b72dec09.jpg\nSummary: Claude Code Projects can now message each other. Each project keeps its own context, so asking Claude for something from another project makes it message that project and bring the answer back into the current chat. The feature is available on Pro, Max, and Ultra plans for developers.",
+          "sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261223-claude-projects",
           "mode": "standard"
         }
       ]
@@ -26683,6 +26696,23 @@
           "id": 905,
           "revision": 1,
           "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
+        }
+      ]
+    },
+    "muse-intake-20261223-claude-projects": {
+      "status": "finalized",
+      "received_at": "2026-12-23T20:40:39.475253+00:00",
+      "received_sequence": 833,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T20:40:39.930974+00:00",
+      "records": [
+        {
+          "id": 906,
+          "revision": 1,
+          "sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4"
         }
       ]
     }
@@ -93583,6 +93613,40 @@
         },
         "editorial_sha256": "d3a19a6143e2b7f47621ca59f24945d894b28cae9af6fe7e692df2a6d5e4cf1d"
       }
+    },
+    "muse-intake-20261223-claude-projectsreceive-5548": {
+      "sha256": "89c0eec0604f327b6c01a7b187a7e2e60177f32c703d22e18601c94dbd1e1d93",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-claude-projects"
+      }
+    },
+    "muse-intake-20261223-claude-projectsfinalize-7076": {
+      "sha256": "98f24952b76448d13701f562647537927d7d9d18585aca7d7c01584b22f3c8bf",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-claude-projects",
+        "records": [
+          {
+            "id": 906,
+            "revision": 1,
+            "sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-claude-projectsreview-7371": {
+      "sha256": "207a7af31439779ccae1c1f58ac98433dc5dc0014f4bdbe5a9a514e8f22b2174",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 906,
+          "revision": 1,
+          "sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4"
+        },
+        "editorial_sha256": "cbb1df1d9f1b0ed09273a5ff289d90108e8d6f44753214fc6bc3b7be605d1237"
+      }
     }
   },
   "migration": {
@@ -114713,6 +114777,26 @@
         "sha256": "d3a19a6143e2b7f47621ca59f24945d894b28cae9af6fe7e692df2a6d5e4cf1d",
         "reviewed_at": "2026-12-23T18:29:18.759719+00:00",
         "operation_id": "muse-intake-20261223-nmrreview-7921"
+      }
+    ],
+    "906:1": [
+      {
+        "reference": {
+          "id": 906,
+          "revision": 1,
+          "sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-23: submitted by Diego via @ClaudeDevs X post 2135828462955081861; URL from Google title search first same-story article.",
+            "evidence_sha256": "30d0c15a4ae698d35c6441dd7de560ba41ff9750a0310690c456854bb65d6da4"
+          }
+        },
+        "sha256": "cbb1df1d9f1b0ed09273a5ff289d90108e8d6f44753214fc6bc3b7be605d1237",
+        "reviewed_at": "2026-12-23T20:40:40.513444+00:00",
+        "operation_id": "muse-intake-20261223-claude-projectsreview-7371"
       }
     ]
   }
