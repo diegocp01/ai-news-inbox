@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2806,
-  "updated_at": "2026-12-23T18:01:21.088050+00:00",
-  "next_id": 905,
+  "generation": 2809,
+  "updated_at": "2026-12-23T18:29:18.759719+00:00",
+  "next_id": 906,
   "records": [
     {
       "id": 1,
@@ -12007,6 +12007,19 @@
           "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7",
           "source": "METR",
           "request_id": "a20449c68cddda53317f8fa9e1d065b3c04490797d00c4d2cf00ba97f386aa78",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 905,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T18:29:18.302386+00:00",
+          "block": "Title: Google AI solves NMR structures with agents\nURL: https://atomspark.dev/2026/12/23/google-ai-ranks-the-correct-molecular-structure-first-in-19-of-20-nmr-tests/\nImage URL: https://www.eurisotop.com/sites/default/files/images/biomolecular_nmr3.png\nSummary: Google Research announced an AI system for NMR structure elucidation combining chemistry rules, physical simulation, and collaborative agents. In experiments, it achieved 95 percent top-1 and 100 percent top-3 exact structure match rates. The system transforms raw NMR spectra into precise molecular structures for chemistry research.",
+          "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664",
+          "source": "@bot",
+          "request_id": "muse-intake-20261223-nmr",
           "mode": "standard"
         }
       ]
@@ -26653,6 +26666,23 @@
           "id": 904,
           "revision": 1,
           "sha256": "3b79416bfde656c507372f1c5795377984b83406f58d017f5a4ce56504f35bf7"
+        }
+      ]
+    },
+    "muse-intake-20261223-nmr": {
+      "status": "finalized",
+      "received_at": "2026-12-23T18:29:17.790537+00:00",
+      "received_sequence": 832,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T18:29:18.302386+00:00",
+      "records": [
+        {
+          "id": 905,
+          "revision": 1,
+          "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
         }
       ]
     }
@@ -93519,6 +93549,40 @@
         },
         "editorial_sha256": "84b6274cfa3b71561673cf246ea6a6b0e6f50f13bdcc1c0cd7ad064aab79bb10"
       }
+    },
+    "muse-intake-20261223-nmrreceive-1116": {
+      "sha256": "bece857ccf85ab415d3b64a8fbf25b727ef474dc0dace37505192f660f7231fe",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-nmr"
+      }
+    },
+    "muse-intake-20261223-nmrfinalize-1642": {
+      "sha256": "dd646fb1effc8a91bd3e0a75076847833562f520240af7ffdff92e5d03c43446",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-nmr",
+        "records": [
+          {
+            "id": 905,
+            "revision": 1,
+            "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-nmrreview-7921": {
+      "sha256": "bec55e69fe5928706f06f3310af55f680827db0dec024d07821dcfb883d68db2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 905,
+          "revision": 1,
+          "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
+        },
+        "editorial_sha256": "d3a19a6143e2b7f47621ca59f24945d894b28cae9af6fe7e692df2a6d5e4cf1d"
+      }
     }
   },
   "migration": {
@@ -114629,6 +114693,26 @@
         "sha256": "84b6274cfa3b71561673cf246ea6a6b0e6f50f13bdcc1c0cd7ad064aab79bb10",
         "reviewed_at": "2026-12-23T18:01:21.088050+00:00",
         "operation_id": "c3e4526148f92f3a63feac2b84f28e1b5388b9a27da90534abd68edc0f6d1f2d"
+      }
+    ],
+    "905:1": [
+      {
+        "reference": {
+          "id": 905,
+          "revision": 1,
+          "sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-23: submitted by Diego via @GoogleResearch X post 2135760750429835670; URL from Google title search same-story article.",
+            "evidence_sha256": "93d6da10313c66c38c987285cbf9a185ff506bfd0cb110f4fea72fda05335664"
+          }
+        },
+        "sha256": "d3a19a6143e2b7f47621ca59f24945d894b28cae9af6fe7e692df2a6d5e4cf1d",
+        "reviewed_at": "2026-12-23T18:29:18.759719+00:00",
+        "operation_id": "muse-intake-20261223-nmrreview-7921"
       }
     ]
   }
