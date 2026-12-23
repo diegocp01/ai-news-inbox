@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2795,
-  "updated_at": "2026-12-23T17:27:14.790181+00:00",
-  "next_id": 901,
+  "generation": 2796,
+  "updated_at": "2026-12-23T17:27:16.150228+00:00",
+  "next_id": 902,
   "records": [
     {
       "id": 1,
@@ -11955,6 +11955,19 @@
           "sha256": "40a7a8075e0744a7b5610d6e8ec71343f8903ba66c87cc02f8f8d5fd080f3872",
           "source": "Z.ai",
           "request_id": "e4dc3a425b2bf1e40160c52b8121c514f533dbf1d39983771bb1ce517ba7118f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 901,
+      "revisions": [
+        {
+          "created_at": "2026-12-23T17:27:16.150228+00:00",
+          "block": "Title: Grok Bot adds proactive help, calling and page watching\nURL: \nImage URL: https://grok.com/product/bot/opengraph-image.png?opengraph-image.0_ixwar0uv2na.png?dpl=11cc9f272dbd5e5ac5add5f56373a91871d1a90e\nSummary: Grok Bot announced quality-of-life updates. It says it is now more proactive, finding work across connected tools and asking before it acts. It says Grok Bot can make phone calls in all 50 US states, Canada and the UK, including from a user's own number. It can also watch any web page for price drops, restocks and open appointments.",
+          "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57",
+          "source": "Grok Bot",
+          "request_id": "176db6a980c61419e79d6d6562c06ff4ac7b0ad6cbad74510a846d3a42f3742a",
           "mode": "standard"
         }
       ]
@@ -26537,13 +26550,21 @@
       ]
     },
     "176db6a980c61419e79d6d6562c06ff4ac7b0ad6cbad74510a846d3a42f3742a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-23T17:27:14.790181+00:00",
       "received_sequence": 828,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-23T17:27:16.150228+00:00",
+      "records": [
+        {
+          "id": 901,
+          "revision": 1,
+          "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57"
+        }
+      ]
     }
   },
   "batches": {
@@ -93278,6 +93299,21 @@
       "result": {
         "status": "received",
         "request_id": "176db6a980c61419e79d6d6562c06ff4ac7b0ad6cbad74510a846d3a42f3742a"
+      }
+    },
+    "7d5e53f6ce698a795e52c2632e3468a25e31560dc5b04d76e93c9b0d5c742047": {
+      "sha256": "022346315c4ef473068920b072f5702e74ca0a660b6434d0998723f73180afea",
+      "result": {
+        "status": "finalized",
+        "request_id": "176db6a980c61419e79d6d6562c06ff4ac7b0ad6cbad74510a846d3a42f3742a",
+        "records": [
+          {
+            "id": 901,
+            "revision": 1,
+            "sha256": "51c0d7a92df92af28536ad302d6c97386fef5c24f9922a56ab7a102c4302de57"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
