@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2845,
-  "updated_at": "2026-12-24T02:27:29.925443+00:00",
-  "next_id": 918,
+  "generation": 2848,
+  "updated_at": "2026-12-24T02:30:34.611544+00:00",
+  "next_id": 919,
   "records": [
     {
       "id": 1,
@@ -12176,6 +12176,19 @@
           "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395",
           "source": "The Rundown AI Instagram post",
           "request_id": "muse-intake-20261223-brox-doctor-clones",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 918,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T02:30:34.143996+00:00",
+          "block": "Title: Figure's 400 robots share lessons every five minutes\nURL: https://chipdispatch.com/articles/400-figure-ai-f-03-robots-drive-a-five-minute-helix-update-loop\nImage URL: https://www.tuttotech.net/wp-content/uploads/2025/10/Figure-03-2-scaled.jpg\nSummary: Figure says 400 of its Figure 03 humanoid robots load dishwashers around the clock in a facility called The Loop, running its Helix model autonomously. Every five minutes the fleet uploads successes and failures, Figure fine-tunes its largest models, and updated policies go back over the air. Figure has published no success rates yet.",
+          "sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207",
+          "source": "Evolving AI Instagram post",
+          "request_id": "muse-intake-20261223-figure-the-loop",
           "mode": "standard"
         }
       ]
@@ -27043,6 +27056,23 @@
           "id": 917,
           "revision": 1,
           "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
+        }
+      ]
+    },
+    "muse-intake-20261223-figure-the-loop": {
+      "status": "finalized",
+      "received_at": "2026-12-24T02:30:33.636450+00:00",
+      "received_sequence": 845,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T02:30:34.143996+00:00",
+      "records": [
+        {
+          "id": 918,
+          "revision": 1,
+          "sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207"
         }
       ]
     }
@@ -94351,6 +94381,40 @@
         },
         "editorial_sha256": "05e331b20181469d708ffa6193712955beb2dcf345d3c0f08cee99fbb41e9de1"
       }
+    },
+    "muse-intake-20261223-figure-the-loop-receive-3471": {
+      "sha256": "be66d4e7d149f6e7d9832171495b3bd968cf3471ecbb8020d338dd8422902a4d",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-figure-the-loop"
+      }
+    },
+    "muse-intake-20261223-figure-the-loop-finalize-7003": {
+      "sha256": "766528b716f8c4d2e89a0056c0c970718bcd7629627e34870dccf489c92e376e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-figure-the-loop",
+        "records": [
+          {
+            "id": 918,
+            "revision": 1,
+            "sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-figure-the-loop-review-9866": {
+      "sha256": "fddc0b202d71501d85aa18e9c6bbbd11b6a98fff6e6614f2b8d024fda31ed678",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 918,
+          "revision": 1,
+          "sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207"
+        },
+        "editorial_sha256": "08a5b6571611ead26e8dbd78ead8105d3f32d06c8b6905b28ff0393d713f05e9"
+      }
     }
   },
   "migration": {
@@ -115721,6 +115785,26 @@
         "sha256": "05e331b20181469d708ffa6193712955beb2dcf345d3c0f08cee99fbb41e9de1",
         "reviewed_at": "2026-12-24T02:27:29.925443+00:00",
         "operation_id": "muse-intake-20261223-brox-doctor-clones-review-6005"
+      }
+    ],
+    "918:1": [
+      {
+        "reference": {
+          "id": 918,
+          "revision": 1,
+          "sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a robotics facility announcement about humanoid robots learning a household task, not an open model, CS paper, API, parameter release, STT/TTS launch, Claude Code story, or agent benchmark. Per Diego's DS rules this is a general news story. muse-intake 2026-12-23: submitted by Diego via Instagram link (@evolving.ai p/DhSwwggAG-M, Dec 23 05:43 ET, read via instagram-cli). URL is a same-story article (Chip Dispatch, Dec 22, read in full; corroborated by YourStory and The Robotics Media). Image is the first image-search result for the main subject, JPEG 2560x1920, curl HTTP 200, sha256 f9449e06. Ledger probe clean; only false positive was record 900 on the generic phrase.",
+            "evidence_sha256": "718c2e22601dc4192b0ea230fa27fa9d5359781c726f59815b0a4e25ba236207"
+          }
+        },
+        "sha256": "08a5b6571611ead26e8dbd78ead8105d3f32d06c8b6905b28ff0393d713f05e9",
+        "reviewed_at": "2026-12-24T02:30:34.611544+00:00",
+        "operation_id": "muse-intake-20261223-figure-the-loop-review-9866"
       }
     ]
   }
