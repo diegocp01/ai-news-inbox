@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2841,
-  "updated_at": "2026-12-24T02:23:40.358878+00:00",
+  "generation": 2842,
+  "updated_at": "2026-12-24T02:23:41.747599+00:00",
   "next_id": 917,
   "records": [
     {
@@ -94275,6 +94275,18 @@
         ],
         "duplicates": []
       }
+    },
+    "fd149f3ff05938cac1e33d31cde8718475ece8b95804be8ead7008de7ab81dbc": {
+      "sha256": "873cc2f5e9d461dc37b111cdf478f488ca20bf33c1ad6246c3513da34f6e1fc1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 916,
+          "revision": 1,
+          "sha256": "a742299122d02937922ad6bbd124fa6804b4675e7e1039d0290024e53abff863"
+        },
+        "editorial_sha256": "4ec99c31a55f61378ba6eb5fc9cf6a9c87dfe15c79d78122e3a753d0bc58cd51"
+      }
     }
   },
   "migration": {
@@ -115605,6 +115617,26 @@
         "sha256": "bf366f52e81ede5c71448c9e328b6f7513c7b1ad17d102e347ecec07882f3c62",
         "reviewed_at": "2026-12-24T02:21:29.447157+00:00",
         "operation_id": "muse-intake-20261223-cybercabreview-3474"
+      }
+    ],
+    "916:1": [
+      {
+        "reference": {
+          "id": 916,
+          "revision": 1,
+          "sha256": "a742299122d02937922ad6bbd124fa6804b4675e7e1039d0290024e53abff863"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer app setting in ChatGPT for Mac that pauses Spotify or Apple Music during dictation, described in plain language with no ML, developer/API, security, or hardware terms. A feature, not a model release, so no prefix.",
+            "evidence_sha256": "253a448fac8b7fbe12540533aca559e4b8d07d4a2aa0bb50ec589ab630f326e9"
+          }
+        },
+        "sha256": "4ec99c31a55f61378ba6eb5fc9cf6a9c87dfe15c79d78122e3a753d0bc58cd51",
+        "reviewed_at": "2026-12-24T02:23:41.747599+00:00",
+        "operation_id": "fd149f3ff05938cac1e33d31cde8718475ece8b95804be8ead7008de7ab81dbc"
       }
     ]
   }
