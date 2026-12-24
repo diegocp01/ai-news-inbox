@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2842,
-  "updated_at": "2026-12-24T02:23:41.747599+00:00",
-  "next_id": 917,
+  "generation": 2845,
+  "updated_at": "2026-12-24T02:27:29.925443+00:00",
+  "next_id": 918,
   "records": [
     {
       "id": 1,
@@ -12163,6 +12163,19 @@
           "sha256": "a742299122d02937922ad6bbd124fa6804b4675e7e1039d0290024e53abff863",
           "source": "@devadventur3s",
           "request_id": "e1420120ebae874de2f913333461c4905d2d5f10d6546629983689403b8d5efe",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 917,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T02:27:29.457017+00:00",
+          "block": "Title: Brox pays doctors $500 an hour for AI clones\nURL: https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/\nImage URL: https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg\nSummary: MIT Technology Review reports startup Brox has recruited more than 1,000 physicians to train AI clones of themselves, with oncologists earning around $3,000 each. Drug companies including Pfizer pay up to $2 million a year to interview the clones about prescribing habits instead of real doctors. Brox claims 87% accuracy, but independent validation remains limited.",
+          "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395",
+          "source": "The Rundown AI Instagram post",
+          "request_id": "muse-intake-20261223-brox-doctor-clones",
           "mode": "standard"
         }
       ]
@@ -27013,6 +27026,23 @@
           "id": 916,
           "revision": 1,
           "sha256": "a742299122d02937922ad6bbd124fa6804b4675e7e1039d0290024e53abff863"
+        }
+      ]
+    },
+    "muse-intake-20261223-brox-doctor-clones": {
+      "status": "finalized",
+      "received_at": "2026-12-24T02:27:28.976793+00:00",
+      "received_sequence": 844,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T02:27:29.457017+00:00",
+      "records": [
+        {
+          "id": 917,
+          "revision": 1,
+          "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
         }
       ]
     }
@@ -94287,6 +94317,40 @@
         },
         "editorial_sha256": "4ec99c31a55f61378ba6eb5fc9cf6a9c87dfe15c79d78122e3a753d0bc58cd51"
       }
+    },
+    "muse-intake-20261223-brox-doctor-clones-receive-1557": {
+      "sha256": "fe792b3ac572898690fb29aaf85df3d99acda54026f0ff607eeaa3557c5287be",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-brox-doctor-clones"
+      }
+    },
+    "muse-intake-20261223-brox-doctor-clones-finalize-1771": {
+      "sha256": "446843573fa733def3956b0da7752d6c9807a9151d977c1dceb3edd18bbb851b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-brox-doctor-clones",
+        "records": [
+          {
+            "id": 917,
+            "revision": 1,
+            "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-brox-doctor-clones-review-6005": {
+      "sha256": "0668de708439b8cbf007898b8013d5d2538fe3f7f632ba9f3d5b37ecdb984554",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 917,
+          "revision": 1,
+          "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
+        },
+        "editorial_sha256": "05e331b20181469d708ffa6193712955beb2dcf345d3c0f08cee99fbb41e9de1"
+      }
     }
   },
   "migration": {
@@ -115637,6 +115701,26 @@
         "sha256": "4ec99c31a55f61378ba6eb5fc9cf6a9c87dfe15c79d78122e3a753d0bc58cd51",
         "reviewed_at": "2026-12-24T02:23:41.747599+00:00",
         "operation_id": "fd149f3ff05938cac1e33d31cde8718475ece8b95804be8ead7008de7ab81dbc"
+      }
+    ],
+    "917:1": [
+      {
+        "reference": {
+          "id": 917,
+          "revision": 1,
+          "sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a market research business story about AI clones of doctors, not an open model, CS paper, API, parameter release, STT/TTS launch, Claude Code story, or agent benchmark. Per Diego's DS rules this is a general news story. muse-intake 2026-12-23: submitted by Diego via Instagram link (@therundownai p/DhLAYyySLsx, Dec 22 11:00 ET, read via instagram-cli). URL is the original MIT Technology Review article (Dec 14, read in full via MIT Alumni syndication). Image is the article's own image, JPEG 3000x1688, curl HTTP 200, sha256 353a1ac2. Ledger probe clean; no Brox / doctor-clone matches in 913 records.",
+            "evidence_sha256": "3cbf361a75c49ac216df7b93f99265aaa37abc99591d167cd2a2d5ad4433f395"
+          }
+        },
+        "sha256": "05e331b20181469d708ffa6193712955beb2dcf345d3c0f08cee99fbb41e9de1",
+        "reviewed_at": "2026-12-24T02:27:29.925443+00:00",
+        "operation_id": "muse-intake-20261223-brox-doctor-clones-review-6005"
       }
     ]
   }
