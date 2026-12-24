@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2865,
-  "updated_at": "2026-12-24T13:38:56.231625+00:00",
-  "next_id": 924,
+  "generation": 2868,
+  "updated_at": "2026-12-24T15:45:51.443236+00:00",
+  "next_id": 925,
   "records": [
     {
       "id": 1,
@@ -12254,6 +12254,19 @@
           "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261224-goodfire-qk",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 924,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T15:45:50.983777+00:00",
+          "block": "Title: Looped ConvNets beat transformers on ImageNet\nURL: https://arxiv.org/abs/2612.37755v1\nImage URL: https://paper-assets.alphaxiv.org/paper-figures/01a2a182-efc5-7e80-8d7e-78fc597f3701/01a2a2e3-bf19-7dcc-830e-f851d2917a5b.png\nSummary: Researchers introduced Looped ConvNeXt, which repeatedly applies the same learned local filters so distant image evidence can reach each location without extra parameters. Its 11.87 million parameter model reached 81.53 percent ImageNet top-1 accuracy, beating the strongest looped Vision Transformer at 79.50 percent at comparable inference cost overall in tests.",
+          "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701",
+          "source": "@arXiv",
+          "request_id": "muse-intake-20261224-looped-convnext",
           "mode": "standard"
         }
       ]
@@ -27211,6 +27224,23 @@
           "id": 923,
           "revision": 1,
           "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+        }
+      ]
+    },
+    "muse-intake-20261224-looped-convnext": {
+      "status": "finalized",
+      "received_at": "2026-12-24T15:45:50.481056+00:00",
+      "received_sequence": 850,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T15:45:50.983777+00:00",
+      "records": [
+        {
+          "id": 924,
+          "revision": 1,
+          "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
         }
       ]
     }
@@ -95468,6 +95498,40 @@
         },
         "editorial_sha256": "a56e68745c33796469d4240a6f18853a7b0d7ae423df10cff11bd92648f28ac9"
       }
+    },
+    "muse-intake-20261224-looped-convnextreceive-7450": {
+      "sha256": "3bb361bf724663b85b515e265e084939c74f9adb4c5301d89487ecff162bb2df",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261224-looped-convnext"
+      }
+    },
+    "muse-intake-20261224-looped-convnextfinalize-3329": {
+      "sha256": "dead36f99feda90b3d8e9e2e0f58d3ab163e8141bcdb1918512fc9c0ebbc3cf1",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261224-looped-convnext",
+        "records": [
+          {
+            "id": 924,
+            "revision": 1,
+            "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261224-looped-convnextreview-1614": {
+      "sha256": "f6f33d6544d8ef701f131fb9d5ee772639ad15a266c4f1b5fc78ca3de9c06196",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 924,
+          "revision": 1,
+          "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+        },
+        "editorial_sha256": "f03d39da2b494f3514fa12d0639523493313b6884b8f35bb3e5f6543a785550e"
+      }
     }
   },
   "migration": {
@@ -116958,6 +117022,26 @@
         "sha256": "a56e68745c33796469d4240a6f18853a7b0d7ae423df10cff11bd92648f28ac9",
         "reviewed_at": "2026-12-24T13:38:56.231625+00:00",
         "operation_id": "muse-intake-20261224-goodfire-qkreview-2321"
+      }
+    ],
+    "924:1": [
+      {
+        "reference": {
+          "id": 924,
+          "revision": 1,
+          "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS vision paper, looped ConvNeXt parameters. muse-intake 2026-12-24: submitted by Diego via alphaXiv 2612.37755; URL arXiv same paper.",
+            "evidence_sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+          }
+        },
+        "sha256": "f03d39da2b494f3514fa12d0639523493313b6884b8f35bb3e5f6543a785550e",
+        "reviewed_at": "2026-12-24T15:45:51.443236+00:00",
+        "operation_id": "muse-intake-20261224-looped-convnextreview-1614"
       }
     ]
   }
