@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2833,
-  "updated_at": "2026-12-24T01:05:01.126252+00:00",
-  "next_id": 914,
+  "generation": 2836,
+  "updated_at": "2026-12-24T02:16:37.107237+00:00",
+  "next_id": 915,
   "records": [
     {
       "id": 1,
@@ -12124,6 +12124,19 @@
           "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261223-sound-generation",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 914,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T02:16:36.658234+00:00",
+          "block": "Title: AI predicts death risk from one face photo\nURL: https://lifeeds.com/news/34445654/ai-was-able-to-predict-which-er-patients-would-die-based-on-just-a-smartphone\nImage URL: https://assets.technologynetworks.com/production/dynamic/images/content/408937/ai-patient-diagnosis-istock-960x540.webp?cb=13714002\nSummary: University of Copenhagen researchers built an AI tool that predicts emergency patients' mortality risk from one photograph taken on arrival. Trained on nearly 28,000 images, it outperformed standard scoring systems and found low-risk patients whose death risk was more than 13 times higher than expected.",
+          "sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9",
+          "source": "@bot",
+          "request_id": "muse-intake-20261223-death-risk-photo",
           "mode": "standard"
         }
       ]
@@ -26923,6 +26936,23 @@
           "id": 913,
           "revision": 1,
           "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
+        }
+      ]
+    },
+    "muse-intake-20261223-death-risk-photo": {
+      "status": "finalized",
+      "received_at": "2026-12-24T02:16:36.176371+00:00",
+      "received_sequence": 841,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T02:16:36.658234+00:00",
+      "records": [
+        {
+          "id": 914,
+          "revision": 1,
+          "sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9"
         }
       ]
     }
@@ -94095,6 +94125,40 @@
         },
         "editorial_sha256": "476bee2891711818c972bf170c5e3878084fcce40749689f589c07f594bd7217"
       }
+    },
+    "muse-intake-20261223-death-risk-photoreceive-4154": {
+      "sha256": "f3a6a1c17c4e30b30d9fd67c173708c2627efe3739448fd92976a0edcafd2ab2",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-death-risk-photo"
+      }
+    },
+    "muse-intake-20261223-death-risk-photofinalize-3937": {
+      "sha256": "ed490f940584e1f796c951d7d1d560352f97ed7f71ba8e6684790c353dc5f836",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-death-risk-photo",
+        "records": [
+          {
+            "id": 914,
+            "revision": 1,
+            "sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-death-risk-photoreview-7015": {
+      "sha256": "688c2f5bfa37694d95af42a1989c4fcd9e9579cff6689949c3f99715a1d5a21f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 914,
+          "revision": 1,
+          "sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9"
+        },
+        "editorial_sha256": "81991f864eccb0c55f448ca2a8e5fdce56fc63dce3630f43c7d73f1e511dbad6"
+      }
     }
   },
   "migration": {
@@ -115385,6 +115449,26 @@
         "sha256": "476bee2891711818c972bf170c5e3878084fcce40749689f589c07f594bd7217",
         "reviewed_at": "2026-12-24T01:05:01.126252+00:00",
         "operation_id": "muse-intake-20261223-sound-generationreview-1137"
+      }
+    ],
+    "914:1": [
+      {
+        "reference": {
+          "id": 914,
+          "revision": 1,
+          "sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: consumer product feature for general audience. muse-intake 2026-12-23: submitted by Diego via Instagram @nypost post DhRWAIbD0aI; URL from Google title search same-story article.",
+            "evidence_sha256": "8a91b1cf755a2456c24e7b38f948a151e6c441f48cfa6b8ba1dd36426ae343b9"
+          }
+        },
+        "sha256": "81991f864eccb0c55f448ca2a8e5fdce56fc63dce3630f43c7d73f1e511dbad6",
+        "reviewed_at": "2026-12-24T02:16:37.107237+00:00",
+        "operation_id": "muse-intake-20261223-death-risk-photoreview-7015"
       }
     ]
   }
