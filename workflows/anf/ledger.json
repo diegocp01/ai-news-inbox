@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2852,
-  "updated_at": "2026-12-24T02:48:45.370630+00:00",
-  "next_id": 920,
+  "generation": 2853,
+  "updated_at": "2026-12-24T02:48:46.678936+00:00",
+  "next_id": 921,
   "records": [
     {
       "id": 1,
@@ -12202,6 +12202,19 @@
           "sha256": "9126de2d676f8e38dad793fdd3d3d331f871dd1149978bc4fecb785f71210432",
           "source": "OpenAI",
           "request_id": "6e3a0457ae47484cfc4a03d1dfa642dab25e84d02cb56d2775cd3428634501c8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 920,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T02:48:46.678936+00:00",
+          "block": "Title: Shellvetica puts a Unix-like operating system inside a font\nURL: https://eieio.games/shellvetica/\nImage URL: https://boingboing.net/wp-content/uploads/2026/12/A-screenshot-of-shellvetica.ttf-running-in-Apple.jpg\nSummary: Nolen Royalty released Shellvetica, which its project page calls a Unix-like operating system that runs inside a font. Once installed, users type commands such as ls in a text editor set to Shellvetica. The page says it is distributed entirely as a font file, with no JavaScript. Some features may not work on Windows.",
+          "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0",
+          "source": "@itseieio",
+          "request_id": "7befe0fbe0f5286d158afcb2698db8886b22e5c84f3ce4a6527901fc8773f886",
           "mode": "standard"
         }
       ]
@@ -27107,13 +27120,21 @@
       ]
     },
     "7befe0fbe0f5286d158afcb2698db8886b22e5c84f3ce4a6527901fc8773f886": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-24T02:48:45.370630+00:00",
       "received_sequence": 847,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T02:48:46.678936+00:00",
+      "records": [
+        {
+          "id": 920,
+          "revision": 1,
+          "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0"
+        }
+      ]
     }
   },
   "batches": {
@@ -94494,6 +94515,21 @@
       "result": {
         "status": "received",
         "request_id": "7befe0fbe0f5286d158afcb2698db8886b22e5c84f3ce4a6527901fc8773f886"
+      }
+    },
+    "cdf412f8bcb923ad9093e7d746f38c7c85d8edbe27c7472c9a4fb94147981bcd": {
+      "sha256": "512380e839acc81119d4a8bd71db6f91d0e75125c8867f736aee0d9a54bb78e6",
+      "result": {
+        "status": "finalized",
+        "request_id": "7befe0fbe0f5286d158afcb2698db8886b22e5c84f3ce4a6527901fc8773f886",
+        "records": [
+          {
+            "id": 920,
+            "revision": 1,
+            "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
