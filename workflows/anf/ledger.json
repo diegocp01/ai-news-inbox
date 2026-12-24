@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2855,
-  "updated_at": "2026-12-24T12:03:31+00:00",
-  "next_id": 921,
+  "generation": 2856,
+  "updated_at": "2026-12-24T12:07:30+00:00",
+  "next_id": 923,
   "records": [
     {
       "id": 1,
@@ -12215,6 +12215,32 @@
           "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0",
           "source": "@itseieio",
           "request_id": "7befe0fbe0f5286d158afcb2698db8886b22e5c84f3ce4a6527901fc8773f886",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 921,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T12:07:30+00:00",
+          "block": "Title: Dedicated Memory Writers Trade Output Length Against Answer Quality\nURL: https://arxiv.org/abs/2612.37536\nImage URL: https://api.alphaxiv.org/open-graph/v1/paper/2612.37536.png?v=2\nSummary: You and colleagues train dedicated models to turn agent interactions into structured memories. Across three internal monitoring sets, Efficient Writer uses 52.1% fewer memory-output tokens than Quality Writer, with a 3.13-point lower mean question-answering score. The writer only adds memories; updating, resolving conflicts, and deleting them remain separate system responsibilities.",
+          "sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3",
+          "source": "arXiv",
+          "request_id": "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 922,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T12:07:30+00:00",
+          "block": "Title: OneFlow Parallelizes Robot Action Generation Across Replanning Steps\nURL: https://arxiv.org/abs/2612.37079\nImage URL: https://arxiv.org/html/2612.37079v1/overview.png\nSummary: Ji and colleagues’ OneFlow spreads action refinement across robot replanning steps, updating several chunks in parallel without retraining the policy. With the same optimized execution engine, the authors report 1.4–3.5-fold action-generation speedups across five tested policies. Deployment was evaluated on desktop/server GPUs, not power-constrained onboard hardware.",
+          "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9",
+          "source": "arXiv",
+          "request_id": "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6",
           "mode": "standard"
         }
       ]
@@ -27137,13 +27163,26 @@
       ]
     },
     "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-24T12:03:31+00:00",
       "received_sequence": 848,
       "expected_items": 2,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T12:07:30+00:00",
+      "records": [
+        {
+          "id": 921,
+          "revision": 1,
+          "sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3"
+        },
+        {
+          "id": 922,
+          "revision": 1,
+          "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+        }
+      ]
     }
   },
   "batches": {
@@ -94558,6 +94597,26 @@
       "result": {
         "status": "received",
         "request_id": "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6"
+      }
+    },
+    "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6-finalize-v2": {
+      "sha256": "d41db95c36468359db5e6d62e903d3a33f2a157c18221298a8743302c1cbb72c",
+      "result": {
+        "status": "finalized",
+        "request_id": "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6",
+        "records": [
+          {
+            "id": 921,
+            "revision": 1,
+            "sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3"
+          },
+          {
+            "id": 922,
+            "revision": 1,
+            "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
