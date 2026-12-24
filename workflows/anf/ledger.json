@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2871,
-  "updated_at": "2026-12-24T17:41:48.578983+00:00",
-  "next_id": 926,
+  "generation": 2874,
+  "updated_at": "2026-12-24T23:42:38.853539+00:00",
+  "next_id": 927,
   "records": [
     {
       "id": 1,
@@ -12280,6 +12280,19 @@
           "sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e",
           "source": "@mattyp",
           "request_id": "muse-intake-20261224-grok-maps",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 926,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T23:42:38.394996+00:00",
+          "block": "Title: Safe Superintelligence files trademarks suggesting commercial launch\nURL: \nImage URL: https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2024/06/Ilya2-jpeg-gID_7.webp\nSummary: Ilya Sutskever's Safe Superintelligence filed trademark applications in the United States, United Kingdom and Europe covering AI software and services, including software as a service. The filings suggest possible commercial groundwork despite its earlier no product cycle stance, although the company has announced no product launch or release schedule yet publicly.",
+          "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93",
+          "source": "@Calcalistech",
+          "request_id": "muse-intake-20261224-ssi-trademarks",
           "mode": "standard"
         }
       ]
@@ -27271,6 +27284,23 @@
           "id": 925,
           "revision": 1,
           "sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e"
+        }
+      ]
+    },
+    "muse-intake-20261224-ssi-trademarks": {
+      "status": "finalized",
+      "received_at": "2026-12-24T23:42:37.879976+00:00",
+      "received_sequence": 852,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T23:42:38.394996+00:00",
+      "records": [
+        {
+          "id": 926,
+          "revision": 1,
+          "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
         }
       ]
     }
@@ -95596,6 +95626,40 @@
         },
         "editorial_sha256": "f02dce028fe7ffd1979cea4949dc696296ba47a1b7470f0a06804a43daeac6b0"
       }
+    },
+    "muse-intake-20261224-ssi-trademarksreceive-3942": {
+      "sha256": "b4bfa07502860b8c8819649423ea62232944a8f187799d31a4cd22c92d115325",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261224-ssi-trademarks"
+      }
+    },
+    "muse-intake-20261224-ssi-trademarksfinalize-5826": {
+      "sha256": "7a99c40392f70d6620b0f72c38d38572f9f5b91164852f34f07e213943b45c8b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261224-ssi-trademarks",
+        "records": [
+          {
+            "id": 926,
+            "revision": 1,
+            "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261224-ssi-trademarksreview-4830": {
+      "sha256": "bc68e6f5d8f7f99ec0114e021809515c38a6f293018800ddc1a0d43eadab7cda",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 926,
+          "revision": 1,
+          "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+        },
+        "editorial_sha256": "e86ea0c8ff8abcc4ebae4d25f7fa7047323439dfafbb6ec5424693e906a05e33"
+      }
     }
   },
   "migration": {
@@ -117126,6 +117190,26 @@
         "sha256": "f02dce028fe7ffd1979cea4949dc696296ba47a1b7470f0a06804a43daeac6b0",
         "reviewed_at": "2026-12-24T17:41:48.578983+00:00",
         "operation_id": "muse-intake-20261224-grok-mapsreview-2453"
+      }
+    ],
+    "926:1": [
+      {
+        "reference": {
+          "id": 926,
+          "revision": 1,
+          "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: SSI commercial trademark filings. muse-intake 2026-12-24: submitted by Diego via @Calcalistech X post 2136185848039407962; URL same-story CTech article.",
+            "evidence_sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+          }
+        },
+        "sha256": "e86ea0c8ff8abcc4ebae4d25f7fa7047323439dfafbb6ec5424693e906a05e33",
+        "reviewed_at": "2026-12-24T23:42:38.853539+00:00",
+        "operation_id": "muse-intake-20261224-ssi-trademarksreview-4830"
       }
     ]
   }
