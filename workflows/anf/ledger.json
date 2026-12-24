@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2862,
-  "updated_at": "2026-12-24T13:15:54.081400+00:00",
-  "next_id": 923,
+  "generation": 2865,
+  "updated_at": "2026-12-24T13:38:56.231625+00:00",
+  "next_id": 924,
   "records": [
     {
       "id": 1,
@@ -12241,6 +12241,19 @@
           "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9",
           "source": "arXiv",
           "request_id": "3813f0004e4a5b2d6a44120dff833785a865e57370a92e81ec5eaf6baab554b6",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 923,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T13:38:55.795794+00:00",
+          "block": "Title: Goodfire adds sparse neurons to attention\nURL: https://aifyd.com/news/neuron-based-attention-might-just-work\nImage URL: https://blog.jagaldol.com/assets/images/2026/09/12/weight-sparse-quote-circuit.webp\nSummary: Goodfire found MLP neurons surprisingly legible in Neurons as an Interpretable Basis, then gave attention neurons of its own. Adding sparse QK attention neurons to Inkling-2 Mini made attention much easier to interpret, with only modest capability loss in the resulting modified model overall today.",
+          "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261224-goodfire-qk",
           "mode": "standard"
         }
       ]
@@ -27181,6 +27194,23 @@
           "id": 922,
           "revision": 1,
           "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+        }
+      ]
+    },
+    "muse-intake-20261224-goodfire-qk": {
+      "status": "finalized",
+      "received_at": "2026-12-24T13:38:55.309702+00:00",
+      "received_sequence": 849,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T13:38:55.795794+00:00",
+      "records": [
+        {
+          "id": 923,
+          "revision": 1,
+          "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
         }
       ]
     }
@@ -95404,6 +95434,40 @@
           "planned_from_head": "96a4c02f9e268b4fef533b0d73131931d762cbcd"
         }
       }
+    },
+    "muse-intake-20261224-goodfire-qkreceive-0946": {
+      "sha256": "37dc5a2b16cc32f3b760bf497121594e7783d321f5cd7e6077d04588e4e6905f",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261224-goodfire-qk"
+      }
+    },
+    "muse-intake-20261224-goodfire-qkfinalize-8753": {
+      "sha256": "51d7b3adda39a292955922214cdb933ca7f712dde9d28a0af12cb5da6e933cdd",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261224-goodfire-qk",
+        "records": [
+          {
+            "id": 923,
+            "revision": 1,
+            "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261224-goodfire-qkreview-2321": {
+      "sha256": "aa8aa7566cd5a531709aea8298eae824dda0691fa571620a1a28a1c60484edab",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 923,
+          "revision": 1,
+          "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+        },
+        "editorial_sha256": "a56e68745c33796469d4240a6f18853a7b0d7ae423df10cff11bd92648f28ac9"
+      }
     }
   },
   "migration": {
@@ -116874,6 +116938,26 @@
         "sha256": "4a3d86d87b02b3ab529ad771a85d7c0f427abcf6d842b7e49bca61da3d8813d1",
         "reviewed_at": "2026-12-24T13:02:15.038930+00:00",
         "operation_id": "muse-backfill-20261224-922-8473"
+      }
+    ],
+    "923:1": [
+      {
+        "reference": {
+          "id": 923,
+          "revision": 1,
+          "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-24: submitted by Diego via @GoodfireAI X post 2135864981027729411; URL from Google title search same-story article.",
+            "evidence_sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+          }
+        },
+        "sha256": "a56e68745c33796469d4240a6f18853a7b0d7ae423df10cff11bd92648f28ac9",
+        "reviewed_at": "2026-12-24T13:38:56.231625+00:00",
+        "operation_id": "muse-intake-20261224-goodfire-qkreview-2321"
       }
     ]
   }
