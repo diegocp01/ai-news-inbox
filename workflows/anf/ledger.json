@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2830,
-  "updated_at": "2026-12-23T22:59:17.834806+00:00",
-  "next_id": 913,
+  "generation": 2833,
+  "updated_at": "2026-12-24T01:05:01.126252+00:00",
+  "next_id": 914,
   "records": [
     {
       "id": 1,
@@ -12111,6 +12111,19 @@
           "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a",
           "source": "@OpenAI",
           "request_id": "muse-intake-20261223-skyfall",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 913,
+      "revisions": [
+        {
+          "created_at": "2026-12-24T01:05:00.675008+00:00",
+          "block": "Title: OpenAI improves sound generation in ChatGPT, Codex\nURL: https://aicrier.com/post/to4no925sb03chp1boqf\nImage URL: https://seucreditodigital.com.br/wp-content/uploads/2026/07/ChatGPT-1-1024x576.jpg\nSummary: OpenAI improved sound generation in ChatGPT and Codex. Users can generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for games, videos, and worlds. The capability is aimed at creators building interactive experiences who need layered sound alongside their projects today.",
+          "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d",
+          "source": "@OpenAI",
+          "request_id": "muse-intake-20261223-sound-generation",
           "mode": "standard"
         }
       ]
@@ -26893,6 +26906,23 @@
           "id": 912,
           "revision": 1,
           "sha256": "d6f9dd702e41057691e143de75b15e013ed6c563a4ab973ad3c5cd3bdb39420a"
+        }
+      ]
+    },
+    "muse-intake-20261223-sound-generation": {
+      "status": "finalized",
+      "received_at": "2026-12-24T01:05:00.187538+00:00",
+      "received_sequence": 840,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-24T01:05:00.675008+00:00",
+      "records": [
+        {
+          "id": 913,
+          "revision": 1,
+          "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
         }
       ]
     }
@@ -94031,6 +94061,40 @@
         },
         "editorial_sha256": "384f1c10f931020599ff2f6915132a8938f7b3b5d25717551fcaa8dcc28550e4"
       }
+    },
+    "muse-intake-20261223-sound-generationreceive-7453": {
+      "sha256": "dcf6efe2955e2709c6ff5fb75e0ba1f05c237f09dd6521586dd70670164a7491",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261223-sound-generation"
+      }
+    },
+    "muse-intake-20261223-sound-generationfinalize-0296": {
+      "sha256": "5405c13c9b5d08d6bfe4f0ce6aae0222325e1e7b4a44c660dfc26d69436b805b",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261223-sound-generation",
+        "records": [
+          {
+            "id": 913,
+            "revision": 1,
+            "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261223-sound-generationreview-1137": {
+      "sha256": "78275e0494f2e3f3d7327c63af317f673028a7384de8a14196fdc2c2b8553d4a",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 913,
+          "revision": 1,
+          "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
+        },
+        "editorial_sha256": "476bee2891711818c972bf170c5e3878084fcce40749689f589c07f594bd7217"
+      }
     }
   },
   "migration": {
@@ -115301,6 +115365,26 @@
         "sha256": "384f1c10f931020599ff2f6915132a8938f7b3b5d25717551fcaa8dcc28550e4",
         "reviewed_at": "2026-12-23T22:59:17.834806+00:00",
         "operation_id": "muse-intake-20261223-skyfallreview-7069"
+      }
+    ],
+    "913:1": [
+      {
+        "reference": {
+          "id": 913,
+          "revision": 1,
+          "sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-23: submitted by Diego via @OpenAIDevs X post 2135893530501685493; URL from Google title search same-story article.",
+            "evidence_sha256": "4253958ca4f295870b400de7bb63a207fe80287e27146ca543064d128512448d"
+          }
+        },
+        "sha256": "476bee2891711818c972bf170c5e3878084fcce40749689f589c07f594bd7217",
+        "reviewed_at": "2026-12-24T01:05:01.126252+00:00",
+        "operation_id": "muse-intake-20261223-sound-generationreview-1137"
       }
     ]
   }
