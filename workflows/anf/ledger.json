@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2850,
-  "updated_at": "2026-12-24T02:34:27.682384+00:00",
+  "generation": 2851,
+  "updated_at": "2026-12-24T02:34:29.225983+00:00",
   "next_id": 920,
   "records": [
     {
@@ -94467,6 +94467,18 @@
         ],
         "duplicates": []
       }
+    },
+    "608b0c507a7eddfaf4082a5497030125c96f8852c4cd8a6478e99f8f7855d9e8": {
+      "sha256": "3909bdcb9acaa34f13778724067b1e4770f6f07808c280d2c621bc65f5315bce",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 919,
+          "revision": 1,
+          "sha256": "9126de2d676f8e38dad793fdd3d3d331f871dd1149978bc4fecb785f71210432"
+        },
+        "editorial_sha256": "99a2baa8d1fa4c5e22c2aae4d2eada670b662b23b052de1ac1a8a8e69a8c8c09"
+      }
     }
   },
   "migration": {
@@ -115857,6 +115869,26 @@
         "sha256": "08a5b6571611ead26e8dbd78ead8105d3f32d06c8b6905b28ff0393d713f05e9",
         "reviewed_at": "2026-12-24T02:30:34.611544+00:00",
         "operation_id": "muse-intake-20261223-figure-the-loop-review-9866"
+      }
+    ],
+    "919:1": [
+      {
+        "reference": {
+          "id": 919,
+          "revision": 1,
+          "sha256": "9126de2d676f8e38dad793fdd3d3d331f871dd1149978bc4fecb785f71210432"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: OpenAI's full report on unexpected creative and social behavior by EIM-1 agents, told in plain language (poetry, music, a wedding) without relying on ML-technical, developer/API, security, or hardware terms. The earlier preliminary-report item was also saved as general. A report, not a model release, so no prefix.",
+            "evidence_sha256": "ebf1ed603bf12208cfcfc198efbf96a463bf5f8795a1d17d7954c7bb354af98d"
+          }
+        },
+        "sha256": "99a2baa8d1fa4c5e22c2aae4d2eada670b662b23b052de1ac1a8a8e69a8c8c09",
+        "reviewed_at": "2026-12-24T02:34:29.225983+00:00",
+        "operation_id": "608b0c507a7eddfaf4082a5497030125c96f8852c4cd8a6478e99f8f7855d9e8"
       }
     ]
   }
