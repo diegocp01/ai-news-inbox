@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2853,
-  "updated_at": "2026-12-24T02:48:46.678936+00:00",
+  "generation": 2854,
+  "updated_at": "2026-12-24T02:48:48.001413+00:00",
   "next_id": 921,
   "records": [
     {
@@ -94531,6 +94531,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d8ea6a501f1bfdfb97a3cfe3ea8e6c8975ffefa4cbfda631f81642bafd104f78": {
+      "sha256": "36ec404465b9ed675d54b0d5333503de79dd1490a7cea9a1e61357f141e42a3f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 920,
+          "revision": 1,
+          "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0"
+        },
+        "editorial_sha256": "cc894bf63f431b95e703c4928ba5089d31db44ff255c1a538dc96957f0949591"
+      }
     }
   },
   "migration": {
@@ -115941,6 +115953,26 @@
         "sha256": "99a2baa8d1fa4c5e22c2aae4d2eada670b662b23b052de1ac1a8a8e69a8c8c09",
         "reviewed_at": "2026-12-24T02:34:29.225983+00:00",
         "operation_id": "608b0c507a7eddfaf4082a5497030125c96f8852c4cd8a6478e99f8f7855d9e8"
+      }
+    ],
+    "920:1": [
+      {
+        "reference": {
+          "id": 920,
+          "revision": 1,
+          "sha256": "10ff33d6ba0351fa350c33e987f82ad3bb83d23d7cc5438f85cc2cbe6b9176a0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a playful programming project, a Unix-like shell packaged as a font, described in plain language. It mentions command names such as ls but relies on no ML-technical, developer/API, security, or hardware-internals terms a regular reader would not know. Not a model release, so no prefix.",
+            "evidence_sha256": "2314c7010d833b7243fdc650663532241f5d7924f09c0908ce6210a86cad6581"
+          }
+        },
+        "sha256": "cc894bf63f431b95e703c4928ba5089d31db44ff255c1a538dc96957f0949591",
+        "reviewed_at": "2026-12-24T02:48:48.001413+00:00",
+        "operation_id": "d8ea6a501f1bfdfb97a3cfe3ea8e6c8975ffefa4cbfda631f81642bafd104f78"
       }
     ]
   }
