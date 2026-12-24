@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2856,
-  "updated_at": "2026-12-24T12:07:30+00:00",
+  "generation": 2858,
+  "updated_at": "2026-12-24T13:02:15.038930+00:00",
   "next_id": 923,
   "records": [
     {
@@ -94618,6 +94618,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261224-921-2042": {
+      "sha256": "e1d7d4cab6cd57fbdac37aef8a525bab9f0fe7cd92b034b147012c6e06689459",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 921,
+          "revision": 1,
+          "sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3"
+        },
+        "editorial_sha256": "c75c304a6b3850b7bfcba35bd246a479faab53bd76147133871e2def4957d1d0"
+      }
+    },
+    "muse-backfill-20261224-922-8473": {
+      "sha256": "f1abc342b8e7fa6f621276ee1f27a536b47421d93286b08e53fb810859de7452",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 922,
+          "revision": 1,
+          "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+        },
+        "editorial_sha256": "4a3d86d87b02b3ab529ad771a85d7c0f427abcf6d842b7e49bca61da3d8813d1"
+      }
     }
   },
   "migration": {
@@ -116048,6 +116072,46 @@
         "sha256": "cc894bf63f431b95e703c4928ba5089d31db44ff255c1a538dc96957f0949591",
         "reviewed_at": "2026-12-24T02:48:48.001413+00:00",
         "operation_id": "d8ea6a501f1bfdfb97a3cfe3ea8e6c8975ffefa4cbfda631f81642bafd104f78"
+      }
+    ],
+    "921:1": [
+      {
+        "reference": {
+          "id": 921,
+          "revision": 1,
+          "sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper on dedicated memory-writer models for agents, trading memory-output token length against question-answering quality; a computer science / agent-systems research result, so ds:true. muse-compile-backfill 2026-12-24: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "40107d916da1d23fd510e89e308825153c1482b353eca98abe3201c4ec696dc3"
+          }
+        },
+        "sha256": "c75c304a6b3850b7bfcba35bd246a479faab53bd76147133871e2def4957d1d0",
+        "reviewed_at": "2026-12-24T13:02:14.535170+00:00",
+        "operation_id": "muse-backfill-20261224-921-2042"
+      }
+    ],
+    "922:1": [
+      {
+        "reference": {
+          "id": 922,
+          "revision": 1,
+          "sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper OneFlow parallelizing robot action generation across replanning steps with reported speedups across policies; a computer science / robotics-model research result, so ds:true. muse-compile-backfill 2026-12-24: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "d7d7fed6bb275c0542f3f7542065b08f1284a431dd894a12926132a0252332c9"
+          }
+        },
+        "sha256": "4a3d86d87b02b3ab529ad771a85d7c0f427abcf6d842b7e49bca61da3d8813d1",
+        "reviewed_at": "2026-12-24T13:02:15.038930+00:00",
+        "operation_id": "muse-backfill-20261224-922-8473"
       }
     ]
   }
