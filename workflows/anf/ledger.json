@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2875,
-  "updated_at": "2026-12-25T06:47:07.724549+00:00",
-  "next_id": 927,
+  "generation": 2876,
+  "updated_at": "2026-12-25T06:47:09.154120+00:00",
+  "next_id": 928,
   "records": [
     {
       "id": 1,
@@ -12293,6 +12293,19 @@
           "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93",
           "source": "@Calcalistech",
           "request_id": "muse-intake-20261224-ssi-trademarks",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 927,
+      "revisions": [
+        {
+          "created_at": "2026-12-25T06:47:09.154120+00:00",
+          "block": "Title: Axios says superintelligence is here and people aren't ready\nURL: https://www.axios.com/2026/12/24/superintelligence-were-not-ready\nImage URL: https://images.axios.com/UCJX1sJ-shkO9JfmV0ibxgOLWYc=/0x0:1280x720/1366x768/2026/12/23/1798060847264.jpg\nSummary: Axios reporter Ina Fried writes that recent disclosures offer glimpses of superintelligence, including METR's reports on Anthropic's internal agent teams. She says those leaps come without a matching ability to control them. Axios says the widening gap between what AI can do and what people can monitor is closing the window to prepare.",
+          "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d",
+          "source": "@axios",
+          "request_id": "11978562225c965f0d55cca2af163be80bae9b26a1dcb8a45dfbe749d63dffa8",
           "mode": "standard"
         }
       ]
@@ -27305,13 +27318,21 @@
       ]
     },
     "11978562225c965f0d55cca2af163be80bae9b26a1dcb8a45dfbe749d63dffa8": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-25T06:47:07.724549+00:00",
       "received_sequence": 853,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-25T06:47:09.154120+00:00",
+      "records": [
+        {
+          "id": 927,
+          "revision": 1,
+          "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+        }
+      ]
     }
   },
   "batches": {
@@ -95675,6 +95696,21 @@
       "result": {
         "status": "received",
         "request_id": "11978562225c965f0d55cca2af163be80bae9b26a1dcb8a45dfbe749d63dffa8"
+      }
+    },
+    "21e262f47dc6a5b519f720efd7b619d773c77899a78bfaf8dec02f95a0604b6a": {
+      "sha256": "8f8b652a869dcce6ca81b2fbf66fbc4cb0034e818fe3cad44aeb2722ab74e856",
+      "result": {
+        "status": "finalized",
+        "request_id": "11978562225c965f0d55cca2af163be80bae9b26a1dcb8a45dfbe749d63dffa8",
+        "records": [
+          {
+            "id": 927,
+            "revision": 1,
+            "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
