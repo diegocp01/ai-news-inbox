@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2876,
-  "updated_at": "2026-12-25T06:47:09.154120+00:00",
+  "generation": 2877,
+  "updated_at": "2026-12-25T06:47:10.557488+00:00",
   "next_id": 928,
   "records": [
     {
@@ -95712,6 +95712,18 @@
         ],
         "duplicates": []
       }
+    },
+    "0b1a4052e060bcc698ef384f68e33982ff88f2d7f9e7e9fd5593b705d634578e": {
+      "sha256": "1bf3c84a869904067ffdbcc1cc1e69d502c4f4708284eba83d9d25049a59e8b4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 927,
+          "revision": 1,
+          "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+        },
+        "editorial_sha256": "78279ea43c4ed94cec24d48070b3d59ad70e4a242178b698965694343ad1f277"
+      }
     }
   },
   "migration": {
@@ -117262,6 +117274,26 @@
         "sha256": "e86ea0c8ff8abcc4ebae4d25f7fa7047323439dfafbb6ec5424693e906a05e33",
         "reviewed_at": "2026-12-24T23:42:38.853539+00:00",
         "operation_id": "muse-intake-20261224-ssi-trademarksreview-4830"
+      }
+    ],
+    "927:1": [
+      {
+        "reference": {
+          "id": 927,
+          "revision": 1,
+          "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Axios opinion and analysis piece arguing that signs of superintelligence are arriving faster than the ability to control AI, written in plain language for a general audience. Not a model release, so no prefix.",
+            "evidence_sha256": "2b866a93d27160bd1e0ff2f549b54c5d000af30291c640ed91b2251e3b18bae8"
+          }
+        },
+        "sha256": "78279ea43c4ed94cec24d48070b3d59ad70e4a242178b698965694343ad1f277",
+        "reviewed_at": "2026-12-25T06:47:10.557488+00:00",
+        "operation_id": "0b1a4052e060bcc698ef384f68e33982ff88f2d7f9e7e9fd5593b705d634578e"
       }
     ]
   }
