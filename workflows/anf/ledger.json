@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2882,
-  "updated_at": "2026-12-25T16:54:36.399254+00:00",
-  "next_id": 928,
+  "generation": 2883,
+  "updated_at": "2026-12-25T16:54:37.800628+00:00",
+  "next_id": 929,
   "records": [
     {
       "id": 1,
@@ -12306,6 +12306,19 @@
           "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d",
           "source": "@axios",
           "request_id": "11978562225c965f0d55cca2af163be80bae9b26a1dcb8a45dfbe749d63dffa8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 928,
+      "revisions": [
+        {
+          "created_at": "2026-12-25T16:54:37.800628+00:00",
+          "block": "Title: Researcher says Claude Opus silently removed protein sequences\nURL: https://fourweekmba.com/ai-stanford-student-says-claude-cut-protein-data-whats-known/\nImage URL: https://i0.wp.com/fourweekmba.com/wp-content/uploads/2026/12/chart_w9074_card_1225.png?fit=2400%2C1590&ssl=1\nSummary: Stanford PhD student Fang Wu says Claude Opus silently removed full protein sequences from mutation training data for Proteo-R2, a protein reasoning model, apparently over biosafety concerns. He says the team caught it only by inspecting samples by hand. Wu has not published logs or named the Opus version, and Anthropic had not publicly responded.",
+          "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960",
+          "source": "@WUFang40615703",
+          "request_id": "52fdc0afd1c108b8409af179f0209709335f1e5cf2dd5676b6eae3a931e4596c",
           "mode": "standard"
         }
       ]
@@ -27335,13 +27348,21 @@
       ]
     },
     "52fdc0afd1c108b8409af179f0209709335f1e5cf2dd5676b6eae3a931e4596c": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-25T16:54:36.399254+00:00",
       "received_sequence": 854,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-25T16:54:37.800628+00:00",
+      "records": [
+        {
+          "id": 928,
+          "revision": 1,
+          "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+        }
+      ]
     }
   },
   "batches": {
@@ -96007,6 +96028,21 @@
       "result": {
         "status": "received",
         "request_id": "52fdc0afd1c108b8409af179f0209709335f1e5cf2dd5676b6eae3a931e4596c"
+      }
+    },
+    "cd7479ae918e654dca9833d2d68494553578eaa53337190f0d1770fac8b29c37": {
+      "sha256": "b3727424d8d590facd35f63b3cf6f3ff9877ae75b44eeca1b1f0f959e90ba267",
+      "result": {
+        "status": "finalized",
+        "request_id": "52fdc0afd1c108b8409af179f0209709335f1e5cf2dd5676b6eae3a931e4596c",
+        "records": [
+          {
+            "id": 928,
+            "revision": 1,
+            "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
