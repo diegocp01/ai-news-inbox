@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2877,
-  "updated_at": "2026-12-25T06:47:10.557488+00:00",
+  "generation": 2878,
+  "updated_at": "2026-12-25T13:03:00.587756+00:00",
   "next_id": 928,
   "records": [
     {
@@ -45370,9 +45370,100 @@
       },
       "acknowledged_at": "2026-12-24T13:15:54.081400+00:00",
       "checkpoint_after": 922
+    },
+    "576f457901132e3a4aae6c08": {
+      "batch_id": "576f457901132e3a4aae6c08",
+      "status": "prepared",
+      "checkpoint_before": 922,
+      "prepared_at": "2026-12-25T13:03:00.587756+00:00",
+      "intake_cutoff": 853,
+      "records": [
+        {
+          "id": 923,
+          "revision": 1,
+          "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+        },
+        {
+          "id": 924,
+          "revision": 1,
+          "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+        },
+        {
+          "id": 925,
+          "revision": 1,
+          "sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e"
+        },
+        {
+          "id": 926,
+          "revision": 1,
+          "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+        },
+        {
+          "id": 927,
+          "revision": 1,
+          "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+        }
+      ],
+      "first_id": 923,
+      "last_id": 927,
+      "count": 5,
+      "txt_path": "workflows/anf/batches/576f457901132e3a4aae6c08.txt",
+      "json_path": "workflows/anf/batches/576f457901132e3a4aae6c08.json",
+      "txt_sha256": "5c055ea98a673621ba43aacd43501ada7cf26d44a94b79c6a1388e0c0d1b1f7c",
+      "json_sha256": "5f13973dd7ed318a7c9c4fdea6cbdb0f81133722cb1cb887414ee8f280fbc196",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-24: submitted by Diego via @GoodfireAI X post 2135864981027729411; URL from Google title search same-story article.",
+            "evidence_sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS vision paper, looped ConvNeXt parameters. muse-intake 2026-12-24: submitted by Diego via alphaXiv 2612.37755; URL arXiv same paper.",
+            "evidence_sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: consumer Grok Bot travel tip. muse-intake 2026-12-24: submitted by Diego via @mattyp X post 2136154206813696348; no same-story article found, URL empty.",
+            "evidence_sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: SSI commercial trademark filings. muse-intake 2026-12-24: submitted by Diego via @Calcalistech X post 2136185848039407962; URL same-story CTech article.",
+            "evidence_sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: an Axios opinion and analysis piece arguing that signs of superintelligence are arriving faster than the ability to control AI, written in plain language for a general audience. Not a model release, so no prefix.",
+            "evidence_sha256": "2b866a93d27160bd1e0ff2f549b54c5d000af30291c640ed91b2251e3b18bae8"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-25T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "576f457901132e3a4aae6c08",
   "replacement_batch": null,
   "checkpoint": 922,
   "checkpoint_history": [
@@ -95723,6 +95814,104 @@
           "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
         },
         "editorial_sha256": "78279ea43c4ed94cec24d48070b3d59ad70e4a242178b698965694343ad1f277"
+      }
+    },
+    "muse-compile-20261225-1303-1774": {
+      "sha256": "3730a8119c74f60f49bddeef93d154bef2cc0a76026cc0b23ed0b28580c1205f",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "576f457901132e3a4aae6c08",
+          "status": "prepared",
+          "checkpoint_before": 922,
+          "prepared_at": "2026-12-25T13:03:00.587756+00:00",
+          "intake_cutoff": 853,
+          "records": [
+            {
+              "id": 923,
+              "revision": 1,
+              "sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+            },
+            {
+              "id": 924,
+              "revision": 1,
+              "sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+            },
+            {
+              "id": 925,
+              "revision": 1,
+              "sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e"
+            },
+            {
+              "id": 926,
+              "revision": 1,
+              "sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+            },
+            {
+              "id": 927,
+              "revision": 1,
+              "sha256": "47909fb3e9a446c53647edbf5c75b5526f1585865450edb1ef652d970a8f333d"
+            }
+          ],
+          "first_id": 923,
+          "last_id": 927,
+          "count": 5,
+          "txt_path": "workflows/anf/batches/576f457901132e3a4aae6c08.txt",
+          "json_path": "workflows/anf/batches/576f457901132e3a4aae6c08.json",
+          "txt_sha256": "5c055ea98a673621ba43aacd43501ada7cf26d44a94b79c6a1388e0c0d1b1f7c",
+          "json_sha256": "5f13973dd7ed318a7c9c4fdea6cbdb0f81133722cb1cb887414ee8f280fbc196",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: agent benchmark. muse-intake 2026-12-24: submitted by Diego via @GoodfireAI X post 2135864981027729411; URL from Google title search same-story article.",
+                "evidence_sha256": "848760a3bf8cb480e09cde4d74f4f96898bcc35094d83bed7673985ceacb6a15"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: CS vision paper, looped ConvNeXt parameters. muse-intake 2026-12-24: submitted by Diego via alphaXiv 2612.37755; URL arXiv same paper.",
+                "evidence_sha256": "d2f0faffc916c6e59d8807154cd5d31aafc4a7c622e2102920d670d2efec0701"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: consumer Grok Bot travel tip. muse-intake 2026-12-24: submitted by Diego via @mattyp X post 2136154206813696348; no same-story article found, URL empty.",
+                "evidence_sha256": "44ec960aa4e1262b8bce3ba53ff01612bd7b23ab9cffee1ad3d288f8b560882e"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: SSI commercial trademark filings. muse-intake 2026-12-24: submitted by Diego via @Calcalistech X post 2136185848039407962; URL same-story CTech article.",
+                "evidence_sha256": "504c60e8509f023ac39c767ace43e89bd10570bf979a1f9adb23649552893e93"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: an Axios opinion and analysis piece arguing that signs of superintelligence are arriving faster than the ability to control AI, written in plain language for a general audience. Not a model release, so no prefix.",
+                "evidence_sha256": "2b866a93d27160bd1e0ff2f549b54c5d000af30291c640ed91b2251e3b18bae8"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-25T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
