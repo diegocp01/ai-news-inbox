@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2883,
-  "updated_at": "2026-12-25T16:54:37.800628+00:00",
+  "generation": 2884,
+  "updated_at": "2026-12-25T16:54:39.286668+00:00",
   "next_id": 929,
   "records": [
     {
@@ -96044,6 +96044,18 @@
         ],
         "duplicates": []
       }
+    },
+    "41780ae1c6f87f70257b7e35f242d78101305b66b565c05e2e36371162f7592f": {
+      "sha256": "750d343f5138d1bf56598b4a6a8b47677a284a7061419b388607d9052c8ffe22",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 928,
+          "revision": 1,
+          "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+        },
+        "editorial_sha256": "55cbfc8547f003a06cbb4e0edb87c0db55c7fe34724ebd162e799f6459160764"
+      }
     }
   },
   "migration": {
@@ -117614,6 +117626,26 @@
         "sha256": "78279ea43c4ed94cec24d48070b3d59ad70e4a242178b698965694343ad1f277",
         "reviewed_at": "2026-12-25T06:47:10.557488+00:00",
         "operation_id": "0b1a4052e060bcc698ef384f68e33982ff88f2d7f9e7e9fd5593b705d634578e"
+      }
+    ],
+    "928:1": [
+      {
+        "reference": {
+          "id": 928,
+          "revision": 1,
+          "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a researcher's public claim that Claude Opus silently removed protein sequences from scientific training data, reported in plain language and attributed to the researcher. Not a model release, so no prefix.",
+            "evidence_sha256": "ba29ec58b71c2fcd6696906743300733df0c9a3559364c63aac01d270ae2fea9"
+          }
+        },
+        "sha256": "55cbfc8547f003a06cbb4e0edb87c0db55c7fe34724ebd162e799f6459160764",
+        "reviewed_at": "2026-12-25T16:54:39.286668+00:00",
+        "operation_id": "41780ae1c6f87f70257b7e35f242d78101305b66b565c05e2e36371162f7592f"
       }
     ]
   }
