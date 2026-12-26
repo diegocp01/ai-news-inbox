@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2913,
-  "updated_at": "2026-12-26T20:50:32.096297+00:00",
+  "generation": 2914,
+  "updated_at": "2026-12-26T20:50:33.621827+00:00",
   "next_id": 939,
   "records": [
     {
@@ -96684,6 +96684,18 @@
         ],
         "duplicates": []
       }
+    },
+    "8633cc7f4e605a3fe554e6c1d264d0a0400f669fc6bc16d290597a76d52f4fae": {
+      "sha256": "53bcb4332301a28d2ceee498c8c4c31c7a58e381a458a85fe9a5ecfedeecbbd9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 938,
+          "revision": 1,
+          "sha256": "a31b415936da7c62a4191de238223f7c01200f724f1e541151f56e92a372c2ac"
+        },
+        "editorial_sha256": "0576c7e9b5d1e430d8ab777bb41b50d7c0ccc9a6fbbb9d5fa9ac141a46e916f8"
+      }
     }
   },
   "migration": {
@@ -118454,6 +118466,26 @@
         "sha256": "7fb7fa0520c17badd112257783b24f2907401e19892501f0502d3550ddfd1afa",
         "reviewed_at": "2026-12-26T19:22:22.883514+00:00",
         "operation_id": "muse-intake-20261226-inkling-thinkinglessreview-4090"
+      }
+    ],
+    "938:1": [
+      {
+        "reference": {
+          "id": 938,
+          "revision": 1,
+          "sha256": "a31b415936da7c62a4191de238223f7c01200f724f1e541151f56e92a372c2ac"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: an image-classification research result that relies on CIFAR-100, ResNet architectures, top-1 test accuracy, and PyTorch, terms a regular person would not know. A research blog result, not a model release, so no prefix.",
+            "evidence_sha256": "2546c4b1b0f0da553e5646ce21fe61febe87da5dfeaf8d16fe78d0246135e76c"
+          }
+        },
+        "sha256": "0576c7e9b5d1e430d8ab777bb41b50d7c0ccc9a6fbbb9d5fa9ac141a46e916f8",
+        "reviewed_at": "2026-12-26T20:50:33.621827+00:00",
+        "operation_id": "8633cc7f4e605a3fe554e6c1d264d0a0400f669fc6bc16d290597a76d52f4fae"
       }
     ]
   }
