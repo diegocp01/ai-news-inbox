@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2900,
-  "updated_at": "2026-12-26T17:10:27.159095+00:00",
-  "next_id": 934,
+  "generation": 2901,
+  "updated_at": "2026-12-26T17:10:28.548214+00:00",
+  "next_id": 935,
   "records": [
     {
       "id": 1,
@@ -12384,6 +12384,19 @@
           "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9",
           "source": "@crazyMLguy",
           "request_id": "178dd63a304b8ccfd06f26b00d3ae77c89f53a50fbaa6a6ecdef6d2e01729581",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 934,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T17:10:28.548214+00:00",
+          "block": "Title: Tesla demo shows Grok voice commands steering FSD v15.2\nURL: https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes\nImage URL: https://images.etnownews.com/thumb/msid-156727723,thumbsize-87311,width-1280,height-720,resizemode-75/156727723.jpg\nSummary: Nic Cruz Patane posted a video of FSD v15.2 following Grok voice commands. The driver asks Grok to go to Costco and start self-driving, then to speed up, slow down, turn left at a light and change the destination. Not a Tesla App says the update is still limited to Early Access testers.",
+          "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac",
+          "source": "@niccruzpatane",
+          "request_id": "181de803094f948675bcff4201e7458a918fbe6e396d156207ee2656b4820e7b",
           "mode": "standard"
         }
       ]
@@ -27515,13 +27528,21 @@
       ]
     },
     "181de803094f948675bcff4201e7458a918fbe6e396d156207ee2656b4820e7b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-26T17:10:27.159095+00:00",
       "received_sequence": 860,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T17:10:28.548214+00:00",
+      "records": [
+        {
+          "id": 934,
+          "revision": 1,
+          "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+        }
+      ]
     }
   },
   "batches": {
@@ -96391,6 +96412,21 @@
       "result": {
         "status": "received",
         "request_id": "181de803094f948675bcff4201e7458a918fbe6e396d156207ee2656b4820e7b"
+      }
+    },
+    "4c5e28f689edfba8d869f1b5574fc836b84d277d514bf46950dffbe6563890f4": {
+      "sha256": "8a5d99288f1a9ebfd3b7680348c6ccb745ab52af54e1cc38aaf8dce6a6bd5a18",
+      "result": {
+        "status": "finalized",
+        "request_id": "181de803094f948675bcff4201e7458a918fbe6e396d156207ee2656b4820e7b",
+        "records": [
+          {
+            "id": 934,
+            "revision": 1,
+            "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
