@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2901,
-  "updated_at": "2026-12-26T17:10:28.548214+00:00",
+  "generation": 2902,
+  "updated_at": "2026-12-26T17:10:29.915449+00:00",
   "next_id": 935,
   "records": [
     {
@@ -96428,6 +96428,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ab740da1eb32a5ca00fa06f89b66a4e26e132ea14fbd29dc0c7285b4e3df88db": {
+      "sha256": "1e545dac114612d64370487b4e29dc8dc18f6e3726f5b2715a26edc09ef5a3c8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 934,
+          "revision": 1,
+          "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+        },
+        "editorial_sha256": "94103a6660ae691931ace82b1f85907e14a4dea29ed28b69a9126d9c2a418301"
+      }
     }
   },
   "migration": {
@@ -118118,6 +118130,26 @@
         "sha256": "0c3477b6ad0cf3c44bbfd55f5483a5d0c02ecab1884eb18bd467f7b888e5a86d",
         "reviewed_at": "2026-12-26T16:44:44.398938+00:00",
         "operation_id": "90a8ef3245a30015ae6481a4a0842db8bf97334f01905797a4b4c425ecf12a66"
+      }
+    ],
+    "934:1": [
+      {
+        "reference": {
+          "id": 934,
+          "revision": 1,
+          "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer demo video of Tesla FSD v15.2 following Grok voice commands, described in plain language. A feature demo, not a model release, so no prefix.",
+            "evidence_sha256": "409f036894288b98d45e8dd206ff4233bf45612c0bcd9124ba7ec0dafbb10b31"
+          }
+        },
+        "sha256": "94103a6660ae691931ace82b1f85907e14a4dea29ed28b69a9126d9c2a418301",
+        "reviewed_at": "2026-12-26T17:10:29.915449+00:00",
+        "operation_id": "ab740da1eb32a5ca00fa06f89b66a4e26e132ea14fbd29dc0c7285b4e3df88db"
       }
     ]
   }
