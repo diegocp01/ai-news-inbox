@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2888,
-  "updated_at": "2026-12-26T15:41:45.675390+00:00",
-  "next_id": 930,
+  "generation": 2889,
+  "updated_at": "2026-12-26T15:41:47.207797+00:00",
+  "next_id": 931,
   "records": [
     {
       "id": 1,
@@ -12332,6 +12332,19 @@
           "sha256": "705c76bf29988a842310d0d1e023eae991324ceb6f45bce96c1aa98f961f3131",
           "source": "@niccruzpatane",
           "request_id": "37eb2a224303a7f758e2518df39a116f946eac75ae3634925411fb565572249e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 930,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T15:41:47.207797+00:00",
+          "block": "Title: Ash Hart open-sources HorizonKV for constant-memory attention\nURL: https://github.com/ashhart/HKV\nImage URL: https://raw.githubusercontent.com/ashhart/HKV/main/assets/horizonkv_banner.jpg\nSummary: Ash Hart released HorizonKV, an MIT-licensed tool that keeps GPU memory for attention roughly constant by moving older key-value cache blocks to NVMe storage without retraining. The repository reports that Qwen4-35B-A3B at 1 million tokens used 10 MiB of GPU cache instead of 25 GiB. The results are the author's own tests, on Apple Silicon.",
+          "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b",
+          "source": "@ashxhart",
+          "request_id": "b096a2a5137bbd78c27b36116cf9642e273d23df425944a93818e724aca3d6a6",
           "mode": "standard"
         }
       ]
@@ -27395,13 +27408,21 @@
       ]
     },
     "b096a2a5137bbd78c27b36116cf9642e273d23df425944a93818e724aca3d6a6": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-26T15:41:45.675390+00:00",
       "received_sequence": 856,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T15:41:47.207797+00:00",
+      "records": [
+        {
+          "id": 930,
+          "revision": 1,
+          "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+        }
+      ]
     }
   },
   "batches": {
@@ -96135,6 +96156,21 @@
       "result": {
         "status": "received",
         "request_id": "b096a2a5137bbd78c27b36116cf9642e273d23df425944a93818e724aca3d6a6"
+      }
+    },
+    "9b34ee981f2f860234690abde6580e318113fdc775903ab06c1b4d6a980bf7f2": {
+      "sha256": "1f1c453395ee09f8eef140cdddf8079477fe275ba8466850d09ec3069b66f10c",
+      "result": {
+        "status": "finalized",
+        "request_id": "b096a2a5137bbd78c27b36116cf9642e273d23df425944a93818e724aca3d6a6",
+        "records": [
+          {
+            "id": 930,
+            "revision": 1,
+            "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
