@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2890,
-  "updated_at": "2026-12-26T15:41:48.799970+00:00",
-  "next_id": 931,
+  "generation": 2893,
+  "updated_at": "2026-12-26T15:47:44.063324+00:00",
+  "next_id": 932,
   "records": [
     {
       "id": 1,
@@ -12345,6 +12345,19 @@
           "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b",
           "source": "@ashxhart",
           "request_id": "b096a2a5137bbd78c27b36116cf9642e273d23df425944a93818e724aca3d6a6",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 931,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T15:47:43.619748+00:00",
+          "block": "Title: Kodiak hauls IKEA freight driverless in Texas daily\nURL: https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\nImage URL: https://dvp.ttnews.com/sites/default/files/styles/article_full_width_webp/public/2026-04/Kodiak-1200.jpg.webp\nSummary: Kodiak AI began daily driverless freight service for IKEA on Interstate 45 between Dallas and Houston, with no safety operator in the cab since December 5. The company previously carried nearly 1,400 IKEA loads over more than 800,000 miles with operators aboard, and plans five driverless highway trucks by year end.",
+          "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c",
+          "source": "@yahoofinance",
+          "request_id": "muse-intake-20261226-kodiak-ikea",
           "mode": "standard"
         }
       ]
@@ -27421,6 +27434,23 @@
           "id": 930,
           "revision": 1,
           "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+        }
+      ]
+    },
+    "muse-intake-20261226-kodiak-ikea": {
+      "status": "finalized",
+      "received_at": "2026-12-26T15:47:43.149720+00:00",
+      "received_sequence": 857,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T15:47:43.619748+00:00",
+      "records": [
+        {
+          "id": 931,
+          "revision": 1,
+          "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
         }
       ]
     }
@@ -96184,6 +96214,40 @@
         },
         "editorial_sha256": "33dc211040e2dce4f17944efe068bd181bd8e09b47d57342f42551f0af596274"
       }
+    },
+    "muse-intake-20261226-kodiak-ikeareceive-9180": {
+      "sha256": "5de2329c3b215342fb6d52a6574db687f6ced7a5bb2a2f34e06b8b38958cb868",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261226-kodiak-ikea"
+      }
+    },
+    "muse-intake-20261226-kodiak-ikeafinalize-8597": {
+      "sha256": "af90897f4d63bf444d8db5d8b62075bad56c3c5d64dc21672e262ed3a1a06e38",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261226-kodiak-ikea",
+        "records": [
+          {
+            "id": 931,
+            "revision": 1,
+            "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261226-kodiak-ikeareview-1170": {
+      "sha256": "ec8439335aec27b5947892206bc70f7f195489b7f084f3f9c6fb6aecdb7c40f9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 931,
+          "revision": 1,
+          "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+        },
+        "editorial_sha256": "1eaef0f2683ed29e740a7f39a4724dd3069bee6c14ba6101f020203ccdf12339"
+      }
     }
   },
   "migration": {
@@ -117814,6 +117878,26 @@
         "sha256": "33dc211040e2dce4f17944efe068bd181bd8e09b47d57342f42551f0af596274",
         "reviewed_at": "2026-12-26T15:41:48.799970+00:00",
         "operation_id": "c795db7b7047b460fce3ca8043f8b0a8893a2fb7f210c5216a2c4ce25e123f65"
+      }
+    ],
+    "931:1": [
+      {
+        "reference": {
+          "id": 931,
+          "revision": 1,
+          "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: commercial driverless trucking service for IKEA. muse-intake 2026-12-26: submitted by Diego via Instagram @yahoofinance post DhOKJf0F7O6; URL same-story TechCrunch article.",
+            "evidence_sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+          }
+        },
+        "sha256": "1eaef0f2683ed29e740a7f39a4724dd3069bee6c14ba6101f020203ccdf12339",
+        "reviewed_at": "2026-12-26T15:47:44.063324+00:00",
+        "operation_id": "muse-intake-20261226-kodiak-ikeareview-1170"
       }
     ]
   }
