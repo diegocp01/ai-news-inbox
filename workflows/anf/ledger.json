@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2905,
-  "updated_at": "2026-12-26T17:13:48.819616+00:00",
-  "next_id": 936,
+  "generation": 2908,
+  "updated_at": "2026-12-26T17:19:57.203761+00:00",
+  "next_id": 937,
   "records": [
     {
       "id": 1,
@@ -12410,6 +12410,19 @@
           "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1",
           "source": "@Gilliardism",
           "request_id": "eaa0978710aa446ccdb3254b22903416c2429a35fe6eae53289d69e42aea251b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 936,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T17:19:56.740716+00:00",
+          "block": "Title: Matsynth grows procedural PBR textures from Rust\nURL: https://readtheupside.com/stories/matsynth-procedural-pbr-textures-rust\nImage URL: https://readtheupside.com/media/stories/matsynth-procedural-pbr-textures-rust.jpg\nSummary: Andreas Xirtus open-sourced Matsynth, a Rust procedural PBR engine that simulates bark, rock and ground formation instead of shipping photo scans. Four surfaces take 92 KB of code versus 11.0 MB of scans, generating tileable maps at any resolution. Close-up detail can still read as synthetic at arm length.",
+          "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0",
+          "source": "@andreasxirtus",
+          "request_id": "muse-intake-20261226-matsynth",
           "mode": "standard"
         }
       ]
@@ -27571,6 +27584,23 @@
           "id": 935,
           "revision": 1,
           "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+        }
+      ]
+    },
+    "muse-intake-20261226-matsynth": {
+      "status": "finalized",
+      "received_at": "2026-12-26T17:19:56.216967+00:00",
+      "received_sequence": 862,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T17:19:56.740716+00:00",
+      "records": [
+        {
+          "id": 936,
+          "revision": 1,
+          "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
         }
       ]
     }
@@ -96504,6 +96534,40 @@
         },
         "editorial_sha256": "3191bb969950fb3a6d03e13ba39d834e719a293cd0c5afc59554af19ae742f37"
       }
+    },
+    "muse-intake-20261226-matsynthreceive-5721": {
+      "sha256": "1505f03fa98a5071b87a75d04cf05a0cda547eb1f6d0a1ee611a07a8a17ba463",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261226-matsynth"
+      }
+    },
+    "muse-intake-20261226-matsynthfinalize-2239": {
+      "sha256": "e6611762ab1f9a11bdf7a25fab94b4725e0aaa9595c46209d318d2cde3f01eff",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261226-matsynth",
+        "records": [
+          {
+            "id": 936,
+            "revision": 1,
+            "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261226-matsynthreview-2727": {
+      "sha256": "879dae84a0fcfd3e846acabbaba637bdf2094e5deedef1ed49fa85f3d6e85b44",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 936,
+          "revision": 1,
+          "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+        },
+        "editorial_sha256": "ad69c6e1531609cb9525d5bcd83456b0d19601938c8d0703637c2ae4e8e2cc7c"
+      }
     }
   },
   "migration": {
@@ -118234,6 +118298,26 @@
         "sha256": "3191bb969950fb3a6d03e13ba39d834e719a293cd0c5afc59554af19ae742f37",
         "reviewed_at": "2026-12-26T17:13:48.819616+00:00",
         "operation_id": "38ec8ce05d273a6cf3eecd359dc73b7bf5c921bac4a3090e092a7aed50c7e3cd"
+      }
+    ],
+    "936:1": [
+      {
+        "reference": {
+          "id": 936,
+          "revision": 1,
+          "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: procedural PBR texture engine, central terms PBR and UV. muse-intake 2026-12-26: submitted by Diego via @andreasxirtus X post 2136524711190282720; URL same-story article.",
+            "evidence_sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+          }
+        },
+        "sha256": "ad69c6e1531609cb9525d5bcd83456b0d19601938c8d0703637c2ae4e8e2cc7c",
+        "reviewed_at": "2026-12-26T17:19:57.203761+00:00",
+        "operation_id": "muse-intake-20261226-matsynthreview-2727"
       }
     ]
   }
