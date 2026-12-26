@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2898,
-  "updated_at": "2026-12-26T16:44:42.945669+00:00",
+  "generation": 2899,
+  "updated_at": "2026-12-26T16:44:44.398938+00:00",
   "next_id": 934,
   "records": [
     {
@@ -96364,6 +96364,18 @@
         ],
         "duplicates": []
       }
+    },
+    "90a8ef3245a30015ae6481a4a0842db8bf97334f01905797a4b4c425ecf12a66": {
+      "sha256": "7209919b2f0c9555352b13592bf78186f04426dfd588b260639336e6632bdab9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 933,
+          "revision": 1,
+          "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+        },
+        "editorial_sha256": "0c3477b6ad0cf3c44bbfd55f5483a5d0c02ecab1884eb18bd467f7b888e5a86d"
+      }
     }
   },
   "migration": {
@@ -118034,6 +118046,26 @@
         "sha256": "5f93354d3f94565ad9114abeb761f23b8bda093afbfb2f94e941c18d0c915d1c",
         "reviewed_at": "2026-12-26T15:51:25.940270+00:00",
         "operation_id": "muse-intake-20261226-orlando-health-artexreview-4517"
+      }
+    ],
+    "933:1": [
+      {
+        "reference": {
+          "id": 933,
+          "revision": 1,
+          "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Technical: a hardware project described with FPGA, Verilog, on-chip memory, INT4 and tokens-per-second terms. Not a model release from a listed lab, so no prefix.",
+            "evidence_sha256": "794470e2acc3d6016237df6e3d96f22941e15fe32dc97c1c118499782349ddb7"
+          }
+        },
+        "sha256": "0c3477b6ad0cf3c44bbfd55f5483a5d0c02ecab1884eb18bd467f7b888e5a86d",
+        "reviewed_at": "2026-12-26T16:44:44.398938+00:00",
+        "operation_id": "90a8ef3245a30015ae6481a4a0842db8bf97334f01905797a4b4c425ecf12a66"
       }
     ]
   }
