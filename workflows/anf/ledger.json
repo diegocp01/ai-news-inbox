@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2893,
-  "updated_at": "2026-12-26T15:47:44.063324+00:00",
-  "next_id": 932,
+  "generation": 2896,
+  "updated_at": "2026-12-26T15:51:25.940270+00:00",
+  "next_id": 933,
   "records": [
     {
       "id": 1,
@@ -12358,6 +12358,19 @@
           "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c",
           "source": "@yahoofinance",
           "request_id": "muse-intake-20261226-kodiak-ikea",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 932,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T15:51:25.478622+00:00",
+          "block": "Title: Orlando Health confirms cyberattack involving AI hacking tool\nURL: https://www.thefloridapress.com/news/orlando-health-cyber-event-leaves-staff-on-paper-charts-and-delays-surgeries-wit\nImage URL: https://res.cloudinary.com/hlt-media/image/upload/c_fill,g_auto,h_900,w_1600/e_gen_restore/e_improve:outdoor/e_sharpen:40/f_auto,q_auto:best/v1/scrapervault/recruiting/workplaces/place_ChIJ-9TcQw9754gR4OlWoQxjWAA?_a=BAMAPqZY0\nSummary: Orlando Health confirmed a cyberattack and said it took select systems offline while defending against Artex, an AI-enabled hacking tool. MyChart access partly returned, but scheduling, bill payment and prescription refills remained unavailable. Lawsuits cite an unverified claim of nearly 11 gigabytes stolen, and Orlando Health has not confirmed patient records were accessed.",
+          "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5",
+          "source": "Diego",
+          "request_id": "muse-intake-20261226-orlando-health-artex",
           "mode": "standard"
         }
       ]
@@ -27451,6 +27464,23 @@
           "id": 931,
           "revision": 1,
           "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+        }
+      ]
+    },
+    "muse-intake-20261226-orlando-health-artex": {
+      "status": "finalized",
+      "received_at": "2026-12-26T15:51:24.973341+00:00",
+      "received_sequence": 858,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T15:51:25.478622+00:00",
+      "records": [
+        {
+          "id": 932,
+          "revision": 1,
+          "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
         }
       ]
     }
@@ -96248,6 +96278,40 @@
         },
         "editorial_sha256": "1eaef0f2683ed29e740a7f39a4724dd3069bee6c14ba6101f020203ccdf12339"
       }
+    },
+    "muse-intake-20261226-orlando-health-artexreceive-2490": {
+      "sha256": "ddd80ccd58f1f059d4d1f2a0a24ecf02ed1b3b2a33b6bda827247e4601ee527e",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261226-orlando-health-artex"
+      }
+    },
+    "muse-intake-20261226-orlando-health-artexfinalize-2015": {
+      "sha256": "3be09cd91b043b689313964985c551e8401690f88a08387bcd8b23c1b50bece6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261226-orlando-health-artex",
+        "records": [
+          {
+            "id": 932,
+            "revision": 1,
+            "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261226-orlando-health-artexreview-4517": {
+      "sha256": "e5e01d521db9e876ae0ab7b4f68c9321c990d7869d60733043ef31f57f29b10c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 932,
+          "revision": 1,
+          "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+        },
+        "editorial_sha256": "5f93354d3f94565ad9114abeb761f23b8bda093afbfb2f94e941c18d0c915d1c"
+      }
     }
   },
   "migration": {
@@ -117898,6 +117962,26 @@
         "sha256": "1eaef0f2683ed29e740a7f39a4724dd3069bee6c14ba6101f020203ccdf12339",
         "reviewed_at": "2026-12-26T15:47:44.063324+00:00",
         "operation_id": "muse-intake-20261226-kodiak-ikeareview-1170"
+      }
+    ],
+    "932:1": [
+      {
+        "reference": {
+          "id": 932,
+          "revision": 1,
+          "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: hospital cyberattack involving AI-enabled hacking tool. muse-intake 2026-12-26: Diego approved filing Orlando Health hack story Dec 26; URL same-story Florida Press article.",
+            "evidence_sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+          }
+        },
+        "sha256": "5f93354d3f94565ad9114abeb761f23b8bda093afbfb2f94e941c18d0c915d1c",
+        "reviewed_at": "2026-12-26T15:51:25.940270+00:00",
+        "operation_id": "muse-intake-20261226-orlando-health-artexreview-4517"
       }
     ]
   }
