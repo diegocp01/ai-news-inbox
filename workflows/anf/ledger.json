@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2915,
-  "updated_at": "2026-12-26T22:40:12.461801+00:00",
-  "next_id": 939,
+  "generation": 2916,
+  "updated_at": "2026-12-26T22:40:13.982113+00:00",
+  "next_id": 940,
   "records": [
     {
       "id": 1,
@@ -12449,6 +12449,19 @@
           "sha256": "a31b415936da7c62a4191de238223f7c01200f724f1e541151f56e92a372c2ac",
           "source": "@Trinkle23897",
           "request_id": "018620940d306e38a97da6cc911d91e41d583974a2f087b825b5d1d215b1bcf0",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 939,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T22:40:13.982113+00:00",
+          "block": "Title: Loopback Transformer cuts parameters by reusing shared block updates\nURL: https://arxiv.org/abs/2611.07226\nImage URL: https://arxiv.org/html/2611.07226v1/fig_loopback.png\nSummary: Xuan Ouyang and colleagues present Loopback, which stores shared blocks' updates and reads them with decay and attention. On ClimbMix, they report lower validation loss than standard Transformers using 40 to 75 percent of their parameters. The authors say evidence is limited to ClimbMix pretraining, and parameter savings need not reduce latency or memory.",
+          "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224",
+          "source": "arXiv",
+          "request_id": "9db221749b0e605429cc9a50361c28e08c75a3e80f1e757bb7cdf90b4da613d2",
           "mode": "standard"
         }
       ]
@@ -27665,13 +27678,21 @@
       ]
     },
     "9db221749b0e605429cc9a50361c28e08c75a3e80f1e757bb7cdf90b4da613d2": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-26T22:40:12.461801+00:00",
       "received_sequence": 865,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T22:40:13.982113+00:00",
+      "records": [
+        {
+          "id": 939,
+          "revision": 1,
+          "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+        }
+      ]
     }
   },
   "batches": {
@@ -96711,6 +96732,21 @@
       "result": {
         "status": "received",
         "request_id": "9db221749b0e605429cc9a50361c28e08c75a3e80f1e757bb7cdf90b4da613d2"
+      }
+    },
+    "6761ee390d02c2aed15f4c78a8710321ec636a3701c6ff7609c4a121c3884512": {
+      "sha256": "83d1d6fb2a32978a93a01f653449527f8adddc879c4198b40d82cfbb4b3f82ed",
+      "result": {
+        "status": "finalized",
+        "request_id": "9db221749b0e605429cc9a50361c28e08c75a3e80f1e757bb7cdf90b4da613d2",
+        "records": [
+          {
+            "id": 939,
+            "revision": 1,
+            "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
