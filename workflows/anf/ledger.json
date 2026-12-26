@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2916,
-  "updated_at": "2026-12-26T22:40:13.982113+00:00",
+  "generation": 2917,
+  "updated_at": "2026-12-26T22:40:15.468613+00:00",
   "next_id": 940,
   "records": [
     {
@@ -96748,6 +96748,18 @@
         ],
         "duplicates": []
       }
+    },
+    "8811787037eebbdaba7f4a6df43caae332e21d41147107b568b4a4f75c89f6ef": {
+      "sha256": "b977e6c8fec30927bbaa4b63ae86e6eeed40c1604e157549dace6d73c0650c07",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 939,
+          "revision": 1,
+          "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+        },
+        "editorial_sha256": "1bc87b7e20c94481bd206ee9dba287c04a383d0c1d44c747f6c005e184ad27be"
+      }
     }
   },
   "migration": {
@@ -118538,6 +118550,26 @@
         "sha256": "0576c7e9b5d1e430d8ab777bb41b50d7c0ccc9a6fbbb9d5fa9ac141a46e916f8",
         "reviewed_at": "2026-12-26T20:50:33.621827+00:00",
         "operation_id": "8633cc7f4e605a3fe554e6c1d264d0a0400f669fc6bc16d290597a76d52f4fae"
+      }
+    ],
+    "939:1": [
+      {
+        "reference": {
+          "id": 939,
+          "revision": 1,
+          "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: an architecture research paper that relies on looped Transformers, residual connections, validation loss, and parameter counts, terms a regular person would not know. A paper, so no prefix.",
+            "evidence_sha256": "bb2663f2861456223c7e9bfb3a968a55200ba1bc07a91a4a9606b4c7712288d6"
+          }
+        },
+        "sha256": "1bc87b7e20c94481bd206ee9dba287c04a383d0c1d44c747f6c005e184ad27be",
+        "reviewed_at": "2026-12-26T22:40:15.468613+00:00",
+        "operation_id": "8811787037eebbdaba7f4a6df43caae332e21d41147107b568b4a4f75c89f6ef"
       }
     ]
   }
