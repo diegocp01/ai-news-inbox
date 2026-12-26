@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2904,
-  "updated_at": "2026-12-26T17:13:47.388369+00:00",
+  "generation": 2905,
+  "updated_at": "2026-12-26T17:13:48.819616+00:00",
   "next_id": 936,
   "records": [
     {
@@ -96492,6 +96492,18 @@
         ],
         "duplicates": []
       }
+    },
+    "38ec8ce05d273a6cf3eecd359dc73b7bf5c921bac4a3090e092a7aed50c7e3cd": {
+      "sha256": "bd2a199db5661fad3747473b1f1044ea1a04d63b59c334f43b4d6e30824b6e6d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 935,
+          "revision": 1,
+          "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+        },
+        "editorial_sha256": "3191bb969950fb3a6d03e13ba39d834e719a293cd0c5afc59554af19ae742f37"
+      }
     }
   },
   "migration": {
@@ -118202,6 +118214,26 @@
         "sha256": "94103a6660ae691931ace82b1f85907e14a4dea29ed28b69a9126d9c2a418301",
         "reviewed_at": "2026-12-26T17:10:29.915449+00:00",
         "operation_id": "ab740da1eb32a5ca00fa06f89b66a4e26e132ea14fbd29dc0c7285b4e3df88db"
+      }
+    ],
+    "935:1": [
+      {
+        "reference": {
+          "id": 935,
+          "revision": 1,
+          "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: a brain-simulation research project whose claims rely on backpropagation, simulated neurons, and local learning rules, terms a regular person would not know. A research project from an independent lab, not a model release from a listed lab, so no prefix.",
+            "evidence_sha256": "ea7139eea1757081b691676a1ea6d133ca671cb87009fb48b86f0785582b4e44"
+          }
+        },
+        "sha256": "3191bb969950fb3a6d03e13ba39d834e719a293cd0c5afc59554af19ae742f37",
+        "reviewed_at": "2026-12-26T17:13:48.819616+00:00",
+        "operation_id": "38ec8ce05d273a6cf3eecd359dc73b7bf5c921bac4a3090e092a7aed50c7e3cd"
       }
     ]
   }
