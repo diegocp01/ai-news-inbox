@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2886,
-  "updated_at": "2026-12-26T03:51:57.324649+00:00",
+  "generation": 2887,
+  "updated_at": "2026-12-26T03:51:58.805989+00:00",
   "next_id": 930,
   "records": [
     {
@@ -96108,6 +96108,18 @@
         ],
         "duplicates": []
       }
+    },
+    "8e597384dba09dde52d5743ff1676ec31754b54f452609395825b44840350f85": {
+      "sha256": "cc76d0db01f35ce76a92b35061ccb7b9aa236928ae2f15ba346b15893b7b7448",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 929,
+          "revision": 1,
+          "sha256": "705c76bf29988a842310d0d1e023eae991324ceb6f45bce96c1aa98f961f3131"
+        },
+        "editorial_sha256": "04b51ffe8aa3a4c2352d6995bd87175526194ae3023d2b2e652c668c590df942"
+      }
     }
   },
   "migration": {
@@ -117698,6 +117710,26 @@
         "sha256": "55cbfc8547f003a06cbb4e0edb87c0db55c7fe34724ebd162e799f6459160764",
         "reviewed_at": "2026-12-25T16:54:39.286668+00:00",
         "operation_id": "41780ae1c6f87f70257b7e35f242d78101305b66b565c05e2e36371162f7592f"
+      }
+    ],
+    "929:1": [
+      {
+        "reference": {
+          "id": 929,
+          "revision": 1,
+          "sha256": "705c76bf29988a842310d0d1e023eae991324ceb6f45bce96c1aa98f961f3131"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer Tesla software feature letting drivers start FSD and change routes by asking Grok, described in plain language from the release notes. Not a model release, so no prefix.",
+            "evidence_sha256": "5ee119bbaa98d52fb8dd99e34646515edf050e13355092ea020b1196f62f1967"
+          }
+        },
+        "sha256": "04b51ffe8aa3a4c2352d6995bd87175526194ae3023d2b2e652c668c590df942",
+        "reviewed_at": "2026-12-26T03:51:58.805989+00:00",
+        "operation_id": "8e597384dba09dde52d5743ff1676ec31754b54f452609395825b44840350f85"
       }
     ]
   }
