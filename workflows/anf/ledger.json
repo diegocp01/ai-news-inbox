@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2903,
-  "updated_at": "2026-12-26T17:13:46.030283+00:00",
-  "next_id": 935,
+  "generation": 2904,
+  "updated_at": "2026-12-26T17:13:47.388369+00:00",
+  "next_id": 936,
   "records": [
     {
       "id": 1,
@@ -12397,6 +12397,19 @@
           "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac",
           "source": "@niccruzpatane",
           "request_id": "181de803094f948675bcff4201e7458a918fbe6e396d156207ee2656b4820e7b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 935,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T17:13:47.388369+00:00",
+          "block": "Title: JB Gilliard builds Galen, a simulated brain learning without backpropagation\nURL: https://www.entelechyresearch.org/research\nImage URL: https://www.entelechyresearch.org/_next/static/immutable/media/atlas.00c985c0e5aqb.webp\nSummary: JB Gilliard said he built Galen, a Python brain simulation that learns without backpropagation and has 33,157 simulated neurons. His thread describes local learning rules and a motor task where a new rule scored 130 of 160 trials. He reported zero valid choices in 20 tries on a task from pixels to a hand movement.",
+          "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1",
+          "source": "@Gilliardism",
+          "request_id": "eaa0978710aa446ccdb3254b22903416c2429a35fe6eae53289d69e42aea251b",
           "mode": "standard"
         }
       ]
@@ -27545,13 +27558,21 @@
       ]
     },
     "eaa0978710aa446ccdb3254b22903416c2429a35fe6eae53289d69e42aea251b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-26T17:13:46.030283+00:00",
       "received_sequence": 861,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T17:13:47.388369+00:00",
+      "records": [
+        {
+          "id": 935,
+          "revision": 1,
+          "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+        }
+      ]
     }
   },
   "batches": {
@@ -96455,6 +96476,21 @@
       "result": {
         "status": "received",
         "request_id": "eaa0978710aa446ccdb3254b22903416c2429a35fe6eae53289d69e42aea251b"
+      }
+    },
+    "f2edcb7353e5e733b324258445e7d5372f9105ca6544dc3a046bcc7b32f5e45f": {
+      "sha256": "2f2a1ef6a0b795df9e96baa760019de29fe8c64285e20665631bb177104524c4",
+      "result": {
+        "status": "finalized",
+        "request_id": "eaa0978710aa446ccdb3254b22903416c2429a35fe6eae53289d69e42aea251b",
+        "records": [
+          {
+            "id": 935,
+            "revision": 1,
+            "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
