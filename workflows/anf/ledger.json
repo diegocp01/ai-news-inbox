@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2889,
-  "updated_at": "2026-12-26T15:41:47.207797+00:00",
+  "generation": 2890,
+  "updated_at": "2026-12-26T15:41:48.799970+00:00",
   "next_id": 931,
   "records": [
     {
@@ -96172,6 +96172,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c795db7b7047b460fce3ca8043f8b0a8893a2fb7f210c5216a2c4ce25e123f65": {
+      "sha256": "2071ab5920b27023a408386847eeaf118caaf78d1b0aa635eed7955ddad5c096",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 930,
+          "revision": 1,
+          "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+        },
+        "editorial_sha256": "33dc211040e2dce4f17944efe068bd181bd8e09b47d57342f42551f0af596274"
+      }
     }
   },
   "migration": {
@@ -117782,6 +117794,26 @@
         "sha256": "04b51ffe8aa3a4c2352d6995bd87175526194ae3023d2b2e652c668c590df942",
         "reviewed_at": "2026-12-26T03:51:58.805989+00:00",
         "operation_id": "8e597384dba09dde52d5743ff1676ec31754b54f452609395825b44840350f85"
+      }
+    ],
+    "930:1": [
+      {
+        "reference": {
+          "id": 930,
+          "revision": 1,
+          "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical: an open-source KV-cache system described with ML and systems terms such as GPU VRAM, KV cache, NVMe offloading and tokens. Not a model release, so no prefix.",
+            "evidence_sha256": "9d892e72c7728e1c375359258a97d2419be7f136ae012e3ff9a2a9f0d62da6f9"
+          }
+        },
+        "sha256": "33dc211040e2dce4f17944efe068bd181bd8e09b47d57342f42551f0af596274",
+        "reviewed_at": "2026-12-26T15:41:48.799970+00:00",
+        "operation_id": "c795db7b7047b460fce3ca8043f8b0a8893a2fb7f210c5216a2c4ce25e123f65"
       }
     ]
   }
