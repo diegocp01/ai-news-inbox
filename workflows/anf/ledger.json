@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2897,
-  "updated_at": "2026-12-26T16:44:41.504593+00:00",
-  "next_id": 933,
+  "generation": 2898,
+  "updated_at": "2026-12-26T16:44:42.945669+00:00",
+  "next_id": 934,
   "records": [
     {
       "id": 1,
@@ -12371,6 +12371,19 @@
           "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5",
           "source": "Diego",
           "request_id": "muse-intake-20261226-orlando-health-artex",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 933,
+      "revisions": [
+        {
+          "created_at": "2026-12-26T16:44:42.945669+00:00",
+          "block": "Title: Tiny model hits 60,000 tokens per second on FPGA\nURL: https://www.mikeayles.com/blog/on-chip-llm-kv260\nImage URL: https://www.mikeayles.com/_astro/kv260-board.BOpA-Q3D_Z2uOziw.webp\nSummary: Mike Ayles built a Verilog accelerator that keeps a 3.16-million-parameter language model in the on-chip memory of an AMD Kria KV260 FPGA. His blog reports 59,965 tokens per second across 16 streams, though those streams use a one-token attention window. The single-stream build runs at 19,242 tokens per second and generates simple stories.",
+          "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9",
+          "source": "@crazyMLguy",
+          "request_id": "178dd63a304b8ccfd06f26b00d3ae77c89f53a50fbaa6a6ecdef6d2e01729581",
           "mode": "standard"
         }
       ]
@@ -27485,13 +27498,21 @@
       ]
     },
     "178dd63a304b8ccfd06f26b00d3ae77c89f53a50fbaa6a6ecdef6d2e01729581": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-26T16:44:41.504593+00:00",
       "received_sequence": 859,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-26T16:44:42.945669+00:00",
+      "records": [
+        {
+          "id": 933,
+          "revision": 1,
+          "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+        }
+      ]
     }
   },
   "batches": {
@@ -96327,6 +96348,21 @@
       "result": {
         "status": "received",
         "request_id": "178dd63a304b8ccfd06f26b00d3ae77c89f53a50fbaa6a6ecdef6d2e01729581"
+      }
+    },
+    "990fc693a3a049ce9f7a27476a27e627dbed8521faaac44fa3be36b754d0a3fa": {
+      "sha256": "12e649820fe21481d3d3ad2d4b00dd74bdb4f589398bafbb0c686939838e6788",
+      "result": {
+        "status": "finalized",
+        "request_id": "178dd63a304b8ccfd06f26b00d3ae77c89f53a50fbaa6a6ecdef6d2e01729581",
+        "records": [
+          {
+            "id": 933,
+            "revision": 1,
+            "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
