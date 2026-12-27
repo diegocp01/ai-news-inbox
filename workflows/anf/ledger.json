@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2917,
-  "updated_at": "2026-12-26T22:40:15.468613+00:00",
-  "next_id": 940,
+  "generation": 2920,
+  "updated_at": "2026-12-27T16:23:35.181428+00:00",
+  "next_id": 941,
   "records": [
     {
       "id": 1,
@@ -12462,6 +12462,19 @@
           "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224",
           "source": "arXiv",
           "request_id": "9db221749b0e605429cc9a50361c28e08c75a3e80f1e757bb7cdf90b4da613d2",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 940,
+      "revisions": [
+        {
+          "created_at": "2026-12-27T16:23:34.703091+00:00",
+          "block": "Title: OpenAI claims full Birch and Swinnerton-Dyer proof\nURL: https://readtheupside.com/stories/openai-strong-bsd-full-formula\nImage URL: https://readtheupside.com/media/stories/openai-strong-bsd-full-formula.png\nSummary: Greg Brockman shared eight new OpenAI math manuscripts claiming proof of the full Birch and Swinnerton-Dyer conjecture, including the leading coefficient formula for every abelian variety over a number field. The 2,478 pages include Lean formalizations. No independent verification or Clay Institute ruling has been reported yet.",
+          "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2",
+          "source": "@gdb",
+          "request_id": "muse-intake-20261227-bsd-full-proof",
           "mode": "standard"
         }
       ]
@@ -27691,6 +27704,23 @@
           "id": 939,
           "revision": 1,
           "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+        }
+      ]
+    },
+    "muse-intake-20261227-bsd-full-proof": {
+      "status": "finalized",
+      "received_at": "2026-12-27T16:23:34.178514+00:00",
+      "received_sequence": 866,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-27T16:23:34.703091+00:00",
+      "records": [
+        {
+          "id": 940,
+          "revision": 1,
+          "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
         }
       ]
     }
@@ -96760,6 +96790,40 @@
         },
         "editorial_sha256": "1bc87b7e20c94481bd206ee9dba287c04a383d0c1d44c747f6c005e184ad27be"
       }
+    },
+    "muse-intake-20261227-bsd-full-proofreceive-7106": {
+      "sha256": "0499b39010c80fe6de130ed603c531024f4effa2c5f80d1b9e216247d45a02e5",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261227-bsd-full-proof"
+      }
+    },
+    "muse-intake-20261227-bsd-full-prooffinalize-3048": {
+      "sha256": "c24368ab7d3ec4e070ca84b2a8f2a8093fc46a60ddebaa25efc1e72aadd86db6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261227-bsd-full-proof",
+        "records": [
+          {
+            "id": 940,
+            "revision": 1,
+            "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261227-bsd-full-proofreview-0859": {
+      "sha256": "28974084bd3293e826e45d99200ccf92168d55f7dec92dd2bd8812ec70bc362c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 940,
+          "revision": 1,
+          "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+        },
+        "editorial_sha256": "f82e129af9d1ec8a00f4babbe70a694b5b2bd779f3f625a5bae65c27d7f2a49c"
+      }
     }
   },
   "migration": {
@@ -118570,6 +118634,26 @@
         "sha256": "1bc87b7e20c94481bd206ee9dba287c04a383d0c1d44c747f6c005e184ad27be",
         "reviewed_at": "2026-12-26T22:40:15.468613+00:00",
         "operation_id": "8811787037eebbdaba7f4a6df43caae332e21d41147107b568b4a4f75c89f6ef"
+      }
+    ],
+    "940:1": [
+      {
+        "reference": {
+          "id": 940,
+          "revision": 1,
+          "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: AI as instrument producing a math result, per Diego instrument rule. muse-intake 2026-12-27: submitted by Diego via @gdb X post 2137109245749575957 quoting @danintheory; URL same-story article.",
+            "evidence_sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+          }
+        },
+        "sha256": "f82e129af9d1ec8a00f4babbe70a694b5b2bd779f3f625a5bae65c27d7f2a49c",
+        "reviewed_at": "2026-12-27T16:23:35.181428+00:00",
+        "operation_id": "muse-intake-20261227-bsd-full-proofreview-0859"
       }
     ]
   }
