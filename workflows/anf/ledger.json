@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2920,
-  "updated_at": "2026-12-27T16:23:35.181428+00:00",
-  "next_id": 941,
+  "generation": 2923,
+  "updated_at": "2026-12-27T21:19:32.299986+00:00",
+  "next_id": 942,
   "records": [
     {
       "id": 1,
@@ -12475,6 +12475,19 @@
           "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2",
           "source": "@gdb",
           "request_id": "muse-intake-20261227-bsd-full-proof",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 941,
+      "revisions": [
+        {
+          "created_at": "2026-12-27T21:19:31.833215+00:00",
+          "block": "Title: Neural Network of Transformers improves length generalization\nURL: https://www.alphaxiv.org/abs/2612.nnt\nImage URL: https://soumajyoti.github.io/static/img/Transformer.png\nSummary: Hamdi and Sasano propose a Neural Network of Transformers, where 64 cells keep separate states, share one Transformer block and exchange learned messages. On sorting, addition and reversal beyond training lengths, it beat the strongest looped Transformer baseline found while using under one quarter as many parameters.",
+          "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5",
+          "source": "alphaXiv",
+          "request_id": "muse-intake-20261227-nnt",
           "mode": "standard"
         }
       ]
@@ -27721,6 +27734,23 @@
           "id": 940,
           "revision": 1,
           "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+        }
+      ]
+    },
+    "muse-intake-20261227-nnt": {
+      "status": "finalized",
+      "received_at": "2026-12-27T21:19:31.330277+00:00",
+      "received_sequence": 867,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-27T21:19:31.833215+00:00",
+      "records": [
+        {
+          "id": 941,
+          "revision": 1,
+          "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
         }
       ]
     }
@@ -96824,6 +96854,40 @@
         },
         "editorial_sha256": "f82e129af9d1ec8a00f4babbe70a694b5b2bd779f3f625a5bae65c27d7f2a49c"
       }
+    },
+    "muse-intake-20261227-nntreceive-4040": {
+      "sha256": "3637e3f353f8fc9a05a8dc993244a77340b9458fe19a7dba9fbfd3df3698fbb7",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261227-nnt"
+      }
+    },
+    "muse-intake-20261227-nntfinalize-6290": {
+      "sha256": "b99a5c39552597005315527baaeb385fc0a510dd9703e1ed650682455dd6b7b5",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261227-nnt",
+        "records": [
+          {
+            "id": 941,
+            "revision": 1,
+            "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261227-nntreview-6260": {
+      "sha256": "f5f232b8415160af686ba82980a189ce0e6fa2f8ddc598f063d0c0bcd512fc2f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 941,
+          "revision": 1,
+          "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+        },
+        "editorial_sha256": "9fa9d97ba86c8e8ea622cb01dfccf7dc47ed7fd41689a8095dd3415f2560c871"
+      }
     }
   },
   "migration": {
@@ -118654,6 +118718,26 @@
         "sha256": "f82e129af9d1ec8a00f4babbe70a694b5b2bd779f3f625a5bae65c27d7f2a49c",
         "reviewed_at": "2026-12-27T16:23:35.181428+00:00",
         "operation_id": "muse-intake-20261227-bsd-full-proofreview-0859"
+      }
+    ],
+    "941:1": [
+      {
+        "reference": {
+          "id": 941,
+          "revision": 1,
+          "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS paper on Transformer architecture and length generalization. muse-intake 2026-12-27: submitted by Diego via t.co link to alphaXiv paper 2612.nnt.",
+            "evidence_sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+          }
+        },
+        "sha256": "9fa9d97ba86c8e8ea622cb01dfccf7dc47ed7fd41689a8095dd3415f2560c871",
+        "reviewed_at": "2026-12-27T21:19:32.299986+00:00",
+        "operation_id": "muse-intake-20261227-nntreview-6260"
       }
     ]
   }
