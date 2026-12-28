@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2939,
-  "updated_at": "2026-12-28T17:41:56.396155+00:00",
-  "next_id": 947,
+  "generation": 2940,
+  "updated_at": "2026-12-28T17:41:57.841210+00:00",
+  "next_id": 948,
   "records": [
     {
       "id": 1,
@@ -12555,6 +12555,19 @@
           "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815",
           "source": "@Kimi_Moonshot",
           "request_id": "19968abb6f7af00b11e6f407e63ba71fd25f240a1f4dc819c9e718203722a90b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 947,
+      "revisions": [
+        {
+          "created_at": "2026-12-28T17:41:57.841210+00:00",
+          "block": "Title: Coding agent rebuilds robot nut-threading training in 19 minutes\nURL: https://github.com/metamorphysics/mmp_sgs_uwlab\nImage URL: https://raw.githubusercontent.com/metamorphysics/mmp_sgs_uwlab/main/docs/nut_thread.jpg\nSummary: Metamorphysics says a coding agent wrote a C++/CUDA program to train a robot to thread a nut. It reports training took 18.7 minutes on one RTX 5090, against 124 hours on four L40S GPUs. In the original environment, the policy scored 90.6%, against 93.0% for the published expert. The code is released under BSD 3-Clause.",
+          "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30",
+          "source": "GitHub",
+          "request_id": "68d0c706b7934324e19fb23a13d23074915396787320d57b0bc031aa7ea4ab85",
           "mode": "standard"
         }
       ]
@@ -27896,13 +27909,21 @@
       ]
     },
     "68d0c706b7934324e19fb23a13d23074915396787320d57b0bc031aa7ea4ab85": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-28T17:41:56.396155+00:00",
       "received_sequence": 872,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-28T17:41:57.841210+00:00",
+      "records": [
+        {
+          "id": 947,
+          "revision": 1,
+          "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+        }
+      ]
     }
   },
   "batches": {
@@ -97717,6 +97738,21 @@
       "result": {
         "status": "received",
         "request_id": "68d0c706b7934324e19fb23a13d23074915396787320d57b0bc031aa7ea4ab85"
+      }
+    },
+    "bddf40064a60dd0ea99d3e4aa11ece2d7bfe592788599d420ae3fa740c2cb401": {
+      "sha256": "1e959e8b986fea4b6fa594bd50588f3ffe5de5e6418bbd41ccc3e67caf110992",
+      "result": {
+        "status": "finalized",
+        "request_id": "68d0c706b7934324e19fb23a13d23074915396787320d57b0bc031aa7ea4ab85",
+        "records": [
+          {
+            "id": 947,
+            "revision": 1,
+            "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
