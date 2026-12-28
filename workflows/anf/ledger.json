@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2940,
-  "updated_at": "2026-12-28T17:41:57.841210+00:00",
+  "generation": 2941,
+  "updated_at": "2026-12-28T17:41:59.382356+00:00",
   "next_id": 948,
   "records": [
     {
@@ -97754,6 +97754,18 @@
         ],
         "duplicates": []
       }
+    },
+    "432f97fafbb7f7b7f72cc904bf4bd4f699724d4e8181e12b6393e30d5ce90de1": {
+      "sha256": "718cd3e7a5a4cd27d83e06af4dbc9fab7cd8dbb234ddb99c73766cfd8c8caa05",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 947,
+          "revision": 1,
+          "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+        },
+        "editorial_sha256": "75753179f24800bdd2daee90e7e187ecd45c7bef769bc9ff25985a6f908dfb1e"
+      }
     }
   },
   "migration": {
@@ -119704,6 +119716,26 @@
         "sha256": "d86931faa9dd47ea52f76d499486118c47735ee0d2b48a7be6f3e2c76f92b6a4",
         "reviewed_at": "2026-12-28T16:20:15.313412+00:00",
         "operation_id": "3f0c0352995c06ca871a24e0eb9935cc7d987bfbe955b042f06180bc68b6b193"
+      }
+    ],
+    "947:1": [
+      {
+        "reference": {
+          "id": 947,
+          "revision": 1,
+          "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical, DS: a repository about GPU reinforcement-learning training in C++/CUDA, with PPO and physics-kernel speedups, terms a regular person would not fully know. A repo from another group, so no prefix.",
+            "evidence_sha256": "8366612aa16c63d3d74b74ecebe4076ab5b42019cc1bb7ad2d557748c6f611fd"
+          }
+        },
+        "sha256": "75753179f24800bdd2daee90e7e187ecd45c7bef769bc9ff25985a6f908dfb1e",
+        "reviewed_at": "2026-12-28T17:41:59.382356+00:00",
+        "operation_id": "432f97fafbb7f7b7f72cc904bf4bd4f699724d4e8181e12b6393e30d5ce90de1"
       }
     ]
   }
