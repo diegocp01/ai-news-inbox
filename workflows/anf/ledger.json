@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2936,
-  "updated_at": "2026-12-28T16:20:12.452363+00:00",
-  "next_id": 946,
+  "generation": 2937,
+  "updated_at": "2026-12-28T16:20:13.887802+00:00",
+  "next_id": 947,
   "records": [
     {
       "id": 1,
@@ -12542,6 +12542,19 @@
           "sha256": "3c7e4f194d845275144223ab97dbda42112961380f8f605d44b90e49086bc3f5",
           "source": "arXiv",
           "request_id": "393bd0db96671b620b8428ccd9723bf1d8027180c75b378264cb94f5177c31b8",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 946,
+      "revisions": [
+        {
+          "created_at": "2026-12-28T16:20:13.887802+00:00",
+          "block": "Title: Kimi K3.2 Flash goes live on the Kimi API\nURL: https://toolnavs.com/article/4727-kimi-k3-2-flash-api\nImage URL: https://digialps.com/wp-content/uploads/2026/12/kimi-k3-2-flash-cover.jpg\nSummary: Kimi said Kimi K3.2 Flash is now live on the Kimi API for coding, reasoning and agentic tasks. It has a 1M-token context window and image and video inputs. Pricing is $0.30 per million input tokens, $0.006 per million cached input tokens and $1.20 per million output tokens. Rates are flat across the context window.",
+          "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815",
+          "source": "@Kimi_Moonshot",
+          "request_id": "19968abb6f7af00b11e6f407e63ba71fd25f240a1f4dc819c9e718203722a90b",
           "mode": "standard"
         }
       ]
@@ -27866,13 +27879,21 @@
       ]
     },
     "19968abb6f7af00b11e6f407e63ba71fd25f240a1f4dc819c9e718203722a90b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-28T16:20:12.452363+00:00",
       "received_sequence": 871,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-28T16:20:13.887802+00:00",
+      "records": [
+        {
+          "id": 946,
+          "revision": 1,
+          "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+        }
+      ]
     }
   },
   "batches": {
@@ -97653,6 +97674,21 @@
       "result": {
         "status": "received",
         "request_id": "19968abb6f7af00b11e6f407e63ba71fd25f240a1f4dc819c9e718203722a90b"
+      }
+    },
+    "7432942663a841a87c4d0f95269f7fca03e8424c67a9e2da85ac0843d20da399": {
+      "sha256": "0af01ec675761a13cc5fe594f37ec3d6814244aa5db9ed8593ca92ca33b657f6",
+      "result": {
+        "status": "finalized",
+        "request_id": "19968abb6f7af00b11e6f407e63ba71fd25f240a1f4dc819c9e718203722a90b",
+        "records": [
+          {
+            "id": 946,
+            "revision": 1,
+            "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
