@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2923,
-  "updated_at": "2026-12-27T21:19:32.299986+00:00",
-  "next_id": 942,
+  "generation": 2926,
+  "updated_at": "2026-12-28T03:21:06.239437+00:00",
+  "next_id": 943,
   "records": [
     {
       "id": 1,
@@ -12488,6 +12488,19 @@
           "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5",
           "source": "alphaXiv",
           "request_id": "muse-intake-20261227-nnt",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 942,
+      "revisions": [
+        {
+          "created_at": "2026-12-28T03:21:05.771467+00:00",
+          "block": "Title: Anthropic turns off hidden Claude Desktop device check\nURL: https://fourweekmba.com/claude-desktop-umber-finch-device-check-turned-off/\nImage URL: https://smacient.com/wp-content/uploads/2025/07/unnamed-6-1024x666.webp\nSummary: Researchers decrypted Umber Finch, an encrypted Claude Desktop module unlocked by a server key that ran 153 system queries and built a 136-field device report in offline testing. Anthropic engineer Addy Osmani said it was a test against account farms and resellers, did not read chats, and has been turned off.",
+          "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb",
+          "source": "@LuminaBench",
+          "request_id": "muse-intake-20261227-umber-finch",
           "mode": "standard"
         }
       ]
@@ -27751,6 +27764,23 @@
           "id": 941,
           "revision": 1,
           "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+        }
+      ]
+    },
+    "muse-intake-20261227-umber-finch": {
+      "status": "finalized",
+      "received_at": "2026-12-28T03:21:05.235013+00:00",
+      "received_sequence": 868,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-28T03:21:05.771467+00:00",
+      "records": [
+        {
+          "id": 942,
+          "revision": 1,
+          "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
         }
       ]
     }
@@ -96888,6 +96918,40 @@
         },
         "editorial_sha256": "9fa9d97ba86c8e8ea622cb01dfccf7dc47ed7fd41689a8095dd3415f2560c871"
       }
+    },
+    "muse-intake-20261227-umber-finchreceive-9244": {
+      "sha256": "90dda2edfa2bb7bbda88c2bcd8bec3465eb81da888de65a2660bdb598b7f7f86",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261227-umber-finch"
+      }
+    },
+    "muse-intake-20261227-umber-finchfinalize-6385": {
+      "sha256": "e4556f95ee5d0f2c2b98dcde8f66bb0200dceae2253fd06a296d6ba3e502d14d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261227-umber-finch",
+        "records": [
+          {
+            "id": 942,
+            "revision": 1,
+            "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261227-umber-finchreview-9046": {
+      "sha256": "cf29731549706544032b1e9a1ac8d1f7527fd2bc18b0f0ffb08436b2ac2c978c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 942,
+          "revision": 1,
+          "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+        },
+        "editorial_sha256": "7c64ec9beb320f33ef95b23242c21cbebeca57a7b8e70272cac670f5db70ef33"
+      }
     }
   },
   "migration": {
@@ -118738,6 +118802,26 @@
         "sha256": "9fa9d97ba86c8e8ea622cb01dfccf7dc47ed7fd41689a8095dd3415f2560c871",
         "reviewed_at": "2026-12-27T21:19:32.299986+00:00",
         "operation_id": "muse-intake-20261227-nntreview-6260"
+      }
+    ],
+    "942:1": [
+      {
+        "reference": {
+          "id": 942,
+          "revision": 1,
+          "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: product privacy and abuse-prevention test story. muse-intake 2026-12-27: submitted by Diego via @LuminaBench X post 2137338478006243753; URL same-story article.",
+            "evidence_sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+          }
+        },
+        "sha256": "7c64ec9beb320f33ef95b23242c21cbebeca57a7b8e70272cac670f5db70ef33",
+        "reviewed_at": "2026-12-28T03:21:06.239437+00:00",
+        "operation_id": "muse-intake-20261227-umber-finchreview-9046"
       }
     ]
   }
