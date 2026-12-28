@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2927,
-  "updated_at": "2026-12-28T12:40:03.811070+00:00",
-  "next_id": 943,
+  "generation": 2928,
+  "updated_at": "2026-12-28T12:47:57.926283+00:00",
+  "next_id": 945,
   "records": [
     {
       "id": 1,
@@ -12502,6 +12502,34 @@
           "source": "@LuminaBench",
           "request_id": "muse-intake-20261227-umber-finch",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 943,
+      "revisions": [
+        {
+          "created_at": "2026-12-28T12:47:57.926283+00:00",
+          "block": "Title: AI Agents, Anthropic and Safety in 2026\nURL: https://www.techbrew.com/stories/2026-biggest-AI-news-wrapped\nImage URL: https://storage.morningbrew.com/image/2026-12-17/image-7eb113ac1dc3a88450af23948c7c13e8c0680052-1500x1000-jpg/TB_2026AI_SM_121626.jpg\nSummary: Tech Brew’s year-end review covers AI agents, Anthropic’s dispute with the U.S. government over military uses of Claude, and Anthropic’s initial public offering. It also examines calls to slow advanced AI development. Anthropic CEO Dario Amodei advocated independent evaluators and coordinated safety rules, while OpenAI proposed limits on AI capabilities tied to safeguards and human control.",
+          "sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119",
+          "source": "techbrew.com",
+          "request_id": "8eac6bcfd50d0f00a5fd99ee8ed1631c5f7ef74222624c9cb2af3f65fdc70884",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 944,
+      "revisions": [
+        {
+          "created_at": "2026-12-28T12:47:57.926283+00:00",
+          "block": "Title: Trump Says Chip Export Bill Can Become Law Without Signature\nURL: https://www.afp.com/en/trump-says-he-wont-sign-chip-export-control-bill-will-allow-it-become-law\nImage URL: https://www.streetinsider.com/images/news2/275/27514593/LYNXMPEMBN0YM.jpg\nSummary: President Donald Trump said he would let legislation tightening AI chip exports to China become law without his signature. Congress passed the bill unanimously. It would add export restrictions and congressional oversight of licensing decisions. Trump argued that the measure would damage relations with Beijing and hurt American farmers by disrupting Chinese purchases of U.S. agricultural goods.",
+          "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff",
+          "source": "afp.com",
+          "request_id": "8eac6bcfd50d0f00a5fd99ee8ed1631c5f7ef74222624c9cb2af3f65fdc70884",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -27785,14 +27813,27 @@
       ]
     },
     "8eac6bcfd50d0f00a5fd99ee8ed1631c5f7ef74222624c9cb2af3f65fdc70884": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-28T12:40:03.811070+00:00",
       "received_sequence": 869,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-28T12:47:57.926283+00:00",
+      "records": [
+        {
+          "id": 943,
+          "revision": 1,
+          "sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+        },
+        {
+          "id": 944,
+          "revision": 1,
+          "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+        }
+      ]
     }
   },
   "batches": {
@@ -96968,6 +97009,26 @@
       "result": {
         "status": "received",
         "request_id": "8eac6bcfd50d0f00a5fd99ee8ed1631c5f7ef74222624c9cb2af3f65fdc70884"
+      }
+    },
+    "bdf0ba4b21707939c29f6c35bdb1195630da256b813ba9bbcda4e8979403f396": {
+      "sha256": "d69986fac3e17a7f1523b440b46f359d3db9b076cfadfafef0a43202634b1c0b",
+      "result": {
+        "status": "finalized",
+        "request_id": "8eac6bcfd50d0f00a5fd99ee8ed1631c5f7ef74222624c9cb2af3f65fdc70884",
+        "records": [
+          {
+            "id": 943,
+            "revision": 1,
+            "sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+          },
+          {
+            "id": 944,
+            "revision": 1,
+            "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
