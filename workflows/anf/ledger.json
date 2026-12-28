@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2937,
-  "updated_at": "2026-12-28T16:20:13.887802+00:00",
+  "generation": 2938,
+  "updated_at": "2026-12-28T16:20:15.313412+00:00",
   "next_id": 947,
   "records": [
     {
@@ -97690,6 +97690,18 @@
         ],
         "duplicates": []
       }
+    },
+    "3f0c0352995c06ca871a24e0eb9935cc7d987bfbe955b042f06180bc68b6b193": {
+      "sha256": "69e2e8d38ee06e548dc3097fb0053496a1dbe76ac37ccc2fa5a3464e590285bc",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 946,
+          "revision": 1,
+          "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+        },
+        "editorial_sha256": "d86931faa9dd47ea52f76d499486118c47735ee0d2b48a7be6f3e2c76f92b6a4"
+      }
     }
   },
   "migration": {
@@ -119620,6 +119632,26 @@
         "sha256": "ee7438e28e29c59a4a3dbaca4b2a0ffed926de9253e49c5b6b8e4ac0b9fd1eaa",
         "reviewed_at": "2026-12-28T14:05:44.558852+00:00",
         "operation_id": "770e63a77c1c31e0260c223e3ed7aff0eb9217e9ef019300a7526ec89d7e6b08"
+      }
+    ],
+    "946:1": [
+      {
+        "reference": {
+          "id": 946,
+          "revision": 1,
+          "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Technical, DS: an API availability and pricing announcement that relies on API, token pricing and context window terms a regular person would not fully know. Kimi/Moonshot is not a prefix lab, so no prefix.",
+            "evidence_sha256": "bf33695dd745851b5b1c286221a060e6cd91dda4c148f2ab01f21cb356b9dc45"
+          }
+        },
+        "sha256": "d86931faa9dd47ea52f76d499486118c47735ee0d2b48a7be6f3e2c76f92b6a4",
+        "reviewed_at": "2026-12-28T16:20:15.313412+00:00",
+        "operation_id": "3f0c0352995c06ca871a24e0eb9935cc7d987bfbe955b042f06180bc68b6b193"
       }
     ]
   }
