@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2930,
-  "updated_at": "2026-12-28T13:03:07.407265+00:00",
+  "generation": 2931,
+  "updated_at": "2026-12-28T13:03:29.713961+00:00",
   "next_id": 945,
   "records": [
     {
@@ -45988,9 +45988,256 @@
       },
       "acknowledged_at": "2026-12-25T14:29:49.163615+00:00",
       "checkpoint_after": 927
+    },
+    "58a95fd60c6d9fa40af1bd14": {
+      "batch_id": "58a95fd60c6d9fa40af1bd14",
+      "status": "prepared",
+      "checkpoint_before": 927,
+      "prepared_at": "2026-12-28T13:03:29.713961+00:00",
+      "intake_cutoff": 869,
+      "records": [
+        {
+          "id": 928,
+          "revision": 1,
+          "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+        },
+        {
+          "id": 929,
+          "revision": 1,
+          "sha256": "705c76bf29988a842310d0d1e023eae991324ceb6f45bce96c1aa98f961f3131"
+        },
+        {
+          "id": 930,
+          "revision": 1,
+          "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+        },
+        {
+          "id": 931,
+          "revision": 1,
+          "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+        },
+        {
+          "id": 932,
+          "revision": 1,
+          "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+        },
+        {
+          "id": 933,
+          "revision": 1,
+          "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+        },
+        {
+          "id": 934,
+          "revision": 1,
+          "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+        },
+        {
+          "id": 935,
+          "revision": 1,
+          "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+        },
+        {
+          "id": 936,
+          "revision": 1,
+          "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+        },
+        {
+          "id": 937,
+          "revision": 1,
+          "sha256": "8f03f83cf3ccf7adc6590ad73583442ecf9f8cf3e8fc0f86e0313c958c13b931"
+        },
+        {
+          "id": 938,
+          "revision": 1,
+          "sha256": "a31b415936da7c62a4191de238223f7c01200f724f1e541151f56e92a372c2ac"
+        },
+        {
+          "id": 939,
+          "revision": 1,
+          "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+        },
+        {
+          "id": 940,
+          "revision": 1,
+          "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+        },
+        {
+          "id": 941,
+          "revision": 1,
+          "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+        },
+        {
+          "id": 942,
+          "revision": 1,
+          "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+        },
+        {
+          "id": 943,
+          "revision": 1,
+          "sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+        },
+        {
+          "id": 944,
+          "revision": 1,
+          "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+        }
+      ],
+      "first_id": 928,
+      "last_id": 944,
+      "count": 17,
+      "txt_path": "workflows/anf/batches/58a95fd60c6d9fa40af1bd14.txt",
+      "json_path": "workflows/anf/batches/58a95fd60c6d9fa40af1bd14.json",
+      "txt_sha256": "be7bf31a77555a01d7e178c944dac9c866f7495e7566f3c12f741e108b092b79",
+      "json_sha256": "3d339a3cf51c47bb2a31f53778c415b48af9da474995e515a1cdd17801b170fa",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a researcher's public claim that Claude Opus silently removed protein sequences from scientific training data, reported in plain language and attributed to the researcher. Not a model release, so no prefix.",
+            "evidence_sha256": "ba29ec58b71c2fcd6696906743300733df0c9a3559364c63aac01d270ae2fea9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer Tesla software feature letting drivers start FSD and change routes by asking Grok, described in plain language from the release notes. Not a model release, so no prefix.",
+            "evidence_sha256": "5ee119bbaa98d52fb8dd99e34646515edf050e13355092ea020b1196f62f1967"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical: an open-source KV-cache system described with ML and systems terms such as GPU VRAM, KV cache, NVMe offloading and tokens. Not a model release, so no prefix.",
+            "evidence_sha256": "9d892e72c7728e1c375359258a97d2419be7f136ae012e3ff9a2a9f0d62da6f9"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: commercial driverless trucking service for IKEA. muse-intake 2026-12-26: submitted by Diego via Instagram @yahoofinance post DhOKJf0F7O6; URL same-story TechCrunch article.",
+            "evidence_sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: hospital cyberattack involving AI-enabled hacking tool. muse-intake 2026-12-26: Diego approved filing Orlando Health hack story Dec 26; URL same-story Florida Press article.",
+            "evidence_sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Technical: a hardware project described with FPGA, Verilog, on-chip memory, INT4 and tokens-per-second terms. Not a model release from a listed lab, so no prefix.",
+            "evidence_sha256": "794470e2acc3d6016237df6e3d96f22941e15fe32dc97c1c118499782349ddb7"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General, not technical: a consumer demo video of Tesla FSD v15.2 following Grok voice commands, described in plain language. A feature demo, not a model release, so no prefix.",
+            "evidence_sha256": "409f036894288b98d45e8dd206ff4233bf45612c0bcd9124ba7ec0dafbb10b31"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: a brain-simulation research project whose claims rely on backpropagation, simulated neurons, and local learning rules, terms a regular person would not know. A research project from an independent lab, not a model release from a listed lab, so no prefix.",
+            "evidence_sha256": "ea7139eea1757081b691676a1ea6d133ca671cb87009fb48b86f0785582b4e44"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: procedural PBR texture engine, central terms PBR and UV. muse-intake 2026-12-26: submitted by Diego via @andreasxirtus X post 2136524711190282720; URL same-story article.",
+            "evidence_sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: open model variant, weight-space programming. muse-intake 2026-12-26: submitted by Diego via @Ash_Eriga X post 2136820864939147516; HF URL forbidden, no same-story article, URL empty.",
+            "evidence_sha256": "8f03f83cf3ccf7adc6590ad73583442ecf9f8cf3e8fc0f86e0313c958c13b931"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: an image-classification research result that relies on CIFAR-100, ResNet architectures, top-1 test accuracy, and PyTorch, terms a regular person would not know. A research blog result, not a model release, so no prefix.",
+            "evidence_sha256": "2546c4b1b0f0da553e5646ce21fe61febe87da5dfeaf8d16fe78d0246135e76c"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: an architecture research paper that relies on looped Transformers, residual connections, validation loss, and parameter counts, terms a regular person would not know. A paper, so no prefix.",
+            "evidence_sha256": "bb2663f2861456223c7e9bfb3a968a55200ba1bc07a91a4a9606b4c7712288d6"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: AI as instrument producing a math result, per Diego instrument rule. muse-intake 2026-12-27: submitted by Diego via @gdb X post 2137109245749575957 quoting @danintheory; URL same-story article.",
+            "evidence_sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS paper on Transformer architecture and length generalization. muse-intake 2026-12-27: submitted by Diego via t.co link to alphaXiv paper 2612.nnt.",
+            "evidence_sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: product privacy and abuse-prevention test story. muse-intake 2026-12-27: submitted by Diego via @LuminaBench X post 2137338478006243753; URL same-story article.",
+            "evidence_sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Tech Brew year-end review of AI agents, Anthropic's dispute with the U.S. government over military uses of Claude, its IPO, and calls to slow advanced AI development; a general news roundup, not an open source model, CS paper, API or parameters story, so general. muse-compile-backfill 2026-12-28: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "President Trump letting AI chip export-control legislation become law without his signature; a general policy and politics story, not an open source model, CS paper, API or parameters story, so general. muse-compile-backfill 2026-12-28: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-28T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "58a95fd60c6d9fa40af1bd14",
   "replacement_batch": null,
   "checkpoint": 927,
   "checkpoint_history": [
@@ -97053,6 +97300,260 @@
           "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
         },
         "editorial_sha256": "fa8ddf0b30c0b49629f57d7e4d93ab43e72308512d04aef5cc0aa34e3bc0c767"
+      }
+    },
+    "muse-compile-20261228-1303-5055": {
+      "sha256": "15d95c86e9bce2250a89263678709e83ac296e2c2a53ab3dbde05041cd96cafc",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "58a95fd60c6d9fa40af1bd14",
+          "status": "prepared",
+          "checkpoint_before": 927,
+          "prepared_at": "2026-12-28T13:03:29.713961+00:00",
+          "intake_cutoff": 869,
+          "records": [
+            {
+              "id": 928,
+              "revision": 1,
+              "sha256": "2674b98cb2f2db327902d30d07d4daeffd4e331bd2f3d1405ff683d6a2bee960"
+            },
+            {
+              "id": 929,
+              "revision": 1,
+              "sha256": "705c76bf29988a842310d0d1e023eae991324ceb6f45bce96c1aa98f961f3131"
+            },
+            {
+              "id": 930,
+              "revision": 1,
+              "sha256": "debf29f4b309dc7b703de3a64a9ed215c7b48a25bddd7db4d6d780a66e5c6e2b"
+            },
+            {
+              "id": 931,
+              "revision": 1,
+              "sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+            },
+            {
+              "id": 932,
+              "revision": 1,
+              "sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+            },
+            {
+              "id": 933,
+              "revision": 1,
+              "sha256": "eee4508777ebc8353b77fd70a7aa7ed3902f9c2c167d61da4de0355363c0ffc9"
+            },
+            {
+              "id": 934,
+              "revision": 1,
+              "sha256": "78e4831c1181d27139b3f941b56a9792a6c70269c13aeca4bdc0c64f191411ac"
+            },
+            {
+              "id": 935,
+              "revision": 1,
+              "sha256": "1804a572703b2f3f6b603280e760a96ec00ca63696f95b70a6ae337878459ab1"
+            },
+            {
+              "id": 936,
+              "revision": 1,
+              "sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+            },
+            {
+              "id": 937,
+              "revision": 1,
+              "sha256": "8f03f83cf3ccf7adc6590ad73583442ecf9f8cf3e8fc0f86e0313c958c13b931"
+            },
+            {
+              "id": 938,
+              "revision": 1,
+              "sha256": "a31b415936da7c62a4191de238223f7c01200f724f1e541151f56e92a372c2ac"
+            },
+            {
+              "id": 939,
+              "revision": 1,
+              "sha256": "2db195d80fe561b3271668fda4a5fb528d7aa1bac84d5b205a84f241f59fd224"
+            },
+            {
+              "id": 940,
+              "revision": 1,
+              "sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+            },
+            {
+              "id": 941,
+              "revision": 1,
+              "sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+            },
+            {
+              "id": 942,
+              "revision": 1,
+              "sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+            },
+            {
+              "id": 943,
+              "revision": 1,
+              "sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+            },
+            {
+              "id": 944,
+              "revision": 1,
+              "sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+            }
+          ],
+          "first_id": 928,
+          "last_id": 944,
+          "count": 17,
+          "txt_path": "workflows/anf/batches/58a95fd60c6d9fa40af1bd14.txt",
+          "json_path": "workflows/anf/batches/58a95fd60c6d9fa40af1bd14.json",
+          "txt_sha256": "be7bf31a77555a01d7e178c944dac9c866f7495e7566f3c12f741e108b092b79",
+          "json_sha256": "3d339a3cf51c47bb2a31f53778c415b48af9da474995e515a1cdd17801b170fa",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a researcher's public claim that Claude Opus silently removed protein sequences from scientific training data, reported in plain language and attributed to the researcher. Not a model release, so no prefix.",
+                "evidence_sha256": "ba29ec58b71c2fcd6696906743300733df0c9a3559364c63aac01d270ae2fea9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a consumer Tesla software feature letting drivers start FSD and change routes by asking Grok, described in plain language from the release notes. Not a model release, so no prefix.",
+                "evidence_sha256": "5ee119bbaa98d52fb8dd99e34646515edf050e13355092ea020b1196f62f1967"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "open_source",
+                "rationale": "Technical: an open-source KV-cache system described with ML and systems terms such as GPU VRAM, KV cache, NVMe offloading and tokens. Not a model release, so no prefix.",
+                "evidence_sha256": "9d892e72c7728e1c375359258a97d2419be7f136ae012e3ff9a2a9f0d62da6f9"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: commercial driverless trucking service for IKEA. muse-intake 2026-12-26: submitted by Diego via Instagram @yahoofinance post DhOKJf0F7O6; URL same-story TechCrunch article.",
+                "evidence_sha256": "5e57782f21aa2617cbcb57ec13513278a4c1ae7c53ea8a96cf949e33a09e1d9c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: hospital cyberattack involving AI-enabled hacking tool. muse-intake 2026-12-26: Diego approved filing Orlando Health hack story Dec 26; URL same-story Florida Press article.",
+                "evidence_sha256": "9c2096a460e8881aad443398a7e0be69fb9fa98605ec0f88f52481b9dce42da5"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "technical_practice",
+                "rationale": "Technical: a hardware project described with FPGA, Verilog, on-chip memory, INT4 and tokens-per-second terms. Not a model release from a listed lab, so no prefix.",
+                "evidence_sha256": "794470e2acc3d6016237df6e3d96f22941e15fe32dc97c1c118499782349ddb7"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General, not technical: a consumer demo video of Tesla FSD v15.2 following Grok voice commands, described in plain language. A feature demo, not a model release, so no prefix.",
+                "evidence_sha256": "409f036894288b98d45e8dd206ff4233bf45612c0bcd9124ba7ec0dafbb10b31"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, DS: a brain-simulation research project whose claims rely on backpropagation, simulated neurons, and local learning rules, terms a regular person would not know. A research project from an independent lab, not a model release from a listed lab, so no prefix.",
+                "evidence_sha256": "ea7139eea1757081b691676a1ea6d133ca671cb87009fb48b86f0785582b4e44"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: procedural PBR texture engine, central terms PBR and UV. muse-intake 2026-12-26: submitted by Diego via @andreasxirtus X post 2136524711190282720; URL same-story article.",
+                "evidence_sha256": "1670c798a06dcc2b77cb33ea7cd3c29d2a6c44a39fd534764598bd3ea7f248f0"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: open model variant, weight-space programming. muse-intake 2026-12-26: submitted by Diego via @Ash_Eriga X post 2136820864939147516; HF URL forbidden, no same-story article, URL empty.",
+                "evidence_sha256": "8f03f83cf3ccf7adc6590ad73583442ecf9f8cf3e8fc0f86e0313c958c13b931"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, DS: an image-classification research result that relies on CIFAR-100, ResNet architectures, top-1 test accuracy, and PyTorch, terms a regular person would not know. A research blog result, not a model release, so no prefix.",
+                "evidence_sha256": "2546c4b1b0f0da553e5646ce21fe61febe87da5dfeaf8d16fe78d0246135e76c"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, DS: an architecture research paper that relies on looped Transformers, residual connections, validation loss, and parameter counts, terms a regular person would not know. A paper, so no prefix.",
+                "evidence_sha256": "bb2663f2861456223c7e9bfb3a968a55200ba1bc07a91a4a9606b4c7712288d6"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: AI as instrument producing a math result, per Diego instrument rule. muse-intake 2026-12-27: submitted by Diego via @gdb X post 2137109245749575957 quoting @danintheory; URL same-story article.",
+                "evidence_sha256": "b50999cb9d3ddb1969bbcfdfef81a122c4d847c66f889e118b5a1e0494a9faf2"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: CS paper on Transformer architecture and length generalization. muse-intake 2026-12-27: submitted by Diego via t.co link to alphaXiv paper 2612.nnt.",
+                "evidence_sha256": "5d69a306b32cabb07f9d4e53715fb011c723e8c460e39f6e5ebfc46afa3433c5"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: product privacy and abuse-prevention test story. muse-intake 2026-12-27: submitted by Diego via @LuminaBench X post 2137338478006243753; URL same-story article.",
+                "evidence_sha256": "012027c5f7bee161afe3f12b0662e42fc7d90f3740d46be0b36889092c6f2bcb"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Tech Brew year-end review of AI agents, Anthropic's dispute with the U.S. government over military uses of Claude, its IPO, and calls to slow advanced AI development; a general news roundup, not an open source model, CS paper, API or parameters story, so general. muse-compile-backfill 2026-12-28: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "328d5daa5fa8a9c0daaa3fb0a58d5891b75349bc487a591f881698950401c119"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "President Trump letting AI chip export-control legislation become law without his signature; a general policy and politics story, not an open source model, CS paper, API or parameters story, so general. muse-compile-backfill 2026-12-28: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "d5b5859621e100aaf6dcb06c6f1ffb5c8b573392cef6f3122da9289b02cdd1ff"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-28T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
