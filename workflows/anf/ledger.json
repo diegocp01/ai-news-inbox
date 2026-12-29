@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2961,
-  "updated_at": "2026-12-29T17:45:35.226936+00:00",
+  "generation": 2962,
+  "updated_at": "2026-12-29T17:45:36.697223+00:00",
   "next_id": 953,
   "records": [
     {
@@ -98428,6 +98428,18 @@
         ],
         "duplicates": []
       }
+    },
+    "0cb8d1b6930dee24fc9065e22a2cd69d32684e47f95e1aca0f41f42c792c2d23": {
+      "sha256": "38c171e163fd607994bcdfad85c7a03555c64353523fbf6af606685436b4c081",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 952,
+          "revision": 1,
+          "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+        },
+        "editorial_sha256": "378c170ed9d4fa5a02681dcb945f41b78cc62e3fd648f6b9cf020ecaca4dab41"
+      }
     }
   },
   "migration": {
@@ -120478,6 +120490,26 @@
         "sha256": "faf192eaf53489a347f32a348a285240db506fb952f24503d9e38c51f40b90a8",
         "reviewed_at": "2026-12-29T15:34:25.036266+00:00",
         "operation_id": "a7973d79a50c016f5bbbe1fec8557dbff72a56b4133719ef6f0484e99e4883c8"
+      }
+    ],
+    "952:1": [
+      {
+        "reference": {
+          "id": 952,
+          "revision": 1,
+          "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a public security incident described in plain language, covering what an attacker copied, what Google saw no signs of, and the investigation. Earlier plain-language breach stories such as 173, 640 and 932 are general; earlier DS security items focus on technical defenses or attack methods. An incident, so no prefix.",
+            "evidence_sha256": "90cc8a14fa0b22c5c6313c4af5467ae8fc1e6ab2199fb95f7c65d2edd845b435"
+          }
+        },
+        "sha256": "378c170ed9d4fa5a02681dcb945f41b78cc62e3fd648f6b9cf020ecaca4dab41",
+        "reviewed_at": "2026-12-29T17:45:36.697223+00:00",
+        "operation_id": "0cb8d1b6930dee24fc9065e22a2cd69d32684e47f95e1aca0f41f42c792c2d23"
       }
     ]
   }
