@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2952,
-  "updated_at": "2026-12-29T13:09:15.212737+00:00",
+  "generation": 2953,
+  "updated_at": "2026-12-29T13:12:33.176966+00:00",
   "next_id": 951,
   "records": [
     {
@@ -46441,9 +46441,113 @@
       },
       "acknowledged_at": "2026-12-29T13:09:15.212737+00:00",
       "checkpoint_after": 944
+    },
+    "16813a5f00e8dba50594307d": {
+      "batch_id": "16813a5f00e8dba50594307d",
+      "status": "prepared",
+      "checkpoint_before": 944,
+      "prepared_at": "2026-12-29T13:12:33.176966+00:00",
+      "intake_cutoff": 875,
+      "records": [
+        {
+          "id": 945,
+          "revision": 1,
+          "sha256": "3c7e4f194d845275144223ab97dbda42112961380f8f605d44b90e49086bc3f5"
+        },
+        {
+          "id": 946,
+          "revision": 1,
+          "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+        },
+        {
+          "id": 947,
+          "revision": 1,
+          "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+        },
+        {
+          "id": 948,
+          "revision": 1,
+          "sha256": "7d1303966223b5daa9aaf10355f591cdb15c2eca1a2cd28188ac7239bbcb47f4"
+        },
+        {
+          "id": 949,
+          "revision": 1,
+          "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+        },
+        {
+          "id": 950,
+          "revision": 1,
+          "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+        }
+      ],
+      "first_id": 945,
+      "last_id": 950,
+      "count": 6,
+      "txt_path": "workflows/anf/batches/16813a5f00e8dba50594307d.txt",
+      "json_path": "workflows/anf/batches/16813a5f00e8dba50594307d.json",
+      "txt_sha256": "833b7ad47577c06c4d7047b31a1b3566fdd3420d45e804ee36c2c0f7464d767f",
+      "json_sha256": "47c629e3f86aaba949701bd38c01c5c1c7c69ed9d98c89c37c7e6ed96f5fe4bd",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: a research paper on post-training language models with reinforcement learning and reader-outcome rewards, evaluated with Brier skill scores, terms a regular person would not fully know. A paper, so no prefix.",
+            "evidence_sha256": "9a44635a8a4c4f433406375b4c285b9053e3bdc2b190ad8d894492adc5967097"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "api",
+            "rationale": "Technical, DS: an API availability and pricing announcement that relies on API, token pricing and context window terms a regular person would not fully know. Kimi/Moonshot is not a prefix lab, so no prefix.",
+            "evidence_sha256": "bf33695dd745851b5b1c286221a060e6cd91dda4c148f2ab01f21cb356b9dc45"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical, DS: a repository about GPU reinforcement-learning training in C++/CUDA, with PPO and physics-kernel speedups, terms a regular person would not fully know. A repo from another group, so no prefix.",
+            "evidence_sha256": "8366612aa16c63d3d74b74ecebe4076ab5b42019cc1bb7ad2d557748c6f611fd"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: developer coding tool workflow, Codex Cloud iOS builds and previews. muse-intake 2026-12-28: submitted by Diego via @OpenAIDevs post 2137619257206976604; no same-story article found, URL empty.",
+            "evidence_sha256": "7d1303966223b5daa9aaf10355f591cdb15c2eca1a2cd28188ac7239bbcb47f4"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a theoretical economics paper about how AI could change firms, employment and wages. It does not rely on ML-technical, developer, security or hardware terms. A paper, so no prefix.",
+            "evidence_sha256": "5d4096ed5bf2b863a84770c3dd0c754e84d524afff5c334ee9a86a163a279cff"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS paper on continual reinforcement learning and neuroevolution. muse-intake 2026-12-28: submitted by Diego via arXiv 2610.01583.",
+            "evidence_sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-29T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "16813a5f00e8dba50594307d",
   "replacement_batch": null,
   "checkpoint": 944,
   "checkpoint_history": [
@@ -98016,6 +98120,117 @@
           "sha256": "3d339a3cf51c47bb2a31f53778c415b48af9da474995e515a1cdd17801b170fa",
           "published_at": "2026-12-28T13:09:40.689384+00:00",
           "planned_from_head": "a1bcc16d47b9da06251bf94e768ca10a6d12a008"
+        }
+      }
+    },
+    "muse-compile-20261229-1312-7855": {
+      "sha256": "07f066b1948dbda0937403cacd8ff1becc53af5d50a258cca4ab4ca7a5c5fc1c",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "16813a5f00e8dba50594307d",
+          "status": "prepared",
+          "checkpoint_before": 944,
+          "prepared_at": "2026-12-29T13:12:33.176966+00:00",
+          "intake_cutoff": 875,
+          "records": [
+            {
+              "id": 945,
+              "revision": 1,
+              "sha256": "3c7e4f194d845275144223ab97dbda42112961380f8f605d44b90e49086bc3f5"
+            },
+            {
+              "id": 946,
+              "revision": 1,
+              "sha256": "8e0b0647ab1112008bcccb10de975cb38648a597ca45a5a698bbebbc4a8b7815"
+            },
+            {
+              "id": 947,
+              "revision": 1,
+              "sha256": "2e7aa50687a2635b4bf2e892f2c5de3580f3fc37667d5da0bf075d81b24a8e30"
+            },
+            {
+              "id": 948,
+              "revision": 1,
+              "sha256": "7d1303966223b5daa9aaf10355f591cdb15c2eca1a2cd28188ac7239bbcb47f4"
+            },
+            {
+              "id": 949,
+              "revision": 1,
+              "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+            },
+            {
+              "id": 950,
+              "revision": 1,
+              "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+            }
+          ],
+          "first_id": 945,
+          "last_id": 950,
+          "count": 6,
+          "txt_path": "workflows/anf/batches/16813a5f00e8dba50594307d.txt",
+          "json_path": "workflows/anf/batches/16813a5f00e8dba50594307d.json",
+          "txt_sha256": "833b7ad47577c06c4d7047b31a1b3566fdd3420d45e804ee36c2c0f7464d767f",
+          "json_sha256": "47c629e3f86aaba949701bd38c01c5c1c7c69ed9d98c89c37c7e6ed96f5fe4bd",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, DS: a research paper on post-training language models with reinforcement learning and reader-outcome rewards, evaluated with Brier skill scores, terms a regular person would not fully know. A paper, so no prefix.",
+                "evidence_sha256": "9a44635a8a4c4f433406375b4c285b9053e3bdc2b190ad8d894492adc5967097"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "api",
+                "rationale": "Technical, DS: an API availability and pricing announcement that relies on API, token pricing and context window terms a regular person would not fully know. Kimi/Moonshot is not a prefix lab, so no prefix.",
+                "evidence_sha256": "bf33695dd745851b5b1c286221a060e6cd91dda4c148f2ab01f21cb356b9dc45"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "open_source",
+                "rationale": "Technical, DS: a repository about GPU reinforcement-learning training in C++/CUDA, with PPO and physics-kernel speedups, terms a regular person would not fully know. A repo from another group, so no prefix.",
+                "evidence_sha256": "8366612aa16c63d3d74b74ecebe4076ab5b42019cc1bb7ad2d557748c6f611fd"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: developer coding tool workflow, Codex Cloud iOS builds and previews. muse-intake 2026-12-28: submitted by Diego via @OpenAIDevs post 2137619257206976604; no same-story article found, URL empty.",
+                "evidence_sha256": "7d1303966223b5daa9aaf10355f591cdb15c2eca1a2cd28188ac7239bbcb47f4"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: a theoretical economics paper about how AI could change firms, employment and wages. It does not rely on ML-technical, developer, security or hardware terms. A paper, so no prefix.",
+                "evidence_sha256": "5d4096ed5bf2b863a84770c3dd0c754e84d524afff5c334ee9a86a163a279cff"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, ds true: CS paper on continual reinforcement learning and neuroevolution. muse-intake 2026-12-28: submitted by Diego via arXiv 2610.01583.",
+                "evidence_sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-29T13:00:00+00:00",
+          "deferred_request_ids": []
         }
       }
     }
