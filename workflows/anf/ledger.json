@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2945,
-  "updated_at": "2026-12-29T00:02:10.828956+00:00",
-  "next_id": 949,
+  "generation": 2946,
+  "updated_at": "2026-12-29T00:02:12.283649+00:00",
+  "next_id": 950,
   "records": [
     {
       "id": 1,
@@ -12581,6 +12581,19 @@
           "sha256": "7d1303966223b5daa9aaf10355f591cdb15c2eca1a2cd28188ac7239bbcb47f4",
           "source": "@OpenAIDevs",
           "request_id": "muse-intake-20261228-codex-ios",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 949,
+      "revisions": [
+        {
+          "created_at": "2026-12-29T00:02:12.283649+00:00",
+          "block": "Title: Researchers model how better AI coordination could reshape firms\nURL: https://arxiv.org/abs/2611.05417\nImage URL: https://ar5iv.labs.arxiv.org/html/2611.05417/assets/fig-routes-schematic.svg\nSummary: Alex Imas, Andrew Koh and Shane Legg model how AI changes firms, jobs and wages. In their model, teams of complementary humans can outperform AI that beats the average person. Better AI coordination can lead to large, concentrated AI-heavy firms. The authors say these scenarios follow from model assumptions and are not forecasts.",
+          "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107",
+          "source": "arXiv",
+          "request_id": "0adee812e99f24603844899d278219fe6785edca5a686e94960f47aa3c19721c",
           "mode": "standard"
         }
       ]
@@ -27956,13 +27969,21 @@
       ]
     },
     "0adee812e99f24603844899d278219fe6785edca5a686e94960f47aa3c19721c": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-29T00:02:10.828956+00:00",
       "received_sequence": 874,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-29T00:02:12.283649+00:00",
+      "records": [
+        {
+          "id": 949,
+          "revision": 1,
+          "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+        }
+      ]
     }
   },
   "batches": {
@@ -97845,6 +97866,21 @@
       "result": {
         "status": "received",
         "request_id": "0adee812e99f24603844899d278219fe6785edca5a686e94960f47aa3c19721c"
+      }
+    },
+    "d9f5759f4556a94f7524a69bed31cb04ba4fde9feabf637ca4a9d7d6704bb498": {
+      "sha256": "569868f7aa030cd1436ed4672be37163dd09ab59e60e9783d89058a3a1b5cf8f",
+      "result": {
+        "status": "finalized",
+        "request_id": "0adee812e99f24603844899d278219fe6785edca5a686e94960f47aa3c19721c",
+        "records": [
+          {
+            "id": 949,
+            "revision": 1,
+            "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
