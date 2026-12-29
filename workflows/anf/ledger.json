@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2963,
-  "updated_at": "2026-12-29T21:43:48.926935+00:00",
-  "next_id": 953,
+  "generation": 2964,
+  "updated_at": "2026-12-29T21:43:50.441220+00:00",
+  "next_id": 954,
   "records": [
     {
       "id": 1,
@@ -12633,6 +12633,19 @@
           "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77",
           "source": "Google",
           "request_id": "2ea48daa120b90b3cb93e02f80c6e9f4f15bc1afc880211e49d2b326d5677f4b",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 953,
+      "revisions": [
+        {
+          "created_at": "2026-12-29T21:43:50.441220+00:00",
+          "block": "Title: Google Antigravity adds file previews, conversation forking and syncing\nURL: https://antigravity.google/docs/changelog/\nImage URL: https://antigravity.google/assets/image/docs/mcp-apps/mcp-apps-side-panel.png\nSummary: Google says Antigravity version 2.43.0 adds an enhanced file viewer and plugin syncing between its desktop app and remote agents. Remote web agents also gained conversation forking and interactive MCP Apps. Google lists the syncing and remote web features for personal accounts. New versions may take a few days to reach all users.",
+          "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c",
+          "source": "@antigravity",
+          "request_id": "5a058a0dde47411227b8c6a5cdfd2c7b69f88ec43b4634e4cdf3b124938403de",
           "mode": "standard"
         }
       ]
@@ -28076,13 +28089,21 @@
       ]
     },
     "5a058a0dde47411227b8c6a5cdfd2c7b69f88ec43b4634e4cdf3b124938403de": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-29T21:43:48.926935+00:00",
       "received_sequence": 878,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-29T21:43:50.441220+00:00",
+      "records": [
+        {
+          "id": 953,
+          "revision": 1,
+          "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+        }
+      ]
     }
   },
   "batches": {
@@ -98455,6 +98476,21 @@
       "result": {
         "status": "received",
         "request_id": "5a058a0dde47411227b8c6a5cdfd2c7b69f88ec43b4634e4cdf3b124938403de"
+      }
+    },
+    "2aa77d43dfa00254ad4e40feb87ba0fc2a9b4e4c34596952b66fcba64b95bb50": {
+      "sha256": "5ca0af90f158a0074f489dc1d473bcf22e3d7d94131562625b6ffe280553344a",
+      "result": {
+        "status": "finalized",
+        "request_id": "5a058a0dde47411227b8c6a5cdfd2c7b69f88ec43b4634e4cdf3b124938403de",
+        "records": [
+          {
+            "id": 953,
+            "revision": 1,
+            "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
