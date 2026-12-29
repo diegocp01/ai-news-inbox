@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2946,
-  "updated_at": "2026-12-29T00:02:12.283649+00:00",
+  "generation": 2947,
+  "updated_at": "2026-12-29T00:02:13.737844+00:00",
   "next_id": 950,
   "records": [
     {
@@ -97882,6 +97882,18 @@
         ],
         "duplicates": []
       }
+    },
+    "e86450f8e3acc95b3a70f68d3b53c8658c8eb8e78dd37ead35bcde417c0a5e3f": {
+      "sha256": "6a5d13cdbde9c7900407b82f7f29ca30305239482f61dd9a615cb9fd206f3831",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 949,
+          "revision": 1,
+          "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+        },
+        "editorial_sha256": "d54fcfbfc9c784b60ffa75f3fea952a5ce770701a71148f0e1d69f8c546c2b03"
+      }
     }
   },
   "migration": {
@@ -119872,6 +119884,26 @@
         "sha256": "fe68b8375f3fd5d0c7a968e61e917930dbd5a6f2220263eeeec21fc766534f64",
         "reviewed_at": "2026-12-28T18:43:58.922110+00:00",
         "operation_id": "muse-intake-20261228-codex-iosreview-0798"
+      }
+    ],
+    "949:1": [
+      {
+        "reference": {
+          "id": 949,
+          "revision": 1,
+          "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a theoretical economics paper about how AI could change firms, employment and wages. It does not rely on ML-technical, developer, security or hardware terms. A paper, so no prefix.",
+            "evidence_sha256": "5d4096ed5bf2b863a84770c3dd0c754e84d524afff5c334ee9a86a163a279cff"
+          }
+        },
+        "sha256": "d54fcfbfc9c784b60ffa75f3fea952a5ce770701a71148f0e1d69f8c546c2b03",
+        "reviewed_at": "2026-12-29T00:02:13.737844+00:00",
+        "operation_id": "e86450f8e3acc95b3a70f68d3b53c8658c8eb8e78dd37ead35bcde417c0a5e3f"
       }
     ]
   }
