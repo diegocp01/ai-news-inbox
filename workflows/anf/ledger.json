@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2960,
-  "updated_at": "2026-12-29T17:45:33.661807+00:00",
-  "next_id": 952,
+  "generation": 2961,
+  "updated_at": "2026-12-29T17:45:35.226936+00:00",
+  "next_id": 953,
   "records": [
     {
       "id": 1,
@@ -12620,6 +12620,19 @@
           "sha256": "fec5a24b54999338cd4236165e80c09596de1123ce08330930a3114395358bd5",
           "source": "@singularity_bly",
           "request_id": "4f339161aa644b469a2494951e5ab7a1ebf7edc7dfab023ea12f3a46a874e2ef",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 952,
+      "revisions": [
+        {
+          "created_at": "2026-12-29T17:45:35.226936+00:00",
+          "block": "Title: Google says attacker copied code from two Gemini models\nURL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg\nSummary: Google says an attacker used a security flaw involving an employee login to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon in a testing environment. Google says it blocked the attacker and saw no signs of access to customer, user or training data. Google is working with law enforcement to identify the attacker.",
+          "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77",
+          "source": "Google",
+          "request_id": "2ea48daa120b90b3cb93e02f80c6e9f4f15bc1afc880211e49d2b326d5677f4b",
           "mode": "standard"
         }
       ]
@@ -28046,13 +28059,21 @@
       ]
     },
     "2ea48daa120b90b3cb93e02f80c6e9f4f15bc1afc880211e49d2b326d5677f4b": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-29T17:45:33.661807+00:00",
       "received_sequence": 877,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-29T17:45:35.226936+00:00",
+      "records": [
+        {
+          "id": 952,
+          "revision": 1,
+          "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+        }
+      ]
     }
   },
   "batches": {
@@ -98391,6 +98412,21 @@
       "result": {
         "status": "received",
         "request_id": "2ea48daa120b90b3cb93e02f80c6e9f4f15bc1afc880211e49d2b326d5677f4b"
+      }
+    },
+    "8fa42f8e12fe7a0a759840fc52670fe79409130a10c76402bbc198f367c2e309": {
+      "sha256": "a4b90ae73de173a9f8404d69c877b76b2316397c47e9f2cf52ea8ef818b18deb",
+      "result": {
+        "status": "finalized",
+        "request_id": "2ea48daa120b90b3cb93e02f80c6e9f4f15bc1afc880211e49d2b326d5677f4b",
+        "records": [
+          {
+            "id": 952,
+            "revision": 1,
+            "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
