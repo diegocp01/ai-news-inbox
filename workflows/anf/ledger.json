@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2958,
-  "updated_at": "2026-12-29T15:34:23.475234+00:00",
+  "generation": 2959,
+  "updated_at": "2026-12-29T15:34:25.036266+00:00",
   "next_id": 952,
   "records": [
     {
@@ -98364,6 +98364,18 @@
         ],
         "duplicates": []
       }
+    },
+    "a7973d79a50c016f5bbbe1fec8557dbff72a56b4133719ef6f0484e99e4883c8": {
+      "sha256": "74b26b4a9b9bee435e8383c176d2824bbd25a1dc016442351f1441caf3dadf6c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 951,
+          "revision": 1,
+          "sha256": "fec5a24b54999338cd4236165e80c09596de1123ce08330930a3114395358bd5"
+        },
+        "editorial_sha256": "faf192eaf53489a347f32a348a285240db506fb952f24503d9e38c51f40b90a8"
+      }
     }
   },
   "migration": {
@@ -120394,6 +120406,26 @@
         "sha256": "3657e83a486722766f8b99e2810abab49cfb92d907245fdd9de365816f33d7df",
         "reviewed_at": "2026-12-29T00:08:59.270166+00:00",
         "operation_id": "muse-intake-20261228-neuroevolutionreview-5119"
+      }
+    ],
+    "951:1": [
+      {
+        "reference": {
+          "id": 951,
+          "revision": 1,
+          "sha256": "fec5a24b54999338cd4236165e80c09596de1123ce08330930a3114395358bd5"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: an anonymous claim of a major mathematics result, Langlands reciprocity and the grand Riemann hypothesis, with ongoing verification. Mathematical claims remain general when computing tools are used. Not a model release, so no prefix.",
+            "evidence_sha256": "ec861904c256dc45ed2a6a09d54c2e48208402037ff7f97943dceb459702111f"
+          }
+        },
+        "sha256": "faf192eaf53489a347f32a348a285240db506fb952f24503d9e38c51f40b90a8",
+        "reviewed_at": "2026-12-29T15:34:25.036266+00:00",
+        "operation_id": "a7973d79a50c016f5bbbe1fec8557dbff72a56b4133719ef6f0484e99e4883c8"
       }
     ]
   }
