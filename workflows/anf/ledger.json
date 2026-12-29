@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2964,
-  "updated_at": "2026-12-29T21:43:50.441220+00:00",
+  "generation": 2965,
+  "updated_at": "2026-12-29T21:43:51.892693+00:00",
   "next_id": 954,
   "records": [
     {
@@ -98492,6 +98492,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c8ca50d47f625428372245efac85a906ca85219f20713e50de9454b5fc208853": {
+      "sha256": "1b395ff46457fef8ed1ae9f8deabb626f49980ae6b3b1ad96e7231d806d5663b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 953,
+          "revision": 1,
+          "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+        },
+        "editorial_sha256": "f90bbeac7ba429053d6674d3cca5c2f9427d8702d5a8f27ffd14e4f5a9876a25"
+      }
     }
   },
   "migration": {
@@ -120562,6 +120574,26 @@
         "sha256": "378c170ed9d4fa5a02681dcb945f41b78cc62e3fd648f6b9cf020ecaca4dab41",
         "reviewed_at": "2026-12-29T17:45:36.697223+00:00",
         "operation_id": "0cb8d1b6930dee24fc9065e22a2cd69d32684e47f95e1aca0f41f42c792c2d23"
+      }
+    ],
+    "953:1": [
+      {
+        "reference": {
+          "id": 953,
+          "revision": 1,
+          "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Technical, DS: a developer-tool update for Google Antigravity involving remote coding agents, plugin syncing, conversation forking and interactive MCP Apps. Earlier Antigravity developer updates 433 and 866 are also technical. A product update, so no prefix.",
+            "evidence_sha256": "0d20e9a8289fa7808c93011b1b9ed5499719ed5b7dbbe166691fa10101cc84e6"
+          }
+        },
+        "sha256": "f90bbeac7ba429053d6674d3cca5c2f9427d8702d5a8f27ffd14e4f5a9876a25",
+        "reviewed_at": "2026-12-29T21:43:51.892693+00:00",
+        "operation_id": "c8ca50d47f625428372245efac85a906ca85219f20713e50de9454b5fc208853"
       }
     ]
   }
