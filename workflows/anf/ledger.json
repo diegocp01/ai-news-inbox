@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2947,
-  "updated_at": "2026-12-29T00:02:13.737844+00:00",
-  "next_id": 950,
+  "generation": 2950,
+  "updated_at": "2026-12-29T00:08:59.270166+00:00",
+  "next_id": 951,
   "records": [
     {
       "id": 1,
@@ -12594,6 +12594,19 @@
           "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107",
           "source": "arXiv",
           "request_id": "0adee812e99f24603844899d278219fe6785edca5a686e94960f47aa3c19721c",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 950,
+      "revisions": [
+        {
+          "created_at": "2026-12-29T00:08:58.783774+00:00",
+          "block": "Title: Neuroevolution balances adaptation and forgetting in continual learning\nURL: https://arxiv.org/abs/2610.01583\nImage URL: https://arxiv.org/html/2610.01583v2/continual_curves.png\nSummary: Nisioti and colleagues compare neuroevolution with continual reinforcement learning across changing environments and policies from hundreds to millions of parameters. Evolution strategies most consistently balanced adaptation and forgetting, while genetic algorithms adapted most but forgot more. The authors link that trade-off to wide regions of weight space where perturbed policies still solve tasks.",
+          "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7",
+          "source": "arXiv",
+          "request_id": "muse-intake-20261228-neuroevolution",
           "mode": "standard"
         }
       ]
@@ -27982,6 +27995,23 @@
           "id": 949,
           "revision": 1,
           "sha256": "1d5e1fc45ef21c388006cd496bc532441b22d85e0d78403a758b796c5c4d5107"
+        }
+      ]
+    },
+    "muse-intake-20261228-neuroevolution": {
+      "status": "finalized",
+      "received_at": "2026-12-29T00:08:58.287287+00:00",
+      "received_sequence": 875,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-29T00:08:58.783774+00:00",
+      "records": [
+        {
+          "id": 950,
+          "revision": 1,
+          "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
         }
       ]
     }
@@ -97894,6 +97924,40 @@
         },
         "editorial_sha256": "d54fcfbfc9c784b60ffa75f3fea952a5ce770701a71148f0e1d69f8c546c2b03"
       }
+    },
+    "muse-intake-20261228-neuroevolutionreceive-4142": {
+      "sha256": "10754b5fc431f1bacc3cee89633f45a430b5df0bfb056ad0da5d42f9b042fcb3",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261228-neuroevolution"
+      }
+    },
+    "muse-intake-20261228-neuroevolutionfinalize-2899": {
+      "sha256": "3638d7bc7ac0efd61186f54d25608d46db6c0c985cc24f1bc09b33dd9b1f3716",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261228-neuroevolution",
+        "records": [
+          {
+            "id": 950,
+            "revision": 1,
+            "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261228-neuroevolutionreview-5119": {
+      "sha256": "da4dd44f4a1190cbc27451367d8d825585ce26734408b60856a16c5ab0da8e02",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 950,
+          "revision": 1,
+          "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+        },
+        "editorial_sha256": "3657e83a486722766f8b99e2810abab49cfb92d907245fdd9de365816f33d7df"
+      }
     }
   },
   "migration": {
@@ -119904,6 +119968,26 @@
         "sha256": "d54fcfbfc9c784b60ffa75f3fea952a5ce770701a71148f0e1d69f8c546c2b03",
         "reviewed_at": "2026-12-29T00:02:13.737844+00:00",
         "operation_id": "e86450f8e3acc95b3a70f68d3b53c8658c8eb8e78dd37ead35bcde417c0a5e3f"
+      }
+    ],
+    "950:1": [
+      {
+        "reference": {
+          "id": 950,
+          "revision": 1,
+          "sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, ds true: CS paper on continual reinforcement learning and neuroevolution. muse-intake 2026-12-28: submitted by Diego via arXiv 2610.01583.",
+            "evidence_sha256": "f744a1b83cb4a380ea39ce86ad2f8e6da28b126d2dcd4476241475f2d131f0f7"
+          }
+        },
+        "sha256": "3657e83a486722766f8b99e2810abab49cfb92d907245fdd9de365816f33d7df",
+        "reviewed_at": "2026-12-29T00:08:59.270166+00:00",
+        "operation_id": "muse-intake-20261228-neuroevolutionreview-5119"
       }
     ]
   }
