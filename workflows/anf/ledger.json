@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2987,
-  "updated_at": "2026-12-30T19:19:22.209979+00:00",
+  "generation": 2988,
+  "updated_at": "2026-12-30T19:19:23.807869+00:00",
   "next_id": 961,
   "records": [
     {
@@ -99234,6 +99234,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ef239123bf9431ad612f632539ad7f08ac2e616fe27c1d9daea409293eb86871": {
+      "sha256": "e87efeb3233a9cb6bd6e5dd507f5be428dd8c51d4acc7b54dcd86798dbc241a1",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 960,
+          "revision": 1,
+          "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+        },
+        "editorial_sha256": "fb34d5f70927b7b2acab46ec68be7a54a95b84175a77ebe01e1c4c1d06f9e4f7"
+      }
     }
   },
   "migration": {
@@ -121444,6 +121456,26 @@
         "sha256": "c376c2d54b047e6578189241b20f2909eb5343400b1690d443f5236c66f25282",
         "reviewed_at": "2026-12-30T16:15:09.868705+00:00",
         "operation_id": "muse-intake-20261230-spacex-distillationreview-1881"
+      }
+    ],
+    "960:1": [
+      {
+        "reference": {
+          "id": 960,
+          "revision": 1,
+          "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a plain-language report of an NVIDIA demonstration that turns a single video into an editable 3D Blender scene. The summary focuses on what the resulting scenes allow and does not rely on ML-technical, developer/API, security or hardware terms. Similar to 879, World Labs' plain-language research on a 3D world generator. Research demonstration, so no prefix.",
+            "evidence_sha256": "f238af8d7aafbe225a3ddc5a9267e1ba59aaaf56b8973f70c4469608b92ec98d"
+          }
+        },
+        "sha256": "fb34d5f70927b7b2acab46ec68be7a54a95b84175a77ebe01e1c4c1d06f9e4f7",
+        "reviewed_at": "2026-12-30T19:19:23.807869+00:00",
+        "operation_id": "ef239123bf9431ad612f632539ad7f08ac2e616fe27c1d9daea409293eb86871"
       }
     ]
   }
