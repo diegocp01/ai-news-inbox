@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2989,
-  "updated_at": "2026-12-30T23:03:28.983635+00:00",
-  "next_id": 961,
+  "generation": 2990,
+  "updated_at": "2026-12-30T23:03:30.639273+00:00",
+  "next_id": 962,
   "records": [
     {
       "id": 1,
@@ -12739,6 +12739,19 @@
           "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637",
           "source": "@KalshiAI",
           "request_id": "e036634b454a324d2821bc664c7bf7d54a549765cde6df9e687f1d9ac95e8459",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 961,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T23:03:30.639273+00:00",
+          "block": "Title: Grok Bot invites online merchants to add product catalogs\nURL: https://grok.com/bot-shopping-partner\nImage URL: https://grok.com/bot-shopping-partner/opengraph-image.png\nSummary: Grok Bot invites merchants to let it browse their websites and add their product catalogs. Grok Bot says people use it to find, recommend and buy products. According to Grok Bot, catalogs help it show those products more often. Merchants can claim their sites through the merchant portal with a work email.",
+          "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709",
+          "source": "@bot",
+          "request_id": "8c08c4ce32307d7912a71d75ea68ad1192cccfba4278432b121313784b18aa71",
           "mode": "standard"
         }
       ]
@@ -28307,13 +28320,21 @@
       ]
     },
     "8c08c4ce32307d7912a71d75ea68ad1192cccfba4278432b121313784b18aa71": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-30T23:03:28.983635+00:00",
       "received_sequence": 885,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T23:03:30.639273+00:00",
+      "records": [
+        {
+          "id": 961,
+          "revision": 1,
+          "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+        }
+      ]
     }
   },
   "batches": {
@@ -99261,6 +99282,21 @@
       "result": {
         "status": "received",
         "request_id": "8c08c4ce32307d7912a71d75ea68ad1192cccfba4278432b121313784b18aa71"
+      }
+    },
+    "c3d4f2b2e61b88e693f8ae582e396182b4fdafa54da3af854c709514c8f3f7b8": {
+      "sha256": "b2c3b22af370f0ca633dfee4c09e02d3a92dcd599202d246d6df011589b71ae2",
+      "result": {
+        "status": "finalized",
+        "request_id": "8c08c4ce32307d7912a71d75ea68ad1192cccfba4278432b121313784b18aa71",
+        "records": [
+          {
+            "id": 961,
+            "revision": 1,
+            "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
