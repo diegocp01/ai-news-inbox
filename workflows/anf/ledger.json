@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2990,
-  "updated_at": "2026-12-30T23:03:30.639273+00:00",
+  "generation": 2991,
+  "updated_at": "2026-12-30T23:03:32.308930+00:00",
   "next_id": 962,
   "records": [
     {
@@ -99298,6 +99298,18 @@
         ],
         "duplicates": []
       }
+    },
+    "ec60dc6b06d84fb0b5f8c02accf4e705f5873b5fd4d905dfaa26f6ee44797217": {
+      "sha256": "f12dd4b3b4046fe344aeb39e6bb1358de67aac153974bb4bd264d689df165963",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 961,
+          "revision": 1,
+          "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+        },
+        "editorial_sha256": "047ee5832aa6b99fe2059ace88010c6034432ddab40d1bb599cce0d8db1a82e8"
+      }
     }
   },
   "migration": {
@@ -121528,6 +121540,26 @@
         "sha256": "fb34d5f70927b7b2acab46ec68be7a54a95b84175a77ebe01e1c4c1d06f9e4f7",
         "reviewed_at": "2026-12-30T19:19:23.807869+00:00",
         "operation_id": "ef239123bf9431ad612f632539ad7f08ac2e616fe27c1d9daea409293eb86871"
+      }
+    ],
+    "961:1": [
+      {
+        "reference": {
+          "id": 961,
+          "revision": 1,
+          "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: Grok Bot invites online merchants to allow browsing and add product catalogs so it can show their products to shoppers. The main subject is merchant participation in AI shopping, written in plain language without ML-technical, developer/API or hardware terms. A product feature, so no prefix.",
+            "evidence_sha256": "c8a14795be5643562584e2a825d60f3e0525d0a33e26904afec1fd40d95767a6"
+          }
+        },
+        "sha256": "047ee5832aa6b99fe2059ace88010c6034432ddab40d1bb599cce0d8db1a82e8",
+        "reviewed_at": "2026-12-30T23:03:32.308930+00:00",
+        "operation_id": "ec60dc6b06d84fb0b5f8c02accf4e705f5873b5fd4d905dfaa26f6ee44797217"
       }
     ]
   }
