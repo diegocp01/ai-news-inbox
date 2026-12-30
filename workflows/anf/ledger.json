@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2982,
-  "updated_at": "2026-12-30T14:19:49.918498+00:00",
-  "next_id": 959,
+  "generation": 2985,
+  "updated_at": "2026-12-30T16:15:09.868705+00:00",
+  "next_id": 960,
   "records": [
     {
       "id": 1,
@@ -12713,6 +12713,19 @@
           "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c",
           "source": "@Alibaba_Qwen",
           "request_id": "0d1a52ec71cdd9ac51aa96ab71f0db1ec6350cdc40743d39543a1d7023cd1ec5",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 959,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T16:15:09.397720+00:00",
+          "block": "Title: Anthropic cuts SpaceX access over Claude distillation\nURL: https://cryptobriefing.com/spacex-claude-train-grok-new-york-times/\nImage URL: https://www.sharedeals.de/wp-content/uploads/2026/09/spacex_anthropic_teas.jpg\nSummary: The New York Times reports SpaceX engineers spent over a year feeding Claude outputs into Grok, a distillation practice Anthropic prohibits. One project aimed for one million coding examples before stopping at 100,000. Anthropic cut access for Grok training staff while expecting to pay SpaceX $3 billion monthly for compute.",
+          "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b",
+          "source": "New York Times",
+          "request_id": "muse-intake-20261230-spacex-distillation",
           "mode": "standard"
         }
       ]
@@ -28243,6 +28256,23 @@
           "id": 958,
           "revision": 1,
           "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+        }
+      ]
+    },
+    "muse-intake-20261230-spacex-distillation": {
+      "status": "finalized",
+      "received_at": "2026-12-30T16:15:08.901850+00:00",
+      "received_sequence": 883,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T16:15:09.397720+00:00",
+      "records": [
+        {
+          "id": 959,
+          "revision": 1,
+          "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
         }
       ]
     }
@@ -99118,6 +99148,40 @@
           "planned_from_head": "09fda46df86069bb9fbec803cb5c9da53b54fbb8"
         }
       }
+    },
+    "muse-intake-20261230-spacex-distillationreceive-2945": {
+      "sha256": "47018d4d5ee59142def432e3f3448cd6374e43b416f1afaa63b88fd8846a0f81",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261230-spacex-distillation"
+      }
+    },
+    "muse-intake-20261230-spacex-distillationfinalize-8286": {
+      "sha256": "132b6653b1e987ceeba7dd002f961e98683a13deb193559954e6955a2eb418a6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261230-spacex-distillation",
+        "records": [
+          {
+            "id": 959,
+            "revision": 1,
+            "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261230-spacex-distillationreview-1881": {
+      "sha256": "448808808aba278a186b2a47890a0987b53c53d1e73a43b0fea3ef95f98864fe",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 959,
+          "revision": 1,
+          "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+        },
+        "editorial_sha256": "c376c2d54b047e6578189241b20f2909eb5343400b1690d443f5236c66f25282"
+      }
     }
   },
   "migration": {
@@ -121308,6 +121372,26 @@
         "sha256": "8f0791c9783ab5d18f73e66a6da65092d7c8b323ced922ebea87acf37bc49d59",
         "reviewed_at": "2026-12-30T13:48:29.026724+00:00",
         "operation_id": "84c6ac503edd54190f4fcf63cac04d51ae14528d576f029848c0d4264b444347"
+      }
+    ],
+    "959:1": [
+      {
+        "reference": {
+          "id": 959,
+          "revision": 1,
+          "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "DS: model distillation practice and training data collection. muse-intake 2026-12-30: submitted by Diego via NYT link; URL same-story article.",
+            "evidence_sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+          }
+        },
+        "sha256": "c376c2d54b047e6578189241b20f2909eb5343400b1690d443f5236c66f25282",
+        "reviewed_at": "2026-12-30T16:15:09.868705+00:00",
+        "operation_id": "muse-intake-20261230-spacex-distillationreview-1881"
       }
     ]
   }
