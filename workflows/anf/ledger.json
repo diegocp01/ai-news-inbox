@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2979,
-  "updated_at": "2026-12-30T13:48:27.435893+00:00",
+  "generation": 2980,
+  "updated_at": "2026-12-30T13:48:29.026724+00:00",
   "next_id": 959,
   "records": [
     {
@@ -99046,6 +99046,18 @@
         ],
         "duplicates": []
       }
+    },
+    "84c6ac503edd54190f4fcf63cac04d51ae14528d576f029848c0d4264b444347": {
+      "sha256": "38743ef0480ddcc7ee3c1e84f98dfd29a84c6587f78eb07a5c407d8e4132ede5",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 958,
+          "revision": 1,
+          "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+        },
+        "editorial_sha256": "8f0791c9783ab5d18f73e66a6da65092d7c8b323ced922ebea87acf37bc49d59"
+      }
     }
   },
   "migration": {
@@ -121216,6 +121228,26 @@
         "sha256": "426995941ca0ca7cf86f5d96e336d519d42c7a439a42f5e7996491db9cff37ca",
         "reviewed_at": "2026-12-30T13:03:00.341344+00:00",
         "operation_id": "muse-backfill-20261230-957-4654"
+      }
+    ],
+    "958:1": [
+      {
+        "reference": {
+          "id": 958,
+          "revision": 1,
+          "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a hosted image generation and editing model launch focused on repeated editing, combining reference images and transparent backgrounds. The summary uses plain language and does not rely on ML-technical, developer/API, security or hardware terms. Earlier Qwen launches 448 and 641 were technical because they described mixture-of-experts architecture, parameters and tokens; this is closer to the general image-model launch 699. Alibaba image model, so no prefix.",
+            "evidence_sha256": "b5d30cf8e42ac473397847868cd5bbca873fa9c4a1040b1fe8748f7a2e071021"
+          }
+        },
+        "sha256": "8f0791c9783ab5d18f73e66a6da65092d7c8b323ced922ebea87acf37bc49d59",
+        "reviewed_at": "2026-12-30T13:48:29.026724+00:00",
+        "operation_id": "84c6ac503edd54190f4fcf63cac04d51ae14528d576f029848c0d4264b444347"
       }
     ]
   }
