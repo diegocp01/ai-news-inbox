@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2986,
-  "updated_at": "2026-12-30T19:19:20.448375+00:00",
-  "next_id": 960,
+  "generation": 2987,
+  "updated_at": "2026-12-30T19:19:22.209979+00:00",
+  "next_id": 961,
   "records": [
     {
       "id": 1,
@@ -12726,6 +12726,19 @@
           "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b",
           "source": "New York Times",
           "request_id": "muse-intake-20261230-spacex-distillation",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 960,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T19:19:22.209979+00:00",
+          "block": "Title: NVIDIA researchers show AI agents creating editable 3D scenes\nURL: https://research.nvidia.com/labs/rtr/project/sceneanything/\nImage URL: https://research.nvidia.com/labs/rtr/project/sceneanything/media/cmp_prague_ours.webp\nSummary: Researchers from NVIDIA and two universities describe SceneAnything, an AI system that turns a single video into an editable 3D scene in Blender. NVIDIA says the scene's objects can be moved and its lighting changed. The researchers evaluated the system on 100 scenes. Their November paper says the code will be released later.",
+          "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637",
+          "source": "@KalshiAI",
+          "request_id": "e036634b454a324d2821bc664c7bf7d54a549765cde6df9e687f1d9ac95e8459",
           "mode": "standard"
         }
       ]
@@ -28277,13 +28290,21 @@
       ]
     },
     "e036634b454a324d2821bc664c7bf7d54a549765cde6df9e687f1d9ac95e8459": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-30T19:19:20.448375+00:00",
       "received_sequence": 884,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T19:19:22.209979+00:00",
+      "records": [
+        {
+          "id": 960,
+          "revision": 1,
+          "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+        }
+      ]
     }
   },
   "batches": {
@@ -99197,6 +99218,21 @@
       "result": {
         "status": "received",
         "request_id": "e036634b454a324d2821bc664c7bf7d54a549765cde6df9e687f1d9ac95e8459"
+      }
+    },
+    "62fd77fd7b5ed7a4d59b07392a64f600d89a2b286a1ab5a766f66c5f13efa4b3": {
+      "sha256": "ea8c21efea9008a79ca6d384b89de14532dff36179b67b8798cbff72af87c1c8",
+      "result": {
+        "status": "finalized",
+        "request_id": "e036634b454a324d2821bc664c7bf7d54a549765cde6df9e687f1d9ac95e8459",
+        "records": [
+          {
+            "id": 960,
+            "revision": 1,
+            "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
