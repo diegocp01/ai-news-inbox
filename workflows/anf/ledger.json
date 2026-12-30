@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2973,
-  "updated_at": "2026-12-30T12:43:32.435436+00:00",
+  "generation": 2975,
+  "updated_at": "2026-12-30T13:03:00.341344+00:00",
   "next_id": 958,
   "records": [
     {
@@ -98710,6 +98710,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261230-956-9477": {
+      "sha256": "e24bb248eee4f54b87978dc9e9a133080a8be08f707d2a919baed5dc5ee1fbd9",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 956,
+          "revision": 1,
+          "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+        },
+        "editorial_sha256": "09cbba4f026e1b938e486252ce037648fc6f466b4afeac4bbfa045ed180d885f"
+      }
+    },
+    "muse-backfill-20261230-957-4654": {
+      "sha256": "2087552fc95a9ae5633eb7a3a842e00563dbee6ab2af8701dfb057eba5bcac1d",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 957,
+          "revision": 1,
+          "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+        },
+        "editorial_sha256": "426995941ca0ca7cf86f5d96e336d519d42c7a439a42f5e7996491db9cff37ca"
+      }
     }
   },
   "migration": {
@@ -120840,6 +120864,46 @@
         "sha256": "84c1a604c7932f45cbd709a1c9dcb2911e7310d6330102c35e67ae3e68666c18",
         "reviewed_at": "2026-12-30T01:40:46.312698+00:00",
         "operation_id": "muse-intake-20261229-foldseekreview-8224"
+      }
+    ],
+    "956:1": [
+      {
+        "reference": {
+          "id": 956,
+          "revision": 1,
+          "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Year-end roundup of AI used as an instrument in other fields (exoplanet validation, particle-interaction formula, gene-editing hypotheses, cancer-cell drug selection); per Diego's 2026-12-02 DS boundary this is general, not Data Science. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+          }
+        },
+        "sha256": "09cbba4f026e1b938e486252ce037648fc6f466b4afeac4bbfa045ed180d885f",
+        "reviewed_at": "2026-12-30T13:02:59.831919+00:00",
+        "operation_id": "muse-backfill-20261230-956-9477"
+      }
+    ],
+    "957:1": [
+      {
+        "reference": {
+          "id": 957,
+          "revision": 1,
+          "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Security-incident disclosure about code copied from a Gemini testing environment; not an open source model, CS paper, or API story, so general audience. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+          }
+        },
+        "sha256": "426995941ca0ca7cf86f5d96e336d519d42c7a439a42f5e7996491db9cff37ca",
+        "reviewed_at": "2026-12-30T13:03:00.341344+00:00",
+        "operation_id": "muse-backfill-20261230-957-4654"
       }
     ]
   }
