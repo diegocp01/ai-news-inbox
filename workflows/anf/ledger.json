@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2965,
-  "updated_at": "2026-12-29T21:43:51.892693+00:00",
-  "next_id": 954,
+  "generation": 2968,
+  "updated_at": "2026-12-30T00:27:41.250842+00:00",
+  "next_id": 955,
   "records": [
     {
       "id": 1,
@@ -12646,6 +12646,19 @@
           "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c",
           "source": "@antigravity",
           "request_id": "5a058a0dde47411227b8c6a5cdfd2c7b69f88ec43b4634e4cdf3b124938403de",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 954,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T00:27:40.768076+00:00",
+          "block": "Title: WIRED profiles wives of AI-obsessed husbands\nURL: https://www.wired.com/story/meet-the-sad-wives-of-ai/\nImage URL: https://www.portaltela.com/s.01k8r8f7wx8pm/2026/05/Wired_Main_FINAL_WEB-856x481.jpg\nSummary: Alessandra Ram profiles Bay Area women holding households together while their husbands chase AI jobs, equity, and late-night Claude Code demos. Family therapists told WIRED resentment is rising as work erases boundaries at home. About 71 percent of AI-skilled workers are men, with roughly 35,000 open AI roles in the US.",
+          "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0",
+          "source": "WIRED",
+          "request_id": "muse-intake-20261229-sad-wives",
           "mode": "standard"
         }
       ]
@@ -28102,6 +28115,23 @@
           "id": 953,
           "revision": 1,
           "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+        }
+      ]
+    },
+    "muse-intake-20261229-sad-wives": {
+      "status": "finalized",
+      "received_at": "2026-12-30T00:27:40.242479+00:00",
+      "received_sequence": 879,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T00:27:40.768076+00:00",
+      "records": [
+        {
+          "id": 954,
+          "revision": 1,
+          "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
         }
       ]
     }
@@ -98504,6 +98534,40 @@
         },
         "editorial_sha256": "f90bbeac7ba429053d6674d3cca5c2f9427d8702d5a8f27ffd14e4f5a9876a25"
       }
+    },
+    "muse-intake-20261229-sad-wivesreceive-1256": {
+      "sha256": "b19e4a687ac35e2a747354c418b62c39b49d0e15e12fe1e54dbe363b7e104727",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261229-sad-wives"
+      }
+    },
+    "muse-intake-20261229-sad-wivesfinalize-2641": {
+      "sha256": "ae1a25971eddfc93d7d548220eea09de997c71a441471f5c429b90bda1c560de",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261229-sad-wives",
+        "records": [
+          {
+            "id": 954,
+            "revision": 1,
+            "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261229-sad-wivesreview-5136": {
+      "sha256": "09d84c213382e30352e2b6287aab7e911f75920e5ac2b808a286a68133893df2",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 954,
+          "revision": 1,
+          "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+        },
+        "editorial_sha256": "6fea720be31b5737fe384a9a8b3b4a75b438eac1ad5749e3a37c65e2c567231b"
+      }
     }
   },
   "migration": {
@@ -120594,6 +120658,26 @@
         "sha256": "f90bbeac7ba429053d6674d3cca5c2f9427d8702d5a8f27ffd14e4f5a9876a25",
         "reviewed_at": "2026-12-29T21:43:51.892693+00:00",
         "operation_id": "c8ca50d47f625428372245efac85a906ca85219f20713e50de9454b5fc208853"
+      }
+    ],
+    "954:1": [
+      {
+        "reference": {
+          "id": 954,
+          "revision": 1,
+          "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: culture and family story about AI work, not a technical story. muse-intake 2026-12-29: submitted by Diego via WIRED link; URL is the article itself.",
+            "evidence_sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+          }
+        },
+        "sha256": "6fea720be31b5737fe384a9a8b3b4a75b438eac1ad5749e3a37c65e2c567231b",
+        "reviewed_at": "2026-12-30T00:27:41.250842+00:00",
+        "operation_id": "muse-intake-20261229-sad-wivesreview-5136"
       }
     ]
   }
