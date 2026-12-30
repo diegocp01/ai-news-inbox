@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2978,
-  "updated_at": "2026-12-30T13:48:25.724763+00:00",
-  "next_id": 958,
+  "generation": 2979,
+  "updated_at": "2026-12-30T13:48:27.435893+00:00",
+  "next_id": 959,
   "records": [
     {
       "id": 1,
@@ -12701,6 +12701,19 @@
           "request_id": "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 958,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T13:48:27.435893+00:00",
+          "block": "Title: Alibaba releases Qwen-Image-3.5 model for generating and editing images\nURL: https://www.qwencloud.com/models/qwen-image-3.5\nImage URL: https://the-decoder.com/wp-content/uploads/2026/12/languages-20-529320a4fe94.png\nSummary: Alibaba says its new Qwen-Image-3.5 model generates and edits images. Alibaba claims it preserves image details through more than 100 rounds of editing. The model can combine up to 10 reference images. It also creates images with transparent backgrounds. It is available through QwenCloud and Alibaba Cloud Model Studio.",
+          "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c",
+          "source": "@Alibaba_Qwen",
+          "request_id": "0d1a52ec71cdd9ac51aa96ab71f0db1ec6350cdc40743d39543a1d7023cd1ec5",
+          "mode": "standard"
         }
       ]
     }
@@ -28217,13 +28230,21 @@
       ]
     },
     "0d1a52ec71cdd9ac51aa96ab71f0db1ec6350cdc40743d39543a1d7023cd1ec5": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-30T13:48:25.724763+00:00",
       "received_sequence": 882,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T13:48:27.435893+00:00",
+      "records": [
+        {
+          "id": 958,
+          "revision": 1,
+          "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+        }
+      ]
     }
   },
   "batches": {
@@ -99009,6 +99030,21 @@
       "result": {
         "status": "received",
         "request_id": "0d1a52ec71cdd9ac51aa96ab71f0db1ec6350cdc40743d39543a1d7023cd1ec5"
+      }
+    },
+    "0c7527911b866aa156c5683469ad654b0423aba774488f52a6ba19b0e3c6174c": {
+      "sha256": "864046df54dc57b9bec7d2a7667000690c03b7e051461075d895834309101039",
+      "result": {
+        "status": "finalized",
+        "request_id": "0d1a52ec71cdd9ac51aa96ab71f0db1ec6350cdc40743d39543a1d7023cd1ec5",
+        "records": [
+          {
+            "id": 958,
+            "revision": 1,
+            "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
