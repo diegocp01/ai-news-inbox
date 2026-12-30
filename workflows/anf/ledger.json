@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2993,
-  "updated_at": "2026-12-30T23:06:07.627716+00:00",
+  "generation": 2994,
+  "updated_at": "2026-12-30T23:06:09.280203+00:00",
   "next_id": 963,
   "records": [
     {
@@ -99362,6 +99362,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c5b2eef4fa77e3b3c027bdf5f7ec58864bfd17c072103768a8dc858006b0cd94": {
+      "sha256": "92f96c88c130c5d801ad68d343b3f57e8c8e4eca54b8492f9d101d552aa0bbae",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 962,
+          "revision": 1,
+          "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+        },
+        "editorial_sha256": "c281d96a1310dc20e40f13f5c8af82b289ffe677a8947d2a747e36a8f159458b"
+      }
     }
   },
   "migration": {
@@ -121612,6 +121624,26 @@
         "sha256": "047ee5832aa6b99fe2059ace88010c6034432ddab40d1bb599cce0d8db1a82e8",
         "reviewed_at": "2026-12-30T23:03:32.308930+00:00",
         "operation_id": "ec60dc6b06d84fb0b5f8c02accf4e705f5873b5fd4d905dfaa26f6ee44797217"
+      }
+    ],
+    "962:1": [
+      {
+        "reference": {
+          "id": 962,
+          "revision": 1,
+          "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: a computer science paper on LLM post-training that relies on machine-learning concepts, including model weights, fine-tuning and forgetting earlier abilities. Research paper, so no prefix.",
+            "evidence_sha256": "39bfedb11ecd2ef656d73aae6eecc9a0273550c4e6b5da06772b049034176917"
+          }
+        },
+        "sha256": "c281d96a1310dc20e40f13f5c8af82b289ffe677a8947d2a747e36a8f159458b",
+        "reviewed_at": "2026-12-30T23:06:09.280203+00:00",
+        "operation_id": "c5b2eef4fa77e3b3c027bdf5f7ec58864bfd17c072103768a8dc858006b0cd94"
       }
     ]
   }
