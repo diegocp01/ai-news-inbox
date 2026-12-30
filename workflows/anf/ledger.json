@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2968,
-  "updated_at": "2026-12-30T00:27:41.250842+00:00",
-  "next_id": 955,
+  "generation": 2971,
+  "updated_at": "2026-12-30T01:40:46.312698+00:00",
+  "next_id": 956,
   "records": [
     {
       "id": 1,
@@ -12659,6 +12659,19 @@
           "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0",
           "source": "WIRED",
           "request_id": "muse-intake-20261229-sad-wives",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 955,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T01:40:45.855894+00:00",
+          "block": "Title: AlphaFold2 co-author drops Claude over Foldseek patent\nURL: https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/\nImage URL: https://officechai.com/wp-content/uploads/2026/12/MixCollage-29-Dec-2026-12-16-PM-5336-1024x538.jpg\nSummary: Martin Steinegger says Anthropic used Foldseek, his lab's free protein search tool, to find FRIDGE DNA-cutting enzymes, then filed provisional patent applications. Four of 24 tested enzymes cut DNA at predicted sites. Steinegger says Claude safety filters block his research and researcher access has waited since September 17.",
+          "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb",
+          "source": "@PolymarketMoney",
+          "request_id": "muse-intake-20261229-foldseek",
           "mode": "standard"
         }
       ]
@@ -28132,6 +28145,23 @@
           "id": 954,
           "revision": 1,
           "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+        }
+      ]
+    },
+    "muse-intake-20261229-foldseek": {
+      "status": "finalized",
+      "received_at": "2026-12-30T01:40:45.352052+00:00",
+      "received_sequence": 880,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T01:40:45.855894+00:00",
+      "records": [
+        {
+          "id": 955,
+          "revision": 1,
+          "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
         }
       ]
     }
@@ -98568,6 +98598,40 @@
         },
         "editorial_sha256": "6fea720be31b5737fe384a9a8b3b4a75b438eac1ad5749e3a37c65e2c567231b"
       }
+    },
+    "muse-intake-20261229-foldseekreceive-3214": {
+      "sha256": "dc56b79839061d2f4b6e7cc7363d466908057f52e461945babc73a06b7226acb",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261229-foldseek"
+      }
+    },
+    "muse-intake-20261229-foldseekfinalize-7395": {
+      "sha256": "80b0879381674a2cb935bfaad838166e13c78467535549a25381f6c08195b19d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261229-foldseek",
+        "records": [
+          {
+            "id": 955,
+            "revision": 1,
+            "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261229-foldseekreview-8224": {
+      "sha256": "6ce22c344796914624af8b6245bd1bc271db00c5b744a63d280010ed68cd4bc7",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 955,
+          "revision": 1,
+          "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+        },
+        "editorial_sha256": "84c1a604c7932f45cbd709a1c9dcb2911e7310d6330102c35e67ae3e68666c18"
+      }
     }
   },
   "migration": {
@@ -120678,6 +120742,26 @@
         "sha256": "6fea720be31b5737fe384a9a8b3b4a75b438eac1ad5749e3a37c65e2c567231b",
         "reviewed_at": "2026-12-30T00:27:41.250842+00:00",
         "operation_id": "muse-intake-20261229-sad-wivesreview-5136"
+      }
+    ],
+    "955:1": [
+      {
+        "reference": {
+          "id": 955,
+          "revision": 1,
+          "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "DS: open-source Foldseek tool, Claude safety filters, and protein structure search methods. muse-intake 2026-12-29: submitted by Diego via @PolymarketMoney X post 2138020985920000230; URL same-story article.",
+            "evidence_sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+          }
+        },
+        "sha256": "84c1a604c7932f45cbd709a1c9dcb2911e7310d6330102c35e67ae3e68666c18",
+        "reviewed_at": "2026-12-30T01:40:46.312698+00:00",
+        "operation_id": "muse-intake-20261229-foldseekreview-8224"
       }
     ]
   }
