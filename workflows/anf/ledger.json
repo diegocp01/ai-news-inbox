@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2975,
-  "updated_at": "2026-12-30T13:03:00.341344+00:00",
+  "generation": 2976,
+  "updated_at": "2026-12-30T13:03:20.481547+00:00",
   "next_id": 958,
   "records": [
     {
@@ -46772,9 +46772,126 @@
       },
       "acknowledged_at": "2026-12-29T13:26:22.006651+00:00",
       "checkpoint_after": 950
+    },
+    "721926ae31a88ffec0800641": {
+      "batch_id": "721926ae31a88ffec0800641",
+      "status": "prepared",
+      "checkpoint_before": 950,
+      "prepared_at": "2026-12-30T13:03:20.481547+00:00",
+      "intake_cutoff": 881,
+      "records": [
+        {
+          "id": 951,
+          "revision": 1,
+          "sha256": "fec5a24b54999338cd4236165e80c09596de1123ce08330930a3114395358bd5"
+        },
+        {
+          "id": 952,
+          "revision": 1,
+          "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+        },
+        {
+          "id": 953,
+          "revision": 1,
+          "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+        },
+        {
+          "id": 954,
+          "revision": 1,
+          "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+        },
+        {
+          "id": 955,
+          "revision": 1,
+          "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+        },
+        {
+          "id": 956,
+          "revision": 1,
+          "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+        },
+        {
+          "id": 957,
+          "revision": 1,
+          "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+        }
+      ],
+      "first_id": 951,
+      "last_id": 957,
+      "count": 7,
+      "txt_path": "workflows/anf/batches/721926ae31a88ffec0800641.txt",
+      "json_path": "workflows/anf/batches/721926ae31a88ffec0800641.json",
+      "txt_sha256": "f8859f44942b1c6b5109d448f1037b61dae5f1929fe48572bc0cd1d739848c55",
+      "json_sha256": "e361e52f2a8ac91f024d8ecff8366e093da8dc97dffec1cf93ce1ff6280024b5",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: an anonymous claim of a major mathematics result, Langlands reciprocity and the grand Riemann hypothesis, with ongoing verification. Mathematical claims remain general when computing tools are used. Not a model release, so no prefix.",
+            "evidence_sha256": "ec861904c256dc45ed2a6a09d54c2e48208402037ff7f97943dceb459702111f"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a public security incident described in plain language, covering what an attacker copied, what Google saw no signs of, and the investigation. Earlier plain-language breach stories such as 173, 640 and 932 are general; earlier DS security items focus on technical defenses or attack methods. An incident, so no prefix.",
+            "evidence_sha256": "90cc8a14fa0b22c5c6313c4af5467ae8fc1e6ab2199fb95f7c65d2edd845b435"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "developer_tool",
+            "rationale": "Technical, DS: a developer-tool update for Google Antigravity involving remote coding agents, plugin syncing, conversation forking and interactive MCP Apps. Earlier Antigravity developer updates 433 and 866 are also technical. A product update, so no prefix.",
+            "evidence_sha256": "0d20e9a8289fa7808c93011b1b9ed5499719ed5b7dbbe166691fa10101cc84e6"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: culture and family story about AI work, not a technical story. muse-intake 2026-12-29: submitted by Diego via WIRED link; URL is the article itself.",
+            "evidence_sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "DS: open-source Foldseek tool, Claude safety filters, and protein structure search methods. muse-intake 2026-12-29: submitted by Diego via @PolymarketMoney X post 2138020985920000230; URL same-story article.",
+            "evidence_sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Year-end roundup of AI used as an instrument in other fields (exoplanet validation, particle-interaction formula, gene-editing hypotheses, cancer-cell drug selection); per Diego's 2026-12-02 DS boundary this is general, not Data Science. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "Security-incident disclosure about code copied from a Gemini testing environment; not an open source model, CS paper, or API story, so general audience. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-30T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "721926ae31a88ffec0800641",
   "replacement_batch": null,
   "checkpoint": 950,
   "checkpoint_history": [
@@ -98733,6 +98850,130 @@
           "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
         },
         "editorial_sha256": "426995941ca0ca7cf86f5d96e336d519d42c7a439a42f5e7996491db9cff37ca"
+      }
+    },
+    "muse-compile-20261230-1303-6751": {
+      "sha256": "9f7421f1e777f8e89280b7f8b90e9b8ac467f9f86f1d7e88db2ce6c5bbe65641",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "721926ae31a88ffec0800641",
+          "status": "prepared",
+          "checkpoint_before": 950,
+          "prepared_at": "2026-12-30T13:03:20.481547+00:00",
+          "intake_cutoff": 881,
+          "records": [
+            {
+              "id": 951,
+              "revision": 1,
+              "sha256": "fec5a24b54999338cd4236165e80c09596de1123ce08330930a3114395358bd5"
+            },
+            {
+              "id": 952,
+              "revision": 1,
+              "sha256": "abd143a27470112acb39179b20771e3b468903070c819b92abea37e17fab6a77"
+            },
+            {
+              "id": 953,
+              "revision": 1,
+              "sha256": "6cadf6c10bb96dbbe3b7a46d26dc293aa8b01fc9b92f32fbdb43804e5cc3687c"
+            },
+            {
+              "id": 954,
+              "revision": 1,
+              "sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+            },
+            {
+              "id": 955,
+              "revision": 1,
+              "sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+            },
+            {
+              "id": 956,
+              "revision": 1,
+              "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+            },
+            {
+              "id": 957,
+              "revision": 1,
+              "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+            }
+          ],
+          "first_id": 951,
+          "last_id": 957,
+          "count": 7,
+          "txt_path": "workflows/anf/batches/721926ae31a88ffec0800641.txt",
+          "json_path": "workflows/anf/batches/721926ae31a88ffec0800641.json",
+          "txt_sha256": "f8859f44942b1c6b5109d448f1037b61dae5f1929fe48572bc0cd1d739848c55",
+          "json_sha256": "e361e52f2a8ac91f024d8ecff8366e093da8dc97dffec1cf93ce1ff6280024b5",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: an anonymous claim of a major mathematics result, Langlands reciprocity and the grand Riemann hypothesis, with ongoing verification. Mathematical claims remain general when computing tools are used. Not a model release, so no prefix.",
+                "evidence_sha256": "ec861904c256dc45ed2a6a09d54c2e48208402037ff7f97943dceb459702111f"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: a public security incident described in plain language, covering what an attacker copied, what Google saw no signs of, and the investigation. Earlier plain-language breach stories such as 173, 640 and 932 are general; earlier DS security items focus on technical defenses or attack methods. An incident, so no prefix.",
+                "evidence_sha256": "90cc8a14fa0b22c5c6313c4af5467ae8fc1e6ab2199fb95f7c65d2edd845b435"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "developer_tool",
+                "rationale": "Technical, DS: a developer-tool update for Google Antigravity involving remote coding agents, plugin syncing, conversation forking and interactive MCP Apps. Earlier Antigravity developer updates 433 and 866 are also technical. A product update, so no prefix.",
+                "evidence_sha256": "0d20e9a8289fa7808c93011b1b9ed5499719ed5b7dbbe166691fa10101cc84e6"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: culture and family story about AI work, not a technical story. muse-intake 2026-12-29: submitted by Diego via WIRED link; URL is the article itself.",
+                "evidence_sha256": "2830173f14ee85f07185753706d0b7e07447ee29c4f8383a2d86a93356e63cc0"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "open_source",
+                "rationale": "DS: open-source Foldseek tool, Claude safety filters, and protein structure search methods. muse-intake 2026-12-29: submitted by Diego via @PolymarketMoney X post 2138020985920000230; URL same-story article.",
+                "evidence_sha256": "cd38ea65b77bf2b5aadffde39ee23957cb33dd22b24d2688e692e2e7d5e828fb"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Year-end roundup of AI used as an instrument in other fields (exoplanet validation, particle-interaction formula, gene-editing hypotheses, cancer-cell drug selection); per Diego's 2026-12-02 DS boundary this is general, not Data Science. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "Security-incident disclosure about code copied from a Gemini testing environment; not an open source model, CS paper, or API story, so general audience. muse-compile-backfill 2026-12-30: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-30T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
