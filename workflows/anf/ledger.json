@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2992,
-  "updated_at": "2026-12-30T23:06:06.085417+00:00",
-  "next_id": 962,
+  "generation": 2993,
+  "updated_at": "2026-12-30T23:06:07.627716+00:00",
+  "next_id": 963,
   "records": [
     {
       "id": 1,
@@ -12752,6 +12752,19 @@
           "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709",
           "source": "@bot",
           "request_id": "8c08c4ce32307d7912a71d75ea68ad1192cccfba4278432b121313784b18aa71",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 962,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T23:06:07.627716+00:00",
+          "block": "Title: Researchers fine-tune larger language models by deleting selected weights\nURL: https://arxiv.org/abs/2611.10866\nImage URL: https://arxiv.org/html/2611.10866v1/forgetting_trajectory.svg\nSummary: Researchers report that setting fewer than 0.05% of a language model's weights to zero can match full fine-tuning on larger models. Their method, Deletion Tuning, learns which weights to remove. The researchers say it also preserves earlier abilities better than the methods they compared. The method was less effective on smaller models in their tests.",
+          "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06",
+          "source": "arXiv",
+          "request_id": "44b85635d6233edc461d3668bbd4f6b6e519ec9f374e6f72d02e1c7cd1fc40a4",
           "mode": "standard"
         }
       ]
@@ -28337,13 +28350,21 @@
       ]
     },
     "44b85635d6233edc461d3668bbd4f6b6e519ec9f374e6f72d02e1c7cd1fc40a4": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-30T23:06:06.085417+00:00",
       "received_sequence": 886,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-30T23:06:07.627716+00:00",
+      "records": [
+        {
+          "id": 962,
+          "revision": 1,
+          "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+        }
+      ]
     }
   },
   "batches": {
@@ -99325,6 +99346,21 @@
       "result": {
         "status": "received",
         "request_id": "44b85635d6233edc461d3668bbd4f6b6e519ec9f374e6f72d02e1c7cd1fc40a4"
+      }
+    },
+    "418a71fc6fb5abdf3c4ddc047c451bbb4e410b973a8b77ea86e5fdb10a3f0622": {
+      "sha256": "b7dcd91061443c1c2d7763e73aad6a202bce22f54e97983e785b5a674a62ee82",
+      "result": {
+        "status": "finalized",
+        "request_id": "44b85635d6233edc461d3668bbd4f6b6e519ec9f374e6f72d02e1c7cd1fc40a4",
+        "records": [
+          {
+            "id": 962,
+            "revision": 1,
+            "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
