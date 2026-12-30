@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2972,
-  "updated_at": "2026-12-30T12:35:07.177116+00:00",
-  "next_id": 956,
+  "generation": 2973,
+  "updated_at": "2026-12-30T12:43:32.435436+00:00",
+  "next_id": 958,
   "records": [
     {
       "id": 1,
@@ -12673,6 +12673,34 @@
           "source": "@PolymarketMoney",
           "request_id": "muse-intake-20261229-foldseek",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 956,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T12:43:32.435436+00:00",
+          "block": "Title: AI Contributions to Scientific Research in 2026\nURL: https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets/\nImage URL: https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets/511895main_kepler-11_introshot_full.webp\nSummary: In 2026, Warwick researchers used AI to validate 118 planets. OpenAI reported an AI-proposed formula describing particle interactions. Anthropic published hypotheses about possible gene-editing systems needing further testing. Google DeepMind reported that AI-selected drugs helped engineered immune cells eliminate thyroid cancer cells in laboratory experiments. These biological findings do not establish safe, effective treatments for patients.",
+          "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed",
+          "source": "warwick.ac.uk",
+          "request_id": "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 957,
+      "revisions": [
+        {
+          "created_at": "2026-12-30T12:43:32.435436+00:00",
+          "block": "Title: Google Reports Gemini Code Theft From Testing Environment\nURL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\nImage URL: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg\nSummary: Google says an attacker copied code from Gemini 4 Hydrogen and Carbon during a December 24–25 breach of a cloud testing environment. The company says it blocked access and found no signs of user data theft or access to unreleased models. Its disclosure does not specify whether model weights, the models’ trained settings, were taken.",
+          "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04",
+          "source": "blog.google",
+          "request_id": "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -28166,14 +28194,27 @@
       ]
     },
     "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-30T12:35:07.177116+00:00",
       "received_sequence": 881,
       "expected_items": 2,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2026-12-30T12:43:32.435436+00:00",
+      "records": [
+        {
+          "id": 956,
+          "revision": 1,
+          "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+        },
+        {
+          "id": 957,
+          "revision": 1,
+          "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+        }
+      ]
     }
   },
   "batches": {
@@ -98648,6 +98689,26 @@
       "result": {
         "status": "received",
         "request_id": "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63"
+      }
+    },
+    "86d257afddbbd0492dd6da9532509dff2a78aecdb57c9aa4c369f4965b495224": {
+      "sha256": "364bc3299bb5cc55003630685e60a933939e5ef568ec4adf497a65b17232b0cc",
+      "result": {
+        "status": "finalized",
+        "request_id": "4bd601bac1a8303b6877f3d1a6b3aacc3644e4d563943007bcc4743aca94df63",
+        "records": [
+          {
+            "id": 956,
+            "revision": 1,
+            "sha256": "5448db010f093c760d0f0953738c2b458cc94f1625f1e605be62bf83baf664ed"
+          },
+          {
+            "id": 957,
+            "revision": 1,
+            "sha256": "5abe50a2183905c007f40493e4934ff9669cb8a85f7686ea0a2b2dc279aefa04"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
