@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3021,
-  "updated_at": "2026-12-31T17:21:29.619180+00:00",
-  "next_id": 971,
+  "generation": 3024,
+  "updated_at": "2026-12-31T18:06:04.196957+00:00",
+  "next_id": 972,
   "records": [
     {
       "id": 1,
@@ -12869,6 +12869,19 @@
           "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349",
           "source": "@Tesla",
           "request_id": "d9f8c9ee419622737da9708020e2a60e7cccf12bcb2e264b07d3263a5d6b5ae7",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 971,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T18:06:03.722745+00:00",
+          "block": "Title: Humanoid robot monitors aerosol chemotherapy in Chongqing hospital\nURL: https://aixvz.cc/news/humanoid-robot-monitors-pipac-procedure-after-clinicians-leave-room/\nImage URL: https://aixvz.cc/media/covers/humanoid-robot-monitors-pipac-procedure-after-clinicians-leave-room.webp\nSummary: Chongqing University Cancer Hospital says a humanoid robot monitored a pressurized aerosol chemotherapy procedure after staff left the operating room, tracking vital signs, controlling equipment and watching for leaks. Doctors supervised remotely and kept all medical decisions. The patient was discharged five days later, and the hospital plans wider use in high-risk procedures.",
+          "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1",
+          "source": "therundownai Instagram",
+          "request_id": "muse-intake-20261231-pipac-robot",
           "mode": "standard"
         }
       ]
@@ -28591,6 +28604,23 @@
           "id": 970,
           "revision": 1,
           "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349"
+        }
+      ]
+    },
+    "muse-intake-20261231-pipac-robot": {
+      "status": "finalized",
+      "received_at": "2026-12-31T18:06:03.195447+00:00",
+      "received_sequence": 894,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T18:06:03.722745+00:00",
+      "records": [
+        {
+          "id": 971,
+          "revision": 1,
+          "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
         }
       ]
     }
@@ -100241,6 +100271,40 @@
         },
         "editorial_sha256": "f9eb0181e17177147d0f30fe8e4dad50569b5e2286824fcc612a3d7dd78e5008"
       }
+    },
+    "muse-intake-20261231-pipac-robotreceive-4631": {
+      "sha256": "cdc8210e90025465e03a86f73f736e71b8bed2777f596deb4b610f81eb9b36ae",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-pipac-robot"
+      }
+    },
+    "muse-intake-20261231-pipac-robotfinalize-3831": {
+      "sha256": "078d1d4855f2872eba153893e64e07cbde22eead2a036cc256dbdff12a1d91c0",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-pipac-robot",
+        "records": [
+          {
+            "id": 971,
+            "revision": 1,
+            "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-pipac-robotreview-6182": {
+      "sha256": "c9acef4e90114e0c5065349ab7d8f12301395cbebb6da9eeb268adf088aaa9db",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 971,
+          "revision": 1,
+          "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
+        },
+        "editorial_sha256": "5b0ecff2dc3cf283bc6fc95f5ebc8ea3eab2230586e38fee0eeced1a5ba5b93b"
+      }
     }
   },
   "migration": {
@@ -122689,6 +122753,26 @@
         "sha256": "6adc43faee5be0a056fb65a4974cd7ee119462fe5534bf1536480740a2a75772",
         "reviewed_at": "2026-12-31T17:20:01.564272+00:00",
         "operation_id": "2e98328f69b8af01c969e1fee1ca7e0c833cf1ef43a50344f31691c1e3fe3860"
+      }
+    ],
+    "971:1": [
+      {
+        "reference": {
+          "id": 971,
+          "revision": 1,
+          "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: humanoid robot in medical procedure, AI instrument story. muse-intake 2026-12-31: submitted by Diego via therundownai Instagram reel DhnioQRAnXF; first same-story article aixvz.cc; image verified 1600x900.",
+            "evidence_sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
+          }
+        },
+        "sha256": "5b0ecff2dc3cf283bc6fc95f5ebc8ea3eab2230586e38fee0eeced1a5ba5b93b",
+        "reviewed_at": "2026-12-31T18:06:04.196957+00:00",
+        "operation_id": "muse-intake-20261231-pipac-robotreview-6182"
       }
     ]
   }
