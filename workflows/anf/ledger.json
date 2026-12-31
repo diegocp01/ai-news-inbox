@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3016,
-  "updated_at": "2026-12-31T16:52:12.227633+00:00",
+  "generation": 3017,
+  "updated_at": "2026-12-31T16:52:13.938429+00:00",
   "next_id": 970,
   "records": [
     {
@@ -100153,6 +100153,18 @@
         ],
         "duplicates": []
       }
+    },
+    "d16d8ea8bbc048deb1bb6c9b04ab91961bf0743339c47ac9c0b10ba84fb03bd1": {
+      "sha256": "afbe2e47be2a0f67dd5f8bb630f6f2ecb89ba15a2f5156cc85aca5ff5aca5ae6",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 969,
+          "revision": 1,
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+        },
+        "editorial_sha256": "8528c4592f39d76862e95ce2d5904eb0369f1b90e58f666d494d1ad8a3f1796c"
+      }
     }
   },
   "migration": {
@@ -122543,6 +122555,26 @@
         "sha256": "c3ca95272479b7f7910d6d7678ae50e0fc0aa65b2f09b83466061ab5d4d0fb52",
         "reviewed_at": "2026-12-31T16:18:30.332405+00:00",
         "operation_id": "0d94e0d6c256720fb1ac86e73c4368d33da29e608d5656bca082e62a0467fce4"
+      }
+    ],
+    "969:1": [
+      {
+        "reference": {
+          "id": 969,
+          "revision": 1,
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a consumer privacy report about Claude Desktop sharing a chat title, account ID and device details with an outside fraud detection company. Written in plain language, it does not rely on ML-technical, developer/API, security or hardware terms a regular person would not know.",
+            "evidence_sha256": "5dc2456772ace3ebbcf3f1ed812383960d67d23f67f04f7b2c031c2d6b1e7e93"
+          }
+        },
+        "sha256": "8528c4592f39d76862e95ce2d5904eb0369f1b90e58f666d494d1ad8a3f1796c",
+        "reviewed_at": "2026-12-31T16:52:13.938429+00:00",
+        "operation_id": "d16d8ea8bbc048deb1bb6c9b04ab91961bf0743339c47ac9c0b10ba84fb03bd1"
       }
     ]
   }
