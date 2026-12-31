@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3002,
-  "updated_at": "2026-12-31T12:02:14+00:00",
+  "generation": 3004,
+  "updated_at": "2026-12-31T13:03:34.649934+00:00",
   "next_id": 967,
   "records": [
     {
@@ -99577,6 +99577,30 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-backfill-20261231-965-0849": {
+      "sha256": "3ff38652679519c4378c631c50685c8accfee2e75140f77dba50a18d066b2e3b",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 965,
+          "revision": 1,
+          "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+        },
+        "editorial_sha256": "7ab8a0dd20ec7b2bea4d082df63c6b72e5a5a22520e9154253c572be09b4e8c5"
+      }
+    },
+    "muse-backfill-20261231-966-2808": {
+      "sha256": "577e4072036bb03c29a8356cc7bd1d8503827f8addc4f82d9643e047a50e2943",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 966,
+          "revision": 1,
+          "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+        },
+        "editorial_sha256": "6602b8cba32fd170e7c0db794068137a7e40b7b161e53c0f04ed2530d7e4e8aa"
+      }
     }
   },
   "migration": {
@@ -121887,6 +121911,46 @@
         "sha256": "cd04d966a49e09963ac52a06f73d0c1a0c3e70c76ce8522445025d4e91b90c1b",
         "reviewed_at": "2026-12-31T04:04:46.442511+00:00",
         "operation_id": "731bcf357e9928bf198f5232decef4303769d40b24907837fa88b23d74137473"
+      }
+    ],
+    "965:1": [
+      {
+        "reference": {
+          "id": 965,
+          "revision": 1,
+          "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper on WoRV-0 robot memory and reasoning trained from simulated demonstrations; a computer science research paper, so technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+          }
+        },
+        "sha256": "7ab8a0dd20ec7b2bea4d082df63c6b72e5a5a22520e9154253c572be09b4e8c5",
+        "reviewed_at": "2026-12-31T13:03:34.116317+00:00",
+        "operation_id": "muse-backfill-20261231-965-0849"
+      }
+    ],
+    "966:1": [
+      {
+        "reference": {
+          "id": 966,
+          "revision": 1,
+          "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper introducing OmniALE, a benchmark of agents on professional audio-visual workflows; agent benchmarks and CS papers are technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+          }
+        },
+        "sha256": "6602b8cba32fd170e7c0db794068137a7e40b7b161e53c0f04ed2530d7e4e8aa",
+        "reviewed_at": "2026-12-31T13:03:34.649934+00:00",
+        "operation_id": "muse-backfill-20261231-966-2808"
       }
     ]
   }
