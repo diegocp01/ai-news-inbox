@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3032,
-  "updated_at": "2026-12-31T20:01:20.339479+00:00",
+  "generation": 3033,
+  "updated_at": "2026-12-31T20:01:22.336796+00:00",
   "next_id": 975,
   "records": [
     {
@@ -100485,6 +100485,18 @@
         ],
         "duplicates": []
       }
+    },
+    "977552d298a2b791bd4a4738914a47ccba682372f2b11b495a2e41585b17eb06": {
+      "sha256": "bf87131c234b1cdbf5bc3c9a0dce9ce7bb54a0f8d46d37dc8e1082c7e4dceb5e",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 974,
+          "revision": 1,
+          "sha256": "bb58ffb1baded3bbadbfc4bd3d2e56e375fba4e3d5e80040313e015415619a5e"
+        },
+        "editorial_sha256": "7b784c1a85dd6efd7016169cb1e8aad5b10aecc94165ffd9f95c03f5b9c4eefe"
+      }
     }
   },
   "migration": {
@@ -122993,6 +123005,26 @@
         "sha256": "2cd9e2b78024cc5d7517fb5df9393fbee87e807dbbac319fa0930fc1b8f57272",
         "reviewed_at": "2026-12-31T18:38:41.586570+00:00",
         "operation_id": "muse-intake-20261231-suleyman-self-sustaining-agentsreview-5491"
+      }
+    ],
+    "974:1": [
+      {
+        "reference": {
+          "id": 974,
+          "revision": 1,
+          "sha256": "bb58ffb1baded3bbadbfc4bd3d2e56e375fba4e3d5e80040313e015415619a5e"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical: an open-weight model release centered on ML terms, including total and active parameters per token and a model not tuned for chat. River AI is also a relatively young AI company that a regular person is unlikely to recognize, despite its large funding round. Diego's Dec 31, 2026 rule also tags DS when an item depends on such a niche company.",
+            "evidence_sha256": "5dc0aa119bd136820cbc2a4ad317525c9a3b7c4d05c638505adcaef3ed354d9e"
+          }
+        },
+        "sha256": "7b784c1a85dd6efd7016169cb1e8aad5b10aecc94165ffd9f95c03f5b9c4eefe",
+        "reviewed_at": "2026-12-31T20:01:22.336796+00:00",
+        "operation_id": "977552d298a2b791bd4a4738914a47ccba682372f2b11b495a2e41585b17eb06"
       }
     ]
   }
