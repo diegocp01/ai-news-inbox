@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3024,
-  "updated_at": "2026-12-31T18:06:04.196957+00:00",
-  "next_id": 972,
+  "generation": 3027,
+  "updated_at": "2026-12-31T18:33:08.785066+00:00",
+  "next_id": 973,
   "records": [
     {
       "id": 1,
@@ -12882,6 +12882,19 @@
           "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1",
           "source": "therundownai Instagram",
           "request_id": "muse-intake-20261231-pipac-robot",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 972,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T18:33:08.298477+00:00",
+          "block": "Title: Americans use AI agents to negotiate car prices\nURL: https://www.spritzlerreport.com/post/america-s-car-dealers-have-finally-run-into-a-negotiator-they-can-t-wear-down\nImage URL: https://cms.llms.blog/content/images/2026/12/carbot-cover.png\nSummary: The Wall Street Journal reports Americans increasingly use AI agents to negotiate car prices, with one bot emailing five Detroit-area Kia dealers dozens of times and securing about $1,000 off a three-year lease. Agents demand itemized out-the-door quotes, resist showroom visits and challenge opaque fees that dealers use to wear down human buyers.",
+          "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586",
+          "source": "Polymarket via Diego Instagram story",
+          "request_id": "muse-intake-20261231-car-dealer-agents",
           "mode": "standard"
         }
       ]
@@ -28621,6 +28634,23 @@
           "id": 971,
           "revision": 1,
           "sha256": "8c01ac64d0385c8a350b745fbb7994713bdc2e7c7e6342e188fabb1ef0a565b1"
+        }
+      ]
+    },
+    "muse-intake-20261231-car-dealer-agents": {
+      "status": "finalized",
+      "received_at": "2026-12-31T18:33:07.790506+00:00",
+      "received_sequence": 895,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T18:33:08.298477+00:00",
+      "records": [
+        {
+          "id": 972,
+          "revision": 1,
+          "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
         }
       ]
     }
@@ -100305,6 +100335,40 @@
         },
         "editorial_sha256": "5b0ecff2dc3cf283bc6fc95f5ebc8ea3eab2230586e38fee0eeced1a5ba5b93b"
       }
+    },
+    "muse-intake-20261231-car-dealer-agentsreceive-1289": {
+      "sha256": "e1f66d21f8c97f4af7022daea9aea44ac65797ea096bd14fbece1f1661a616bf",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-car-dealer-agents"
+      }
+    },
+    "muse-intake-20261231-car-dealer-agentsfinalize-9655": {
+      "sha256": "cd22f4313d17612cbd07d8de5fe62037e553114be63548c89be54cd3639c420e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-car-dealer-agents",
+        "records": [
+          {
+            "id": 972,
+            "revision": 1,
+            "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-car-dealer-agentsreview-7015": {
+      "sha256": "cc6b5cef7c3dcd0a31c52ca9d9fad93041d53fdf923f365418c316d989395690",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 972,
+          "revision": 1,
+          "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
+        },
+        "editorial_sha256": "325f5106eeb53ea40a7e0086eb6a772d1cbb7ec4e972b4ec88c577edcfc9c969"
+      }
     }
   },
   "migration": {
@@ -122773,6 +122837,26 @@
         "sha256": "5b0ecff2dc3cf283bc6fc95f5ebc8ea3eab2230586e38fee0eeced1a5ba5b93b",
         "reviewed_at": "2026-12-31T18:06:04.196957+00:00",
         "operation_id": "muse-intake-20261231-pipac-robotreview-6182"
+      }
+    ],
+    "972:1": [
+      {
+        "reference": {
+          "id": 972,
+          "revision": 1,
+          "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: consumer AI agents negotiating car prices. muse-intake 2026-12-31: submitted by Diego via Instagram story 4063758041349784314 showing Polymarket post citing WSJ; first same-story article spritzlerreport.com; image cms.llms.blog verified 2752x1536.",
+            "evidence_sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
+          }
+        },
+        "sha256": "325f5106eeb53ea40a7e0086eb6a772d1cbb7ec4e972b4ec88c577edcfc9c969",
+        "reviewed_at": "2026-12-31T18:33:08.785066+00:00",
+        "operation_id": "muse-intake-20261231-car-dealer-agentsreview-7015"
       }
     ]
   }
