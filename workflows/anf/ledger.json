@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3035,
-  "updated_at": "2026-12-31T22:25:13.537262+00:00",
+  "generation": 3036,
+  "updated_at": "2026-12-31T22:25:15.298048+00:00",
   "next_id": 976,
   "records": [
     {
@@ -100549,6 +100549,18 @@
         ],
         "duplicates": []
       }
+    },
+    "2a54ca1dfe56d1cba3a8e69cab2f4fbcadf6db24d2f3f9a3e889b0ab9fe8bab8": {
+      "sha256": "cc135c584db68014e75ada956ea04ba2d99e3fec5abe75d63240bab9d023a53c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 975,
+          "revision": 1,
+          "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13"
+        },
+        "editorial_sha256": "d259e6e6ccae3d09f1240d2bca33f71add42aca25d3e17f2a887ae6661620423"
+      }
     }
   },
   "migration": {
@@ -123077,6 +123089,26 @@
         "sha256": "7b784c1a85dd6efd7016169cb1e8aad5b10aecc94165ffd9f95c03f5b9c4eefe",
         "reviewed_at": "2026-12-31T20:01:22.336796+00:00",
         "operation_id": "977552d298a2b791bd4a4738914a47ccba682372f2b11b495a2e41585b17eb06"
+      }
+    ],
+    "975:1": [
+      {
+        "reference": {
+          "id": 975,
+          "revision": 1,
+          "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: SpaceX Super Intelligence's official announcement of the Grok 5 beta for coding, engineering and knowledge work. The summary uses plain language and does not rely on technical jargon. The \"New AI Model: \" prefix applies because this is a released limited-access new flagship model tier from SpaceX/xAI.",
+            "evidence_sha256": "31ed3a99c433e8ad7157315a62e29094e2651bdc08aed9bc83182ec4f03c1820"
+          }
+        },
+        "sha256": "d259e6e6ccae3d09f1240d2bca33f71add42aca25d3e17f2a887ae6661620423",
+        "reviewed_at": "2026-12-31T22:25:15.298048+00:00",
+        "operation_id": "2a54ca1dfe56d1cba3a8e69cab2f4fbcadf6db24d2f3f9a3e889b0ab9fe8bab8"
       }
     ]
   }
