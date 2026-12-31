@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3015,
-  "updated_at": "2026-12-31T16:52:10.452111+00:00",
-  "next_id": 969,
+  "generation": 3016,
+  "updated_at": "2026-12-31T16:52:12.227633+00:00",
+  "next_id": 970,
   "records": [
     {
       "id": 1,
@@ -12843,6 +12843,19 @@
           "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f",
           "source": "@blankspeaker",
           "request_id": "d816630e40dba95349772aba6dd0b7fa8f0a94ad8fc83dc876027fdb43a2b9bf",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 969,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T16:52:12.227633+00:00",
+          "block": "Title: Researcher reports Claude sent private chat titles to Sift\nURL: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nImage URL: https://news.sulat.com/wp-content/uploads/2026/12/claude-chat-titles-sift-hero-logo-labels.jpg\nSummary: AI researcher David Bellamy says Claude Desktop sent his chat titles to the fraud detection company Sift. Bellamy published a September request containing a health-related chat title. His files also show an account ID and device details in that request. Tom's Hardware reports that Anthropic later stopped sharing chat titles with Sift.",
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739",
+          "source": "@DavidRBellamy",
+          "request_id": "1b66961ca7caaad5b93f39a3a3aa13d22809af63085be4511db27b2ab9e5d07a",
           "mode": "standard"
         }
       ]
@@ -28535,13 +28548,21 @@
       ]
     },
     "1b66961ca7caaad5b93f39a3a3aa13d22809af63085be4511db27b2ab9e5d07a": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T16:52:10.452111+00:00",
       "received_sequence": 892,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T16:52:12.227633+00:00",
+      "records": [
+        {
+          "id": 969,
+          "revision": 1,
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+        }
+      ]
     }
   },
   "batches": {
@@ -100116,6 +100137,21 @@
       "result": {
         "status": "received",
         "request_id": "1b66961ca7caaad5b93f39a3a3aa13d22809af63085be4511db27b2ab9e5d07a"
+      }
+    },
+    "43472d9099a56e62ae2fbeff31bb2822c33fc4e0c982b77f965a2262b1ca32fe": {
+      "sha256": "a9d87d1edc49ee2b1730821d8a6859f5f965fcf09e4109f2a5aab13963abeb61",
+      "result": {
+        "status": "finalized",
+        "request_id": "1b66961ca7caaad5b93f39a3a3aa13d22809af63085be4511db27b2ab9e5d07a",
+        "records": [
+          {
+            "id": 969,
+            "revision": 1,
+            "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
