@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 2999,
-  "updated_at": "2026-12-31T04:04:44.732787+00:00",
+  "generation": 3000,
+  "updated_at": "2026-12-31T04:04:46.442511+00:00",
   "next_id": 965,
   "records": [
     {
@@ -99490,6 +99490,18 @@
         ],
         "duplicates": []
       }
+    },
+    "731bcf357e9928bf198f5232decef4303769d40b24907837fa88b23d74137473": {
+      "sha256": "51166105a505719e5bb63321c184e843158cdb42b0fd88a0034836d02055b202",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 964,
+          "revision": 1,
+          "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+        },
+        "editorial_sha256": "cd04d966a49e09963ac52a06f73d0c1a0c3e70c76ce8522445025d4e91b90c1b"
+      }
     }
   },
   "migration": {
@@ -121780,6 +121792,26 @@
         "sha256": "0e89cd3ca70ea7690846244b23c59bf2effe4f3ad336210b41aa944643d01fa3",
         "reviewed_at": "2026-12-30T23:12:19.725096+00:00",
         "operation_id": "muse-intake-20261230-vals-reportreview-8728"
+      }
+    ],
+    "964:1": [
+      {
+        "reference": {
+          "id": 964,
+          "revision": 1,
+          "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: an announcement of a limited Grok 5 beta and an attributed claim about performance on engineering benchmarks. It does not rely on ML-technical, developer/API, security or hardware terms. The \"New AI Model: \" prefix applies per #252 and #864 precedent for limited-access new frontier tiers: Grok 5 beta is a new xAI model available to selected outside users, and the item is general (non-DS).",
+            "evidence_sha256": "63363ceea1e3ee3add32aa0bac87fc51a18f45c5b5a9aaf32fff561846255877"
+          }
+        },
+        "sha256": "cd04d966a49e09963ac52a06f73d0c1a0c3e70c76ce8522445025d4e91b90c1b",
+        "reviewed_at": "2026-12-31T04:04:46.442511+00:00",
+        "operation_id": "731bcf357e9928bf198f5232decef4303769d40b24907837fa88b23d74137473"
       }
     ]
   }
