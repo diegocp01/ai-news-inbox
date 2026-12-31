@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 2998,
-  "updated_at": "2026-12-31T04:04:43.215610+00:00",
-  "next_id": 964,
+  "generation": 2999,
+  "updated_at": "2026-12-31T04:04:44.732787+00:00",
+  "next_id": 965,
   "records": [
     {
       "id": 1,
@@ -12778,6 +12778,19 @@
           "sha256": "9f700630b7122ad4d183e4fda1990dca8e6afc89ec223e2219d5116e48cd4e75",
           "source": "@ValsAI",
           "request_id": "muse-intake-20261230-vals-report",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 964,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T04:04:44.732787+00:00",
+          "block": "Title: New AI Model: Musk opens Grok 5 beta and claims engineering gains\nURL: https://unusualwhales.com/news/musk-opens-grok-beta-to-select-users-spacex-shares-2026-12-30\nImage URL: https://grok.com/product/opengraph-image.png\nSummary: Elon Musk says the new Grok 5 beta is available to a select number of users. Musk claims the model beats all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks. He says access was opened to collect feedback on remaining problems. Musk gave no date for a wider release.",
+          "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec",
+          "source": "@elonmusk",
+          "request_id": "a679260c794846ec31d99b4286de341263353a811e8bc8430cd1293059677ab1",
           "mode": "standard"
         }
       ]
@@ -28397,13 +28410,21 @@
       ]
     },
     "a679260c794846ec31d99b4286de341263353a811e8bc8430cd1293059677ab1": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T04:04:43.215610+00:00",
       "received_sequence": 888,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T04:04:44.732787+00:00",
+      "records": [
+        {
+          "id": 964,
+          "revision": 1,
+          "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+        }
+      ]
     }
   },
   "batches": {
@@ -99453,6 +99474,21 @@
       "result": {
         "status": "received",
         "request_id": "a679260c794846ec31d99b4286de341263353a811e8bc8430cd1293059677ab1"
+      }
+    },
+    "8c50e2b090c43462f096a431121a3bbec80631a8017a00f2a9ff2b6a4ecc53ec": {
+      "sha256": "23363364b1dfa4f75c0d99f6645b3c2d3bcb026f137c6b63e165703ca8a3acce",
+      "result": {
+        "status": "finalized",
+        "request_id": "a679260c794846ec31d99b4286de341263353a811e8bc8430cd1293059677ab1",
+        "records": [
+          {
+            "id": 964,
+            "revision": 1,
+            "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
