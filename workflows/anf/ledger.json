@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3027,
-  "updated_at": "2026-12-31T18:33:08.785066+00:00",
-  "next_id": 973,
+  "generation": 3030,
+  "updated_at": "2026-12-31T18:38:41.586570+00:00",
+  "next_id": 974,
   "records": [
     {
       "id": 1,
@@ -12895,6 +12895,19 @@
           "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586",
           "source": "Polymarket via Diego Instagram story",
           "request_id": "muse-intake-20261231-car-dealer-agents",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 973,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T18:38:41.084992+00:00",
+          "block": "Title: Suleyman predicts self-sustaining agents will run companies\nURL: https://www.calcalistech.com/ctechnews/article/u727nyqja\nImage URL: https://bl-i.thgim.com/public/incoming/mm9uzd/article71871197.ece/alternates/FREE_1200/IMG_FILE_PHOTO__Mustafa__3_1_1LCJ1N8H.jpg\nSummary: Microsoft AI CEO Mustafa Suleyman predicts self-sustaining agents will run entire companies in 2027, autonomously earning money and spending it on the compute they need. He says such agents would become much harder to switch off and argues an agent that earns its own income and pays its own way should be banned outright.",
+          "sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a",
+          "source": "Polymarket via Diego Instagram story",
+          "request_id": "muse-intake-20261231-suleyman-self-sustaining-agents",
           "mode": "standard"
         }
       ]
@@ -28651,6 +28664,23 @@
           "id": 972,
           "revision": 1,
           "sha256": "e1d217177af19c397e78b2a8683a006d2416a3e60dab88c1ad11252082c9a586"
+        }
+      ]
+    },
+    "muse-intake-20261231-suleyman-self-sustaining-agents": {
+      "status": "finalized",
+      "received_at": "2026-12-31T18:38:40.532273+00:00",
+      "received_sequence": 896,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T18:38:41.084992+00:00",
+      "records": [
+        {
+          "id": 973,
+          "revision": 1,
+          "sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a"
         }
       ]
     }
@@ -100369,6 +100399,40 @@
         },
         "editorial_sha256": "325f5106eeb53ea40a7e0086eb6a772d1cbb7ec4e972b4ec88c577edcfc9c969"
       }
+    },
+    "muse-intake-20261231-suleyman-self-sustaining-agentsreceive-2073": {
+      "sha256": "1d5d7c58a5db6b575ab4b66fea411f5bab3259d820337f2dc3ae19cb2b052a51",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-suleyman-self-sustaining-agents"
+      }
+    },
+    "muse-intake-20261231-suleyman-self-sustaining-agentsfinalize-2015": {
+      "sha256": "1eb81f6bbc0c27ff9f30ac62bf33f50b98bb28aff91c056626a42dfb28b2fbb6",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-suleyman-self-sustaining-agents",
+        "records": [
+          {
+            "id": 973,
+            "revision": 1,
+            "sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-suleyman-self-sustaining-agentsreview-5491": {
+      "sha256": "566e86cf82dbec872836fb0832f43a459b5d40eb4066e5d9df61a491f1f4b793",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 973,
+          "revision": 1,
+          "sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a"
+        },
+        "editorial_sha256": "2cd9e2b78024cc5d7517fb5df9393fbee87e807dbbac319fa0930fc1b8f57272"
+      }
     }
   },
   "migration": {
@@ -122857,6 +122921,26 @@
         "sha256": "325f5106eeb53ea40a7e0086eb6a772d1cbb7ec4e972b4ec88c577edcfc9c969",
         "reviewed_at": "2026-12-31T18:33:08.785066+00:00",
         "operation_id": "muse-intake-20261231-car-dealer-agentsreview-7015"
+      }
+    ],
+    "973:1": [
+      {
+        "reference": {
+          "id": 973,
+          "revision": 1,
+          "sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: CEO prediction about autonomous agents. muse-intake 2026-12-31: submitted by Diego via Instagram story 4064400554129365605 showing Polymarket post; first same-story article calcalistech.com; image bl-i.thgim.com verified 1200x1188.",
+            "evidence_sha256": "66db1640614789fdc13a25cca9b8d1880d94cbd01096525959e6ac09ba3e1f6a"
+          }
+        },
+        "sha256": "2cd9e2b78024cc5d7517fb5df9393fbee87e807dbbac319fa0930fc1b8f57272",
+        "reviewed_at": "2026-12-31T18:38:41.586570+00:00",
+        "operation_id": "muse-intake-20261231-suleyman-self-sustaining-agentsreview-5491"
       }
     ]
   }
