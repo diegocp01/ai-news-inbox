@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3013,
-  "updated_at": "2026-12-31T16:18:28.599752+00:00",
+  "generation": 3014,
+  "updated_at": "2026-12-31T16:18:30.332405+00:00",
   "next_id": 969,
   "records": [
     {
@@ -100089,6 +100089,18 @@
         ],
         "duplicates": []
       }
+    },
+    "0d94e0d6c256720fb1ac86e73c4368d33da29e608d5656bca082e62a0467fce4": {
+      "sha256": "26961a6906feddb017941d22352b2d5c721ac98013df9825746f81f49bacf2b4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 968,
+          "revision": 1,
+          "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f"
+        },
+        "editorial_sha256": "c3ca95272479b7f7910d6d7678ae50e0fc0aa65b2f09b83466061ab5d4d0fb52"
+      }
     }
   },
   "migration": {
@@ -122459,6 +122471,26 @@
         "sha256": "dd869413a73ef6c5163c29505c9e85f7fe15c8778de6dcbf8b6822561bb94de0",
         "reviewed_at": "2026-12-31T15:43:02.062726+00:00",
         "operation_id": "muse-intake-20261231-wimer-vaccinereview-9432"
+      }
+    ],
+    "968:1": [
+      {
+        "reference": {
+          "id": 968,
+          "revision": 1,
+          "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a reported consumer feature that lets Grok Bot see, click and type in apps on a user's Mac after a permission prompt, with a visible Stop control. The item is explained in plain language and does not rely on ML-technical, developer/API, security or hardware terms.",
+            "evidence_sha256": "67bba564d281519c5ffb5d798b566161096f406230715c5daba536187efa4e9d"
+          }
+        },
+        "sha256": "c3ca95272479b7f7910d6d7678ae50e0fc0aa65b2f09b83466061ab5d4d0fb52",
+        "reviewed_at": "2026-12-31T16:18:30.332405+00:00",
+        "operation_id": "0d94e0d6c256720fb1ac86e73c4368d33da29e608d5656bca082e62a0467fce4"
       }
     ]
   }
