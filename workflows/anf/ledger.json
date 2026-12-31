@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3001,
-  "updated_at": "2026-12-31T12:00:44+00:00",
-  "next_id": 965,
+  "generation": 3002,
+  "updated_at": "2026-12-31T12:02:14+00:00",
+  "next_id": 967,
   "records": [
     {
       "id": 1,
@@ -12791,6 +12791,32 @@
           "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec",
           "source": "@elonmusk",
           "request_id": "a679260c794846ec31d99b4286de341263353a811e8bc8430cd1293059677ab1",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 965,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T12:02:14+00:00",
+          "block": "Title: WoRV-0 Learns Robot Memory and Reasoning from Simulated Demonstrations\nURL: https://arxiv.org/abs/2612.47164\nImage URL: https://arxiv.org/html/2612.47164v1/rollouts.png\nSummary: Choi and colleagues train WoRV-0 to express memory, reasoning and robot commands as text using 26,000 simulated demonstrations. They report 93.1% success on RoboMME after 401 H200 GPU-hours of robot-specific training. Evaluation remains simulation-only within three training-represented domains; combining reasoning with precise manipulation remains difficult.",
+          "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca",
+          "source": "arXiv",
+          "request_id": "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 966,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T12:02:14+00:00",
+          "block": "Title: OmniALE Tests Agents on Professional Audio-Visual Workflows\nURL: https://arxiv.org/abs/2612.48994\nImage URL: https://arxiv.org/html/2612.48994v1/fig6_heatmap_88x17.png\nSummary: Wang and colleagues introduce OmniALE: 88 professional audio-visual tasks across eight domains, evaluated through deliverable checks and project replay. Across 17 model–harness configurations and three rounds, Claude Opus 5.6 with Claude Code averages 62.34/100. Scores assess complete agent setups, not models alone, and leave substantial room for more reliable media production.",
+          "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755",
+          "source": "arXiv",
+          "request_id": "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423",
           "mode": "standard"
         }
       ]
@@ -28427,13 +28453,26 @@
       ]
     },
     "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T12:00:44+00:00",
       "received_sequence": 889,
       "expected_items": 2,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T12:02:14+00:00",
+      "records": [
+        {
+          "id": 965,
+          "revision": 1,
+          "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+        },
+        {
+          "id": 966,
+          "revision": 1,
+          "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+        }
+      ]
     }
   },
   "batches": {
@@ -99517,6 +99556,26 @@
       "result": {
         "status": "received",
         "request_id": "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423"
+      }
+    },
+    "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423-finalize": {
+      "sha256": "a21a34081bc213c815374b63f3bc7868fcd2b6349dd4ed50d25d3c459ea77d2a",
+      "result": {
+        "status": "finalized",
+        "request_id": "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423",
+        "records": [
+          {
+            "id": 965,
+            "revision": 1,
+            "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+          },
+          {
+            "id": 966,
+            "revision": 1,
+            "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
