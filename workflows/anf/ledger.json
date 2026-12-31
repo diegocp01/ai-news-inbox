@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3012,
-  "updated_at": "2026-12-31T16:18:26.563030+00:00",
-  "next_id": 968,
+  "generation": 3013,
+  "updated_at": "2026-12-31T16:18:28.599752+00:00",
+  "next_id": 969,
   "records": [
     {
       "id": 1,
@@ -12830,6 +12830,19 @@
           "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b",
           "source": "evolving.ai Instagram",
           "request_id": "muse-intake-20261231-wimer-vaccine",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 968,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T16:18:28.599752+00:00",
+          "block": "Title: Grok Bot reportedly controls Mac apps with per-turn permission\nURL: \nImage URL: https://grok.com/product/bot/opengraph-image.png?opengraph-image.0_ixwar0uv2na.png?dpl=c29ab188ce81ae598c08d804acdafbf6376282b5\nSummary: @blankspeaker says Grok Bot 1.17.0 is rolling out control of Mac apps. The account's screenshot says the assistant can see an app and click and type in it. That screenshot limits permission to one turn. @blankspeaker adds that a live bar lets users stop it. The feature is not listed in Grok Bot's official changelog.",
+          "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f",
+          "source": "@blankspeaker",
+          "request_id": "d816630e40dba95349772aba6dd0b7fa8f0a94ad8fc83dc876027fdb43a2b9bf",
           "mode": "standard"
         }
       ]
@@ -28505,13 +28518,21 @@
       ]
     },
     "d816630e40dba95349772aba6dd0b7fa8f0a94ad8fc83dc876027fdb43a2b9bf": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T16:18:26.563030+00:00",
       "received_sequence": 891,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T16:18:28.599752+00:00",
+      "records": [
+        {
+          "id": 968,
+          "revision": 1,
+          "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f"
+        }
+      ]
     }
   },
   "batches": {
@@ -100052,6 +100073,21 @@
       "result": {
         "status": "received",
         "request_id": "d816630e40dba95349772aba6dd0b7fa8f0a94ad8fc83dc876027fdb43a2b9bf"
+      }
+    },
+    "bfa58df0ac791e92448dfb8abc7ffd60bfb56ffcc35d1bbd48f328a3437ea1d7": {
+      "sha256": "5f16773f2292a95cbad3019e405265646f897a6ac91bd13300d535ef8b24ce1b",
+      "result": {
+        "status": "finalized",
+        "request_id": "d816630e40dba95349772aba6dd0b7fa8f0a94ad8fc83dc876027fdb43a2b9bf",
+        "records": [
+          {
+            "id": 968,
+            "revision": 1,
+            "sha256": "41b8b65c57c4c31b81a8a9dfdd41f4c30c43e019601676e0825b62f521ba686f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
