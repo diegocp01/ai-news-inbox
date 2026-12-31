@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3020,
-  "updated_at": "2026-12-31T17:20:01.564272+00:00",
+  "generation": 3021,
+  "updated_at": "2026-12-31T17:21:29.619180+00:00",
   "next_id": 971,
   "records": [
     {
@@ -100229,6 +100229,18 @@
         },
         "editorial_sha256": "6adc43faee5be0a056fb65a4974cd7ee119462fe5534bf1536480740a2a75772"
       }
+    },
+    "8ca8b3f6155d3401f171bdfe0a7bfd90fe801ebc1012c692d78ba34fed53486c": {
+      "sha256": "de33a9487f4d7e1595ce2929f91657155cf17a875971723385b12978f5cee818",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 969,
+          "revision": 1,
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+        },
+        "editorial_sha256": "f9eb0181e17177147d0f30fe8e4dad50569b5e2286824fcc612a3d7dd78e5008"
+      }
     }
   },
   "migration": {
@@ -122639,6 +122651,24 @@
         "sha256": "8528c4592f39d76862e95ce2d5904eb0369f1b90e58f666d494d1ad8a3f1796c",
         "reviewed_at": "2026-12-31T16:52:13.938429+00:00",
         "operation_id": "d16d8ea8bbc048deb1bb6c9b04ab91961bf0743339c47ac9c0b10ba84fb03bd1"
+      },
+      {
+        "reference": {
+          "id": 969,
+          "revision": 1,
+          "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Diego's correction: DS because the item depends on Sift, a niche fraud-detection vendor a regular person wouldn't recognize.",
+            "evidence_sha256": "5dc2456772ace3ebbcf3f1ed812383960d67d23f67f04f7b2c031c2d6b1e7e93"
+          }
+        },
+        "sha256": "f9eb0181e17177147d0f30fe8e4dad50569b5e2286824fcc612a3d7dd78e5008",
+        "reviewed_at": "2026-12-31T17:21:29.619180+00:00",
+        "operation_id": "8ca8b3f6155d3401f171bdfe0a7bfd90fe801ebc1012c692d78ba34fed53486c"
       }
     ],
     "970:1": [
