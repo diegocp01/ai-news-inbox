@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3019,
-  "updated_at": "2026-12-31T17:19:59.780070+00:00",
+  "generation": 3020,
+  "updated_at": "2026-12-31T17:20:01.564272+00:00",
   "next_id": 971,
   "records": [
     {
@@ -100217,6 +100217,18 @@
         ],
         "duplicates": []
       }
+    },
+    "2e98328f69b8af01c969e1fee1ca7e0c833cf1ef43a50344f31691c1e3fe3860": {
+      "sha256": "790869d04dd0c37e2a1301bbd82e31e8641e1ba1b59d9640ccea21efc3dd9f76",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 970,
+          "revision": 1,
+          "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349"
+        },
+        "editorial_sha256": "6adc43faee5be0a056fb65a4974cd7ee119462fe5534bf1536480740a2a75772"
+      }
     }
   },
   "migration": {
@@ -122627,6 +122639,26 @@
         "sha256": "8528c4592f39d76862e95ce2d5904eb0369f1b90e58f666d494d1ad8a3f1796c",
         "reviewed_at": "2026-12-31T16:52:13.938429+00:00",
         "operation_id": "d16d8ea8bbc048deb1bb6c9b04ab91961bf0743339c47ac9c0b10ba84fb03bd1"
+      }
+    ],
+    "970:1": [
+      {
+        "reference": {
+          "id": 970,
+          "revision": 1,
+          "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a plain-language demo video of Tesla's Optimus Gen 3 humanoid robots playing soccer and carrying furniture. It describes autonomy using the robots' own cameras and computing without relying on technical terms. Consistent with earlier plain-language Tesla demos and consumer updates (#929, #934); earlier technical Tesla items (#511, #603) covered detailed engineering.",
+            "evidence_sha256": "03bbdf19f797a5a835155b8d8d27a366c9aa85a55d5e63438f7d053d6734ad4d"
+          }
+        },
+        "sha256": "6adc43faee5be0a056fb65a4974cd7ee119462fe5534bf1536480740a2a75772",
+        "reviewed_at": "2026-12-31T17:20:01.564272+00:00",
+        "operation_id": "2e98328f69b8af01c969e1fee1ca7e0c833cf1ef43a50344f31691c1e3fe3860"
       }
     ]
   }
