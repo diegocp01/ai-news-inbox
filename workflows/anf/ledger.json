@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3034,
-  "updated_at": "2026-12-31T22:25:11.852477+00:00",
-  "next_id": 975,
+  "generation": 3035,
+  "updated_at": "2026-12-31T22:25:13.537262+00:00",
+  "next_id": 976,
   "records": [
     {
       "id": 1,
@@ -12921,6 +12921,19 @@
           "sha256": "bb58ffb1baded3bbadbfc4bd3d2e56e375fba4e3d5e80040313e015415619a5e",
           "source": "@river_ai_inc",
           "request_id": "2080d1942fa89ced4549a071ecf13b1673a3b9060a7898dc150fca6942898a83",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 975,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T22:25:13.537262+00:00",
+          "block": "Title: New AI Model: SpaceX launches Grok 5 beta for coding and engineering\nURL: https://spacexsi.com/news/grok-5\nImage URL: https://spacexsi.com/images/news-covers/cards/grok-5.png\nSummary: SpaceX Super Intelligence says Grok 5 is its new model for coding, engineering and knowledge work. The company claims it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks. It says early Grok Bot results show a roughly 60% faster first response. The company says people can apply to join the beta.",
+          "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13",
+          "source": "SpaceX Super Intelligence",
+          "request_id": "40232c8b99e93fe290d1d5b3e83666f0237b8275ca41489a30365b6003732f78",
           "mode": "standard"
         }
       ]
@@ -28715,13 +28728,21 @@
       ]
     },
     "40232c8b99e93fe290d1d5b3e83666f0237b8275ca41489a30365b6003732f78": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T22:25:11.852477+00:00",
       "received_sequence": 898,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T22:25:13.537262+00:00",
+      "records": [
+        {
+          "id": 975,
+          "revision": 1,
+          "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13"
+        }
+      ]
     }
   },
   "batches": {
@@ -100512,6 +100533,21 @@
       "result": {
         "status": "received",
         "request_id": "40232c8b99e93fe290d1d5b3e83666f0237b8275ca41489a30365b6003732f78"
+      }
+    },
+    "8e11fa9db3870a243f54332ff5a60ad4bc0450a66c37d2a8e81fdcc927a9a8b7": {
+      "sha256": "3ef59ed81ec26daed6d13b8d4c3acd013bb36de6e73990b26cb11b40abdb1300",
+      "result": {
+        "status": "finalized",
+        "request_id": "40232c8b99e93fe290d1d5b3e83666f0237b8275ca41489a30365b6003732f78",
+        "records": [
+          {
+            "id": 975,
+            "revision": 1,
+            "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
