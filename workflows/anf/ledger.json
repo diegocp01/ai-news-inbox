@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3008,
-  "updated_at": "2026-12-31T13:36:09.098834+00:00",
-  "next_id": 967,
+  "generation": 3011,
+  "updated_at": "2026-12-31T15:43:02.062726+00:00",
+  "next_id": 968,
   "records": [
     {
       "id": 1,
@@ -12817,6 +12817,19 @@
           "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755",
           "source": "arXiv",
           "request_id": "f8d519d724ac7ce59768cd2cf3a9603fe7aafe88976b60dbec8e4c8ebf9fa423",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 967,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T15:43:01.575300+00:00",
+          "block": "Title: Cancer patient builds personalized mRNA vaccine with AI help\nURL: http://ainewsreport.org/blog/stage-4-lung-cancer-patient-is-building-his-own-ai-designed-mrna-cancer-vaccine-with-a-first-dose-planned-for-march\nImage URL: https://kevinwimer.com/images/social-personal-v2/my-personalized-cancer-vaccine.webp\nSummary: Kevin Wimer, who has stage 4 lung cancer, is paying about $200,000 to develop a personalized mRNA vaccine with Serova Bio, using AI to narrow roughly 500 tumor targets to 25. He introduced his designer to OpenAI's team and hopes for a first dose in March 2027, with 13 injections planned.",
+          "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b",
+          "source": "evolving.ai Instagram",
+          "request_id": "muse-intake-20261231-wimer-vaccine",
           "mode": "standard"
         }
       ]
@@ -28471,6 +28484,23 @@
           "id": 966,
           "revision": 1,
           "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+        }
+      ]
+    },
+    "muse-intake-20261231-wimer-vaccine": {
+      "status": "finalized",
+      "received_at": "2026-12-31T15:43:01.039517+00:00",
+      "received_sequence": 890,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T15:43:01.575300+00:00",
+      "records": [
+        {
+          "id": 967,
+          "revision": 1,
+          "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b"
         }
       ]
     }
@@ -99973,6 +100003,40 @@
           "planned_from_head": "bd62381b80d0ebaa5e44d7911afc0b2004c2183c"
         }
       }
+    },
+    "muse-intake-20261231-wimer-vaccinereceive-7729": {
+      "sha256": "d1996156f74cb1528e01516a1efa6647df6d49dce0ae27d6714ad8abf867f4ba",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-wimer-vaccine"
+      }
+    },
+    "muse-intake-20261231-wimer-vaccinefinalize-0162": {
+      "sha256": "190f7165459bb91b18be5dcd28d18fb6ca439401d9e2cc51e5cae944efafcba3",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-wimer-vaccine",
+        "records": [
+          {
+            "id": 967,
+            "revision": 1,
+            "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-wimer-vaccinereview-9432": {
+      "sha256": "ccd553e7fe63c605d1215ca1fd5b09516f35b34a154fffe9dc94e553a341b78c",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 967,
+          "revision": 1,
+          "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b"
+        },
+        "editorial_sha256": "dd869413a73ef6c5163c29505c9e85f7fe15c8778de6dcbf8b6822561bb94de0"
+      }
     }
   },
   "migration": {
@@ -122323,6 +122387,26 @@
         "sha256": "6602b8cba32fd170e7c0db794068137a7e40b7b161e53c0f04ed2530d7e4e8aa",
         "reviewed_at": "2026-12-31T13:03:34.649934+00:00",
         "operation_id": "muse-backfill-20261231-966-2808"
+      }
+    ],
+    "967:1": [
+      {
+        "reference": {
+          "id": 967,
+          "revision": 1,
+          "sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: AI as instrument in personal cancer vaccine story. muse-intake 2026-12-31: submitted by Diego via evolving.ai Instagram post DhnJQJ5AE08; first same-story article ainewsreport.org; image kevinwimer.com verified 1200x630.",
+            "evidence_sha256": "37a957c4fcb4b5abc15bf9196789e805412bad697285eb6c2c7eec6d2c16a99b"
+          }
+        },
+        "sha256": "dd869413a73ef6c5163c29505c9e85f7fe15c8778de6dcbf8b6822561bb94de0",
+        "reviewed_at": "2026-12-31T15:43:02.062726+00:00",
+        "operation_id": "muse-intake-20261231-wimer-vaccinereview-9432"
       }
     ]
   }
