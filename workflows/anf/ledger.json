@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3036,
-  "updated_at": "2026-12-31T22:25:15.298048+00:00",
-  "next_id": 976,
+  "generation": 3039,
+  "updated_at": "2026-12-31T23:03:15.004368+00:00",
+  "next_id": 977,
   "records": [
     {
       "id": 1,
@@ -12934,6 +12934,19 @@
           "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13",
           "source": "SpaceX Super Intelligence",
           "request_id": "40232c8b99e93fe290d1d5b3e83666f0237b8275ca41489a30365b6003732f78",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 976,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T23:03:14.476572+00:00",
+          "block": "Title: OpenAI model drops 22 million lines of proofs\nURL: https://github.com/openai/math/blob/main/history.md\nImage URL: https://sarang-tech.com/images/articles/navier-stokes/og.jpg\nSummary: Lumina reports OpenAI's unreleased internal model released 22 million lines of proofs covering Navier-Stokes, Langlands and black hole physics, claiming to solve the million-dollar fluid problem, disprove cosmic censorship and prove Grand Riemann with readable papers and Lean code. None is human verified yet, two days after the anonymous 18 million line Langlands drop.",
+          "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c",
+          "source": "LuminaBench on X",
+          "request_id": "muse-intake-20261231-openai-22m-proofs",
           "mode": "standard"
         }
       ]
@@ -28741,6 +28754,23 @@
           "id": 975,
           "revision": 1,
           "sha256": "7f64986eff846f2356e9cad2058dbe714d6a935963d05705ecd24d990fa27b13"
+        }
+      ]
+    },
+    "muse-intake-20261231-openai-22m-proofs": {
+      "status": "finalized",
+      "received_at": "2026-12-31T23:03:13.957078+00:00",
+      "received_sequence": 899,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T23:03:14.476572+00:00",
+      "records": [
+        {
+          "id": 976,
+          "revision": 1,
+          "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
         }
       ]
     }
@@ -100561,6 +100591,40 @@
         },
         "editorial_sha256": "d259e6e6ccae3d09f1240d2bca33f71add42aca25d3e17f2a887ae6661620423"
       }
+    },
+    "muse-intake-20261231-openai-22m-proofsreceive-9565": {
+      "sha256": "120fc3d728e655b37554a00484c09e16fcc6007ba030767e6411f0309ffa773c",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-openai-22m-proofs"
+      }
+    },
+    "muse-intake-20261231-openai-22m-proofsfinalize-7015": {
+      "sha256": "988ebf61259f78cb483b202a981c63297aa0e9d502680dba73779d2d6be12d2f",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-openai-22m-proofs",
+        "records": [
+          {
+            "id": 976,
+            "revision": 1,
+            "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-openai-22m-proofsreview-1960": {
+      "sha256": "98dbb48e666929bdb0536bc3e1eacbc544a8c9b3e54a033280760940d51334f4",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 976,
+          "revision": 1,
+          "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
+        },
+        "editorial_sha256": "4c650ff1ee843206da334a8636833c0c60a36f4206627fe26aa76a0d4705a2b5"
+      }
     }
   },
   "migration": {
@@ -123109,6 +123173,26 @@
         "sha256": "d259e6e6ccae3d09f1240d2bca33f71add42aca25d3e17f2a887ae6661620423",
         "reviewed_at": "2026-12-31T22:25:15.298048+00:00",
         "operation_id": "2a54ca1dfe56d1cba3a8e69cab2f4fbcadf6db24d2f3f9a3e889b0ab9fe8bab8"
+      }
+    ],
+    "976:1": [
+      {
+        "reference": {
+          "id": 976,
+          "revision": 1,
+          "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: math and physics proof claims, AI as instrument. muse-intake 2026-12-31: submitted by Diego, LuminaBench X post 2138768260988301785 linking github.com/openai/math history; no same-story article found yet, GitHub source used; image sarang-tech.com verified 1200x630.",
+            "evidence_sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
+          }
+        },
+        "sha256": "4c650ff1ee843206da334a8636833c0c60a36f4206627fe26aa76a0d4705a2b5",
+        "reviewed_at": "2026-12-31T23:03:15.004368+00:00",
+        "operation_id": "muse-intake-20261231-openai-22m-proofsreview-1960"
       }
     ]
   }
