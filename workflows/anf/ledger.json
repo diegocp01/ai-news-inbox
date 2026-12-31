@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3004,
-  "updated_at": "2026-12-31T13:03:34.649934+00:00",
+  "generation": 3005,
+  "updated_at": "2026-12-31T13:03:52.790682+00:00",
   "next_id": 967,
   "records": [
     {
@@ -47173,9 +47173,152 @@
       },
       "acknowledged_at": "2026-12-30T14:19:49.918498+00:00",
       "checkpoint_after": 957
+    },
+    "4b43d7501e6c1dd09eb0dcad": {
+      "batch_id": "4b43d7501e6c1dd09eb0dcad",
+      "status": "prepared",
+      "checkpoint_before": 957,
+      "prepared_at": "2026-12-31T13:03:52.790682+00:00",
+      "intake_cutoff": 889,
+      "records": [
+        {
+          "id": 958,
+          "revision": 1,
+          "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+        },
+        {
+          "id": 959,
+          "revision": 1,
+          "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+        },
+        {
+          "id": 960,
+          "revision": 1,
+          "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+        },
+        {
+          "id": 961,
+          "revision": 1,
+          "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+        },
+        {
+          "id": 962,
+          "revision": 1,
+          "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+        },
+        {
+          "id": 963,
+          "revision": 1,
+          "sha256": "9f700630b7122ad4d183e4fda1990dca8e6afc89ec223e2219d5116e48cd4e75"
+        },
+        {
+          "id": 964,
+          "revision": 1,
+          "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+        },
+        {
+          "id": 965,
+          "revision": 1,
+          "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+        },
+        {
+          "id": 966,
+          "revision": 1,
+          "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+        }
+      ],
+      "first_id": 958,
+      "last_id": 966,
+      "count": 9,
+      "txt_path": "workflows/anf/batches/4b43d7501e6c1dd09eb0dcad.txt",
+      "json_path": "workflows/anf/batches/4b43d7501e6c1dd09eb0dcad.json",
+      "txt_sha256": "c31e61bcd479b9e21e5197a737d627a045fc0c2c37e06e1810516a97addcf02e",
+      "json_sha256": "bf19398b98d3fa3f0c4c820e382502cd01d143d3346ad770a26a87b53a008e8e",
+      "delivery": {
+        "status": "not_started",
+        "attempts": []
+      },
+      "format_version": 2,
+      "editorial": [
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a hosted image generation and editing model launch focused on repeated editing, combining reference images and transparent backgrounds. The summary uses plain language and does not rely on ML-technical, developer/API, security or hardware terms. Earlier Qwen launches 448 and 641 were technical because they described mixture-of-experts architecture, parameters and tokens; this is closer to the general image-model launch 699. Alibaba image model, so no prefix.",
+            "evidence_sha256": "b5d30cf8e42ac473397847868cd5bbca873fa9c4a1040b1fe8748f7a2e071021"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "DS: model distillation practice and training data collection. muse-intake 2026-12-30: submitted by Diego via NYT link; URL same-story article.",
+            "evidence_sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a plain-language report of an NVIDIA demonstration that turns a single video into an editable 3D Blender scene. The summary focuses on what the resulting scenes allow and does not rely on ML-technical, developer/API, security or hardware terms. Similar to 879, World Labs' plain-language research on a 3D world generator. Research demonstration, so no prefix.",
+            "evidence_sha256": "f238af8d7aafbe225a3ddc5a9267e1ba59aaaf56b8973f70c4469608b92ec98d"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: Grok Bot invites online merchants to allow browsing and add product catalogs so it can show their products to shoppers. The main subject is merchant participation in AI shopping, written in plain language without ML-technical, developer/API or hardware terms. A product feature, so no prefix.",
+            "evidence_sha256": "c8a14795be5643562584e2a825d60f3e0525d0a33e26904afec1fd40d95767a6"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "Technical, DS: a computer science paper on LLM post-training that relies on machine-learning concepts, including model weights, fine-tuning and forgetting earlier abilities. Research paper, so no prefix.",
+            "evidence_sha256": "39bfedb11ecd2ef656d73aae6eecc9a0273550c4e6b5da06772b049034176917"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "DS: model evaluations, recursive self-improvement, open-weight gap. muse-intake 2026-12-30: submitted by Diego via @ValsAI X post 2138378832411525372; no same-story article, vals.ai is .ai forbidden, URL empty.",
+            "evidence_sha256": "9f700630b7122ad4d183e4fda1990dca8e6afc89ec223e2219d5116e48cd4e75"
+          }
+        },
+        {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: an announcement of a limited Grok 5 beta and an attributed claim about performance on engineering benchmarks. It does not rely on ML-technical, developer/API, security or hardware terms. The \"New AI Model: \" prefix applies per #252 and #864 precedent for limited-access new frontier tiers: Grok 5 beta is a new xAI model available to selected outside users, and the item is general (non-DS).",
+            "evidence_sha256": "63363ceea1e3ee3add32aa0bac87fc51a18f45c5b5a9aaf32fff561846255877"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper on WoRV-0 robot memory and reasoning trained from simulated demonstrations; a computer science research paper, so technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+          }
+        },
+        {
+          "audience": {
+            "decision": "technical",
+            "basis": "research",
+            "rationale": "arXiv paper introducing OmniALE, a benchmark of agents on professional audio-visual workflows; agent benchmarks and CS papers are technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+            "evidence_sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+          }
+        }
+      ],
+      "deferred_records": [],
+      "eligibility_at": "2026-12-31T13:00:00+00:00",
+      "deferred_request_ids": []
     }
   },
-  "pending_batch_id": null,
+  "pending_batch_id": "4b43d7501e6c1dd09eb0dcad",
   "replacement_batch": null,
   "checkpoint": 957,
   "checkpoint_history": [
@@ -99600,6 +99743,156 @@
           "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
         },
         "editorial_sha256": "6602b8cba32fd170e7c0db794068137a7e40b7b161e53c0f04ed2530d7e4e8aa"
+      }
+    },
+    "muse-compile-20261231-1303-0760": {
+      "sha256": "84e1982afdd4caedca91887f476c0764ab3186fadd01008dee96fb1e67c18a26",
+      "result": {
+        "status": "prepared",
+        "retry": false,
+        "batch": {
+          "batch_id": "4b43d7501e6c1dd09eb0dcad",
+          "status": "prepared",
+          "checkpoint_before": 957,
+          "prepared_at": "2026-12-31T13:03:52.790682+00:00",
+          "intake_cutoff": 889,
+          "records": [
+            {
+              "id": 958,
+              "revision": 1,
+              "sha256": "110f8af48d6484585582dd3c0a48ca1ef40341afde5a013aac29d2d18e2ef63c"
+            },
+            {
+              "id": 959,
+              "revision": 1,
+              "sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+            },
+            {
+              "id": 960,
+              "revision": 1,
+              "sha256": "80571c91af5349b47e33198bf5722adb9e36eac595955a1f5ca91b99b4e27637"
+            },
+            {
+              "id": 961,
+              "revision": 1,
+              "sha256": "c5f2d9891f0fecaf7cb14cbb4f0d606cae722af5a8fd6d251c9cdba5b013a709"
+            },
+            {
+              "id": 962,
+              "revision": 1,
+              "sha256": "309b816847e7de232ae7f8626624b9ad2bad6bb28f1d47ec4fb18e4ac43f0d06"
+            },
+            {
+              "id": 963,
+              "revision": 1,
+              "sha256": "9f700630b7122ad4d183e4fda1990dca8e6afc89ec223e2219d5116e48cd4e75"
+            },
+            {
+              "id": 964,
+              "revision": 1,
+              "sha256": "7b9f264abfe66b2324636723d0da21bec033b00ef4463ccbad071cfd7eca33ec"
+            },
+            {
+              "id": 965,
+              "revision": 1,
+              "sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+            },
+            {
+              "id": 966,
+              "revision": 1,
+              "sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+            }
+          ],
+          "first_id": 958,
+          "last_id": 966,
+          "count": 9,
+          "txt_path": "workflows/anf/batches/4b43d7501e6c1dd09eb0dcad.txt",
+          "json_path": "workflows/anf/batches/4b43d7501e6c1dd09eb0dcad.json",
+          "txt_sha256": "c31e61bcd479b9e21e5197a737d627a045fc0c2c37e06e1810516a97addcf02e",
+          "json_sha256": "bf19398b98d3fa3f0c4c820e382502cd01d143d3346ad770a26a87b53a008e8e",
+          "delivery": {
+            "status": "not_started",
+            "attempts": []
+          },
+          "format_version": 2,
+          "editorial": [
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: a hosted image generation and editing model launch focused on repeated editing, combining reference images and transparent backgrounds. The summary uses plain language and does not rely on ML-technical, developer/API, security or hardware terms. Earlier Qwen launches 448 and 641 were technical because they described mixture-of-experts architecture, parameters and tokens; this is closer to the general image-model launch 699. Alibaba image model, so no prefix.",
+                "evidence_sha256": "b5d30cf8e42ac473397847868cd5bbca873fa9c4a1040b1fe8748f7a2e071021"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "technical_practice",
+                "rationale": "DS: model distillation practice and training data collection. muse-intake 2026-12-30: submitted by Diego via NYT link; URL same-story article.",
+                "evidence_sha256": "827a74898c0809f7e496c5987ce2b0514153f6f0b91421c7b95dc886abe98f2b"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: a plain-language report of an NVIDIA demonstration that turns a single video into an editable 3D Blender scene. The summary focuses on what the resulting scenes allow and does not rely on ML-technical, developer/API, security or hardware terms. Similar to 879, World Labs' plain-language research on a 3D world generator. Research demonstration, so no prefix.",
+                "evidence_sha256": "f238af8d7aafbe225a3ddc5a9267e1ba59aaaf56b8973f70c4469608b92ec98d"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: Grok Bot invites online merchants to allow browsing and add product catalogs so it can show their products to shoppers. The main subject is merchant participation in AI shopping, written in plain language without ML-technical, developer/API or hardware terms. A product feature, so no prefix.",
+                "evidence_sha256": "c8a14795be5643562584e2a825d60f3e0525d0a33e26904afec1fd40d95767a6"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "Technical, DS: a computer science paper on LLM post-training that relies on machine-learning concepts, including model weights, fine-tuning and forgetting earlier abilities. Research paper, so no prefix.",
+                "evidence_sha256": "39bfedb11ecd2ef656d73aae6eecc9a0273550c4e6b5da06772b049034176917"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "DS: model evaluations, recursive self-improvement, open-weight gap. muse-intake 2026-12-30: submitted by Diego via @ValsAI X post 2138378832411525372; no same-story article, vals.ai is .ai forbidden, URL empty.",
+                "evidence_sha256": "9f700630b7122ad4d183e4fda1990dca8e6afc89ec223e2219d5116e48cd4e75"
+              }
+            },
+            {
+              "audience": {
+                "decision": "general",
+                "basis": "general",
+                "rationale": "General: an announcement of a limited Grok 5 beta and an attributed claim about performance on engineering benchmarks. It does not rely on ML-technical, developer/API, security or hardware terms. The \"New AI Model: \" prefix applies per #252 and #864 precedent for limited-access new frontier tiers: Grok 5 beta is a new xAI model available to selected outside users, and the item is general (non-DS).",
+                "evidence_sha256": "63363ceea1e3ee3add32aa0bac87fc51a18f45c5b5a9aaf32fff561846255877"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "arXiv paper on WoRV-0 robot memory and reasoning trained from simulated demonstrations; a computer science research paper, so technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "6de5ea71c6adeed372023f13d86df07f65d0cf8d046a451d267e27969a5dc8ca"
+              }
+            },
+            {
+              "audience": {
+                "decision": "technical",
+                "basis": "research",
+                "rationale": "arXiv paper introducing OmniALE, a benchmark of agents on professional audio-visual workflows; agent benchmarks and CS papers are technical audience. muse-compile-backfill 2026-12-31: filled from the article text per Diego's 2026-10-16 never-skip rule (missing DS/non-DS review is never a blocker).",
+                "evidence_sha256": "f28bca20537d0b5b7e7f439d07529c8b42043a62300c49c37b2f0273d6207755"
+              }
+            }
+          ],
+          "deferred_records": [],
+          "eligibility_at": "2026-12-31T13:00:00+00:00",
+          "deferred_request_ids": []
+        }
       }
     }
   },
