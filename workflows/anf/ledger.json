@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3018,
-  "updated_at": "2026-12-31T17:19:57.959838+00:00",
-  "next_id": 970,
+  "generation": 3019,
+  "updated_at": "2026-12-31T17:19:59.780070+00:00",
+  "next_id": 971,
   "records": [
     {
       "id": 1,
@@ -12856,6 +12856,19 @@
           "sha256": "3a273159c3d52a928cb0b5cf1fd4b823164af58bd4c8686b25080bfcf3e48739",
           "source": "@DavidRBellamy",
           "request_id": "1b66961ca7caaad5b93f39a3a3aa13d22809af63085be4511db27b2ab9e5d07a",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 970,
+      "revisions": [
+        {
+          "created_at": "2026-12-31T17:19:59.780070+00:00",
+          "block": "Title: Tesla claims autonomy for new Optimus Gen 3 robots\nURL: https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\nImage URL: https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-soccer-1000x600.jpg\nSummary: Tesla says its new Optimus Gen 3 robots acted autonomously in a video, without remote control. Tesla says the robots used only their own cameras and onboard computing. The video shows robots playing soccer and carrying a couch. According to Teslarati, an onscreen disclaimer says the robot is not currently available for sale.",
+          "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349",
+          "source": "@Tesla",
+          "request_id": "d9f8c9ee419622737da9708020e2a60e7cccf12bcb2e264b07d3263a5d6b5ae7",
           "mode": "standard"
         }
       ]
@@ -28565,13 +28578,21 @@
       ]
     },
     "d9f8c9ee419622737da9708020e2a60e7cccf12bcb2e264b07d3263a5d6b5ae7": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2026-12-31T17:19:57.959838+00:00",
       "received_sequence": 893,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2026-12-31T17:19:59.780070+00:00",
+      "records": [
+        {
+          "id": 970,
+          "revision": 1,
+          "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349"
+        }
+      ]
     }
   },
   "batches": {
@@ -100180,6 +100201,21 @@
       "result": {
         "status": "received",
         "request_id": "d9f8c9ee419622737da9708020e2a60e7cccf12bcb2e264b07d3263a5d6b5ae7"
+      }
+    },
+    "aaf7fa2a54d1b19ae7f2f28a5f1118185e473d1415b2fb59bfc4dfb7afbbf734": {
+      "sha256": "bbacddd093c135581757db338834ee40dbbcdbf0be66ac94dee3bfb66cbd4259",
+      "result": {
+        "status": "finalized",
+        "request_id": "d9f8c9ee419622737da9708020e2a60e7cccf12bcb2e264b07d3263a5d6b5ae7",
+        "records": [
+          {
+            "id": 970,
+            "revision": 1,
+            "sha256": "d2e595f32356a69b30601eefaa7c1c403a70bb18a862ea9c64f1e297c1253349"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
