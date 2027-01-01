@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3044,
-  "updated_at": "2027-01-01T03:58:18.770015+00:00",
+  "generation": 3045,
+  "updated_at": "2027-01-01T03:58:20.323972+00:00",
   "next_id": 979,
   "records": [
     {
@@ -100741,6 +100741,18 @@
         ],
         "duplicates": []
       }
+    },
+    "6f201f036a448be757233bc6fcf25adc0113f63261289b59c11854cb3aae1a24": {
+      "sha256": "9aad2f27f5ce328a0e2a59109aaa23260d44a7bc0f8129d13835028057ea56b8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 978,
+          "revision": 1,
+          "sha256": "0251ab31a43adc0d43c861b7cf15ebcf5810d78f1a64f5a54ea2e03c0a65574a"
+        },
+        "editorial_sha256": "a4f44c06b7d4b80c132dd0097eb0875276b99e1145e6cf7635ff107e9b522343"
+      }
     }
   },
   "migration": {
@@ -123329,6 +123341,26 @@
         "sha256": "47031daa0fae28abaa4d2e7bbcdca23c4311288d11adfac08818523408fa986a",
         "reviewed_at": "2027-01-01T01:38:11.617069+00:00",
         "operation_id": "muse-intake-20261231-ai-strange-mathreview-4873"
+      }
+    ],
+    "978:1": [
+      {
+        "reference": {
+          "id": 978,
+          "revision": 1,
+          "sha256": "0251ab31a43adc0d43c861b7cf15ebcf5810d78f1a64f5a54ea2e03c0a65574a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Technical: the item is mainly about how Grok 5 was trained, including the custom C++ training stack and NVIDIA GB300 hardware, which are developer and hardware terms a regular person would not know. No prefix because it is DS and describes training rather than announcing a model release.",
+            "evidence_sha256": "c863073f3b11b9420ba7cef4d367b30836dbf8a0003cfbc06440508a71e3f778"
+          }
+        },
+        "sha256": "a4f44c06b7d4b80c132dd0097eb0875276b99e1145e6cf7635ff107e9b522343",
+        "reviewed_at": "2027-01-01T03:58:20.323972+00:00",
+        "operation_id": "6f201f036a448be757233bc6fcf25adc0113f63261289b59c11854cb3aae1a24"
       }
     ]
   }
