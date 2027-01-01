@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3061,
-  "updated_at": "2027-01-01T20:56:50.562778+00:00",
-  "next_id": 983,
+  "generation": 3062,
+  "updated_at": "2027-01-01T20:56:52.062086+00:00",
+  "next_id": 984,
   "records": [
     {
       "id": 1,
@@ -13026,6 +13026,19 @@
           "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8",
           "source": "Neo Niche on Instagram",
           "request_id": "muse-intake-20261231-state-ai-laws-jan1",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 983,
+      "revisions": [
+        {
+          "created_at": "2027-01-01T20:56:52.062086+00:00",
+          "block": "Title: Arcee releases two open-weight models for its Neo series\nURL: https://tldr.tech/story/ebe668c3-88dd-49dc-b181-6603ae959f73\nImage URL: https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png\nSummary: Arcee CTO Lucas Atkins says the company released Neo-Flash-Base and Neo-Lite-Base. He says Neo-Flash-Base has 426 billion total parameters, with 7.0 billion active per token. Atkins says Neo-Lite-Base has 206 billion total parameters and was trained on 65 trillion tokens. Arcee says both are available on Hugging Face under the permissive OpenMDW license.",
+          "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a",
+          "source": "@latkins",
+          "request_id": "ae1b0f3c67b8375a5b8be58f767225736c1d3bc740551fbba80885a50bd62972",
           "mode": "standard"
         }
       ]
@@ -28957,13 +28970,21 @@
       ]
     },
     "ae1b0f3c67b8375a5b8be58f767225736c1d3bc740551fbba80885a50bd62972": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2027-01-01T20:56:50.562778+00:00",
       "received_sequence": 906,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-01T20:56:52.062086+00:00",
+      "records": [
+        {
+          "id": 983,
+          "revision": 1,
+          "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a"
+        }
+      ]
     }
   },
   "batches": {
@@ -101516,6 +101537,21 @@
       "result": {
         "status": "received",
         "request_id": "ae1b0f3c67b8375a5b8be58f767225736c1d3bc740551fbba80885a50bd62972"
+      }
+    },
+    "3be6158d451434fb3584cf979c5c03099105cec3fce74d72e5a1dbbd74c672dc": {
+      "sha256": "fc11bc951824ac99541159ea71d68e364fae3782089343932c259281503f4643",
+      "result": {
+        "status": "finalized",
+        "request_id": "ae1b0f3c67b8375a5b8be58f767225736c1d3bc740551fbba80885a50bd62972",
+        "records": [
+          {
+            "id": 983,
+            "revision": 1,
+            "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
