@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3056,
-  "updated_at": "2027-01-01T15:57:23.623732+00:00",
-  "next_id": 981,
+  "generation": 3057,
+  "updated_at": "2027-01-01T16:05:20.157708+00:00",
+  "next_id": 982,
   "records": [
     {
       "id": 1,
@@ -13000,6 +13000,20 @@
           "source": "Polymarket on X",
           "request_id": "muse-intake-20261231-starcloud-fcc",
           "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 981,
+      "revisions": [
+        {
+          "created_at": "2027-01-01T16:05:20.157708+00:00",
+          "block": "Title: Anthropic Ends Claude Fraud Test, Faces Privacy Lawsuit\nURL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nImage URL: https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png\nSummary: Anthropic ended a Claude Desktop fraud test and faces a proposed class action over the checks. It says the test collected device information, not chats or typed text. Separately, Anthropic says it mistakenly shared chat titles and limited mobile location data with fraud detection provider Sift, but not full conversations, and is working with Sift to delete the affected data.",
+          "sha256": "ecd74a28e82fb7b0b9ca0478712025c18cac2a12abbc6be63b356f7151d1abdb",
+          "source": "support.claude.com",
+          "request_id": "f5888ea1081ac01d39f337f04b7b839819f486c09170846b21d4700f37a41b33",
+          "mode": "image_url_only",
+          "image_verification": "pending_compilation_review"
         }
       ]
     }
@@ -28895,14 +28909,22 @@
       ]
     },
     "f5888ea1081ac01d39f337f04b7b839819f486c09170846b21d4700f37a41b33": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2027-01-01T15:57:23.623732+00:00",
       "received_sequence": 904,
       "expected_items": 1,
       "mode": "image_url_only",
       "trusted_route_sha256": null,
       "corrects_record_id": null,
-      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88"
+      "image_review_deferral_evidence_sha256": "b26d86635825fafb51f292f48fe2b5151c3636e67c039fe8b8f0db734c122d88",
+      "finalized_at": "2027-01-01T16:05:20.157708+00:00",
+      "records": [
+        {
+          "id": 981,
+          "revision": 1,
+          "sha256": "ecd74a28e82fb7b0b9ca0478712025c18cac2a12abbc6be63b356f7151d1abdb"
+        }
+      ]
     }
   },
   "batches": {
@@ -101399,6 +101421,21 @@
       "result": {
         "status": "received",
         "request_id": "f5888ea1081ac01d39f337f04b7b839819f486c09170846b21d4700f37a41b33"
+      }
+    },
+    "0c178d107df96da6f9b7bcd3af898b4b0986ee4d1e1bfc996e6f69847b54fa13": {
+      "sha256": "38661f800b04186a4c03f6f4073f85bafafe96e87ae4bfe1770ef9e09a7e9089",
+      "result": {
+        "status": "finalized",
+        "request_id": "f5888ea1081ac01d39f337f04b7b839819f486c09170846b21d4700f37a41b33",
+        "records": [
+          {
+            "id": 981,
+            "revision": 1,
+            "sha256": "ecd74a28e82fb7b0b9ca0478712025c18cac2a12abbc6be63b356f7151d1abdb"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
