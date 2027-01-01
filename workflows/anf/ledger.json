@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3047,
-  "updated_at": "2027-01-01T04:07:05.033097+00:00",
+  "generation": 3048,
+  "updated_at": "2027-01-01T04:07:06.747590+00:00",
   "next_id": 980,
   "records": [
     {
@@ -100805,6 +100805,18 @@
         ],
         "duplicates": []
       }
+    },
+    "6c0399262f28b3577b5a6a0a653c8f133dfb1b30fea9bddbad5cf4719d5a34b9": {
+      "sha256": "1389d5b46cbbf6e11a107b371c78a1171aa60accab94795f71eb5b7f84849219",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 979,
+          "revision": 1,
+          "sha256": "aacd63bf6c233389a8086d201e6093a1ce8e9bd88c2f118e79674c65413cc096"
+        },
+        "editorial_sha256": "dabbea288b51a8623d5c64e674ffeeff6df9482206b1771a0d401542552fb875"
+      }
     }
   },
   "migration": {
@@ -123413,6 +123425,26 @@
         "sha256": "a4f44c06b7d4b80c132dd0097eb0875276b99e1145e6cf7635ff107e9b522343",
         "reviewed_at": "2027-01-01T03:58:20.323972+00:00",
         "operation_id": "6f201f036a448be757233bc6fcf25adc0113f63261289b59c11854cb3aae1a24"
+      }
+    ],
+    "979:1": [
+      {
+        "reference": {
+          "id": 979,
+          "revision": 1,
+          "sha256": "aacd63bf6c233389a8086d201e6093a1ce8e9bd88c2f118e79674c65413cc096"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: a scientific cancer-research release written in plain language. The item does not rely on ML-technical, developer, security or hardware terms, or on a niche company or tool. No prefix because it is not a new model release.",
+            "evidence_sha256": "a9916d43156a8f799dd0954ddd224f1f1c1d5b21aea65ea8376c56e179bc12b8"
+          }
+        },
+        "sha256": "dabbea288b51a8623d5c64e674ffeeff6df9482206b1771a0d401542552fb875",
+        "reviewed_at": "2027-01-01T04:07:06.747590+00:00",
+        "operation_id": "6c0399262f28b3577b5a6a0a653c8f133dfb1b30fea9bddbad5cf4719d5a34b9"
       }
     ]
   }
