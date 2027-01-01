@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3062,
-  "updated_at": "2027-01-01T20:56:52.062086+00:00",
+  "generation": 3063,
+  "updated_at": "2027-01-01T20:56:53.622603+00:00",
   "next_id": 984,
   "records": [
     {
@@ -101553,6 +101553,18 @@
         ],
         "duplicates": []
       }
+    },
+    "c0cd8855e80e0f9361ae0b02c0b04150b4453ead0faff3ed116c3fb403a629d7": {
+      "sha256": "97f6d9c6e4eb593af01192e42807807b8a015376db38fd926ad6abbe157f0591",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 983,
+          "revision": 1,
+          "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a"
+        },
+        "editorial_sha256": "08e3185892450c3cb61a7b5d3962e792bca36d196a7272c8bb5956386d9fa528"
+      }
     }
   },
   "migration": {
@@ -124221,6 +124233,26 @@
         "sha256": "22818d591f8748e7c9fb0e46bcc989cb6e73104ab80a98e13d1434eb36ed0687",
         "reviewed_at": "2027-01-01T17:47:24.678921+00:00",
         "operation_id": "muse-intake-20261231-state-ai-laws-jan1review-5297"
+      }
+    ],
+    "983:1": [
+      {
+        "reference": {
+          "id": 983,
+          "revision": 1,
+          "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "open_source",
+            "rationale": "Technical: open-weight base models intended for further training, described through parameter counts, active parameters and training tokens. Arcee is also a relatively niche AI lab. No prefix because the item is DS and Arcee is not one of the flagship labs.",
+            "evidence_sha256": "011316cd0c69b80b14543994af3ad4f4ea28f600f53cea3c12ebfdd17a0043ca"
+          }
+        },
+        "sha256": "08e3185892450c3cb61a7b5d3962e792bca36d196a7272c8bb5956386d9fa528",
+        "reviewed_at": "2027-01-01T20:56:53.622603+00:00",
+        "operation_id": "c0cd8855e80e0f9361ae0b02c0b04150b4453ead0faff3ed116c3fb403a629d7"
       }
     ]
   }
