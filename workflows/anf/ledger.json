@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3039,
-  "updated_at": "2026-12-31T23:03:15.004368+00:00",
-  "next_id": 977,
+  "generation": 3042,
+  "updated_at": "2027-01-01T01:38:11.617069+00:00",
+  "next_id": 978,
   "records": [
     {
       "id": 1,
@@ -12947,6 +12947,19 @@
           "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c",
           "source": "LuminaBench on X",
           "request_id": "muse-intake-20261231-openai-22m-proofs",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 977,
+      "revisions": [
+        {
+          "created_at": "2027-01-01T01:38:11.070298+00:00",
+          "block": "Title: AI produces math that experts find strange\nURL: https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\nImage URL: https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900\nSummary: TechCrunch, citing The New York Times, reports OpenAI agents used a blend of math and computer science now called tensor geometry to crack the Riemann hypothesis, adapting a technique from chip logic circuits through algebra. Oxford number theorist James Maynard says the systems are starting to build real theories and the math looks totally strange.",
+          "sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713",
+          "source": "TechCrunch",
+          "request_id": "muse-intake-20261231-ai-strange-math",
           "mode": "standard"
         }
       ]
@@ -28771,6 +28784,23 @@
           "id": 976,
           "revision": 1,
           "sha256": "4e396957720567154da072f06911f53726f2d473300b228a547abfd95e18f16c"
+        }
+      ]
+    },
+    "muse-intake-20261231-ai-strange-math": {
+      "status": "finalized",
+      "received_at": "2027-01-01T01:38:10.532539+00:00",
+      "received_sequence": 900,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-01T01:38:11.070298+00:00",
+      "records": [
+        {
+          "id": 977,
+          "revision": 1,
+          "sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713"
         }
       ]
     }
@@ -100625,6 +100655,40 @@
         },
         "editorial_sha256": "4c650ff1ee843206da334a8636833c0c60a36f4206627fe26aa76a0d4705a2b5"
       }
+    },
+    "muse-intake-20261231-ai-strange-mathreceive-5485": {
+      "sha256": "39eacf70d5d29c9382a9d69a3249d4534cd336573010b70971ac8a5813de59e4",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-ai-strange-math"
+      }
+    },
+    "muse-intake-20261231-ai-strange-mathfinalize-9087": {
+      "sha256": "a2cd259fef0f5863c64785360a109693fc0b21f42e5e294bb754f3cbb03cdd6c",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-ai-strange-math",
+        "records": [
+          {
+            "id": 977,
+            "revision": 1,
+            "sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-ai-strange-mathreview-4873": {
+      "sha256": "ba8ffc24325d913e641b8341564cc9183592007fa676250c2e97746fecbae053",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 977,
+          "revision": 1,
+          "sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713"
+        },
+        "editorial_sha256": "47031daa0fae28abaa4d2e7bbcdca23c4311288d11adfac08818523408fa986a"
+      }
     }
   },
   "migration": {
@@ -123193,6 +123257,26 @@
         "sha256": "4c650ff1ee843206da334a8636833c0c60a36f4206627fe26aa76a0d4705a2b5",
         "reviewed_at": "2026-12-31T23:03:15.004368+00:00",
         "operation_id": "muse-intake-20261231-openai-22m-proofsreview-1960"
+      }
+    ],
+    "977:1": [
+      {
+        "reference": {
+          "id": 977,
+          "revision": 1,
+          "sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: AI math breakthroughs, instrument story. muse-intake 2026-12-31: submitted by Diego, TechCrunch article; image techcrunch.com verified 1200x900.",
+            "evidence_sha256": "d1acc4ea3252f3e25423186f1e892318e51e006697526b5bdfef77a98bc1f713"
+          }
+        },
+        "sha256": "47031daa0fae28abaa4d2e7bbcdca23c4311288d11adfac08818523408fa986a",
+        "reviewed_at": "2027-01-01T01:38:11.617069+00:00",
+        "operation_id": "muse-intake-20261231-ai-strange-mathreview-4873"
       }
     ]
   }
