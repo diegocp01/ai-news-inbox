@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3057,
-  "updated_at": "2027-01-01T16:05:20.157708+00:00",
-  "next_id": 982,
+  "generation": 3060,
+  "updated_at": "2027-01-01T17:47:24.678921+00:00",
+  "next_id": 983,
   "records": [
     {
       "id": 1,
@@ -13014,6 +13014,19 @@
           "request_id": "f5888ea1081ac01d39f337f04b7b839819f486c09170846b21d4700f37a41b33",
           "mode": "image_url_only",
           "image_verification": "pending_compilation_review"
+        }
+      ]
+    },
+    {
+      "id": 982,
+      "revisions": [
+        {
+          "created_at": "2027-01-01T17:47:24.200423+00:00",
+          "block": "Title: New state AI laws take effect January 1\nURL: https://www.abusselaw.com/blog/us-ai-laws-taking-effect-in-2027\nImage URL: https://www.aicompliancecenter.org/og/ai-law-changes-2027.png\nSummary: Sixteen state AI laws and rules took effect January 1, covering companion chatbots, frontier models, automated decisions and AI in the workplace. California bars large businesses from presenting customer service chatbots as human and bans companion chatbot toys for children under 16, while Colorado requires notice, explanation and human review for consequential automated decisions.",
+          "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8",
+          "source": "Neo Niche on Instagram",
+          "request_id": "muse-intake-20261231-state-ai-laws-jan1",
+          "mode": "standard"
         }
       ]
     }
@@ -28923,6 +28936,23 @@
           "id": 981,
           "revision": 1,
           "sha256": "ecd74a28e82fb7b0b9ca0478712025c18cac2a12abbc6be63b356f7151d1abdb"
+        }
+      ]
+    },
+    "muse-intake-20261231-state-ai-laws-jan1": {
+      "status": "finalized",
+      "received_at": "2027-01-01T17:47:23.666490+00:00",
+      "received_sequence": 905,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-01T17:47:24.200423+00:00",
+      "records": [
+        {
+          "id": 982,
+          "revision": 1,
+          "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8"
         }
       ]
     }
@@ -101437,6 +101467,40 @@
         ],
         "duplicates": []
       }
+    },
+    "muse-intake-20261231-state-ai-laws-jan1receive-6900": {
+      "sha256": "53d971a66993ec078871caef7d8c24fe4bdc0cf658001c08d89247537908866a",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-state-ai-laws-jan1"
+      }
+    },
+    "muse-intake-20261231-state-ai-laws-jan1finalize-0415": {
+      "sha256": "77ef6082444425e37428129e997c7a731d9c3a5bfab6c4b91a1c13e1d60ff42e",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-state-ai-laws-jan1",
+        "records": [
+          {
+            "id": 982,
+            "revision": 1,
+            "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-state-ai-laws-jan1review-5297": {
+      "sha256": "8e6297cfdba988e2f0dd444415fb108ab9e5441b0356e454106e3709dbabe4ce",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 982,
+          "revision": 1,
+          "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8"
+        },
+        "editorial_sha256": "22818d591f8748e7c9fb0e46bcc989cb6e73104ab80a98e13d1434eb36ed0687"
+      }
     }
   },
   "migration": {
@@ -124085,6 +124149,26 @@
         "sha256": "366ad3092a2440231cbb5e7a13d377dce6cdb8d977f68866e980f288d065f716",
         "reviewed_at": "2027-01-01T06:21:03.976849+00:00",
         "operation_id": "muse-intake-20261231-starcloud-fccreview-6531"
+      }
+    ],
+    "982:1": [
+      {
+        "reference": {
+          "id": 982,
+          "revision": 1,
+          "sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: state AI policy. muse-intake 2027-01-01: submitted by Diego, Instagram post DhqE83QD60o; same-story article abusselaw.com; image aicompliancecenter.org verified 1200x630.",
+            "evidence_sha256": "a8a5902122538b651cee301242a7d65a830405cd1fe5b2487d5e14ea9a7933e8"
+          }
+        },
+        "sha256": "22818d591f8748e7c9fb0e46bcc989cb6e73104ab80a98e13d1434eb36ed0687",
+        "reviewed_at": "2027-01-01T17:47:24.678921+00:00",
+        "operation_id": "muse-intake-20261231-state-ai-laws-jan1review-5297"
       }
     ]
   }
