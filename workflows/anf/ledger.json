@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3048,
-  "updated_at": "2027-01-01T04:07:06.747590+00:00",
-  "next_id": 980,
+  "generation": 3051,
+  "updated_at": "2027-01-01T06:21:03.976849+00:00",
+  "next_id": 981,
   "records": [
     {
       "id": 1,
@@ -12986,6 +12986,19 @@
           "sha256": "aacd63bf6c233389a8086d201e6093a1ce8e9bd88c2f118e79674c65413cc096",
           "source": "@RealAntonShur",
           "request_id": "5cfad29f4e47635d9e8e858cc4c8d1fcc2d1e83fc443ccb03405f9b3618cd13f",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 980,
+      "revisions": [
+        {
+          "created_at": "2027-01-01T06:21:03.481941+00:00",
+          "block": "Title: FCC approves Starcloud plan for 88000 satellites\nURL: https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/\nImage URL: https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2027-01-01-10-02-51.png\nSummary: The FCC approved Nvidia-backed Starcloud to launch up to 88,000 satellites working as AI data centers in space, with deployment required to begin by Dec. 30, 2033 and complete by Dec. 30, 2040. Starcloud says the constellation would offer more than 20 gigawatts of computing power using next-generation satellites.",
+          "sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7",
+          "source": "Polymarket on X",
+          "request_id": "muse-intake-20261231-starcloud-fcc",
           "mode": "standard"
         }
       ]
@@ -28861,6 +28874,23 @@
           "id": 979,
           "revision": 1,
           "sha256": "aacd63bf6c233389a8086d201e6093a1ce8e9bd88c2f118e79674c65413cc096"
+        }
+      ]
+    },
+    "muse-intake-20261231-starcloud-fcc": {
+      "status": "finalized",
+      "received_at": "2027-01-01T06:21:02.946132+00:00",
+      "received_sequence": 903,
+      "expected_items": 1,
+      "mode": "standard",
+      "trusted_route_sha256": null,
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-01T06:21:03.481941+00:00",
+      "records": [
+        {
+          "id": 980,
+          "revision": 1,
+          "sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7"
         }
       ]
     }
@@ -100817,6 +100847,40 @@
         },
         "editorial_sha256": "dabbea288b51a8623d5c64e674ffeeff6df9482206b1771a0d401542552fb875"
       }
+    },
+    "muse-intake-20261231-starcloud-fccreceive-1233": {
+      "sha256": "deada077f32f9b0a97c217fc16d6b86ad0d4ec159af5caa1b701cd6bd448cba4",
+      "result": {
+        "status": "received",
+        "request_id": "muse-intake-20261231-starcloud-fcc"
+      }
+    },
+    "muse-intake-20261231-starcloud-fccfinalize-6330": {
+      "sha256": "24ac76311e217b005fae38e8422782fdda38971039dcffefd8b3974fad45b91d",
+      "result": {
+        "status": "finalized",
+        "request_id": "muse-intake-20261231-starcloud-fcc",
+        "records": [
+          {
+            "id": 980,
+            "revision": 1,
+            "sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7"
+          }
+        ],
+        "duplicates": []
+      }
+    },
+    "muse-intake-20261231-starcloud-fccreview-6531": {
+      "sha256": "e3d0b72e27744fe9941cb7b287e3753f42a74f6c2f1aa19c3d20efbd5dfef56f",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 980,
+          "revision": 1,
+          "sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7"
+        },
+        "editorial_sha256": "366ad3092a2440231cbb5e7a13d377dce6cdb8d977f68866e980f288d065f716"
+      }
     }
   },
   "migration": {
@@ -123445,6 +123509,26 @@
         "sha256": "dabbea288b51a8623d5c64e674ffeeff6df9482206b1771a0d401542552fb875",
         "reviewed_at": "2027-01-01T04:07:06.747590+00:00",
         "operation_id": "6c0399262f28b3577b5a6a0a653c8f133dfb1b30fea9bddbad5cf4719d5a34b9"
+      }
+    ],
+    "980:1": [
+      {
+        "reference": {
+          "id": 980,
+          "revision": 1,
+          "sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: orbital AI data centers approval. muse-intake 2027-01-01: submitted by Diego, Polymarket X post 2138715814492791077; first same-story article geekwire.com; image siliconangle.com verified 1566x892.",
+            "evidence_sha256": "cfb9240de4001a5800a5b112555de7055ffbb58cfa96623d3a2e3580fe53acc7"
+          }
+        },
+        "sha256": "366ad3092a2440231cbb5e7a13d377dce6cdb8d977f68866e980f288d065f716",
+        "reviewed_at": "2027-01-01T06:21:03.976849+00:00",
+        "operation_id": "muse-intake-20261231-starcloud-fccreview-6531"
       }
     ]
   }
