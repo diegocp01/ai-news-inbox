@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3068,
-  "updated_at": "2027-01-02T07:13:50.604615+00:00",
+  "generation": 3069,
+  "updated_at": "2027-01-02T07:13:52.077304+00:00",
   "next_id": 986,
   "records": [
     {
@@ -101681,6 +101681,18 @@
         ],
         "duplicates": []
       }
+    },
+    "17179ff24db5766f36a2707120f1281a84a9144aa99fc7603e7143b238e1f268": {
+      "sha256": "c51c99f66bded54bbc17c7b3e6b929b0b56c42ec20b1ed8aecd846743ccfa0d8",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 985,
+          "revision": 1,
+          "sha256": "5a446d026761cd9d078ee83aa303b49bbedd915f6394573e9930beaa9d0fffca"
+        },
+        "editorial_sha256": "9cc377f12c77345b494acd0e2e17fc842703c1cd8d2ecd943058c0cbe434ad3b"
+      }
     }
   },
   "migration": {
@@ -124389,6 +124401,26 @@
         "sha256": "0fde52060f3c8ce56ea7d6584d757c1d925e7029afa9a7c435da5156cb7b4016",
         "reviewed_at": "2027-01-02T06:02:38.078936+00:00",
         "operation_id": "480ad15ed496ad4f15263aa72a17a8b756135297c37f1a4d6cfb3e13eb9e151b"
+      }
+    ],
+    "985:1": [
+      {
+        "reference": {
+          "id": 985,
+          "revision": 1,
+          "sha256": "5a446d026761cd9d078ee83aa303b49bbedd915f6394573e9930beaa9d0fffca"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "technical",
+            "basis": "technical_practice",
+            "rationale": "Technical: the lawsuit depends on Sift, a niche fraud-detection vendor a regular person would not recognize, consistent with Diego's correction on the earlier Sift item. No prefix because this is a lawsuit, not a new model release.",
+            "evidence_sha256": "9f2be6720c47f77c8d30ac71864a9a88030d1d35e63a6de1e085b617cc7bd8af"
+          }
+        },
+        "sha256": "9cc377f12c77345b494acd0e2e17fc842703c1cd8d2ecd943058c0cbe434ad3b",
+        "reviewed_at": "2027-01-02T07:13:52.077304+00:00",
+        "operation_id": "17179ff24db5766f36a2707120f1281a84a9144aa99fc7603e7143b238e1f268"
       }
     ]
   }
