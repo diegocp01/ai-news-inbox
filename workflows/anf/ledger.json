@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3064,
-  "updated_at": "2027-01-02T06:02:35.138742+00:00",
-  "next_id": 984,
+  "generation": 3065,
+  "updated_at": "2027-01-02T06:02:36.658563+00:00",
+  "next_id": 985,
   "records": [
     {
       "id": 1,
@@ -13039,6 +13039,19 @@
           "sha256": "b19c2944e073488c1f8b75e1eb051f5203968398c3576b4d3b91446b6219932a",
           "source": "@latkins",
           "request_id": "ae1b0f3c67b8375a5b8be58f767225736c1d3bc740551fbba80885a50bd62972",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 984,
+      "revisions": [
+        {
+          "created_at": "2027-01-02T06:02:36.658563+00:00",
+          "block": "Title: Jeff Bezos predicts AI could lead to three-day workweeks\nURL: https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/\nImage URL: https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/10/jeff-bezos-1026_g2297228123-new.jpg\nSummary: Fortune reports that Jeff Bezos predicted AI productivity gains could let some people support their families by working three days a week. He said households would no longer need two earners. Bezos also predicted that companies would find hiring difficult. These comments were forecasts he made to Fox News in October 2026.",
+          "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f",
+          "source": "@Kalshi",
+          "request_id": "c68ce803bd3028bf6e4659d254298844a996fdf653c9262265888e28f784b89e",
           "mode": "standard"
         }
       ]
@@ -28987,13 +29000,21 @@
       ]
     },
     "c68ce803bd3028bf6e4659d254298844a996fdf653c9262265888e28f784b89e": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2027-01-02T06:02:35.138742+00:00",
       "received_sequence": 907,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-02T06:02:36.658563+00:00",
+      "records": [
+        {
+          "id": 984,
+          "revision": 1,
+          "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f"
+        }
+      ]
     }
   },
   "batches": {
@@ -101580,6 +101601,21 @@
       "result": {
         "status": "received",
         "request_id": "c68ce803bd3028bf6e4659d254298844a996fdf653c9262265888e28f784b89e"
+      }
+    },
+    "788a74d8e3579ffeb2970db95ff52b9060c86141c9c186883cd52b0408e58de2": {
+      "sha256": "59c488957c94aad2ef639f77a75967f3627b40a4a71f272eb0eeadc2e1ace490",
+      "result": {
+        "status": "finalized",
+        "request_id": "c68ce803bd3028bf6e4659d254298844a996fdf653c9262265888e28f784b89e",
+        "records": [
+          {
+            "id": 984,
+            "revision": 1,
+            "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
