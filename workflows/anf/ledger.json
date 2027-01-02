@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generation": 3067,
-  "updated_at": "2027-01-02T07:13:49.059027+00:00",
-  "next_id": 985,
+  "generation": 3068,
+  "updated_at": "2027-01-02T07:13:50.604615+00:00",
+  "next_id": 986,
   "records": [
     {
       "id": 1,
@@ -13052,6 +13052,19 @@
           "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f",
           "source": "@Kalshi",
           "request_id": "c68ce803bd3028bf6e4659d254298844a996fdf653c9262265888e28f784b89e",
+          "mode": "standard"
+        }
+      ]
+    },
+    {
+      "id": 985,
+      "revisions": [
+        {
+          "created_at": "2027-01-02T07:13:50.604615+00:00",
+          "block": "Title: Claude users sue Anthropic over alleged sharing with Sift\nURL: https://storage.courtlistener.com/recap/gov.uscourts.cand.488369/gov.uscourts.cand.488369.1.0.pdf\nImage URL: https://claimmoney.com/seo-assets/og/news/2027/01/anthropic-lawsuit-filed-2027-01-01.png?v=ct52rn\nSummary: Two Claude users filed a proposed federal class action against Anthropic on Jan. 1, 2027. Their seven-count complaint alleges Claude sent chat titles to Sift for two and a half years. It also alleges Sift collected users' locations through Claude's mobile apps. ClaimMoney reports that no class has been certified.",
+          "sha256": "5a446d026761cd9d078ee83aa303b49bbedd915f6394573e9930beaa9d0fffca",
+          "source": "@ns123abc",
+          "request_id": "88c966207ea211e76dec443eb60ba4862b27bbd38c707f2e415ec21ceceed9eb",
           "mode": "standard"
         }
       ]
@@ -29017,13 +29030,21 @@
       ]
     },
     "88c966207ea211e76dec443eb60ba4862b27bbd38c707f2e415ec21ceceed9eb": {
-      "status": "received",
+      "status": "finalized",
       "received_at": "2027-01-02T07:13:49.059027+00:00",
       "received_sequence": 908,
       "expected_items": 1,
       "mode": "standard",
       "trusted_route_sha256": null,
-      "corrects_record_id": null
+      "corrects_record_id": null,
+      "finalized_at": "2027-01-02T07:13:50.604615+00:00",
+      "records": [
+        {
+          "id": 985,
+          "revision": 1,
+          "sha256": "5a446d026761cd9d078ee83aa303b49bbedd915f6394573e9930beaa9d0fffca"
+        }
+      ]
     }
   },
   "batches": {
@@ -101644,6 +101665,21 @@
       "result": {
         "status": "received",
         "request_id": "88c966207ea211e76dec443eb60ba4862b27bbd38c707f2e415ec21ceceed9eb"
+      }
+    },
+    "93b2cfc487e0bdd43154f27a88b9d01591e90a96b9b35ee8720041738eb0f8aa": {
+      "sha256": "17ae8ef00817486202b5b898b5c59b14c7fe18fe965ca3000339ad92f567303b",
+      "result": {
+        "status": "finalized",
+        "request_id": "88c966207ea211e76dec443eb60ba4862b27bbd38c707f2e415ec21ceceed9eb",
+        "records": [
+          {
+            "id": 985,
+            "revision": 1,
+            "sha256": "5a446d026761cd9d078ee83aa303b49bbedd915f6394573e9930beaa9d0fffca"
+          }
+        ],
+        "duplicates": []
       }
     }
   },
