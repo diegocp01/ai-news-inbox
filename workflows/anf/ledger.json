@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generation": 3065,
-  "updated_at": "2027-01-02T06:02:36.658563+00:00",
+  "generation": 3066,
+  "updated_at": "2027-01-02T06:02:38.078936+00:00",
   "next_id": 985,
   "records": [
     {
@@ -101617,6 +101617,18 @@
         ],
         "duplicates": []
       }
+    },
+    "480ad15ed496ad4f15263aa72a17a8b756135297c37f1a4d6cfb3e13eb9e151b": {
+      "sha256": "6898ced106e178c56ace215849c02c7c4bb6368762be044c4d746547fa9d4c94",
+      "result": {
+        "status": "editorial_reviewed",
+        "record": {
+          "id": 984,
+          "revision": 1,
+          "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f"
+        },
+        "editorial_sha256": "0fde52060f3c8ce56ea7d6584d757c1d925e7029afa9a7c435da5156cb7b4016"
+      }
     }
   },
   "migration": {
@@ -124305,6 +124317,26 @@
         "sha256": "08e3185892450c3cb61a7b5d3962e792bca36d196a7272c8bb5956386d9fa528",
         "reviewed_at": "2027-01-01T20:56:53.622603+00:00",
         "operation_id": "c0cd8855e80e0f9361ae0b02c0b04150b4453ead0faff3ed116c3fb403a629d7"
+      }
+    ],
+    "984:1": [
+      {
+        "reference": {
+          "id": 984,
+          "revision": 1,
+          "sha256": "07b0a6d87c483f41c58e3001db249d46a9ae408cc9a8297ddc33de1d6995542f"
+        },
+        "editorial": {
+          "audience": {
+            "decision": "general",
+            "basis": "general",
+            "rationale": "General: Jeff Bezos's prediction about how AI could affect work and household income, written in plain language without technical terms. No prefix because it is a prediction, not a new model release.",
+            "evidence_sha256": "4bfda9cbcc8bb4a19817267df98c585533c6207c7db268938f1b0b95eab8db20"
+          }
+        },
+        "sha256": "0fde52060f3c8ce56ea7d6584d757c1d925e7029afa9a7c435da5156cb7b4016",
+        "reviewed_at": "2027-01-02T06:02:38.078936+00:00",
+        "operation_id": "480ad15ed496ad4f15263aa72a17a8b756135297c37f1a4d6cfb3e13eb9e151b"
       }
     ]
   }
